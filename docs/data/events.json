@@ -1,6 +1,149 @@
 {
  "events": [
   {
+   "key": "d0fcd5641c6c547c",
+   "type": "entered",
+   "player": "Freshmen Linemen",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Pair of Gators Freshmen Linemen Set to Enter Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNanBLeS14ZzU2SVl0bVBnU0xwOFhBNjhXOExvY0xCeXY0R0FHa2c2OGN2aFQwWERVUWwyZ0duYWFKaVVXQ0psOV80WExjSk1INUdhQmJpYVoxWkE5ZlRGYkhvVXlNU2tBUzgzQXJTOHhqMTJWX0lIaXZBVmI1ZGRKOTJaeGw2UkVYc2RGZWRPX3NPTVFndmdNZE1GZE1NVEZUNHVfanBJcw?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T18:26:32.000Z",
+   "first_seen_at": "2026-12-01T18:36:54.705Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNanBLeS14ZzU2SVl0bVBnU0xwOFhBNjhXOExvY0xCeXY0R0FHa2c2OGN2aFQwWERVUWwyZ0duYWFKaVVXQ0psOV80WExjSk1INUdhQmJpYVoxWkE5ZlRGYkhvVXlNU2tBUzgzQXJTOHhqMTJWX0lIaXZBVmI1ZGRKOTJaeGw2UkVYc2RGZWRPX3NPTVFndmdNZE1GZE1NVEZUNHVfanBJcw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "3abcc2796c81da48",
+   "type": "entered",
+   "player": "Davian Groce",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Gators receiver Davian Groce plans to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYmVLcHJiSXFsR2EweG56TDB0OG5ydXZWb25vNjAzcFJDUTJ4Z2RlWG5ZSFp4TldxT0RONzZCaXR4VDFzejhkMlFsVFRhZ0wxWklPWGstSFpvS1FLaXJpUjNzWWdqWGpVREI1aERkOHFleFViSURnMzYyU2x2Q05JRTROcC1rMzY3b2d5VDB3eWdLQ3daWnRyeTB1N1ZDc1Z2WXRMY1ZwSExUZw?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T18:14:10.000Z",
+   "first_seen_at": "2026-12-01T18:36:54.705Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYmVLcHJiSXFsR2EweG56TDB0OG5ydXZWb25vNjAzcFJDUTJ4Z2RlWG5ZSFp4TldxT0RONzZCaXR4VDFzejhkMlFsVFRhZ0wxWklPWGstSFpvS1FLaXJpUjNzWWdqWGpVREI1aERkOHFleFViSURnMzYyU2x2Q05JRTROcC1rMzY3b2d5VDB3eWdLQ3daWnRyeTB1N1ZDc1Z2WXRMY1ZwSExUZw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5182334",
+    "name": "Davian Groce",
+    "team": "Florida Gators",
+    "team_short": "Florida",
+    "abbr": "FLA",
+    "color": "#0021a5",
+    "alt": "#fa4616",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "pos": "WR",
+    "jersey": "18",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5182334.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5182334/davian-groce"
+   }
+  },
+  {
+   "key": "bbd2f804e4b520c8",
+   "type": "entered",
+   "player": "Tex Vaughn",
+   "position": "TE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "The First Domino Falls: NC State TE Tex Vaughn Plans to Enter the Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0VtRTJaV3M2Qnp2TEVFcVJNYi1ZUlNELVp2SlViOU0wX3F3bjVXclcyN1FhQk1jNk9oSHhCLVdlQThVM2N1Q0xtTHdUeVd1dDFTV3JPSmNvRVptSEhXOURvYlpPdFFvcW5oMkl3bEUzeS14N1RHcHFUTXJ3Q0ZSSHIwQzBmbi1kV0lLZWpn?oc=5",
+   "outlet": "PackInsider",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T13:25:48.000Z",
+   "first_seen_at": "2026-12-01T18:36:54.705Z",
+   "sources": [
+    {
+     "outlet": "PackInsider",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0VtRTJaV3M2Qnp2TEVFcVJNYi1ZUlNELVp2SlViOU0wX3F3bjVXclcyN1FhQk1jNk9oSHhCLVdlQThVM2N1Q0xtTHdUeVd1dDFTV3JPSmNvRVptSEhXOURvYlpPdFFvcW5oMkl3bEUzeS14N1RHcHFUTXJ3Q0ZSSHIwQzBmbi1kV0lLZWpn?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5378098",
+    "name": "Tex Vaughn",
+    "team": "NC State Wolfpack",
+    "team_short": "NC State",
+    "abbr": "NCSU",
+    "color": "#cc0000",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
+    "pos": "TE",
+    "jersey": "45",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5378098.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5378098/tex-vaughn"
+   }
+  },
+  {
+   "key": "700acf1ebed6093c",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Texas Longhorns Losing 2 Players to Transfer Portal Before CFP",
+   "url": "https://heavy.com/sports/college-football/texas-longhorns/texas-longhorns-lose-2-players-transfer-portal-cfp/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T18:36:54.705Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/texas-longhorns/texas-longhorns-lose-2-players-transfer-portal-cfp/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "dd37517da2feaa1d",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Arkansas' Biggest Transfer Portal Problem Might Not Be What Fans Think",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRExCN2ZmRmd3R0IwNUJocUhkTGUzeWI1ZVJER3pjbFNzSmlDeVlqcGVJbXk1NWFIc2wtZnVnbVc0cDdaTjBZLWNDdTE5WjZXTHk1cmIza201bGlkcjZQb2txRy1Sek1TTTNLa0xZWlY1NUprLUhqaG1EaHZFNFFETWloWnFYLWFUZDE5eE1WUnVVLUJuUzZWbW5feTZmN0NDWEtqTUFXdjZjZTN0VEpXTVdtNWI?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T19:00:02.000Z",
+   "first_seen_at": "2026-12-01T18:36:54.705Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRExCN2ZmRmd3R0IwNUJocUhkTGUzeWI1ZVJER3pjbFNzSmlDeVlqcGVJbXk1NWFIc2wtZnVnbVc0cDdaTjBZLWNDdTE5WjZXTHk1cmIza201bGlkcjZQb2txRy1Sek1TTTNLa0xZWlY1NUprLUhqaG1EaHZFNFFETWloWnFYLWFUZDE5eE1WUnVVLUJuUzZWbW5feTZmN0NDWEtqTUFXdjZjZTN0VEpXTVdtNWI?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "c1b14fbaa0d79542",
    "type": "entered",
    "player": null,
@@ -702,6 +845,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/florida/article/florida-football-gators-recruiting-jareylan-mccoy-plans-enter-transfer-portal-293697276/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ1BwSzZESEROcGYtbkdiSWR5dmF4aFBScGNqT0hpRlN6d2JCbDVxQ1pmWW9wVUdUQlZ6aWJhMUk2WGN1N0N1MkJzTVN3N2VUVHIydmptbVAwTlhLTEpkdDRCdlZxOHdYaDROQVVRckIxVVlsdGNzdTJ6cEM4YlF5OEk5R1gxV2lTVW5YUEV3akRNRnJhU05Zd1gwQXpBOGk2S0JUNg?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -1923,6 +2071,11 @@
      "outlet": "Burnt Orange Nation",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkFoalRwM1JIRUw1N1owWmlOZXVkcnoxaG40cmRobTFib2NQSGs1dmxDMjVBbnZrUTRaQU02ZDBkYjQzYzlKZEt6dzNNRGFGMEFBWi02ZjlTR1dFN0JjTjhncTExRzB6dVBjVGpETUYtM1J5eXM5X2FGOG1yUGloV2JXMDdFLXU3Y2RVSmZHU2ZqQTNqVUx4X3NSa1RNQ182dWNVU29UMjRMc2ZMbWhRc2Q4T2JBOXJlcVR4RVNR?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/texas-football-corner-wardell-mack-to-enter-transfer-portal--293692009/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -5576,7 +5729,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "OU football transfer portal tracker: Who's in, out for Sooners in 2027",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGU2RVJqaWUyemtRUjZlTXNpNnVxQVcydVoxSGpSaVdHckp5YUhhd05fdWxmeWVwbUVIc1BDWmdrZndzZk43clVoLXZoZUpOUk84Y0NuQ1BJMVNURC1uMExzVHlhWkFNdnh6c3dvWkpGZXdoamJrQUpCWEFmR0JURHNPTTU5cExONVc4N1hWeFo1ZWExUjN0eWxLUi1FSWtSclVr?oc=5",
    "outlet": "Yahoo Sports",
@@ -5590,6 +5743,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGU2RVJqaWUyemtRUjZlTXNpNnVxQVcydVoxSGpSaVdHckp5YUhhd05fdWxmeWVwbUVIc1BDWmdrZndzZk43clVoLXZoZUpOUk84Y0NuQ1BJMVNURC1uMExzVHlhWkFNdnh6c3dvWkpGZXdoamJrQUpCWEFmR0JURHNPTTU5cExONVc4N1hWeFo1ZWExUjN0eWxLUi1FSWtSclVr?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "tennessean.com",
+     "url": "https://www.tennessean.com/story/sports/college/sooners/2026/11/30/ou-football-transfer-portal-tracker-2027-oklahoma-sooners/93019669007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -6551,7 +6709,7 @@
    "player": null,
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Texas A&M CB planning to enter the NCAA transfer portal",
    "url": "https://aggieswire.usatoday.com/story/sports/college/aggies/football/2026/11/30/texas-aggies-football-cornerback-rickey-gibson-transfer-portal/93022488007/",
    "outlet": "aggieswire.usatoday.com",
@@ -6565,6 +6723,11 @@
      "outlet": "aggieswire.usatoday.com",
      "url": "https://aggieswire.usatoday.com/story/sports/college/aggies/football/2026/11/30/texas-aggies-football-cornerback-rickey-gibson-transfer-portal/93022488007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Aggies Wire",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc3RkeHFIWGRlalJIWGFPX3ZWRGlELVNtVTBURmVzcy1BMkVnUHBuajU5TUZ3OHJZV0tqVUxSdW5lZ25OX0xoSjVESXNfcGlXYlpLV3dlQ1gwNElIaW82LVFtTURZaVZXWnRpTGdiSi1pbGV4M3pTTW5Cd3ByV09LMW1BbFA2dTIzOF91c0NGWFZIcXNBMmotVko4aFZZelVqUFZHemFtWDRoaWh3dXduMFhQdmpxd3NQbUxfZ0lEODZ4UDFaRzU1WUJCUFRKUFFCcHJlZWtZREU2TWwyVGdUTjRXcHZEeFg3N2Fz?oc=5",
+     "source": "Google News"
     }
    ]
   },
