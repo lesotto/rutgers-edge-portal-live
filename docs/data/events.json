@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "5252e41dee12123b",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alabama RSA shuts down retirement portal after suspected cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Mjc1NGY1OENoYXd5Q3NRUGpKb3BMUFpfZ0dRbXZKVHhBc2U2WTFWRWd2ZS03cmd4dVZBMUI0VDlMdlAwOFp0VXVQdEtiM3VLS1liM1RjSy1aR0p5Uy1N?oc=5",
+   "outlet": "Beinsure",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T19:06:11.000Z",
+   "first_seen_at": "2026-12-01T19:16:54.540Z",
+   "sources": [
+    {
+     "outlet": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Mjc1NGY1OENoYXd5Q3NRUGpKb3BMUFpfZ0dRbXZKVHhBc2U2WTFWRWd2ZS03cmd4dVZBMUI0VDlMdlAwOFp0VXVQdEtiM3VLS1liM1RjSy1aR0p5Uy1N?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "c5d32fd748d535a1",
    "type": "committed",
    "player": null,
@@ -1006,6 +1029,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM3RYZm9IMGd3a21UdEJud3NwUFNQa2xSZkw2VTZSSnExczFqUkdlWEV1UGotaUtSRGxBakVCcUw3YjR3bUMxeUFONUdreE1rY04yWGQ0bExZc0NEQi1VbzczQUV6OVVkaTBWN2JzN2M0dmY0clB2RkxOd1pScl9JZW52YUpfcl9ORGZzM2FheDhMSExZUE1CYjlPVVFxYVVNaG9PREoyeUZTNnNsT3BBbHNvb0w2aXo1?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTh4RUMwbjdrOW1FdTd2RHhDU0JONHZCYjVJaXM1azBWbHdhVE5sUXp3aGxDS3p3aWVydHFqdlZWR2JOTm5yb1VnLUdXMENsQTRXb3YzTlBkU0xNbHNHMk04TzZsTExCQUpOQ3k1aHhwQkJzWnM1TlU4dFdoaXl3cFBfNVB4VkJHSXVmR2hyTW5GSmZxRWotM3pYWU1rY0NfdFlYSEJoQk1SS0pDUmpaNUs2NEduYVNaNUE?oc=5",
      "source": "Google News"
     }
    ]
