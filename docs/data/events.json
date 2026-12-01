@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "91deb8b815cd7e94",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers football lands commitment from recruit with family tie to program",
+   "url": "https://www.northjersey.com/story/sports/college/rutgers/2026/12/01/rutgers-football-lands-commitment-from-recruit-with-family-tie-to-program/93035483007/",
+   "outlet": "northjersey.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T23:57:13.757Z",
+   "sources": [
+    {
+     "outlet": "northjersey.com",
+     "url": "https://www.northjersey.com/story/sports/college/rutgers/2026/12/01/rutgers-football-lands-commitment-from-recruit-with-family-tie-to-program/93035483007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "b3340dce06fafc4f",
    "type": "entered",
    "player": "Hudson Aultman",
