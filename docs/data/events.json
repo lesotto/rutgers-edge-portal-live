@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "a81a8b7228121948",
+   "type": "news",
+   "player": "DeFi Rate Limiting",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "DeFi Rate Limiting: How 24-Hour Withdrawal Caps Work",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GVEtlVTN5VWFDcUNkenV4Y3l4WG93ZnlBM3plV1dmNExsQzZJdlFsZWFNT3FFajMxY3JFOU1Dc01zQm94LW9LNG04MDBRaF82Y1lwUm5yaTI2MlQtd3NTa3RkRFpSbWg0ZTloWnNFR3libE0?oc=5",
+   "outlet": "FinanceFeeds",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T15:04:12.000Z",
+   "first_seen_at": "2026-12-01T20:46:54.445Z",
+   "sources": [
+    {
+     "outlet": "FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GVEtlVTN5VWFDcUNkenV4Y3l4WG93ZnlBM3plV1dmNExsQzZJdlFsZWFNT3FFajMxY3JFOU1Dc01zQm94LW9LNG04MDBRaF82Y1lwUm5yaTI2MlQtd3NTa3RkRFpSbWg0ZTloWnNFR3libE0?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "aa42ad23d10474fb",
    "type": "committed",
    "player": null,
@@ -1348,7 +1371,7 @@
    "player": null,
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan State RB who helped key rivalry win to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnlRZVR3MTZabzdzVFNwdmFmQmRidXpzWUVrZ0ZCVGlTb0dfV1BTbmxpeGlKQWJCakEwdmdEYXFNVjdOQlEwSnBHenUxYmRUS2tDNV93UUQ2WDJnN0pJOC04bEpBQmRhRVJheTJ1d0w3VVlaOFNjd0FwLTRnQWxLNk5qcmRVS00zaGQtMDRjZG1fNl9OeWRKdDQ0TTRUcDRmNzFrdkw4QTRtZFBITG93TVB1OGEtOTZXMTc5cDItVQ?oc=5",
    "outlet": "MLive.com",
@@ -1361,6 +1384,11 @@
     {
      "outlet": "MLive.com",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnlRZVR3MTZabzdzVFNwdmFmQmRidXpzWUVrZ0ZCVGlTb0dfV1BTbmxpeGlKQWJCakEwdmdEYXFNVjdOQlEwSnBHenUxYmRUS2tDNV93UUQ2WDJnN0pJOC04bEpBQmRhRVJheTJ1d0w3VVlaOFNjd0FwLTRnQWxLNk5qcmRVS00zaGQtMDRjZG1fNl9OeWRKdDQ0TTRUcDRmNzFrdkw4QTRtZFBITG93TVB1OGEtOTZXMTc5cDItVQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWDl0ekpjc01mNHZtSXlTVG96bnNMYVV1aHFyZ3ljQkRHNzh6WThJU25jcklBWXRMXzhZX0NhRmtrV1YxYVlmVnhNaHMzZTdRYVJDVHdvNDJ4NnNOWnN2Z3VJcW1ic3BLLUlTYWkzdTdrZ0ZudVFOQXM4c1EtSkhUaUx5cmpRUU81Z2Vya19hamluZVBzbnFIeG53?oc=5",
      "source": "Google News"
     }
    ]
@@ -2132,6 +2160,11 @@
     {
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETMI93031545007?channel=vqx101",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ncaa-teams-rebuild-quickly-transfer-163628315.html",
      "source": "Perplexity Search"
     }
    ]
@@ -3590,6 +3623,11 @@
      "outlet": "star-telegram.com",
      "url": "https://www.star-telegram.com/sports/article318333803.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQjlHVjZUUVVZM2xXWjJpeVItblEza2tiLWtUcEFMb09JRTRnbGxhRk9RZ2xiSElwdGZKZFRJTWlWODdSVExDNU9oWXU2TF9JbDdYaVIyX1kyamxHMEtXYUZkZHNaRnN2ZmF2Y1lRVmd1dzlnZnk0TkQ1dXA4WmFtSWRpYzFpcWl1aEpHY3JZb3pIVS1Qc2Yw?oc=5",
+     "source": "Google News"
     }
    ]
   },
