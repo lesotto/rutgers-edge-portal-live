@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "6047f43f0a41ebdb",
+   "type": "entered",
+   "player": "Javarii Luckas",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida freshman OT Javarii Luckas plans to enter NCAA Transfer Portal",
+   "url": "https://247sports.com/college/florida/article/florida-football-gators-javarii-luckas-plans-enter-transfer-portal-293698947/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T18:06:54.356Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/florida/article/florida-football-gators-javarii-luckas-plans-enter-transfer-portal-293698947/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5272606",
+    "name": "Javarii Luckas",
+    "team": "Florida Gators",
+    "team_short": "Florida",
+    "abbr": "FLA",
+    "color": "#0021a5",
+    "alt": "#fa4616",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "pos": "OL",
+    "jersey": "54",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5272606.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5272606/javarii-luckas"
+   }
+  },
+  {
    "key": "380dc6d56814b55b",
    "type": "committed",
    "player": "Setting Up",
@@ -172,6 +209,11 @@
      "outlet": "@grimaldi.tv",
      "url": "https://bsky.app/profile/grimaldi.tv/post/3n3msbbduyd2d",
      "source": "Bluesky"
+    },
+    {
+     "outlet": "roundtable.io",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQVVnVThrZ3F1SGlxSkFsbnMwWGkxc3VSUFpKcTZKYWxNNk16SHBjb2RadmhzektEVmF0NnJaQXdqXzhVbWdEQjdjbTZXYTJhZlpiZHlhMzJFOTR6WFp1bnh3TlM1VlJqbERJczZhZTdPa05Kc19fT1o2TjFTV1JXQkhZb3VCZV9MdldjYWNvLUdBemlYT1NienJ1UFlDdHBORTF6X2FVVmVxUGZ1OEpjV0VSV3VBN3pkZXhLS3Y4U18?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -936,6 +978,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbkpKQnhHbGp3bHk0eTVQazZfYm5rMlJHLUFEU3ZJUDZPakFsSzQ3MTctUVM5aE9MeWF4aGpkRlpLY0hxdThCaE9JOXcwWVFmN2liMVBGQ19oYVNOZ1U5LWxXcFI5SWFiZklBZ01CZU44OFh3eE1rOEdtX0phbXpRcUJaWTk1Y09LTUdNTGpYUDVQZ2xfM2ZMbkJSb2pjVFE4WUpFbHlzT1lNQQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMjlvdy1jSWRVaFVUNk83MC04OXdoSGlpaTBzeF9GMjZDdmduT0FwTWludGZrU3BucTd4aUdJNnlTd3QyZkptZ0xxTS1tdTlMUTJIRnNJd01OcHl1eXlWbG1BZjZrall3dE51UDFGcEpVOWN5aWdUVjcyVm5wdUUyWnhrU2lUbFNtNzF2TVNrRUZxY3lfeldsOEx6RnpHMHhvNHoxMXFxOF9SbEZSMDllU0RJdWQ?oc=5",
      "source": "Google News"
     }
    ]
