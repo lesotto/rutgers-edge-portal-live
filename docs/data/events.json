@@ -449,6 +449,11 @@
      "outlet": "recruitsignal.ai",
      "url": "https://recruitsignal.ai/portal?src=product",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "recruitsignal.ai",
+     "url": "https://recruitsignal.ai/portal?src=ptk",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -818,6 +823,11 @@
     {
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOK93036121007?channel=amh452",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "centredaily.com",
+     "url": "https://www.centredaily.com/sports/article318342541.html",
      "source": "Perplexity Search"
     }
    ]
