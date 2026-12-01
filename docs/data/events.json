@@ -1,6 +1,112 @@
 {
  "events": [
   {
+   "key": "63e791fa309fd55b",
+   "type": "rumor",
+   "player": "JaReylan McCoy",
+   "position": "DL",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "JaReylan McCoy eyes transfer after one season at Florida",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS1ZlT3pBQVQzX2p6Y0swdFV4dHB5c2tIRGx4aU9NZGxEdGxid2Z6T2VSa1J0cUwwRzdTaThOTzBWXzRGZ1VsLWJYY1BvU3lBTEpOOGxzR0JJQkRpMVkxYWNsWEhueGtsR3JPbGIxdXI4dDU3TlNObGJ1eDNLT1Bua25NQllGdWtXRkcwbE10VENpNlduaUtMT3pXODVHV1JPUmo0YUk3dkk2RFNvRHRRT0ZJYXEtSXlPcENuUFN0Z2VETGExdzJDaXkzczNmbVhwbTBWczFfMA?oc=5",
+   "outlet": "Gators Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T22:23:00.000Z",
+   "first_seen_at": "2026-12-01T22:37:13.900Z",
+   "sources": [
+    {
+     "outlet": "Gators Wire",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS1ZlT3pBQVQzX2p6Y0swdFV4dHB5c2tIRGx4aU9NZGxEdGxid2Z6T2VSa1J0cUwwRzdTaThOTzBWXzRGZ1VsLWJYY1BvU3lBTEpOOGxzR0JJQkRpMVkxYWNsWEhueGtsR3JPbGIxdXI4dDU3TlNObGJ1eDNLT1Bua25NQllGdWtXRkcwbE10VENpNlduaUtMT3pXODVHV1JPUmo0YUk3dkk2RFNvRHRRT0ZJYXEtSXlPcENuUFN0Z2VETGExdzJDaXkzczNmbVhwbTBWczFfMA?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5159067",
+    "name": "JaReylan McCoy",
+    "team": "Florida Gators",
+    "team_short": "Florida",
+    "abbr": "FLA",
+    "color": "#0021a5",
+    "alt": "#fa4616",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "pos": "DL",
+    "jersey": "96",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5159067.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5159067/jareylan-mccoy"
+   }
+  },
+  {
+   "key": "54e7c222cfcfc08a",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Mississippi State Losing 2 Players to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORjZxOGU1TFdKX25jUEdBN1BUQnp1LXg5bkxDR3lSdTBfRVBucGMtQ2c5ck5SREE4QnI1ajJHTlNna0trQWFIOVQ4Sy1SdUpOV0xWd2FxM243c0pxQktGQTREQmpKenNsVWNCd3NkSWV2NEpQN1dvTzBLRE9PVmpWalktUVR6VnhnTE90Z1BDZ2hKYm1aVXhGdmc3MkRMOXVqYkE?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T21:37:59.000Z",
+   "first_seen_at": "2026-12-01T22:37:13.900Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORjZxOGU1TFdKX25jUEdBN1BUQnp1LXg5bkxDR3lSdTBfRVBucGMtQ2c5ck5SREE4QnI1ajJHTlNna0trQWFIOVQ4Sy1SdUpOV0xWd2FxM243c0pxQktGQTREQmpKenNsVWNCd3NkSWV2NEpQN1dvTzBLRE9PVmpWalktUVR6VnhnTE90Z1BDZ2hKYm1aVXhGdmc3MkRMOXVqYkE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "67d9407e96f2b0bc",
+   "type": "committed",
+   "player": "Jaden Bayonne",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kentucky is trending to flip Mississippi State commit Jaden Bayonne",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXpNcFp4bEp4aHR6ZDZJQ0hsMnJ1R1RQOUpjSU1mNGNZQ1RDbkFzSHZBRFdJZEVJXzVCQ29RZDlzdVlaYUxlNElEZ3o1aVY1aVVJdHU4UWtZUW5WcmVJOEZKVzA4MERDTHJOSmJpR0dIdjkwNVFtRkpLUWdsRnpKc2VrZ3FweXo1bWE0ODJ3QmFLU3MyUkVxNV9rRHo4eXgwUGZXd1d0Zk82aDk1X2c?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T19:00:21.000Z",
+   "first_seen_at": "2026-12-01T22:37:13.900Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXpNcFp4bEp4aHR6ZDZJQ0hsMnJ1R1RQOUpjSU1mNGNZQ1RDbkFzSHZBRFdJZEVJXzVCQ29RZDlzdVlaYUxlNElEZ3o1aVY1aVVJdHU4UWtZUW5WcmVJOEZKVzA4MERDTHJOSmJpR0dIdjkwNVFtRkpLUWdsRnpKc2VrZ3FweXo1bWE0ODJ3QmFLU3MyUkVxNV9rRHo4eXgwUGZXd1d0Zk82aDk1X2c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "4a506a8eca333275",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nevada football's 15 most important players to retain and keep out of the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWGxoRFRzOVV6dG1fQmZXSGxvclJneUhHaFZScm5LaXJaU3VNLUlZNlBMdEp5YTBwdlZDa0Roc3VmbUVTSzNwNldWcXpLcDF2Tm02MzFheEhCOTEzbkhRRkNSUnp6bThSZE5sVHNyYVNnSkJVUFJXOGJvSXVseXI3Y043dG5wc0Zwd2laTmhYYTZyalllLVRnZGxGS1VkYUxBYnFzZmxTbEY4RF9NcW5vRlBxS2xsaFlsRG95TmxseThON3pBT2s0Q0tySQ?oc=5",
+   "outlet": "Nevada Sports Net",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T17:22:09.000Z",
+   "first_seen_at": "2026-12-01T22:37:13.900Z",
+   "sources": [
+    {
+     "outlet": "Nevada Sports Net",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWGxoRFRzOVV6dG1fQmZXSGxvclJneUhHaFZScm5LaXJaU3VNLUlZNlBMdEp5YTBwdlZDa0Roc3VmbUVTSzNwNldWcXpLcDF2Tm02MzFheEhCOTEzbkhRRkNSUnp6bThSZE5sVHNyYVNnSkJVUFJXOGJvSXVseXI3Y043dG5wc0Zwd2laTmhYYTZyalllLVRnZGxGS1VkYUxBYnFzZmxTbEY4RF9NcW5vRlBxS2xsaFlsRG95TmxseThON3pBT2s0Q0tySQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "c02fea1a1cd81f18",
    "type": "entered",
    "player": "Dru DeShields",
@@ -2697,6 +2803,11 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWnotU3ZheWw4U1lZbS00YmkxMmxaemVkS2NuZF9KN0hjeWxibVFaRUdtYndCcmVrNmNVT0UyVWM5RXlMLVQ5Ml9zcnc5M0paWEhfM29TY1d5X0Nrc3d6ZmtjaHNVbGJDOHNtQkcyX1ZkbERrNmVuRXlaZHJ0QlA1N29vNXRYdm1GWnhVZG4zZXV2REpjYWlzclNROFFCeHZkeGFCd3BUY0ZZbTd3R1dF?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0dEUjRybzFlLUR2VkVuekltZGdMb3hIY2o5aHJoR1NmMlRVUXA0TDBDNzcyRUpiRnVhRkRJX2hVeUpzTFZucXczbldvam1xVk50b1dIczczcUhZcl9vZGh1MUhFYTIyWmhka0tiMEdZc1dCT3d6ZFZNb0Y5UUs1UmlORUt5b3o3QlFYLUR6M2hLZjFzLVRfaXNn?oc=5",
      "source": "Google News"
     }
    ]
