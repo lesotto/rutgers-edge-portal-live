@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "6f89de79d7e03a3a",
+   "type": "committed",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Clemson WR Commit Turns Down $1.9 Million To Leave Tigers",
+   "url": "https://heavy.com/sports/college-football/clemson-tigers/clemson-wr-commit-turns-down-19-million-leave-tigers/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T17:16:54.492Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/clemson-tigers/clemson-wr-commit-turns-down-19-million-leave-tigers/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "d2e8a28df177d79e",
    "type": "news",
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "NCAA teams can rebuild quickly with transfer portal. How it works",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMl8xZm1kWWV6OXVEcENkNUNZNG4tVklfN1E0V1lCRTc0TEw0bWU2S2xwRUFPRmZ3d1RMMnpscGJIV0QxeFZEbWtsYVlnakhsX2RIQW52dmFYNzRfaE5rakZaVXZuR3RzU1hkcF8tUEtZZXZvX3Q0Q1EwNk15aUVaekpSMmd3TmYwOTNqY05XdlNmY25Hc2tEYnNoR2h4VllVdE1oR1dxMEdCSXJSREEzclphSDBXNmp5UWVnclJKaw?oc=5",
    "outlet": "Lansing State Journal",
@@ -20,6 +43,11 @@
      "outlet": "Lansing State Journal",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMl8xZm1kWWV6OXVEcENkNUNZNG4tVklfN1E0V1lCRTc0TEw0bWU2S2xwRUFPRmZ3d1RMMnpscGJIV0QxeFZEbWtsYVlnakhsX2RIQW52dmFYNzRfaE5rakZaVXZuR3RzU1hkcF8tUEtZZXZvX3Q0Q1EwNk15aUVaekpSMmd3TmYwOTNqY05XdlNmY25Hc2tEYnNoR2h4VllVdE1oR1dxMEdCSXJSREEzclphSDBXNmp5UWVnclJKaw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "lansingstatejournal.com",
+     "url": "https://www.lansingstatejournal.com/story/sports/college/2026/12/01/ncaa-transfer-portal-football-dates-rules/93031545007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -52,7 +80,7 @@
    "player": "Second Texas Longhorn",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "A Second Texas Longhorn Has Entered The Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVhMWHc2dnVXbEYxZ3JrZmhZWU43YjM2dHh2TlJKWWRVNDQySVBHQk5SYmlpWHFPc251bE84b0NMUlREbnZObzVjWUphYXY3UXdFdTJOZmEzVWllZnAyTWNGVGk2OXVaR3pGNWYtQl91ajgteHRreVVUTl9STE9UYmxpT05GVnhOY1JFMFZnclJDUQ?oc=5",
    "outlet": "Sports Illustrated",
@@ -66,6 +94,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVhMWHc2dnVXbEYxZ3JrZmhZWU43YjM2dHh2TlJKWWRVNDQySVBHQk5SYmlpWHFPc251bE84b0NMUlREbnZObzVjWUphYXY3UXdFdTJOZmEzVWllZnAyTWNGVGk2OXVaR3pGNWYtQl91ajgteHRreVVUTl9STE9UYmxpT05GVnhOY1JFMFZnclJDUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/texas/a-second-texas-longhorn-has-entered-the-transfer-portal",
+     "source": "Perplexity Search"
     }
    ]
   },
