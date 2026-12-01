@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "042d1641b19af8c7",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Minnesota Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xQ0Zhc0dHQThESVBQSGk4UWZOWGEyLVpHSVk4V1F0bFpiTDlPNkRIeVZsTTF6RlV1X2VHVlJtTHFHNmhoc2tYNUp0bkpYdUl2aXV2dmg2cTd0b1FRWkhSU0dUQ1VYTzg3Ulh5SXdIczI4cU1WOE8yWFdkWUdLeXc?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:55:48.000Z",
+   "first_seen_at": "2026-12-01T21:56:54.392Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xQ0Zhc0dHQThESVBQSGk4UWZOWGEyLVpHSVk4V1F0bFpiTDlPNkRIeVZsTTF6RlV1X2VHVlJtTHFHNmhoc2tYNUp0bkpYdUl2aXV2dmg2cTd0b1FRWkhSU0dUQ1VYTzg3Ulh5SXdIczI4cU1WOE8yWFdkWUdLeXc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b5874e28073dcb8b",
+   "type": "news",
+   "player": "Depth Charts",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "CFB Roster Builder 2026: College Football Depth Charts, Transfer Portal & Recruiting",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xLUc4ay1xaUJVMlZVWnAtUlFmTzJmbW1wa3N6dnluNXlLNkQ3MXRGVFk0T0VSRkthcTQ1M1NWLWJMRlcxTmk3ZTJkcFBIVW5ka1JvMw?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:50:49.000Z",
+   "first_seen_at": "2026-12-01T21:56:54.392Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xLUc4ay1xaUJVMlZVWnAtUlFmTzJmbW1wa3N6dnluNXlLNkQ3MXRGVFk0T0VSRkthcTQ1M1NWLWJMRlcxTmk3ZTJkcFBIVW5ka1JvMw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "59d06f0cb90f2deb",
+   "type": "news",
+   "player": "Talking CFB",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Talking CFB: BYU Makes Major Recruiting Flip, SMU Loses WR to Transfer Portal, Harvard Makes FCS Playoff History & More",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbS1kakxQZkFEOUZjUVhjZ24zYlJJUjltQnNDMjFNNjVYVjRWY0ZneEJJSXI4UURKemI4THF0Mk9TZk5VM2J4aTluZzVIWEpPNnJLY0V2LWd1cmNUUVpZUkdndVdwRE13WlVESHhfV2QwZFhPcXJiRFBhM0Nod1d3YmF6ZHl5eFMySnhmdzNZWDJ6YUp6NlJ4YnhqVEZydzVlcjVGaTk2ZTJtX2xzWklLbUZFQ3YtYUF1WE5DYzZHN3lyQy1MMHlLUGh2ZmFGaEgxcGItdVZveHdjcDhNUjNyR2NJSUFNWGRETi02MndiVUlSYzlfWlJ1UkNsQnJ5cEFQTW5YNEFqZUJpSlR4WjUxRg?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T19:42:51.000Z",
+   "first_seen_at": "2026-12-01T21:56:54.392Z",
+   "sources": [
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbS1kakxQZkFEOUZjUVhjZ24zYlJJUjltQnNDMjFNNjVYVjRWY0ZneEJJSXI4UURKemI4THF0Mk9TZk5VM2J4aTluZzVIWEpPNnJLY0V2LWd1cmNUUVpZUkdndVdwRE13WlVESHhfV2QwZFhPcXJiRFBhM0Nod1d3YmF6ZHl5eFMySnhmdzNZWDJ6YUp6NlJ4YnhqVEZydzVlcjVGaTk2ZTJtX2xzWklLbUZFQ3YtYUF1WE5DYzZHN3lyQy1MMHlLUGh2ZmFGaEgxcGItdVZveHdjcDhNUjNyR2NJSUFNWGRETi02MndiVUlSYzlfWlJ1UkNsQnJ5cEFQTW5YNEFqZUJpSlR4WjUxRg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "5204e36d9c8bf45b",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State has its first player set to hit the transfer portal after spending a pair of seasons in Columbus",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbHBuSTVTSzN3R01pd3N1RkpndEJySEl6SkdBUm45YU5oV05wOU9qbGZpNVhEX0JBQXhmaEhxTXZxSGNYU2dzRTE2NmtQNXRaenE3bm5VZVdPU1poaWJsRTI1NlZ6ZmZBMFlJYWFfMDVrRWpFeUhtajFzbDVROWdTZ0VmaURwU09zZ09PYVZ0cnlIVHNYQ2J5dTB6Yi1KUE5ZbExwdXhqakw2VW81eU9DTVF3NzRGQ1NHNWwtMDlqaw?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T15:50:00.000Z",
+   "first_seen_at": "2026-12-01T21:56:54.392Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbHBuSTVTSzN3R01pd3N1RkpndEJySEl6SkdBUm45YU5oV05wOU9qbGZpNVhEX0JBQXhmaEhxTXZxSGNYU2dzRTE2NmtQNXRaenE3bm5VZVdPU1poaWJsRTI1NlZ6ZmZBMFlJYWFfMDVrRWpFeUhtajFzbDVROWdTZ0VmaURwU09zZ09PYVZ0cnlIVHNYQ2J5dTB6Yi1KUE5ZbExwdXhqakw2VW81eU9DTVF3NzRGQ1NHNWwtMDlqaw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "5a628bcc740240ab",
    "type": "news",
    "player": null,
@@ -251,6 +343,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY2QyeE1mbHN2cl9LVHNPTVJjcWhEcGNQRzNTdHhaQ2xfV0MyVzJ2LUZKS0YyRlNSUmZsUWlmQmxqb3FySjRHZENGNHludjQ2UnlBNndrVC1iaUk2N3E4a3ZsWUJ2SGpXSFVMSG9iTTNsSlItVWFJT0FFd2ZVVHNuTXJkeTRveE1MREtlM05Ba3lQU1NtVUNDWENLU085UVVfZ1VxUmVqMXZUcWFyY2RVak5TOV8wOXNWUkJmMEFPUWxzWDhlQ1A1U2xDX2pEMEtfTVE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "http://247sports.com/college/missouri/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -6833,6 +6930,16 @@
     {
      "outlet": "WBIR",
      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPREdEYVN0NEQ5RjlYbDNHcWdWSUtiYzFCdEQ1SXg5M0tuUDNJdGFSalhXcGUyOHF4b0M4WkJnTk9GR2ZNaXV0TWRjVl9BYjBNRHhkaXpKWWZnWk9ZOGVROEpDUFNYVEd2QkxSVHJNYmpmS0F2OENhU1lER3hJcS1mWFhHTkIyalVCZFNGa3NYYVlTNDc2NXphX0h5VGw2d0xfTWtoYVVTckNHMHYwVVBRUHhpTmc4QnNDOWJPeV9WSnF0WlhETW0wSGNjN3lQVVE5c1huS2dzdGx6ZVYxZ2RlTV9BLXJzWFMzYmFJeEgzY3pOdi1FTVN4SnE2UjZkNUg3czRvQndEc0NrdnVRTkxRNW9tSkFjbXp5UFBDbGxueXpaZmhIY3FJ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "KTVB",
+     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPWUVORG9OSVFPMVNFMk8yVjBXbW00cjRlRFlYY19mX2xUV2ZzNlhUTEpEQ0lHcnh3bnNjOEZwRVBKTnVYSHJKV2Y0T2RSY083TGdVMWNES2Y0RVlDbVhFTm9Na3BWdFdhcmJZVzFBMk9rZlh5NnZDMXIwMmFoQ2NYTUF1Z09GS3FGZ09Hd0pSSjhaX1lfcFk0R0s4MXZGVGEwdUZBX3lCaHVadVlyV2tPN2stemtZMTl2RmhSajNvQ3c1c2tjZ3VaVzVhRjR4QmRBMEp1UlZ2anNrQnJGc3hHaDc1ZUZnMDJlR2tQZDU3NjZoRzI4NGtjcUVjd0Y0LVdBT2RmSjRQOUREYTY5cFcteEtUbS1fVVJtNU9lS05QdlJQQmRtR3BF?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "weareiowa.com",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQamJEa1FEMzBfbGJ0Mjd0ZngtWUI5THlIRXQ2QklDUDRzcHpnd01rQjZfM2dEZ0RuZEJSaDZyeWt0aWtQTi1ZTm1EdF82OTlkRFlPNVlmeGROeEdDYWFWdnpuaUxJT1dPMDVWMjdub29kb0FGZFEwUE1HRVNiTzBfS2JNY24xMS13OS00VDItM1N6VnpPWFFXMUUzelNNQlhJSTBVTW1sMzhGdGlmcG11ODV1bnZ6dzU4eFlyQUlzWmxNcFprd1hmUlNicFIweTBUalE0NnlVTTFHZE1wY1NKb1FYb0VnVmJnWk1BX2l6V0JjMUpLejJ2WTNLTlpEVnhUVF9DSXVRTGVyWGM4RWxkbzNsc3ltMWxzdnB4Y09wSkE4QWxnTFJ4b2VTbWVzZw?oc=5",
      "source": "Google News"
     }
    ]
