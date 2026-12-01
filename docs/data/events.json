@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "3cafa8b5989386b6",
+   "type": "committed",
+   "player": null,
+   "position": "S",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Grandson of former Rutgers coach commits to Scarlet Knights on eve of signing day",
+   "url": "https://www.nj.com/rutgersfootball/2026/12/grandson-of-former-rutgers-coach-commits-to-scarlet-knights-on-eve-of-signing-day.html",
+   "outlet": "nj.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T19:56:54.388Z",
+   "sources": [
+    {
+     "outlet": "nj.com",
+     "url": "https://www.nj.com/rutgersfootball/2026/12/grandson-of-former-rutgers-coach-commits-to-scarlet-knights-on-eve-of-signing-day.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "e816572ff3523f82",
    "type": "entered",
    "player": "UNH Ty Carlson",
