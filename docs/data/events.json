@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "e79298f9e4daa646",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "College Football Transfer Portal Tracker · Live",
+   "url": "https://recruitsignal.ai/portal?src=product",
+   "outlet": "recruitsignal.ai",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T20:26:54.910Z",
+   "sources": [
+    {
+     "outlet": "recruitsignal.ai",
+     "url": "https://recruitsignal.ai/portal?src=product",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "007843f0e09d556a",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers at Indiana Picks and Predictions for Tuesday, December 1, 2026",
+   "url": "https://picksandparlays.net/free-picks/ncaab/rutgers-at-indiana-picks-and-predictions-for-tuesday-december-1-2026",
+   "outlet": "picksandparlays.net",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T20:26:54.910Z",
+   "sources": [
+    {
+     "outlet": "picksandparlays.net",
+     "url": "https://picksandparlays.net/free-picks/ncaab/rutgers-at-indiana-picks-and-predictions-for-tuesday-december-1-2026",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "a8a6591584cd8541",
    "type": "entered",
    "player": "Luke Fickell",
@@ -29,7 +75,7 @@
    "player": "Darien Whitaker Jr.",
    "position": "EDGE",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Kansas State EDGE Darien Whitaker Jr. to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX2pyeFJ0WEVYbU5TbS1jQUJDM2o3WHVHV09DdzVuODBnMmktQmtRS1dhRUNyaC1VMlB4NDZVODFWelRBQ2YzYml6TDNoeHNEU1puUzBibWNRbEM0RjgtZDRxMHNXRFhhbi1nYnZ4U1BNUGljWTFZcGpOWHJveXlkWVFKM2l3Mk1MQlgxTnNacWI4VktnQjZXUmJHV2t0R0FqOUtob3hiOGpUc2JmWmFldXBnbUhCOFMwRkRMbHRFNGZwc0xSSEhj?oc=5",
    "outlet": "247Sports",
@@ -43,6 +89,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX2pyeFJ0WEVYbU5TbS1jQUJDM2o3WHVHV09DdzVuODBnMmktQmtRS1dhRUNyaC1VMlB4NDZVODFWelRBQ2YzYml6TDNoeHNEU1puUzBibWNRbEM0RjgtZDRxMHNXRFhhbi1nYnZ4U1BNUGljWTFZcGpOWHJveXlkWVFKM2l3Mk1MQlgxTnNacWI4VktnQjZXUmJHV2t0R0FqOUtob3hiOGpUc2JmWmFldXBnbUhCOFMwRkRMbHRFNGZwc0xSSEhj?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-darien-whitaker-jr-293706634/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -1451,6 +1502,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV18wdF91TUtGMTJMb3VVczVRRnltQ2tTM2Jpc3RvZ1BwTG52VFNkaDBnang0QzRRakxMVURjY1pFWlgyeklwZ2laMUlIQVBHUHpZcmJYQjRhQTBSdzkxMTFkYnlEc1ZxX2dfVjUxNEdHUTMwLTBZZU5IOU16Zl9fa0g1VG4xbEVIVUE1M0I3UXpnckRtTEt5Q0Q4TTBLaFZVS3RRTDZhYUpBUzNJeG1acE5PM25tVTc0cF9wWkFuSEI?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/michigan-state-football-transfer-portal-brandon-tullis--293698006/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -2286,6 +2342,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQnFZTUpTVDJHcGlYZUcwa1IzRGVqNXpBOVgzaVNiTWZnV19lRTUtZ1d6LTJKb2U3ZHBuOE90SXFLOENwX3RHTUNzNlVNS0pKdlJiamxES2lBX0RuYlNDck9WdlhGR2JfQWhsRWRaQ0VuRnVSeUZ0QUpmVjNRVWZEZFNfbHE0RW52OWZzM2Njck1qZHc5WFRCSEcyQkM2VlR3UmFZdGcyeV9hYld2Z0hxSXdtWkIzUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ1M5ZDBod1BjdHJuZ3RlUVRpVE5BaVduNEsxUUFPOHl6VlY3c25MdThBbGhuQS1nOS1DTFdsSUI4YU1pZlRibVVjNjkzY0U1NTU0UUhHQThRcGR2TmNNelI5VlV5YmVaWmlzd0JjSG9uaXZTbUJ4TjF2TjRLQWJTenNEQWZxS18xX0dtNko1MXRjUkJsRktMYXhZSTNEcUFrUmFndDVnQ2stVVZwR0pfRmE5YzNGTGJD?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -2508,6 +2569,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUG5kdXBpSjg4V0lNZzN1VlVnNVhvSU5veDVLdVpSQ3BLVEkxWXRDVEstZkg3N0o4X3NmTVR5NXNES1VmLURIc05zcXpFeC1GaHBJVjl6MUhRVVZTcWU4TERCSTlJVkkxaHBXcTBWTUVmTklzVkdnS2JYR3ozeUdmdmhoSHRaY3BJM18wY1Zwbnd1UGhyRTdiNEZNalliNzlJSlgwbWY3eUlLZUJaY3o4UjFzYUYxT3UtMHRHNWxXZWFQQko0T0EzUUV0NVpJUFR6S2ZpY196QXJrSm9pOWc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeWNFMnFpdUg1NDZla1REMEhuOXFaZExaTVFHNm1uMDlZQWdtQXFpNUV0dHYyNHR3cWNDVVl4WVE0dmx2N18wZWxlcVktalBRX3hDVDFFdzhvcXJrbFREdXc3ODhFQjJiR2xvTE8wd29hRC0weEtKY3NVbjJ4Y05uS3B3WGpVNVBKcG9QYWhHbjZ0aUtMTW00b0VQUkM4Rjk3TGtBQVdB?oc=5",
      "source": "Google News"
     }
    ]
