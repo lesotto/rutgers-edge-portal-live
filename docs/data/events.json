@@ -1,12 +1,95 @@
 {
  "events": [
   {
+   "key": "898e694655af841f",
+   "type": "entered",
+   "player": "Brandon Tullis",
+   "position": "RB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Michigan State running back Brandon Tullis plans to enter the transfer portal with two years of eligibility remaining.",
+   "url": "https://bsky.app/profile/grimaldi.tv/post/3n3msbbduyd2d",
+   "outlet": "@grimaldi.tv",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T17:42:00.000Z",
+   "first_seen_at": "2026-12-01T17:46:54.390Z",
+   "sources": [
+    {
+     "outlet": "@grimaldi.tv",
+     "url": "https://bsky.app/profile/grimaldi.tv/post/3n3msbbduyd2d",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5150125",
+    "name": "Brandon Tullis",
+    "team": "Michigan State Spartans",
+    "team_short": "Michigan St",
+    "abbr": "MSU",
+    "color": "#173f35",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+    "pos": "RB",
+    "jersey": "7",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5150125.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5150125/brandon-tullis"
+   }
+  },
+  {
+   "key": "697b99914238caf5",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "5 spots Michigan State football needs transfer portal help",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTm5QblpKVTVLUzJBSVpGNl82N2dPbkx4MlNqSnZwQktNakdlZEJRTm1vX29nV0dydW91djd4czRXaW9fMEVOWElJNkdfdm1aRGF0LVVPQTdNLWNiWV9tWmRjWGNvcEJacG90QXYzRjNaVjNsWjc4MU5IZVFiYnN6OWFIb2ZtNWdxaGJEX0xLRUlLQmE2YTgzOV9XWXlBd1Nob1lFRHFlTUoyUVN4YkVPb202bFlHclVUdVZfUFBDU3NwNFhRanFjNzN0Q29UZVVWTzBTV0pDQi1wRTlpTGlzOUFEbHlkWjNKTXFKWmQzTVJ1V0dDWVlWaHoyOA?oc=5",
+   "outlet": "Detroit Free Press",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T17:02:00.000Z",
+   "first_seen_at": "2026-12-01T17:46:54.390Z",
+   "sources": [
+    {
+     "outlet": "Detroit Free Press",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTm5QblpKVTVLUzJBSVpGNl82N2dPbkx4MlNqSnZwQktNakdlZEJRTm1vX29nV0dydW91djd4czRXaW9fMEVOWElJNkdfdm1aRGF0LVVPQTdNLWNiWV9tWmRjWGNvcEJacG90QXYzRjNaVjNsWjc4MU5IZVFiYnN6OWFIb2ZtNWdxaGJEX0xLRUlLQmE2YTgzOV9XWXlBd1Nob1lFRHFlTUoyUVN4YkVPb202bFlHclVUdVZfUFBDU3NwNFhRanFjNzN0Q29UZVVWTzBTV0pDQi1wRTlpTGlzOUFEbHlkWjNKTXFKWmQzTVJ1V0dDWVlWaHoyOA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "7aff1e8275232986",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Scarlet Knights | The Knight Report (@RutgersOn3) on X",
+   "url": "https://x.com/RutgersOn3/status/2127579173661130809",
+   "outlet": "x.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T17:46:54.390Z",
+   "sources": [
+    {
+     "outlet": "x.com",
+     "url": "https://x.com/RutgersOn3/status/2127579173661130809",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "025dcd2c9602f054",
    "type": "entered",
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "College football transfer portal 2027: Top 10 available players set to enter when January window opens",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOci00QVJMSHFUVlo5c2dqYzJYXzVFRTU2NHNqVTJMNEc2a1BJLU5oQ20yTGJDNDJTUG82Mzdqb2RHWW1mZHRUOFRMRXRjUTFud1VMZzZfY2d2aU52SXB4bkFGV1djV0MxZlRGa1A2dUJ2T2REZ0dVRnF2OUViRzZOVy1leGFXeV9IbVE5d0Q4Nm9lMXFobnd4cmJzcW84ZkxmWkpOU0lEaU5KTTMyQS11ZA?oc=5",
    "outlet": "247Sports",
@@ -20,6 +103,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOci00QVJMSHFUVlo5c2dqYzJYXzVFRTU2NHNqVTJMNEc2a1BJLU5oQ20yTGJDNDJTUG82Mzdqb2RHWW1mZHRUOFRMRXRjUTFud1VMZzZfY2d2aU52SXB4bkFGV1djV0MxZlRGa1A2dUJ2T2REZ0dVRnF2OUViRzZOVy1leGFXeV9IbVE5d0Q4Nm9lMXFobnd4cmJzcW84ZkxmWkpOU0lEaU5KTTMyQS11ZA?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -219,7 +307,7 @@
    "player": null,
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Texas cornerback to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMUt3NFRsOHBpT1hfQ3czdTJtaXE4TVdIdDJBX2xwejFuaHRfU1RLaE9NOFZkdkdPNG5MTXdhbGx3V3I2ZXlET0lZQVdTTHp4U2ZlOVlTaWYtZ0xHUWVwbXFMTGhZeElfdlA3cG5PMk9xTWt0cEJHbzBUaHNDVTBXN1V0ekQtTThpcW9DMUpfcmluYkhpdHVidEx3WUUyOGlxN3NnYVF6dW9DYTA3enFXUnJzWUJ5QlhpWHItVTQ2Tlp3Y2RpQnk4SzV1V1oxUmVYNlZZemFTNEZZZ2dQOURxNG9aMnY4c2FE?oc=5",
    "outlet": "Longhorns Wire",
@@ -233,6 +321,11 @@
      "outlet": "Longhorns Wire",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMUt3NFRsOHBpT1hfQ3czdTJtaXE4TVdIdDJBX2xwejFuaHRfU1RLaE9NOFZkdkdPNG5MTXdhbGx3V3I2ZXlET0lZQVdTTHp4U2ZlOVlTaWYtZ0xHUWVwbXFMTGhZeElfdlA3cG5PMk9xTWt0cEJHbzBUaHNDVTBXN1V0ekQtTThpcW9DMUpfcmluYkhpdHVidEx3WUUyOGlxN3NnYVF6dW9DYTA3enFXUnJzWUJ5QlhpWHItVTQ2Tlp3Y2RpQnk4SzV1V1oxUmVYNlZZemFTNEZZZ2dQOURxNG9aMnY4c2FE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "star-telegram.com",
+     "url": "https://www.star-telegram.com/sports/article318338676.html",
+     "source": "Perplexity Search"
     }
    ]
   },
