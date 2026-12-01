@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "6a81a0001dfed99a",
+   "type": "news",
+   "player": "Tracking Florida",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Tracking Florida's transfer portal activity as Jon Sumrall overhauls 2027 roster",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVlJzN2psbDJKVnF1RDkwMUJuSmJsQnBaOXBDS3pZU2NuYTlQLWt2TUxkY2YzV3dPdkp6bEUxU3hxU3VKNWstcmV4VXFBUHZDaGRLbmpJNzlNSWFBVU9yTGNmeWRrV2dUNVY5SkpuY19NSXNsdGhyUlFVU0ZQZTNPbDF4d3dCNkI0Q21OSWZFN3lDNEExaGlGUWFSY21Rem00c3lrTGRzRUY3MFBkOEhkaWVta2oxcWNLdThucmdB?oc=5",
+   "outlet": "Hail Florida Hail",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T22:00:01.000Z",
+   "first_seen_at": "2026-12-01T22:06:55.192Z",
+   "sources": [
+    {
+     "outlet": "Hail Florida Hail",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVlJzN2psbDJKVnF1RDkwMUJuSmJsQnBaOXBDS3pZU2NuYTlQLWt2TUxkY2YzV3dPdkp6bEUxU3hxU3VKNWstcmV4VXFBUHZDaGRLbmpJNzlNSWFBVU9yTGNmeWRrV2dUNVY5SkpuY19NSXNsdGhyUlFVU0ZQZTNPbDF4d3dCNkI0Q21OSWZFN3lDNEExaGlGUWFSY21Rem00c3lrTGRzRUY3MFBkOEhkaWVta2oxcWNLdThucmdB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "042d1641b19af8c7",
    "type": "news",
    "player": null,
@@ -121,7 +144,7 @@
    "player": "Dru DeShields",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Kent State quarterback Dru DeShields heading to transfer portal: Report",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ3RHMDBFZFVITVBJS09nUTVKRWVkcHZ2R0EzR1p3WG1ZZjRIdmVLYUNkOFBleEVxTDRBLU1ZNDBNTm5fcTVXSlVkbUlFeVlyMEFMeXc4T05rbUMxUXVUOU5mSGtvV3dGbUdXTUE0bmM5NncwdVk0dkY2UWxkYWtmREV4RWpUTkNLaFlYYVhaQkc1X1ZjTUhIbjMwaEREdklEdlkyRkRFSXlOcXpmVGZnWnlfN2h1Y0Izc0VPaUV2QUFnZlR2bk55MUNYLXdKYzN2?oc=5",
    "outlet": "Akron Beacon Journal",
@@ -134,6 +157,16 @@
     {
      "outlet": "Akron Beacon Journal",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ3RHMDBFZFVITVBJS09nUTVKRWVkcHZ2R0EzR1p3WG1ZZjRIdmVLYUNkOFBleEVxTDRBLU1ZNDBNTm5fcTVXSlVkbUlFeVlyMEFMeXc4T05rbUMxUXVUOU5mSGtvV3dGbUdXTUE0bmM5NncwdVk0dkY2UWxkYWtmREV4RWpUTkNLaFlYYVhaQkc1X1ZjTUhIbjMwaEREdklEdlkyRkRFSXlOcXpmVGZnWnlfN2h1Y0Izc0VPaUV2QUFnZlR2bk55MUNYLXdKYzN2?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWlfWHdxSXF4YnpyQUNWX2Y0bE0xZDc5U0ZGV2RZcTdpT3c3X1gyUWpYRFp2M0FzQmNVLUtNaHBseXczVUJUY09WcXNiZTh4M0JNR3NZc0pzb3RPMXVtc2pHQk5CYXR1MkJUSlN4am4zOWxadmJiZWxxYk1ROFpWb25LOHR1eGpScllWZjNUd0hVTklSbmhfWmpicXc1ZnpuUHlaSw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Massillon Independent",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZzd0UDVzdUhEbXhIYjBfQnhnNThEb01zQnZod3NoaGtyQXhMY292SzB6Wk1vSHRuc2JONUs0a05OUVJuVmtBckdmVDFUY0hjMVFSazJVZjhyOWRFeUNFRlNzTWlrZ0F2UHgtOGdCa0pqZE1ZMjh1Z3dmcTVHSjNUTExKNV9RVUhyX2JSWW9vUzJDTDZ2UUNvWlk3WlN2NE0yVVg4ZkwzbHE1andCcjQxeC1Bd0t3SF8xcnJ2NjZ3QjJPQjV4b3RlUFpiS1M?oc=5",
      "source": "Google News"
     }
    ],
@@ -1073,6 +1106,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS0U0LVVpV1otaWhwc1pHMlA1ZEpuQUF2RXgyTTM1SjJlTDdzRWJOLW02VTNIYnJSOGI3UGdfZV9fNE1pQ005YzJTQm5FcG1Ia0ktQ1ZjLXc5a29jOVR3ZWc0LW43ckxwczNGWldHbi1RcDVFYjI3cjVhU0wwcDhTTDA0eXZDd1RRcVA5bVk0czFqa3Nnb1RhYXAzUUJqQjNp?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "News Radio KMAN",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ1BrTGpuLXRKbXJrTjd2dWc4dGtldkl4aHdFdVlRQlg0UXBEYlJQZWhfWU14NGFvcXRxSHI4dWlXOWpkZVh4YTYzcGJOaVlaS3FOLTdDMjZfaEplZ3BYVTNPZW1FanhBQkdLbVZxdzhNcXJNalduRG1aMktUVEo0Umd1dldPZw?oc=5",
      "source": "Google News"
     }
    ],
