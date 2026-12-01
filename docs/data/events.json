@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "be8ddf360bc53d20",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2027 K-State Football Transfer Portal and Offseason Tracker",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmZ6R3hoWmFEcENaaUxnZVJjc3JpZmwtRTAydnhYcExmN3BkRGNHTDI0Z3lBZkNweDg5MmlUTVFsNDI4QTVDRHhJU3FwRG13RkZ3VEhFZ3p2QTYtVklBOWtaR0laOG1kSkRLU1U4eTFPUzZYa3dLb19iS1BQelJrV05Sbm5pM2g3OWNEd1cyeVBzLV9tOEhYN3M3TmNqeVczYzJ0Qy13cVBidnh3OXJnWW9vMkZqaWt4dlE?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T19:15:49.000Z",
+   "first_seen_at": "2026-12-01T19:26:55.145Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmZ6R3hoWmFEcENaaUxnZVJjc3JpZmwtRTAydnhYcExmN3BkRGNHTDI0Z3lBZkNweDg5MmlUTVFsNDI4QTVDRHhJU3FwRG13RkZ3VEhFZ3p2QTYtVklBOWtaR0laOG1kSkRLU1U4eTFPUzZYa3dLb19iS1BQelJrV05Sbm5pM2g3OWNEd1cyeVBzLV9tOEhYN3M3TmNqeVczYzJ0Qy13cVBidnh3OXJnWW9vMkZqaWt4dlE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "f063535710af1c09",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Gators Wide Receiver Plans to Enter Transfer Portal After Freshman Season",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPck10cktzUXlfVEEtenBsRkEybnQwRzczYTA4TzVnSkoxYWdPbWJ5V2tOdUNlbkluTElYN3dwSXpITmUtOGNwcGt4WTJ3czhxZDZtZlJhUWM3VkRiZi1HcUM2SDdrbkg0V2FoQWs5ZUJ6OVdVYWlMdWJPWkhfczFlcUxwRmtGN1czNTI3WXJ1WW1iWThzZnJvQm9XRWRJUnF1emFtMXZScXFlQXFOb0RCcEgtWnRtNTZE?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T19:11:15.000Z",
+   "first_seen_at": "2026-12-01T19:26:55.145Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPck10cktzUXlfVEEtenBsRkEybnQwRzczYTA4TzVnSkoxYWdPbWJ5V2tOdUNlbkluTElYN3dwSXpITmUtOGNwcGt4WTJ3czhxZDZtZlJhUWM3VkRiZi1HcUM2SDdrbkg0V2FoQWs5ZUJ6OVdVYWlMdWJPWkhfczFlcUxwRmtGN1czNTI3WXJ1WW1iWThzZnJvQm9XRWRJUnF1emFtMXZScXFlQXFOb0RCcEgtWnRtNTZE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "79f85f0a221d638e",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kansas State Playmaker Leaving for Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDJPLTJ6R1dZQzMzTUwzeDYxRTYzQmVRU3FVZmxzZkRwUGpDU3E3NmlTZ1ZPYmZOVlVkNndPMzZDeWdXTllvRHdIcjYyNmk0d0hhTDlKc0JhVVNuM1c4SlFKNEpPTExIWHQ2QXhBUzJpRThXRk1JNjNaS1Fqa3BVTFlkSmxjNnZfNGJTTHoxR1BrbGc?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T19:06:57.000Z",
+   "first_seen_at": "2026-12-01T19:26:55.145Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDJPLTJ6R1dZQzMzTUwzeDYxRTYzQmVRU3FVZmxzZkRwUGpDU3E3NmlTZ1ZPYmZOVlVkNndPMzZDeWdXTllvRHdIcjYyNmk0d0hhTDlKc0JhVVNuM1c4SlFKNEpPTExIWHQ2QXhBUzJpRThXRk1JNjNaS1Fqa3BVTFlkSmxjNnZfNGJTTHoxR1BrbGc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "cbc39986b17408d0",
+   "type": "entered",
+   "player": "KR Chad Alexander",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Georgia Tech RB/KR Chad Alexander Intends To Enter The Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWndPVHhRelRTbVhDVW1Sd3lVLUxYVDU2am80LXBkRHJ5eEJFUUJNYW1FbnFLcTViYmU2QkhmdWVGdHhxQzE0U3NqSENiWEF2T1hDb0lEbUFvb2NaakJHWURCNXZ2VXJKeEROQnRLajh3TVBiY3NKMGNlOF9rU3R1Mm9vcEtSTEpKOWtrd01lLXdZc0lwUjVEUzN1TDVCT2NsZDZpOWNsZEVyUEdBNVRGSHhEMW1oeXFWRTIxWUtxYVZPWTE1cWdZUXpWMA?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T17:45:10.000Z",
+   "first_seen_at": "2026-12-01T19:26:55.145Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWndPVHhRelRTbVhDVW1Sd3lVLUxYVDU2am80LXBkRHJ5eEJFUUJNYW1FbnFLcTViYmU2QkhmdWVGdHhxQzE0U3NqSENiWEF2T1hDb0lEbUFvb2NaakJHWURCNXZ2VXJKeEROQnRLajh3TVBiY3NKMGNlOF9rU3R1Mm9vcEtSTEpKOWtrd01lLXdZc0lwUjVEUzN1TDVCT2NsZDZpOWNsZEVyUEdBNVRGSHhEMW1oeXFWRTIxWUtxYVZPWTE1cWdZUXpWMA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "5252e41dee12123b",
    "type": "news",
    "player": null,
@@ -140,6 +232,11 @@
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETMI93034502007?channel=vqx101",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzliT1BQRVhqQkNGUXRNS1NadnlMSlFlZUczTklKeHJTeHVma1EzT29UNDFrQU5OZVVPTm4tV2tDaVFYTHVSWFFneklCQ19maVlISmVIa3FtQ2didDNTZ0xYUUxWV3lIVEI5eXQ1M2JrelowMzR1RkQ3UklQTXVVUDYzdkZ1a2JtQk92aDdDUG9sSUlQbUx2VXZlS2dxQmJNWXNnTXZuV28?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -250,6 +347,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYmVLcHJiSXFsR2EweG56TDB0OG5ydXZWb25vNjAzcFJDUTJ4Z2RlWG5ZSFp4TldxT0RONzZCaXR4VDFzejhkMlFsVFRhZ0wxWklPWGstSFpvS1FLaXJpUjNzWWdqWGpVREI1aERkOHFleFViSURnMzYyU2x2Q05JRTROcC1rMzY3b2d5VDB3eWdLQ3daWnRyeTB1N1ZDc1Z2WXRMY1ZwSExUZw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeDJkTjRPR2t4MlZCWkFJTzRHclM3aURHaldWbGk2OUVMc3JrZHdfZFhwNXNDQUwtVXJzV0hocHRnUlliMk9sNnk5SDFRTHBKMDdnUVVDejQ1SzE5WWRDdWJqdzZoUi1NZVdSVDJGd2ZMY0l3U29NTDBGb05XZXBybWVaV2dIN05YUTQyQ2pn?oc=5",
      "source": "Google News"
     }
    ],
@@ -865,6 +967,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQWxiNE5QaVNhX1NaRUFZSDhpZkQ0ZTFzU3d3QjlvaVJVc3FYZ1QyNWlpZXRwMUVMUVFYX190eGpJeGxfVEtKeGpFZ1drcDJCSzdxYlJCLVB6S3N1YjZ5RVFBYWdGSHg3YmtLXzhURUVpY0UwbE41c1BsTTZRS2YwZFFfTWNldFVGWHZ3NUtobXZrTHY3ZURtdTV6RFREZw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV18wdF91TUtGMTJMb3VVczVRRnltQ2tTM2Jpc3RvZ1BwTG52VFNkaDBnang0QzRRakxMVURjY1pFWlgyeklwZ2laMUlIQVBHUHpZcmJYQjRhQTBSdzkxMTFkYnlEc1ZxX2dfVjUxNEdHUTMwLTBZZU5IOU16Zl9fa0g1VG4xbEVIVUE1M0I3UXpnckRtTEt5Q0Q4TTBLaFZVS3RRTDZhYUpBUzNJeG1acE5PM25tVTc0cF9wWkFuSEI?oc=5",
      "source": "Google News"
     }
    ],
@@ -4215,7 +4322,7 @@
    "player": null,
    "position": "DL",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "The Movement Begins: WVU Defensive Lineman to Enter the Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObTFZSFBNRmZGRDU3dmZGV1V6Nzc3WERCNjVXVEFjSWhRNlFYNnRDUmwtaU8teHFaVHhFcm1XSWVmeXJESkdoSjc5UEJaUF9jRTZrVzJkal9uTjhfRWo1eTc5TmVVT0kzOUl1c0dMd0JLdnEwWXpRWTVzVVNRaUFjOVJtZFZZcHhwYnFMZkN4S3hNTWl6NFhzM3pucmN0V041X0FwTFo1U1Y4ZW43ZldoM3EtNWoyWDJzaUEw?oc=5",
    "outlet": "Sports Illustrated",
@@ -4228,6 +4335,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObTFZSFBNRmZGRDU3dmZGV1V6Nzc3WERCNjVXVEFjSWhRNlFYNnRDUmwtaU8teHFaVHhFcm1XSWVmeXJESkdoSjc5UEJaUF9jRTZrVzJkal9uTjhfRWo1eTc5TmVVT0kzOUl1c0dMd0JLdnEwWXpRWTVzVVNRaUFjOVJtZFZZcHhwYnFMZkN4S3hNTWl6NFhzM3pucmN0V041X0FwTFo1U1Y4ZW43ZldoM3EtNWoyWDJzaUEw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc1JjN0I2M1ZWNi1oSG9MNEYtLWh1NWw4SFJXbDNULTM3bTZtWWR6cnZmRkpzOEItWG9lOHFYSndDOEE5Njg2cnZLYm1yM0luZG95dUlWVHVPMlE3LURnR0lvSERRUjRwb1dlLXctbXdRSDViSWRudTByTVlWRERqVXNUaVZ6S19rNXJCR21ZbkVtS1NQWDRua2k3b2FHZUFMZlNTSDh3?oc=5",
      "source": "Google News"
     }
    ]
@@ -9307,6 +9419,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSzR0U2VaTHEwNUdpSFZJM1V5d29rQXdZRW16SjNXVFNmeDJDSjF6d25XOXFveGxFS3g5Ri1Cd1NURkU3TmlyZWFpNzdqMF9jZFhfLXhMRnVkS09BUkFPNk9KZUFRRFdUZ2ZZYWVwVEd6YU9vYUdBT2dTUEpKWHlqakN1SktGay00aW82czNSYw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "WSLS",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaGFxR3ZFVU9iLXdiY3VaUkVWWkxlWkhxRnJCaWY0S0tnYTM3a3FfOTl6WGNVTGZUenc5eDZMeHdqVTZfcGlQQnFMeGFreXNuN3E5eUJzelFlWDNwaDZ4OGo3V2VkUjlSMmJpZFZ4RWZudm1SRlVMZGdlU1h6WGVsTTB0RVU0R2hHZVZJdXVOcFkxUzl0THFrUGIwY3YtaGpna3dBWGNGcElBaFU?oc=5",
      "source": "Google News"
     }
    ],
