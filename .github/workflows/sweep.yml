@@ -1,0 +1,41 @@
+name: Portal sweep (every 10 minutes)
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: sweep
+  cancel-in-progress: false
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Skip if the 10-minute loop is already running
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh run list -R ${{ github.repository }} -w loop.yml -s in_progress --json databaseId -q length)
+          echo "running=$n" >> $GITHUB_OUTPUT
+      - if: steps.gate.outputs.running == '0'
+        uses: actions/checkout@v4
+      - if: steps.gate.outputs.running == '0'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Sweep sources and send alerts
+        if: steps.gate.outputs.running == '0'
+        run: node scripts/sweep.mjs
+      - name: Save board data
+        if: steps.gate.outputs.running == '0'
+        run: |
+          git config user.name "portal-live-bot"
+          git config user.email "portal-live-bot@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Sweep $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 3; done
