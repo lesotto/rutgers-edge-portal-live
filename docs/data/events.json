@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "c69f943e842a905a",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTU1TRDdzdFFfWld2QkNsVWo2aHhLZW9YeGM0WnR0aTFVMmtmX252UlVrdUhsc1k4YkFIcDVOWlpmdmQwZzV0dmEzelFBdnZ1SHFycjFpQy1wLUhGcDhuUzZPWGNtS3V5UEVRbXlMT0FSV3VEbmFXMDRmY3o?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:49:27.000Z",
+   "first_seen_at": "2026-12-01T20:56:54.871Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTU1TRDdzdFFfWld2QkNsVWo2aHhLZW9YeGM0WnR0aTFVMmtmX252UlVrdUhsc1k4YkFIcDVOWlpmdmQwZzV0dmEzelFBdnZ1SHFycjFpQy1wLUhGcDhuUzZPWGNtS3V5UEVRbXlMT0FSV3VEbmFXMDRmY3o?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "69edef41a955a18a",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Gophers football: Two backups plan to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeTBmTW9MZV94U0p3cEI4dmtMWWl1RFBlTWpieldtRklsUlZSNDFYclo1bE5GZlhMSzNzYThlUWZRNFp2aHEtUi1sNkYwYjdHYnptOTNaZEIyUGkwcXYtLTJ0cXRLMXdDZlk1VEJGZVZxNkFmUGVkbnA5ZThPaXQweE0yMV9nSVlMVlc2SzN4cjlVVExEclF0akxLWDlxQQ?oc=5",
+   "outlet": "Pioneer Press",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:31:48.000Z",
+   "first_seen_at": "2026-12-01T20:56:54.871Z",
+   "sources": [
+    {
+     "outlet": "Pioneer Press",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeTBmTW9MZV94U0p3cEI4dmtMWWl1RFBlTWpieldtRklsUlZSNDFYclo1bE5GZlhMSzNzYThlUWZRNFp2aHEtUi1sNkYwYjdHYnptOTNaZEIyUGkwcXYtLTJ0cXRLMXdDZlk1VEJGZVZxNkFmUGVkbnA5ZThPaXQweE0yMV9nSVlMVlc2SzN4cjlVVExEclF0akxLWDlxQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "a81a8b7228121948",
    "type": "news",
    "player": "DeFi Rate Limiting",
@@ -126,7 +172,7 @@
    "player": "Isaac Wilson",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Report: Colorado QB Isaac Wilson plans to enter NCAA Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONEhmTF9ZZHpITGtxX2FKYnZuc2ZOYzF5a0NVNHl2aEVRWG1MSk5fUEpJWmtnUEhXVE1nSXNwckl5SmVIS0s0c1BjbDE1S1dtS1R3bzZhZUdpNXU4dm05RjR6enR5NXd2UjFERC1PendOVXAwVXVnTmdoYkNHX0hMYjBCZmFUY2lPZVo4SDVrbw?oc=5",
    "outlet": "On3",
@@ -139,6 +185,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONEhmTF9ZZHpITGtxX2FKYnZuc2ZOYzF5a0NVNHl2aEVRWG1MSk5fUEpJWmtnUEhXVE1nSXNwckl5SmVIS0s0c1BjbDE1S1dtS1R3bzZhZUdpNXU4dm05RjR6enR5NXd2UjFERC1PendOVXAwVXVnTmdoYkNHX0hMYjBCZmFUY2lPZVo4SDVrbw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPUUZETHBtVlV4S2dTRlJGMkgyaEtMX3h1U2hxRnF2Mmhic0d0QzZhY0VaR3cycVNTSWpFY2VrLUlLUGMwbzJqX0xVNzdfMzFqd1dSLTZhZi1lNG9nR3Q4RE1yQzVWa2NRQWpMS3JuUmdudGp3X0dBMFROUmxXejd4MkVwZG1EeGxwODd6TjBLaVNyUTRvN1R4SjJDMnJiVzZyZ2VpbjhFVnpnbkU5aEpfZWNTWGpQYTJ2MTY0NWFfRUFmcFFWcVhvcE5kdjBtYjZDYWcybGRjWWZOajNzQnJHTWVGWElhdS1iN0w0dnk0WklkdkF4VTVnbEhhdEZKOGdYSUE4N2FR?oc=5",
      "source": "Google News"
     }
    ],
@@ -2663,6 +2714,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ1M5ZDBod1BjdHJuZ3RlUVRpVE5BaVduNEsxUUFPOHl6VlY3c25MdThBbGhuQS1nOS1DTFdsSUI4YU1pZlRibVVjNjkzY0U1NTU0UUhHQThRcGR2TmNNelI5VlV5YmVaWmlzd0JjSG9uaXZTbUJ4TjF2TjRLQWJTenNEQWZxS18xX0dtNko1MXRjUkJsRktMYXhZSTNEcUFrUmFndDVnQ2stVVZwR0pfRmE5YzNGTGJD?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcHAzV1hDWHFtc3VpNW9jOFNfSWh4S0oxU2RNdXlIUmZOVXdpSEVfV1ZVWFIwaWhZSmxuRkpDWm5aVTJPQ05ranlBakJiYUZta1JBX1J1X0RwMTQ2bnNhM29NbExzOFBKb3ZlMklIMTY1a2xjN2NXempHaHR2djRHUkxnX0xOUlhQLVlleXB4WDJoeC1TaWhTWXEwcHJQUXdoVGd3Ym5XVWQwU3pz?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -2891,6 +2947,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeWNFMnFpdUg1NDZla1REMEhuOXFaZExaTVFHNm1uMDlZQWdtQXFpNUV0dHYyNHR3cWNDVVl4WVE0dmx2N18wZWxlcVktalBRX3hDVDFFdzhvcXJrbFREdXc3ODhFQjJiR2xvTE8wd29hRC0weEtKY3NVbjJ4Y05uS3B3WGpVNVBKcG9QYWhHbjZ0aUtMTW00b0VQUkM4Rjk3TGtBQVdB?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/aj-fry-rutgers-scarlet-knights-flip-old-dominion-dick-anderson-293576678/",
+     "source": "Perplexity Search"
     }
    ]
   },
