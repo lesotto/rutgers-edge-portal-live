@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "9e151787b1956aaa",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Penn State Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1dnQUx2LWtVTFJ2Zmp6TUtScVEycEVXcGE3THdUaUlPNURsdlB0bXowNWtqWHp5Z252Tl9nQUdhZ3lZN0pXUkNGWHAyOUJ1eUNRc1pWb240R3pleXd3ckkzSFdpRHdJU0lMcW1vRVNJcFpmWXV5Rk1wdkJTekZTcg?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:49:27.000Z",
+   "first_seen_at": "2026-12-01T21:06:54.743Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1dnQUx2LWtVTFJ2Zmp6TUtScVEycEVXcGE3THdUaUlPNURsdlB0bXowNWtqWHp5Z252Tl9nQUdhZ3lZN0pXUkNGWHAyOUJ1eUNRc1pWb240R3pleXd3ckkzSFdpRHdJU0lMcW1vRVNJcFpmWXV5Rk1wdkJTekZTcg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "ea2db01500be3e5c",
+   "type": "news",
+   "player": "DI Men Undergrad",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "DI Men's Undergrad Transfer Portal Tracker for 2027",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
+   "outlet": "Inside Lacrosse",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T19:00:00.000Z",
+   "first_seen_at": "2026-12-01T21:06:54.743Z",
+   "sources": [
+    {
+     "outlet": "Inside Lacrosse",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c562b47c9505e918",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Transfer portal QB preview: The names college football programs are monitoring ahead of 2027",
+   "url": "http://247sports.com/college/rutgers/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T21:06:54.743Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "http://247sports.com/college/rutgers/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "c930a9ca7dbea587",
+   "type": "news",
+   "player": "Mercer County Community",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Transfer Information Session at Mercer County Community College",
+   "url": "https://statewide.rutgers.edu/event/rutgers-transfer-information-session-mercer-county-community-college-120126",
+   "outlet": "statewide.rutgers.edu",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T21:06:54.743Z",
+   "sources": [
+    {
+     "outlet": "statewide.rutgers.edu",
+     "url": "https://statewide.rutgers.edu/event/rutgers-transfer-information-session-mercer-county-community-college-120126",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "c69f943e842a905a",
    "type": "news",
    "player": null,
@@ -1196,6 +1288,11 @@
      "outlet": "kansascity.com",
      "url": "https://www.kansascity.com/sports/college/article318340909.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "charlotteobserver.com",
+     "url": "https://www.charlotteobserver.com/sports/college/article318340909.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1815,6 +1912,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/rutgers/board/104069/contents/when-does-the-portal-officially-open-293687974/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/reply/293691655/",
      "source": "Perplexity Search"
     }
    ]
