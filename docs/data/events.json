@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "d46c659eb9d58dc4",
+   "type": "committed",
+   "player": "Dennis Glenn Jr.",
+   "position": "DL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Three-Star DL Dennis Glenn Jr. re-commits to Rutgers Football",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkFRQnRMRlRJbWdIUGd6d0hHRXVNQ0RfX295UU1kTndMVm1nSW1DLThnSkQ2Tk1Vd3dMV2NKRmZRTXBfd0MzLTRVRkFmOHJBSnI5dWxDQUktdjlFalpjTGZvMmF1RVM4bVNoVnZ2NEtjVnpBajY3VmZKWkc2cFJ5YnBDcnpNYmNWU3YwVjlCMFhraWlfelhIdUNzZlJGbHBxQzZ3a1dnQi1TUmw4a2c?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T18:56:49.000Z",
+   "first_seen_at": "2026-12-02T19:28:07.147Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkFRQnRMRlRJbWdIUGd6d0hHRXVNQ0RfX295UU1kTndMVm1nSW1DLThnSkQ2Tk1Vd3dMV2NKRmZRTXBfd0MzLTRVRkFmOHJBSnI5dWxDQUktdjlFalpjTGZvMmF1RVM4bVNoVnZ2NEtjVnpBajY3VmZKWkc2cFJ5YnBDcnpNYmNWU3YwVjlCMFhraWlfelhIdUNzZlJGbHBxQzZ3a1dnQi1TUmw4a2c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "81fff2643ba30702",
+   "type": "entered",
+   "player": "Tracking Florida",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Tracking Florida's transfer portal activity as Jon Sumrall overhauls 2027 roster",
+   "url": "https://hailfloridahail.com/tracking-florida-s-transfer-portal-activity-as-jon-sumrall-overhauls-2027-roster-01m8sqbkgf73",
+   "outlet": "hailfloridahail.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T19:28:07.147Z",
+   "sources": [
+    {
+     "outlet": "hailfloridahail.com",
+     "url": "https://hailfloridahail.com/tracking-florida-s-transfer-portal-activity-as-jon-sumrall-overhauls-2027-roster-01m8sqbkgf73",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "cf558189dbdf97c6",
    "type": "news",
    "player": null,
@@ -403,6 +449,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/rutgers/article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/idaho/Article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -796,6 +847,11 @@
     {
      "outlet": "wreg.com",
      "url": "https://wreg.com/sports/sports-illustrated/fd05c946/projecting-every-power-4-college-football-teams-quarterback-situation-for-2027/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "nbc4i.com",
+     "url": "https://www.nbc4i.com/sports/sports-illustrated/fd05c946/projecting-every-power-4-college-football-teams-quarterback-situation-for-2027/",
      "source": "Perplexity Search"
     }
    ]
@@ -5938,6 +5994,11 @@
      "outlet": "tcpalm.com",
      "url": "https://www.tcpalm.com/story/sports/college/michigan-state-university/spartans/2026/12/01/michigan-state-spartans-football-transfer-portal-tracker-2027/93034818007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/michigan-state-spartans-transfer-portal-221103225.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -7882,6 +7943,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/north-carolina-state/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/transfer-portal/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
      "source": "Perplexity Search"
     }
    ]
@@ -18599,52 +18665,6 @@
     {
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUIyeHlndVNOb2tDUENUekdaZ0Nob3ROdnYyTHBiLWlUbUFsY3VWTERaVF9GNDBvZWFCVmRLbUlFRkFzZDNrWVQwNmxvcExLQnJyNEhvWDNjUUlVaDRGb0lYd09kMzZOdER1aGtjM3V5NjRGcmNJUUVRNlE5UWt6OTY0bWVUVzY0Z1hKNkNXZDczT0M5ZGd6eGJYT1g1RWNqTW1nYmdPa0dFeWtSMnNOUTRucjk0WThxOGp1akdYMGtLYnBsVEVhNUhLMjRiMHh6M1FzY3NoV0RRZEVqWmJoYTdhczVRdw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "496f571e04c19ad9",
-   "type": "committed",
-   "player": "Northern Iowa",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "COMMIT: Iowa Flips 2027 OL and Northern Iowa Commit, Gabe Winter",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHZRbE5oWGt1Zy1RSXpodWlMaF9LdWFMLUZybUFQbUwxYnFiMU9CT1MzQ0NWYS1XSldtX041VU1TZEY1Um9lazhleTNiODEwSDRBUjNTQzNTdDFjSjZycVZSM1ZHeURaaTdzTWtacFU0elJiQWZqSlNxV3UzMW8yUFFsVGphdlJ0Z29yQkpKWU9xRkFNM0Y3YmttTXBnb1ZJTlVsUnBkeE1JN0JwbjIzVGR3UnVMU0V2OWlFaFZSODFJbWZsMm9j?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T02:33:27.000Z",
-   "first_seen_at": "2026-11-30T02:33:27.000Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHZRbE5oWGt1Zy1RSXpodWlMaF9LdWFMLUZybUFQbUwxYnFiMU9CT1MzQ0NWYS1XSldtX041VU1TZEY1Um9lazhleTNiODEwSDRBUjNTQzNTdDFjSjZycVZSM1ZHeURaaTdzTWtacFU0elJiQWZqSlNxV3UzMW8yUFFsVGphdlJ0Z29yQkpKWU9xRkFNM0Y3YmttTXBnb1ZJTlVsUnBkeE1JN0JwbjIzVGR3UnVMU0V2OWlFaFZSODFJbWZsMm9j?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d4da0fb54bb90000",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "The Stampede: Sorting through Texas' remaining recruiting targets and commitments",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGRhU09YTU1MTUgxVUkwb3NzSnlraUxMcTFrN3BQYXJ6Wjk1Z2oxUmdxQXFWeklRQUFUYWZMckNyUjhJa0JfMnpHRnNLNGJDa2FvVm5zdU9LWlFIZFRDbE1OUjJ3eHNwVlZ3Y0ZwWXNmaGlkVWdsVVdpRlk1a1plQ09MdFU1V3JEMUZQaDVUTUFsWjZzYmdTQldjdzNzeU1fdmZINnZVNnV0NVg0OW4wMVNucjF3V2pYVm5LaTM5QXUzOUdIQ3I1d3ZqSUVFZEk?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T01:29:42.000Z",
-   "first_seen_at": "2026-11-30T01:29:42.000Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGRhU09YTU1MTUgxVUkwb3NzSnlraUxMcTFrN3BQYXJ6Wjk1Z2oxUmdxQXFWeklRQUFUYWZMckNyUjhJa0JfMnpHRnNLNGJDa2FvVm5zdU9LWlFIZFRDbE1OUjJ3eHNwVlZ3Y0ZwWXNmaGlkVWdsVVdpRlk1a1plQ09MdFU1V3JEMUZQaDVUTUFsWjZzYmdTQldjdzNzeU1fdmZINnZVNnV0NVg0OW4wMVNucjF3V2pYVm5LaTM5QXUzOUdIQ3I1d3ZqSUVFZEk?oc=5",
      "source": "Google News"
     }
    ]
