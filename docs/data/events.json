@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "546a81d13571011b",
+   "type": "committed",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "One local standout leaving Lafayette College football as another commits",
+   "url": "https://www.lehighvalleylive.com/sports/2026/12/one-local-standout-leaving-lafayette-college-football-as-another-commits.html",
+   "outlet": "lehighvalleylive.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T16:38:07.292Z",
+   "sources": [
+    {
+     "outlet": "lehighvalleylive.com",
+     "url": "https://www.lehighvalleylive.com/sports/2026/12/one-local-standout-leaving-lafayette-college-football-as-another-commits.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "90574ce8d2bf63f0",
+   "type": "committed",
+   "player": "Preston Torrence Colorado",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Inside former JUCO WR Preston Torrence's Colorado commitment",
+   "url": "https://247sports.com/college/colorado/article/inside-juco-preston-torrence-colorado-commitment-recruiting-wide-receiver-293743276/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T16:38:07.292Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/colorado/article/inside-juco-preston-torrence-colorado-commitment-recruiting-wide-receiver-293743276/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "5650d51cb50c650b",
+   "type": "committed",
+   "player": "National Signing",
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "National Signing Day 2026: Live 247Sports coverage",
+   "url": "https://247sports.com/college/rutgers/article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T16:38:07.292Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "6495ed469f3a8fdf",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Big Ten starting QB, SEC legacy, announces plans to transfer",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlE1NDByVmNkNk9rellOOEJvRkU3cjhsMTBBZDliYkVCS1RfWTVFUnNURUhnei0xa19SRWNWbTM4VzBjNGlyclh0VUdJOVJGNkJZU1RURXZ4Q1FxSkNqRGFWY3FWOU4zY04zSmIySjdfT1dVM3UtM3hqT1pGcl9uaTFfTTd2NTRNd0RWTjBObVdEOVQwWFFwOG1ZMjROWmlvd09TOFlHNEVBUFJUSi1vRw?oc=5",
+   "outlet": "Saturday Tradition",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T19:29:00.000Z",
+   "first_seen_at": "2026-12-02T16:38:07.292Z",
+   "sources": [
+    {
+     "outlet": "Saturday Tradition",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlE1NDByVmNkNk9rellOOEJvRkU3cjhsMTBBZDliYkVCS1RfWTVFUnNURUhnei0xa19SRWNWbTM4VzBjNGlyclh0VUdJOVJGNkJZU1RURXZ4Q1FxSkNqRGFWY3FWOU4zY04zSmIySjdfT1dVM3UtM3hqT1pGcl9uaTFfTTd2NTRNd0RWTjBObVdEOVQwWFFwOG1ZMjROWmlvd09TOFlHNEVBUFJUSi1vRw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "7fcc1abe9ee34941",
    "type": "entered",
    "player": null,
@@ -577,6 +669,11 @@
     {
      "outlet": "247sports.com",
      "url": "http://247sports.com/college/air-force/article/jai-jones-announcement-time-commitment-stream-live-link-293745504/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/louisiana-monroe/article/jai-jones-announcement-time-commitment-stream-live-link-293745504/",
      "source": "Perplexity Search"
     }
    ]
@@ -5473,7 +5570,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Trio of Florida freshmen announce plans to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzRKQmtuOG8xbW0yRUdTbFJrUkJfUXNIQlRieW5URjVwMjZJT2dZY1pVU2tpbzgtUVF1YXlLM2hrRDVBc2ZaNkFVYmhZX1NDN3REOXAtc3g2VlJxOERCUC1pZTVPb1VPdGJpUXRtcEllUWRzLTBwaFQ4MV9CdVBhZDU4T1pOSTJhWDNmMTAzZmhHRV93RTJDQU92c3QzSi1OZjZKMlpXcUI4cjF5NnBtWGl5cW5KLTdPZXJvZndR?oc=5",
    "outlet": "Saturday Down South",
@@ -5487,6 +5584,11 @@
      "outlet": "Saturday Down South",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzRKQmtuOG8xbW0yRUdTbFJrUkJfUXNIQlRieW5URjVwMjZJT2dZY1pVU2tpbzgtUVF1YXlLM2hrRDVBc2ZaNkFVYmhZX1NDN3REOXAtc3g2VlJxOERCUC1pZTVPb1VPdGJpUXRtcEllUWRzLTBwaFQ4MV9CdVBhZDU4T1pOSTJhWDNmMTAzZmhHRV93RTJDQU92c3QzSi1OZjZKMlpXcUI4cjF5NnBtWGl5cW5KLTdPZXJvZndR?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "saturdaydownsouth.com",
+     "url": "https://www.saturdaydownsouth.com/news/college-football/trio-of-florida-freshmen-announce-plans-to-enter-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -7389,6 +7491,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/rutgers/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/north-carolina-state/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -7661,6 +7768,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkc2ejVvN2R6WEd2eWNpRmFUYjBEenI1ZzBYNDBZVUJ2YXRwV21iVkRyS1NSWHhxcnNYRHRYSDBKNFhla2VrOXVMQ3NTd1ozMEsxaXNZQUsycHRMbzFsOWM4dVBNMHE5YlUtUW91SzUzUDAzLU1iam1HNmJxUHhmM2haeEc5V2diWXdIbjViQ0NVRUZsVmFsWGp5OGd1WWNCOGFwUg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/colorado/article/isaac-wilson-transfer-portal-one-season-colorado-quarterback-buffs-293712948/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18507,127 +18619,6 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVDR4NXFxSkhNSmJNbnIySFhiR2I0ckRGZGR1RENGNDhSczlNZGxwNDRDaTBJaHVMaXBPcE14OFZ4OE4wQmJRSVhwOTktZnFNTVQyYnpLcFloVm9XU1NNUGtBa0ktMEVYUWRXLTFYbXo5cmJ0RlFZU09yNmRnaGF3dVJJX2hJNWpCNHlzVjU4SGdRcTdDVFE1NnJRSExWaXExWlRZZ1l1X2hWeFEzNXlrNUUzVXBCcTVJT2VwSm4zbE1QV2l5dU1taVZiSTFZWWM?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "7bc4381579ee45f6",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Husky Commit Stats - Week 12",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOTc3UE9sY3BoUERhalNfa2NyaTBCd2dwcll5Zi1WYUNvRVJ3c2QwNWtWZ0NLNThURkdTOVlRTjNjVzFqR1NqdFRNbkdPSTQwODhkTk9DTFM3T0RJRmNwV0tnc2JMVS1CaWg0RjByWE1LbjlsQXBRQlRTemJoMHJ4WGJWTTFBdGNCRi0taVZLeEJTREQxT1M4d2FPYkp5MmdQeFFlNXVCRk85cTNCZWtEQlhxX0dEYUFuY0FZa2pxb3UzSG8?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T16:14:07.000Z",
-   "first_seen_at": "2026-11-29T16:14:07.000Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOTc3UE9sY3BoUERhalNfa2NyaTBCd2dwcll5Zi1WYUNvRVJ3c2QwNWtWZ0NLNThURkdTOVlRTjNjVzFqR1NqdFRNbkdPSTQwODhkTk9DTFM3T0RJRmNwV0tnc2JMVS1CaWg0RjByWE1LbjlsQXBRQlRTemJoMHJ4WGJWTTFBdGNCRi0taVZLeEJTREQxT1M4d2FPYkp5MmdQeFFlNXVCRk85cTNCZWtEQlhxX0dEYUFuY0FZa2pxb3UzSG8?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "63df7abbbb03ab13",
-   "type": "news",
-   "player": null,
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former 4-Star Edge Rusher Set to Leave Michigan Football for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd1lGNHAwZ2tpQTZKN3R5UXdwT2lPR3lHNEZYUDhDTHh6OU9EMVVJSVplQ2x1YlNaRlE1ZTRLeHQyMnZUcGdmM0UzRTczNmN4NnN5Y2c3bjFwbklPUXZwWTh2RzM0QVc1aE1pZWUya0xxVFlQZlpHVnl1LXIwX3RWUWcyNUhQZHpuS0hnNzJhZTNPZWk1V3c?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T15:00:04.000Z",
-   "first_seen_at": "2026-11-29T15:00:04.000Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd1lGNHAwZ2tpQTZKN3R5UXdwT2lPR3lHNEZYUDhDTHh6OU9EMVVJSVplQ2x1YlNaRlE1ZTRLeHQyMnZUcGdmM0UzRTczNmN4NnN5Y2c3bjFwbklPUXZwWTh2RzM0QVc1aE1pZWUya0xxVFlQZlpHVnl1LXIwX3RWUWcyNUhQZHpuS0hnNzJhZTNPZWk1V3c?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "7643de8c09900e73",
-   "type": "committed",
-   "player": "Wyatt Smith",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Signing Day intel: Ohio State 5-star commit Wyatt Smith's visit to Mizzou continues Sunday",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTDFmcFNTcW50bnU0VHd6NHBfSm11NF85SldmczhMUTc3MERZV1BUcVEtaFc0Rnd3ek1jY3Z3OG1vS3dBUXBiSG9rdmRuX0tBWTdUN1BjZ1hIeFk4RE51MHZxZE5QR05aSHZPRXBac2lfWEhzVUt6RzFMa3RNVkQzNmtrc0RCTHhYRXJDQVJLcDJQbHVxUTNLNkFhckFDbDFkV0JuZGZrcmZqSk9wY1pNeWNlNGFlWWVNZnA5SmVKSHBkdkJKMG4wVGRUcWZFczZ5ZXdnNTJfdTNKd3F0?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T14:48:03.000Z",
-   "first_seen_at": "2026-11-29T14:48:03.000Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTDFmcFNTcW50bnU0VHd6NHBfSm11NF85SldmczhMUTc3MERZV1BUcVEtaFc0Rnd3ek1jY3Z3OG1vS3dBUXBiSG9rdmRuX0tBWTdUN1BjZ1hIeFk4RE51MHZxZE5QR05aSHZPRXBac2lfWEhzVUt6RzFMa3RNVkQzNmtrc0RCTHhYRXJDQVJLcDJQbHVxUTNLNkFhckFDbDFkV0JuZGZrcmZqSk9wY1pNeWNlNGFlWWVNZnA5SmVKSHBkdkJKMG4wVGRUcWZFczZ5ZXdnNTJfdTNKd3F0?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNelpRN2pzNUE4YzR4S0JUbXNveVlRUnVJeHk5STl1REI5OFltdzNMR0JfOWJlVnF2b09HZW9Fbm0xcWVIaEtpTXlNU08yTzdOMW13QkZTcm9pel9URk5laXU1blV4bVdlTUZkeXQ0Q0lwQWxYOFdBMUoxdGMxbFVraHdoMnkzalUxM2Vnb1RLSDlBd1g3eUlTNDcxOU9tLVJPRkZ3QWlEMFpKVFpoM0k4Y1hROW53N0JUR1J2cUQ5bktzcXc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa3cyQi1jSk93YWpvV2gwNU1FRVFzWTU0ZDhVM1lWYUxWajFzNEtJdEhaOW5vNXRpMUNwNi1MX2ZkQUpJNGVwWks0eU9xTm5RWFBJbVFBMlVtSzZUUU9EUU05Z0VRWmRqMmg3YVdjLXh3ZmgwZ1djNjczcG5ROGtSaGlzYVZ3aEd1elJyaUtJMi1BSENZWDdoQy13?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYkhLOUNydkE5WXJDMzFYZkRGelg5OUhzdlZEQVpkTmpmWGRYcjBoTkVQWjZVWFNOaUFNdGdEVG9CVzNXUnNvSWNHT1BUNEt4R3pkTWx3c19hZDRMeXY0N3JOM2NpMUVrVmFxb2pxa2F5alFEb2lUdGZpQk5CR1ZhRUJXTG5RaTdpZWItSUxDM0t1YnE4em5XckxTUGJtMS1MLUhwLV96Wi1Fc0pMT1RNYnR0d3lwSlQ2S2R5cFFmbU5LcVRVM1ZEbVp4YWtmQThZaG1F?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5381519",
-    "name": "Wyatt Smith",
-    "team": "SMU Mustangs",
-    "team_short": "SMU",
-    "abbr": "SMU",
-    "color": "#a80000",
-    "alt": "#0033a1",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
-    "pos": "DE",
-    "jersey": "95",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5381519.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5381519/wyatt-smith"
-   }
-  },
-  {
-   "key": "98c1b56570829d09",
-   "type": "withdrew",
-   "player": "Jess Park",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Jess Park withdraws from England squad with hip injury, set to be sidelined until 2027",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzJ0eFR0MndiTHoyS3JrTS0zRmVvYVV6Snd4ZjlicjhVX25lV1RHVHRUUnNFM2ZrUEhkdXJ5R1d4bkVfdFM3dG13ZElyVFgtMlo4OUpTaFFUQkxFNmRnc3cxVXdjcG13VTBRZ3FCVlU0b0VnbWlDWmw0aGNwRVpNeWNrbER3Y3VKQnhMVmk5VXVuYlhXTktrbkFKQ2hxMm9Ld1VMb0dvZGVWS1h2?oc=5",
-   "outlet": "The New York Times",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T14:01:51.000Z",
-   "first_seen_at": "2026-11-29T14:01:51.000Z",
-   "sources": [
-    {
-     "outlet": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzJ0eFR0MndiTHoyS3JrTS0zRmVvYVV6Snd4ZjlicjhVX25lV1RHVHRUUnNFM2ZrUEhkdXJ5R1d4bkVfdFM3dG13ZElyVFgtMlo4OUpTaFFUQkxFNmRnc3cxVXdjcG13VTBRZ3FCVlU0b0VnbWlDWmw0aGNwRVpNeWNrbER3Y3VKQnhMVmk5VXVuYlhXTktrbkFKQ2hxMm9Ld1VMb0dvZGVWS1h2?oc=5",
      "source": "Google News"
     }
    ]
