@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "67937d41896034be",
+   "type": "news",
+   "player": "Men Soccer Became",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Men’s Soccer Became the Ranked Reapers in 2026, Higher Expectations Await",
+   "url": "https://www.sports.yahoo.com/college-sports/articles/men-soccer-became-ranked-reapers-130000829.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T12:47:49.607Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://www.sports.yahoo.com/college-sports/articles/men-soccer-became-ranked-reapers-130000829.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "f42b69106a9841a4",
    "type": "entered",
    "player": null,
