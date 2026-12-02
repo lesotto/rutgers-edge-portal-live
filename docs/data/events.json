@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "08ca1bbc72f0fdea",
+   "type": "committed",
+   "player": "Jackson Albright",
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "OL commit Jackson Albright has a Signing Day message to Rutgers fans: Trust in Greg Schiano & Keli Zinn",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNY3VDbU41T1RhdHJHOGpfb213TWpXb3VkLW05QWlLT1lueDhNN2VrbG8zYzd3NXNleVFYS2xpb2JlMXdxenpyM1M3b3NLcG9aOXZWcDVTVzItQkF5VDBaOG52eURYaGltc2I4U29nSW1mLTRESk02SXo5UWJwOEFvVHhQeEVZdHNYSnM4Zi1LekY1UkQxd203Z1Y4XzRVanBXdkFGZlRzcWZkcGs2ZHA2dVlKdTZaMGJXblFCRlE3THF4RjkzdzI0RFNmVTVIQ1NKbF91aXF2YWdnQ0kxYlFsaEtmY083ano3SnIyM21n?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T20:30:33.000Z",
+   "first_seen_at": "2026-12-02T20:38:07.041Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNY3VDbU41T1RhdHJHOGpfb213TWpXb3VkLW05QWlLT1lueDhNN2VrbG8zYzd3NXNleVFYS2xpb2JlMXdxenpyM1M3b3NLcG9aOXZWcDVTVzItQkF5VDBaOG52eURYaGltc2I4U29nSW1mLTRESk02SXo5UWJwOEFvVHhQeEVZdHNYSnM4Zi1LekY1UkQxd203Z1Y4XzRVanBXdkFGZlRzcWZkcGs2ZHA2dVlKdTZaMGJXblFCRlE3THF4RjkzdzI0RFNmVTVIQ1NKbF91aXF2YWdnQ0kxYlFsaEtmY083ano3SnIyM21n?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "56b27489940820bd",
    "type": "news",
    "player": null,
@@ -18648,34 +18671,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWnp4Y1ZNSVM4VHFETTJhRGpFLXo4NDZUdzZMdS15TnZIMU9Xakk0dlFFdHpKSmc5ckJQLXAzU21aakFuX1dTV3lRRTR0UFl4T2pTQzdwLTRDMkVHYmxjbldWQXF1cW1tZU1SUzdjMEZ1WFRzN2kzM1I2dW1XenRjT3QwOU9jZ3d4MG9tX0doczZ4TURDdXBsR2VrSQ?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "f6ae62fdb2b82f32",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Trojans entering the Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaGdKTmdlcGpWdDY3MGZnUHNfV1FjUGJaUHFYYTRhb3BWa3NZbTJjY0M2VzJiT1AteS04SnVYU283QXpTd3cyMXgtb2hiX2gtbFNiWklGZEtuNHNLVk5pNGIxMkhVUEpmbWpaMkh3RTBJWnZ4cHZWWXFKZzRuUjRZUHczX2oyYWZlOGc?oc=5",
-   "outlet": "The Troy Messenger",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T15:42:05.000Z",
-   "first_seen_at": "2026-11-30T15:42:05.000Z",
-   "sources": [
-    {
-     "outlet": "The Troy Messenger",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaGdKTmdlcGpWdDY3MGZnUHNfV1FjUGJaUHFYYTRhb3BWa3NZbTJjY0M2VzJiT1AteS04SnVYU283QXpTd3cyMXgtb2hiX2gtbFNiWklGZEtuNHNLVk5pNGIxMkhVUEpmbWpaMkh3RTBJWnZ4cHZWWXFKZzRuUjRZUHczX2oyYWZlOGc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "troymessenger.com",
-     "url": "https://www.troymessenger.com/sports/trojans-entering-the-transfer-portal-da6f9e16",
-     "source": "Perplexity Search"
     }
    ]
   }
