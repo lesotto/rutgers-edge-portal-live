@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "d039866358a462b8",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Faces Major Rebuild After 3-9 Season, With Offense and Defense Top Priorities",
+   "url": "https://foxsportsradionewjersey.com/2026/12/01/rutgers-faces-major-rebuild-after-3-9-season-with-offense-and-defense-top-priorities/",
+   "outlet": "foxsportsradionewjersey.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T15:58:06.522Z",
+   "sources": [
+    {
+     "outlet": "foxsportsradionewjersey.com",
+     "url": "https://foxsportsradionewjersey.com/2026/12/01/rutgers-faces-major-rebuild-after-3-9-season-with-offense-and-defense-top-priorities/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "b19ba809c28a1ee8",
    "type": "news",
    "player": "Projecting Every Power",
@@ -18642,29 +18665,6 @@
     "headshot": null,
     "url": "https://www.espn.com/college-football/player/_/id/540171/anthony-turner"
    }
-  },
-  {
-   "key": "9878c1268d471282",
-   "type": "entered",
-   "player": "Caleb Williams",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "OU football: Sooners quarterback Caleb Williams enters NCAA Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT2IxY09sUWhoZEtlYUFqbjBNaXJJMGphTHFQNmF1dFFXZ0VMelFhMW9vRC1UY1U5X2dudE9wQTNFOEY3Y0U2eFJYWHV5N1dwZlBxVm5pT0JIbWZuMV9iZS0xT2VWQWM3VDN4SmFOWmstY19WeVFKdllSMm1mUGxwQ1huUUVRMnhfeWFaN2c3UXVfZ1h1Mm11Qk9NSnFWdkhxbUFEMDhmTHEtQnhmZGVQc3B0c2I1c0tqelp0eFhfaGNCaVhVUDBXay1oN2pGRkVqbi02UWUyaUdkUDJPNkdQekdRcFlDX3ZIc2RR?oc=5",
-   "outlet": "OU Daily",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T05:41:20.000Z",
-   "first_seen_at": "2026-11-29T05:41:20.000Z",
-   "sources": [
-    {
-     "outlet": "OU Daily",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT2IxY09sUWhoZEtlYUFqbjBNaXJJMGphTHFQNmF1dFFXZ0VMelFhMW9vRC1UY1U5X2dudE9wQTNFOEY3Y0U2eFJYWHV5N1dwZlBxVm5pT0JIbWZuMV9iZS0xT2VWQWM3VDN4SmFOWmstY19WeVFKdllSMm1mUGxwQ1huUUVRMnhfeWFaN2c3UXVfZ1h1Mm11Qk9NSnFWdkhxbUFEMDhmTHEtQnhmZGVQc3B0c2I1c0tqelp0eFhfaGNCaVhVUDBXay1oN2pGRkVqbi02UWUyaUdkUDJPNkdQekdRcFlDX3ZIc2RR?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
