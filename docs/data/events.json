@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "9813d10dbc057bac",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Oklahoma Commit Seneca Driver Makes Signing Day Decision",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUzJzSk83YXh5aFM3V0JoMTE3dGgxMkFqZVduYkhRYTNLLUlwTnlGbkdNcWdhTW5RVlRMYW5jVGlDbW9rYlVNVHIzVFB5S203QmlEbFFVeTNtUF8yNVF6QXlVcklFUkxHOUlMemtYRnF4b2Rhb0RWdUpSSjNDRHNYbjhHWTViVzB3RFNxQ05MT0pLV3pLNHluNU9Lemh6clNaNFQxTjV1dTZFX19yYWJ3TnRNM294MTg?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T13:28:58.000Z",
+   "first_seen_at": "2026-12-02T13:47:49.368Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUzJzSk83YXh5aFM3V0JoMTE3dGgxMkFqZVduYkhRYTNLLUlwTnlGbkdNcWdhTW5RVlRMYW5jVGlDbW9rYlVNVHIzVFB5S203QmlEbFFVeTNtUF8yNVF6QXlVcklFUkxHOUlMemtYRnF4b2Rhb0RWdUpSSjNDRHNYbjhHWTViVzB3RFNxQ05MT0pLV3pLNHluNU9Lemh6clNaNFQxTjV1dTZFX19yYWJ3TnRNM294MTg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a34ac0b86ddf11eb",
+   "type": "committed",
+   "player": "James Branch",
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Iron Bowl flip as LB James Branch shifts commitment from Auburn to Alabama",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDcwT1dGSmdSYUdsRndmaVQ2Si1kUHNPQ1VRekRoMEZyN09naEs2LWRfZS1tdlQyY3A5X3J5TTBmT2xRNFJ1MThBOTNvWmlmc0lDblVkZ2lUcTY1LTM5RWRiVjVWVnhtS3I1UWk4NUlieWZoMV80V3hDZGtQLWNCYlNCWko3YU9IX3dOMDdJSjlJYjJFMURUV19aQVBqTlRiUlFLMHEzZVNRNXY5MzJn?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T09:21:46.000Z",
+   "first_seen_at": "2026-12-02T13:47:49.368Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDcwT1dGSmdSYUdsRndmaVQ2Si1kUHNPQ1VRekRoMEZyN09naEs2LWRfZS1tdlQyY3A5X3J5TTBmT2xRNFJ1MThBOTNvWmlmc0lDblVkZ2lUcTY1LTM5RWRiVjVWVnhtS3I1UWk4NUlieWZoMV80V3hDZGtQLWNCYlNCWko3YU9IX3dOMDdJSjlJYjJFMURUV19aQVBqTlRiUlFLMHEzZVNRNXY5MzJn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "f870567a85309152",
+   "type": "committed",
+   "player": "Ryker Reynolds",
+   "position": "TE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "PITT SIGNING DAY: Texas tight end Ryker Reynolds locks-in with the Panthers",
+   "url": "https://247sports.com/college/pittsburgh/article/pitt-football-signing-day-class-of-2027-recruiting-ryker-reynolds-laporte-tight-end-brent-davis-293642094/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T13:47:49.368Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/pittsburgh/article/pitt-football-signing-day-class-of-2027-recruiting-ryker-reynolds-laporte-tight-end-brent-davis-293642094/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "b154121bd510af33",
    "type": "entered",
    "player": "Pro Wrestling",
@@ -29,7 +98,7 @@
    "player": "Projecting Every Power",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Projecting Every Power 4 College Football Team’s Quarterback Situation for 2027",
    "url": "https://www.informnny.com/sports/sports-illustrated/fd05c946/projecting-every-power-4-college-football-teams-quarterback-situation-for-2027/",
    "outlet": "informnny.com",
@@ -42,6 +111,11 @@
     {
      "outlet": "informnny.com",
      "url": "https://www.informnny.com/sports/sports-illustrated/fd05c946/projecting-every-power-4-college-football-teams-quarterback-situation-for-2027/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "fox44news.com",
+     "url": "https://www.fox44news.com/sports/sports-illustrated/fd05c946/projecting-every-power-4-college-football-teams-quarterback-situation-for-2027/",
      "source": "Perplexity Search"
     }
    ]
@@ -8206,6 +8280,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/former-oklahoma-4-star-commit-214543272.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM1lDa1kycXNWam1sNFhWVHZELVl2U0gyR3pHNVZOM3JuQzR5R3NsN0ZYOTFEbUl1WTdMOFdEdC12djdiUGVuN092YUc4eWlDaDd5WVVobnBNei1aRnR4Sk05NDVKLTdPMjA5SnpBZVR5cTlLc1h6b05ZQlRUcUFoeVVtMXk5eHJSTXlaRUtiTGRhQWhXXzZHVFpsNA?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -10939,6 +11018,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcjVCZThDOWV6RHR5S0pwbTliaVktb0RNU2UxSjBRck44Q0hIVzlsaDZ0YVM1WnBQZEZ3eExyaWFqdXptOEU5MVdBeVYxeUg2RjV0WkM5aGdoMWdrQlh1YV9wMlFwY0tjTy1seHcxcmVDVFpTMFVkZTdwT19PTXhXRmI2SGY5dmxRd002M0RnYVF4dmFKdTVNTVp5bUxDM3RpeWZwVElGRFJoNXE2SWtYRzNUWmw4Z3pBeGpXNDlpQlljX1Z5c2s4OGZnZVM?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ1FPOUhoSEw1MThpOVoxTWM1cnVzWkVEMzlHb3BGeGRvX1ZyYlRISE9PanR1SEJoNVNCY3NzaWFURmF4V09iN3Bxd1dKaFZGaWJfM0J3WmdLR3QtRDY3a0FPcGhidngyeGlzVW5hWVM2dFdKdVk4SmNXdjA3VFNkaDVZODRUM2dKNXNTS0k5M09DcGlNa1pWQlphRGpZN2lUWEQxbVRXT293cW5ZYkozanRRVVZVRmQ4Tm1na1Bxd1g0UGd4bDFjUWtKbmFUNHhxZnRHbk9yd2pGUmcyZkVwN0hqVUVmbjhzbTBYWA?oc=5",
      "source": "Google News"
     }
    ]
