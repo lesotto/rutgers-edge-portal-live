@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "8e54a2e1b20e9160",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Another potential Texas A&M QB option will enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXVGU2kzWEswVExDTkgyWGNDMFdpLXZyZVBNdlU2dW9KcHdLYWNxMmxrMXJFaXlPSTZib0NIM2cxSlNQUmtsRU5qY2QwcE5WX3NXajFjTEJIQWRhVWVDbTNfYWxlVURXRnRBSENVdUVNMnYwV1N3Q004TEhFUTlQWHVpZG9jX21rdzAycXluUnVFejFBd1lVdFd3?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T10:35:23.000Z",
+   "first_seen_at": "2026-12-02T14:27:49.742Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXVGU2kzWEswVExDTkgyWGNDMFdpLXZyZVBNdlU2dW9KcHdLYWNxMmxrMXJFaXlPSTZib0NIM2cxSlNQUmtsRU5qY2QwcE5WX3NXajFjTEJIQWRhVWVDbTNfYWxlVURXRnRBSENVdUVNMnYwV1N3Q004TEhFUTlQWHVpZG9jX21rdzAycXluUnVFejFBd1lVdFd3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "6f45a4dc0bd2335b",
    "type": "committed",
    "player": "Olivier Leonard",
@@ -18651,29 +18674,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146824.png",
     "url": "https://www.espn.com/college-football/player/_/id/5146824/tavien-st-clair"
    }
-  },
-  {
-   "key": "5a186a14ac3cc2d3",
-   "type": "rumor",
-   "player": null,
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Revisiting Notre Dame's 2023 De-Commitments: Who Among Those Players Could Help the Irish in 2026?",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbU9sUHh2VXdueUR4RDZfeG1vcHRRbjM2WkMwYUZZQThRUTY4LWJYMUp4dUlXUFg4MDV6UWcyVzdwam5scTBvYjZfREVIYWhCWk5TSmpDOHBfNkJfODVORGo5UzUzY2ZocmtUdHZtaUgydXdBMjJ1emJtbmVNcTBvbDJrOGsxQ2MxN04zMVdYZGJmSzRCaWJuaDA1SHF5NzRMRGRpTVJwZ3REa1dxbm1aZ2tCYkh2cnJrTTVKY3NfQ3owMFo1dVNOTlpkeTRSSFNpNkNvR3M2TzZKUE4yenZjQnBvZTY4YnBxclpsSUNidS0xNVljV2c?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-28T23:17:49.000Z",
-   "first_seen_at": "2026-11-28T23:17:49.000Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbU9sUHh2VXdueUR4RDZfeG1vcHRRbjM2WkMwYUZZQThRUTY4LWJYMUp4dUlXUFg4MDV6UWcyVzdwam5scTBvYjZfREVIYWhCWk5TSmpDOHBfNkJfODVORGo5UzUzY2ZocmtUdHZtaUgydXdBMjJ1emJtbmVNcTBvbDJrOGsxQ2MxN04zMVdYZGJmSzRCaWJuaDA1SHF5NzRMRGRpTVJwZ3REa1dxbm1aZ2tCYkh2cnJrTTVKY3NfQ3owMFo1dVNOTlpkeTRSSFNpNkNvR3M2TzZKUE4yenZjQnBvZTY4YnBxclpsSUNidS0xNVljV2c?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
