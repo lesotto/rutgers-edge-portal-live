@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "f42b69106a9841a4",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Potential FSU QB option to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd1cwOWJGbHdLaWZvc0VJbUdsa0FPRW5DamdhYTlTUEZJeTY4ZWd6ZFRmVi1xZmZlMEFoMlpQOV9HcTJicjc4eUVIdlF4dHZpdWs4TVJpUzlYc2FNN3hjdjkwa0xIb3RfM0lhQVRQT2Q2TDQyLS1LMjh6R0FFSG9fT0xWRm9EbEs4LTBaa0VBR085cmROVF9sT1dtZWtmSVBtTWR4UGMxcmNPSkUxTEpNb2lEaDhHZmNDUlNNd1V1YWJOWVlEREREMFcyTllzdGRuWXNvQzZ1YUhyTXJaNGc?oc=5",
+   "outlet": "FSU Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T12:14:00.000Z",
+   "first_seen_at": "2026-12-02T12:37:49.718Z",
+   "sources": [
+    {
+     "outlet": "FSU Wire",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd1cwOWJGbHdLaWZvc0VJbUdsa0FPRW5DamdhYTlTUEZJeTY4ZWd6ZFRmVi1xZmZlMEFoMlpQOV9HcTJicjc4eUVIdlF4dHZpdWs4TVJpUzlYc2FNN3hjdjkwa0xIb3RfM0lhQVRQT2Q2TDQyLS1LMjh6R0FFSG9fT0xWRm9EbEs4LTBaa0VBR085cmROVF9sT1dtZWtmSVBtTWR4UGMxcmNPSkUxTEpNb2lEaDhHZmNDUlNNd1V1YWJOWVlEREREMFcyTllzdGRuWXNvQzZ1YUhyTXJaNGc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "404bce735b2fc082",
    "type": "entered",
    "player": null,
@@ -6953,6 +6976,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/usc/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
      "source": "Perplexity Search"
     }
    ]
