@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "5fd3aebe8160f2a0",
+   "type": "entered",
+   "player": "Which Memphis",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Which Memphis players are planning to enter the NCAA transfer portal? ",
+   "url": "https://bsky.app/profile/dailymemphian.bsky.social/post/3n3nic27mnc2b",
+   "outlet": "@dailymemphian.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:17:04.087Z",
+   "first_seen_at": "2026-12-02T00:17:14.219Z",
+   "sources": [
+    {
+     "outlet": "@dailymemphian.bsky.social",
+     "url": "https://bsky.app/profile/dailymemphian.bsky.social/post/3n3nic27mnc2b",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
    "key": "61fee325ad784951",
    "type": "entered",
    "player": null,
@@ -1212,7 +1235,7 @@
    "player": "DI Men Undergrad",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "DI Men's Undergrad Transfer Portal Tracker for 2027",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
    "outlet": "Inside Lacrosse",
@@ -1225,6 +1248,11 @@
     {
      "outlet": "Inside Lacrosse",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaU9LX1diUlBpV3dPaUk1elJ5cldMQkU4WlhBMklVVXU0UHpIdVFCcVdXVEFLV0Qyb2xiSnlCRDdQZzFrdmt1SHVHWGVlZ3hQWmJiSTVSaTFGZTRwSlNHazBmck9rLWNVREVqN0FsY0FIcHR6N1pRV3poR2RMWjVuUDFOUDMtMjlTMkFvZGNPVzdtUC1WTmdfRnFPT2Y1Zw?oc=5",
      "source": "Google News"
     }
    ]
@@ -1411,7 +1439,7 @@
    "player": "Majay Thompson",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Majay Thompson commits to NC State",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3NEcjNPeDdwank4dEt1VUdHQk5IbERnZVJGaFZkWmEzMTJaX2lTdC11dlRsQzR4Z2lQV0dGSzd3allINEdnU2RXLUxxaF9LbDFiU2IxWHE5MzdtRFNtcDVENG5IUXRqdGRVVUFXcHhGeUZja2E0bldQSTZxaDU4OG96dXpxSTJDbEVXbQ?oc=5",
    "outlet": "On3",
@@ -1425,6 +1453,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3NEcjNPeDdwank4dEt1VUdHQk5IbERnZVJGaFZkWmEzMTJaX2lTdC11dlRsQzR4Z2lQV0dGSzd3allINEdnU2RXLUxxaF9LbDFiU2IxWHE5MzdtRFNtcDVENG5IUXRqdGRVVUFXcHhGeUZja2E0bldQSTZxaDU4OG96dXpxSTJDbEVXbQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/north-carolina-state/article/majay-thompson-wide-receiver-nc-state-commitment--293686061/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -2463,6 +2496,11 @@
      "outlet": "modbee.com",
      "url": "https://www.modbee.com/sports/article318341259.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "giantswire.usatoday.com",
+     "url": "https://giantswire.usatoday.com/story/sports/college/michigan-state/spartans/2026/12/01/michigan-state-spartans-football-transfer-portal-tracker-2027-season-pat-fitzgerald/93034502007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -3381,6 +3419,11 @@
     {
      "outlet": "247sports.com",
      "url": "http://247sports.com/college/missouri/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://www.247sports.com/college/cincinnati/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
      "source": "Perplexity Search"
     }
    ]
@@ -10711,6 +10754,11 @@
     {
      "outlet": "St. Cloud Live",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOGRodFFYYWtoT00xUTViZ1dWX3VyN2k3Q0xZeWZuVTU3bW1EZXR5ZDVJWFZVeHlJZ3J2OTNVcEVmWkZEZ04zbTVobmE2N3NrSkFrTHNWcnhXdGdyaF9nTzhVQlZpM3FreXRNaENsV1ZxSDlWOC1qM0kwb3o3NnhwTlI1R0VlSFVCc3phZXFGdE5DNVBVQjV2WEtLVTd4anlQVEw0aFRB?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "MPR News",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbjBxanZiN0dVajQzYTRoUEY5ZnkzMGUxelVoMGVWSWVWVUZQeThUQlpOa3NlMkljT1I1RFdrMDQ3bGV3LVM3VzRmcEVtYkRidWhGa2VMTUl0NlFQTXBnQzgwY2dyb0xYWlhoYzZIZGxDSlVIeFRIT284NV9wRFlJVGNpUEdQcHhnX3BHem93ejhFWFp5dEpwUElNWHZUNW82YVNXMXBIY3E2M0NyMnpXM2lDZ1JScjVpQUxmWlRhNHNfSnJiTmkwdzFn?oc=5",
      "source": "Google News"
     }
    ],
