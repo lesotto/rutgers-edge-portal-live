@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "key": "b4ab94160d05ebb0",
+   "type": "entered",
+   "player": "Blaze Berlowitz",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Blaze Berlowitz, Vanderbilt football backup quarterback, to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNakh5c19LeUhGSzRBSjZuRnk0QkNLbkdKVlIxUzJYZW5xYnZsRDlrdjRFdXRWN2wxTGNTX0ttRVZGbFlDTlZ2cEcyTjJPTXh0TGJZcnQ5cFhUdTZ0OUlUWHJWb29nYmlpRU9iU0IyU05sbllFS09NdUxhNmdTOGJ4dEdyTXlEZ19oUjQ0UEF4cHBXdk1HMkhyU1JuYTMwYVQ0eFhKQ2xWbms3c2ZiT2UtLWx0RGFfMk5MaWVTSmYtRGlCWkVPenVfdWtxcTQ4X1FwQldlOGs4a2M0dU0?oc=5",
+   "outlet": "The Tennessean",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T18:25:00.000Z",
+   "first_seen_at": "2026-12-02T18:48:07.376Z",
+   "sources": [
+    {
+     "outlet": "The Tennessean",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNakh5c19LeUhGSzRBSjZuRnk0QkNLbkdKVlIxUzJYZW5xYnZsRDlrdjRFdXRWN2wxTGNTX0ttRVZGbFlDTlZ2cEcyTjJPTXh0TGJZcnQ5cFhUdTZ0OUlUWHJWb29nYmlpRU9iU0IyU05sbllFS09NdUxhNmdTOGJ4dEdyTXlEZ19oUjQ0UEF4cHBXdk1HMkhyU1JuYTMwYVQ0eFhKQ2xWbms3c2ZiT2UtLWx0RGFfMk5MaWVTSmYtRGlCWkVPenVfdWtxcTQ4X1FwQldlOGs4a2M0dU0?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSlVZdjdqdlRQODlMc01pN2cxLXZsNWx3VXlGbTdXdGw1RWtSWHNtRG14Z2VWeUhRT1hpNFFlWk04RTE3NmZDZXY3akJhbm8xZ2Y5NDN4YURVdXFiVHNkcFkwc0lQUms0dE8wdkR1Z3BNZ1NFdGh1NVRiRndrWXFQbUhsdHZfcl9JUzE2UWZqYTZuUjNyY3F0TGllcXZtUGdSeGd6TGRPQkJVNlF2?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5121691",
+    "name": "Blaze Berlowitz",
+    "team": "Vanderbilt Commodores",
+    "team_short": "Vanderbilt",
+    "abbr": "VAN",
+    "color": "#000000",
+    "alt": "#cfae70",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
+    "pos": "QB",
+    "jersey": "1",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5121691.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5121691/blaze-berlowitz"
+   }
+  },
+  {
    "key": "eebbfb7eb08bb18f",
    "type": "committed",
    "player": "Recruiting Class",
@@ -536,6 +578,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/rutgers/article/olivier-leonard-rutgers-scarlet-knights-commitment-signing-day-2027-293755248/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/olivier-leonard-rutgers-scarlet-knights-commitment-signing-day-2027-293755248/",
      "source": "Perplexity Search"
     }
    ]
@@ -18588,29 +18635,6 @@
     {
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZWwwMDI0SmYzSnc3aWRoSHNDcjVFUERucWNBMkZNVHBORmNOc0RZWTYzZnhOaUQ1a3R6dVdUbWotNEJZTExCRERYTk1DS3FGN054bTVnaVlnSU9keTdGMzhjZjgxTWpwck5SOVNGYUxsdXdkVmUtR2FTS2lMZDBucHpfTVFOT3V4c0d4TWtISVpBcWlRaDdTMmJ2ZnphajVUU1h4a1FqSUYwWDJ4?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "f85374604f7980da",
-   "type": "entered",
-   "player": null,
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Edge to Exit WVU Football, Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2MDY1WFdaWDZfcEdUQnlBbjRYUmRvcXRPUU1pWU44cGZ3UXdSbng4YzNfeWNfbWpfVXo4a29CVHZtTEZrWXpLRXVjbDh4ZEtaYjVHVk14X3YxODJfVkp2VG5CZkFGWjV3WWJJQ1NQZHEzWkVJM2ZUNG9tdWc?oc=5",
-   "outlet": "WV Sports Now",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:10:28.000Z",
-   "first_seen_at": "2026-11-30T00:10:28.000Z",
-   "sources": [
-    {
-     "outlet": "WV Sports Now",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2MDY1WFdaWDZfcEdUQnlBbjRYUmRvcXRPUU1pWU44cGZ3UXdSbng4YzNfeWNfbWpfVXo4a29CVHZtTEZrWXpLRXVjbDh4ZEtaYjVHVk14X3YxODJfVkp2VG5CZkFGWjV3WWJJQ1NQZHEzWkVJM2ZUNG9tdWc?oc=5",
      "source": "Google News"
     }
    ]
