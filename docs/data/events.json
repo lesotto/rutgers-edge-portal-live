@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "c48878888580bfcd",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "ASU transfer portal tracker: Who is headed elsewhere",
+   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93044635007?channel=sde526",
+   "outlet": "rmb.reuters.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T21:28:06.745Z",
+   "sources": [
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93044635007?channel=sde526",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "2f6033dd5327ad97",
    "type": "entered",
    "player": null,
@@ -18666,29 +18689,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5306673.png",
     "url": "https://www.espn.com/college-football/player/_/id/5306673/fabian-wells"
    }
-  },
-  {
-   "key": "1aaad27e01c50d1c",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Keeping the Core: Minnesota’s transfer portal priorities to hang on to",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTjJoakpYMEVqbDZMY2lvY2M0c2ZyVWZPSTE4QkZRLVdnODRQZEtObW1UamJ1Vko2X2JLZVR4VUVZTS02TjJ5MGhhcWRTcVNMOEpOZ0FMcUlPTVJPTzEta2FZZFRBQ3lBLXdJQjhXNVdKemJSTGN1UVZMeV9kZTNSYnBlSGtiMWNSNHMxc0tvaUowSU9EZVJVSUVWYkwyNjRJYzNpYjJVNjdBcGJEeTRTb0NpZ0huMHRFU2J4MW1XMm5UYTQ?oc=5",
-   "outlet": "The Daily Gopher",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T16:48:30.000Z",
-   "first_seen_at": "2026-11-30T16:48:30.000Z",
-   "sources": [
-    {
-     "outlet": "The Daily Gopher",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTjJoakpYMEVqbDZMY2lvY2M0c2ZyVWZPSTE4QkZRLVdnODRQZEtObW1UamJ1Vko2X2JLZVR4VUVZTS02TjJ5MGhhcWRTcVNMOEpOZ0FMcUlPTVJPTzEta2FZZFRBQ3lBLXdJQjhXNVdKemJSTGN1UVZMeV9kZTNSYnBlSGtiMWNSNHMxc0tvaUowSU9EZVJVSUVWYkwyNjRJYzNpYjJVNjdBcGJEeTRTb0NpZ0huMHRFU2J4MW1XMm5UYTQ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
