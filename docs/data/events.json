@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "042782b2190b764e",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State football 2027 transfer portal tracker: Who's coming, who's going?",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNejBJVUQ1eFV2aFFfQ0dqSkVOeVlWX0dTd3lCeTZqUkloaHJCVi1faFFfRFRUUlBGVFNLRUdTdkt3N1FCWWl1YXhMNWpaWWVVUnMyMDJRcHZxNnZFUGNDcHppM0VkZUR1cVhXVW9qTGtLbG1yaFllbGtMSFpNVGs5UUJYMXVZdnFha2VYeHQ2blJEaHZnS2FRQTBfQ0ZCbno2ZXB2ZGlB?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T17:42:23.000Z",
+   "first_seen_at": "2026-12-02T17:58:06.533Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNejBJVUQ1eFV2aFFfQ0dqSkVOeVlWX0dTd3lCeTZqUkloaHJCVi1faFFfRFRUUlBGVFNLRUdTdkt3N1FCWWl1YXhMNWpaWWVVUnMyMDJRcHZxNnZFUGNDcHppM0VkZUR1cVhXVW9qTGtLbG1yaFllbGtMSFpNVGs5UUJYMXVZdnFha2VYeHQ2blJEaHZnS2FRQTBfQ0ZCbno2ZXB2ZGlB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "9f411ccb8cb8906d",
    "type": "entered",
    "player": null,
@@ -388,7 +411,7 @@
    "player": "Olivier Leonard",
    "position": "OL",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Rutgers adds to class with signing day commit of re-classified OL Olivier Leonard",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWprdTVmd1FHZUJBR1poeURGbTcxMU9vbjZPWmRRLTRTa29rdkNOS2ZSeGNKTXlwbUhNTk83TzJ3MC1NcHVEVU1La1lLVXRhQ2RVUnpDS1lJMWdBaFNDczFwSmNFMXVzSEFwSGlmQS1NT0duZkl1eENXUmEycDJMdTBYN2F5M1dHOV9jNnA1cjcwWEcwQUN4UnZNQm9oYjRLNklzS3EzYXlQcE96TWZJbzc3Y1ZUeEZZdVpHUFZGOFVwZw?oc=5",
    "outlet": "247Sports",
@@ -402,6 +425,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWprdTVmd1FHZUJBR1poeURGbTcxMU9vbjZPWmRRLTRTa29rdkNOS2ZSeGNKTXlwbUhNTk83TzJ3MC1NcHVEVU1La1lLVXRhQ2RVUnpDS1lJMWdBaFNDczFwSmNFMXVzSEFwSGlmQS1NT0duZkl1eENXUmEycDJMdTBYN2F5M1dHOV9jNnA1cjcwWEcwQUN4UnZNQm9oYjRLNklzS3EzYXlQcE96TWZJbzc3Y1ZUeEZZdVpHUFZGOFVwZw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/olivier-leonard-rutgers-scarlet-knights-commitment-signing-day-2027-293755248/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18618,29 +18646,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141534.png",
     "url": "https://www.espn.com/college-football/player/_/id/5141534/nate-marshall"
    }
-  },
-  {
-   "key": "9bfc7f287eb80603",
-   "type": "committed",
-   "player": "Khamoni Williams",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Top247 Auburn RB commit Khamoni Williams shuts down recruitment",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYWZNRWgwV2JEenBBeHBNcWVhcVpJdjl1a3JJVGFSc3hQTG5DSTZSYzB6c3V6enhXczZFdFFnMW9LVE4wS2JXV0Zwb2tWY1NxdjM0TVJ0UVZ5RFRfTE9iYmJmNkx0d2gtTDg5ZEEtYkE2MWN6MThCMmNKWlYtUUNqcldDQUxSV056UDhLcVMzZjFCcmNILUhSWWRydFJMZ0dQZ3hDOUZQUzlmaTFlc1A5ZFZWYU9kN2ZEMkNXMGRpR2o?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T22:05:33.000Z",
-   "first_seen_at": "2026-11-29T22:05:33.000Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYWZNRWgwV2JEenBBeHBNcWVhcVpJdjl1a3JJVGFSc3hQTG5DSTZSYzB6c3V6enhXczZFdFFnMW9LVE4wS2JXV0Zwb2tWY1NxdjM0TVJ0UVZ5RFRfTE9iYmJmNkx0d2gtTDg5ZEEtYkE2MWN6MThCMmNKWlYtUUNqcldDQUxSV056UDhLcVMzZjFCcmNILUhSWWRydFJMZ0dQZ3hDOUZQUzlmaTFlc1A5ZFZWYU9kN2ZEMkNXMGRpR2o?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
