@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "688d0167bf4191ca",
+   "type": "committed",
+   "player": "Paisios Polamalu",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Sources: Paisios Polamalu, son of Troy, flips commitment from Stanford to USC",
+   "url": "https://www.espn.com/college-football/story/_/id/50660860/paisios-polamalu-son-troy-flips-stanford-usc",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T06:02:53.000Z",
+   "first_seen_at": "2026-12-02T06:17:34.824Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50660860/paisios-polamalu-son-troy-flips-stanford-usc",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
+   "key": "0c10f86d9772bff3",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State football’s initial portal attrition continues",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSzJ5ajBDcUJXRHpEM0dvcmVsMFhicWdaWlgtbzdWNTJXWWV5V1IxLURHUE5sYzVDZVI0UHl0bGFFeTVIVUVWMXpPZ1l0WHlfcVptQXBaNmVLajJnWVE2dU9tb0V1NFJOZXJBbE5XcjUtWUxZU3A5OWVBSWhma3A5amZjc2VnRzl2U3UzWXlCbW8xc2NqbWRzZGlxdlhFNHViZ1N3bnNfOA?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T04:46:00.000Z",
+   "first_seen_at": "2026-12-02T06:17:34.824Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSzJ5ajBDcUJXRHpEM0dvcmVsMFhicWdaWlgtbzdWNTJXWWV5V1IxLURHUE5sYzVDZVI0UHl0bGFFeTVIVUVWMXpPZ1l0WHlfcVptQXBaNmVLajJnWVE2dU9tb0V1NFJOZXJBbE5XcjUtWUxZU3A5OWVBSWhma3A5amZjc2VnRzl2U3UzWXlCbW8xc2NqbWRzZGlxdlhFNHViZ1N3bnNfOA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "73a189e0ae28ac60",
    "type": "news",
    "player": null,
@@ -8795,6 +8841,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/north-carolina/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
      "source": "Perplexity Search"
     }
    ]
