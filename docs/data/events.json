@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "2cabf5fa65737bee",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Who's on the move? CFP committee's fifth top 25 and bracket of 2026",
+   "url": "https://www.espn.com/college-football/story/_/id/50657380/cfp-2026-fifth-committee-top-25-bracket",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:13:50.000Z",
+   "first_seen_at": "2026-12-02T00:27:13.780Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50657380/cfp-2026-fifth-committee-top-25-bracket",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
+   "key": "a510e17b2580032e",
+   "type": "news",
+   "player": "Tech Make Use",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "How will Georgia Tech Make Use of the Portal - Offense",
+   "url": "https://247sports.com/article/how-will-georgia-tech-make-use-of-the-portal-offense-293436443/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T00:27:13.780Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/how-will-georgia-tech-make-use-of-the-portal-offense-293436443/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "5fd3aebe8160f2a0",
    "type": "entered",
    "player": "Which Memphis",
@@ -685,6 +731,11 @@
      "outlet": "Demokratis.co.id",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZUmh3V19tUGoyeGNTSkNfS01pRVFMVllNLXlsbFpYcWlnZ1FSVEFhT1huMWFxd19LelppMlZZOWJUbTdYOUJoX3NXN2d2enhleEotRVFXSjN3Qk9lN0NNRkdKOHZ1dENsMTF3WE1ZTXdFMEU?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "@clubhotashadultbar.bsky.social",
+     "url": "https://bsky.app/profile/clubhotashadultbar.bsky.social/post/3n3nitc3dle2s",
+     "source": "Bluesky"
     }
    ],
    "pinfo": {
@@ -1291,6 +1342,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/south-carolina/article/transfer-portal-qb-preview-marcel-reed-bryce-underwood-arch-manning-drake-lindsey--293693550/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://www.247sports.com/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
      "source": "Perplexity Search"
     }
    ]
@@ -2637,6 +2693,11 @@
      "outlet": "Gators Wire",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVEN3MzhKaGJuMFVUbGROWE02aW5PZjZzM05VX0Zpa2FwRHhWejBCemJUYkdiaEx4eUpFYngzVVhLYVpXUnAxb0JWcTJiVHZJWXNiczhrV3BXN3NDQnhnVFMwdHdwOHFoSm1Td0FZY3BYMHBBTG9KNjlIV3preHpqczVJSzNZeC0wNzhXUk1jdGxGRzdzdWozQ2JiZEtSUXl6NUVURXp1NUM2SnJVTE1aT2VFZmJsd1NLN0RwcTcxVkRiSEQ5Qm1TQnN0OFJJVnlBazZxZw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONF9ySTlIeFFLSUFSLXRCMUYxX0tVdjF2bXFCbzdZbXVESW5UY3ZGSGhFb1NQLVFERkhEYnNSV2xJd2xZdnlscFVseHYzdWplU1JXdTlGUnlzWkFKanlHa0d0NkQ3NXFoZ0dHelJ4azB0RnNPQjRYNkVmWEQ1LTJlUGFvOVFQSWhYTEI0MzZPQzRwQkdNUkNiem9uSEV5YkJ1M0djZXZmNzJDVlFkZXcyNlhlVDR4STVTT1VhcEhXMU9rWnJQNUYwWUY2Rzg2ZXJp?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -3490,6 +3551,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTh4RUMwbjdrOW1FdTd2RHhDU0JONHZCYjVJaXM1azBWbHdhVE5sUXp3aGxDS3p3aWVydHFqdlZWR2JOTm5yb1VnLUdXMENsQTRXb3YzTlBkU0xNbHNHMk04TzZsTExCQUpOQ3k1aHhwQkJzWnM1TlU4dFdoaXl3cFBfNVB4VkJHSXVmR2hyTW5GSmZxRWotM3pYWU1rY0NfdFlYSEJoQk1SS0pDUmpaNUs2NEduYVNaNUE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaW5obGI5RGJRTHpKenRGdUhSOEVVTmptQnMyMXU3RUo3YnllSm1IcXI5ajdMTGttRkhfaGMtVjdKVHlHcGl0MXV4RXZTTUcxMUR5b1l5dXYyT2lpNUl5RlBnUXpUWFFPdlBmU1NMdDRVNkNMMTIwMUZsNkN4bFFnMWNKYVBKSURZeHlrMW16a1Y5RldDeWgteTJTRFdlX2FibkpNdkc5STRJTGk4RThvNG5uUno0YzVNaG84eWowRXpIY05PLWRhREdhZzczeWc?oc=5",
      "source": "Google News"
     }
    ]
@@ -4415,6 +4481,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSW8xVEwzMDlsRk5PcjlxRVF2TWV6YUFLSVMxbWxfTmNJREZSdXZKSFZoNTU1N2dtYzNNZUdPdGJxWDlvQS1ZSDd5b19fUUs5ak51MGZhVXVvUHBqbWZIZFZRaUFBUHVoRjJfdHNSSU1PNnVaTWcwcjR0WlpuSE1Gem5WeVkwNDVPbHRXcURTQU81Sk96aHRHcWViWktLVWNtU01tQUludWtqU0paMDBESkhjZGJ0cS04?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/rutgers-flips-old-dominion-commit-aj-fry-293576678/",
+     "source": "Perplexity Search"
     }
    ]
   },
