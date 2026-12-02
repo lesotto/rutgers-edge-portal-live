@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "4e39a1fab8d4ad15",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2026-27 transfer tracker: Who is transferring in and out for Louisville football?",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDRXcFlLeVN0SDM5d3pIR3FEUjc2Tm1VX205Z3B4dUllb0R6OWpNOHJ6ME1mRzdmMXRneUdNelRLQ2p0Ynp4MXd6V21oRFYwOW83ZjBvRllUNXE5WHB0VmJWczNGTVlETXhxbjBMVUVFQjNGb25OVmFubkJMcFZfLW1PZVlUbFQtTFVSbGhzbjdzUllrM2xyeWEwVHBuQ2NTVkd4bC1GOFVwdlpYNXB5MDBOVW5VX0RyaTkxVy1PUDJkdUhpTGZtM2lkNWM?oc=5",
+   "outlet": "WHAS11",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T21:40:00.000Z",
+   "first_seen_at": "2026-12-02T04:27:35.272Z",
+   "sources": [
+    {
+     "outlet": "WHAS11",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDRXcFlLeVN0SDM5d3pIR3FEUjc2Tm1VX205Z3B4dUllb0R6OWpNOHJ6ME1mRzdmMXRneUdNelRLQ2p0Ynp4MXd6V21oRFYwOW83ZjBvRllUNXE5WHB0VmJWczNGTVlETXhxbjBMVUVFQjNGb25OVmFubkJMcFZfLW1PZVlUbFQtTFVSbGhzbjdzUllrM2xyeWEwVHBuQ2NTVkd4bC1GOFVwdlpYNXB5MDBOVW5VX0RyaTkxVy1PUDJkdUhpTGZtM2lkNWM?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "4a8dfe8cec50fcf4",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida Gators 2027 outgoing transfer tracker",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T19:08:31.000Z",
+   "first_seen_at": "2026-12-02T04:27:35.272Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ca4e1b47d46d65a8",
    "type": "entered",
    "player": "Jacob Kauwe",
@@ -510,6 +556,11 @@
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETMI93041381007?channel=vqx101",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Spartans Wire",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNakZnNWR1ZlU4WnNxd0pTX0RaTTJ2T0N4SlM5NXAzTzhDdXlSQ0Iwb3ROdG16b1dVczlDQkxlRGcwOE5YVHRUem0zbmpZTTIwWDlVd25pcnZUQkxIWUZjNmxiSWp1akVCUEhOeC1VTG5QTU9rUmxZQi1WTkZVR0hxeG1TYjlYdlRVaDE1eUhwTHV6UkU2S1RBYm1DOGJ2OWIxTzlUMDlpTE03MENYVjlnY0hxMWtkYnlFNDVHZUwtYmxWZ0xMVmt2Rm1FeXNjVk16WUtWSEVzN0x2RUhPXzh0VlhkSUlQdzUtNDRFelhncXF0cHJ2Uk1LbA?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -5947,6 +5998,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYk13dExYVkFNQ25zLW80Y1l5R3VoV0JTdHBQelpXSDduQ3g4M3VxSjZseGJDdG5Kb1VjNmQwcGRjTnNGNXFXcWJHdE9RRmFpR0lMazRZT1otZFo5eml0X0FjRGtkSmNiMjNmM1ZlUE5qcl9rS3FINW11R2c4R0xCQWJqS2FYdm1XOXUwMzJDTFhTM25mdDFaVGMxdzk0Ry1RV21qSkQtZ24zQ05hQnFySmgyd0Q1bEdVUVYzSnkybmV0c2VjUUc3UFowQlVPOVRveHFxdXNTVVVtX3k5NFBBQ3V3?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcjVCZThDOWV6RHR5S0pwbTliaVktb0RNU2UxSjBRck44Q0hIVzlsaDZ0YVM1WnBQZEZ3eExyaWFqdXptOEU5MVdBeVYxeUg2RjV0WkM5aGdoMWdrQlh1YV9wMlFwY0tjTy1seHcxcmVDVFpTMFVkZTdwT19PTXhXRmI2SGY5dmxRd002M0RnYVF4dmFKdTVNTVp5bUxDM3RpeWZwVElGRFJoNXE2SWtYRzNUWmw4Z3pBeGpXNDlpQlljX1Z5c2s4OGZnZVM?oc=5",
      "source": "Google News"
     }
    ]
