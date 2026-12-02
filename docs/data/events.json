@@ -1,6 +1,76 @@
 {
  "events": [
   {
+   "key": "a89f220132dfca3f",
+   "type": "entered",
+   "player": "Drake Lindsey",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Minnesota QB Drake Lindsey will enter the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3ROLTdIQno3LXZOVG1OckhFcXh0czE3eUN2MFhGWUFna3ZncWdhX2VWcnVCa3JyRlhkVFBMazBpb3ZkOVVuakRkc0k2eGNDX2lSTEthdEpKanJxLWh3akxTSGNzTC1qdnJRdExTS1lZaFI3QmdKZ0xuZmJIRnB3WURxS1JOUVFGZ3ZwMnhNTXhoUTRrbXN5V1FOYWtKM21YSVhSMXVDakd0Mzg?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T14:53:35.000Z",
+   "first_seen_at": "2026-12-02T22:28:24.638Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3ROLTdIQno3LXZOVG1OckhFcXh0czE3eUN2MFhGWUFna3ZncWdhX2VWcnVCa3JyRlhkVFBMazBpb3ZkOVVuakRkc0k2eGNDX2lSTEthdEpKanJxLWh3akxTSGNzTC1qdnJRdExTS1lZaFI3QmdKZ0xuZmJIRnB3WURxS1JOUVFGZ3ZwMnhNTXhoUTRrbXN5V1FOYWtKM21YSVhSMXVDakd0Mzg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "FOX Sports",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNW1ONk5vVkJXeTJNZlp4ZnFrZG5KdGQ1VmNsM2dEZkFYRXFWOXpDLW9ybVpCRnBnQmZaRHRMVVB6aXE4NmRURW9kbGItQ2RjRXNjUmlwY1VrazN1d2EtRzNWMlQzTURkNzF0TElxc2F1Njd0NDVwSE81aUtoVy1aZ0hObGlDRVhJYkJ6UVlSUm1fTW8tOFZzNnh2cHdwSzVrczRtMEdLVV9CY01Tak80RFBfcnlsU3l2TFlvRFdxQWJ3T0l5bFRr?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "@grimaldi.tv",
+     "url": "https://bsky.app/profile/grimaldi.tv/post/3n3kdxeqbrt2p",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5144959",
+    "name": "Drake Lindsey",
+    "team": "Minnesota Golden Gophers",
+    "team_short": "Minnesota",
+    "abbr": "MINN",
+    "color": "#5e0a2f",
+    "alt": "#fab41c",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+    "pos": "QB",
+    "jersey": "5",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144959.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5144959/drake-lindsey"
+   }
+  },
+  {
+   "key": "42e140ed8f8ec4d1",
+   "type": "entered",
+   "player": null,
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "WVU Football DE to Enter Transfer Portal",
+   "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3keuz5fvr2e",
+   "outlet": "@mountaineersfandom.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T18:38:06+00:00",
+   "first_seen_at": "2026-12-02T22:28:24.638Z",
+   "sources": [
+    {
+     "outlet": "@mountaineersfandom.bsky.social",
+     "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3keuz5fvr2e",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
    "key": "a4b68b5a1d3564c4",
    "type": "entered",
    "player": "Andrew Indorf",
@@ -7731,7 +7801,7 @@
    "player": "Southern Miss",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Southern Miss football transfer tracker: Who's in, who's out for Blake Anderson in 2027",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkUtM1RpbzdCNDNVZ0RrTnBEbUc4dTg2eW11TzVONWRBSG12Wlp1Q2k5Z3ZsZmMtLXlzUkNrUVdrdmFQdVNycnUweTdMY2JNbXdIeElMNENDN2dYZmx2bnE1UjlyUk5CcFktM0hNNVRlc0FHT3FPeTItX3hiUHFpVVpwTzZNZWFOMWJFX18yLUswbjZSU1h5ZFpXQUhRbDk5YWN6akZBdnQ?oc=5",
    "outlet": "Yahoo Sports",
@@ -7745,6 +7815,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkUtM1RpbzdCNDNVZ0RrTnBEbUc4dTg2eW11TzVONWRBSG12Wlp1Q2k5Z3ZsZmMtLXlzUkNrUVdrdmFQdVNycnUweTdMY2JNbXdIeElMNENDN2dYZmx2bnE1UjlyUk5CcFktM0hNNVRlc0FHT3FPeTItX3hiUHFpVVpwTzZNZWFOMWJFX18yLUswbjZSU1h5ZFpXQUhRbDk5YWN6akZBdnQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "clarionledger.com",
+     "url": "https://www.clarionledger.com/story/sports/college/southern-miss/football/2026/12/01/southern-miss-football-transfer-portal-tracker--live/93039194007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18349,86 +18424,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "f4a955b38c767834",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "MN Gophers Top QB Plans to Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRS1vcDM0NEtoQjNkSUlMRjcyODhzMnN1WldJM3VpUTZ4al8yWlhzeTNCbVY1Q2x2MVFpQkhEU0R2YWxNMFVjUW5IRDhqZnA3TDVBUGEyc0RjeVcxZWpFZ0ExZnB5c01RN29xMlNTQ2dUMmJZUnphT0hrMzNZRnZ4ckp2ZjRaMHNfSS1MUGxVQTRjbHM?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T18:41:30.000Z",
-   "first_seen_at": "2026-11-30T18:41:30.000Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRS1vcDM0NEtoQjNkSUlMRjcyODhzMnN1WldJM3VpUTZ4al8yWlhzeTNCbVY1Q2x2MVFpQkhEU0R2YWxNMFVjUW5IRDhqZnA3TDVBUGEyc0RjeVcxZWpFZ0ExZnB5c01RN29xMlNTQ2dUMmJZUnphT0hrMzNZRnZ4ckp2ZjRaMHNfSS1MUGxVQTRjbHM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Minnesota Sports Fan",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa2VyNmNOd1lZUGthMEVxV3RCY19xb1ZEcDdxOWJZTXFFRS1teXhSMFFEMzR6bDVlRDZyM1I2aHJNRFJVWi1yREtwU0FwVnRWVHI2djRfQVphOXF2Ykc3N1BWY3V6UnF2SV95dG0xbnZSc2VHYi1DZXZDdS1kTTFwQ3FWR29UX2lYbkE?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "be011bdf883504fd",
-   "type": "entered",
-   "player": "Jett Niu",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Oklahoma QB Jett Niu plans to enter NCAA Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeGh2LVFKSG9XYzRUVWdjN0N6Z1I0Mm9XaHJrajhQc3ZLek5MdXZRSUtrVGN2LUtZZDdSNGFwal9HcmxsX2NzT2k3eXlrVWRDS3g5ejQ3VFhLRnRKSUtQV3VLc29iUTJ2ZW9PQldRUWVrOHZldzgzMENpd1g5dzdOWmQ3Smtuazl1RXc?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T18:19:32.000Z",
-   "first_seen_at": "2026-11-30T18:19:32.000Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeGh2LVFKSG9XYzRUVWdjN0N6Z1I0Mm9XaHJrajhQc3ZLek5MdXZRSUtrVGN2LUtZZDdSNGFwal9HcmxsX2NzT2k3eXlrVWRDS3g5ejQ3VFhLRnRKSUtQV3VLc29iUTJ2ZW9PQldRUWVrOHZldzgzMENpd1g5dzdOWmQ3Smtuazl1RXc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2hVeUxHczVpSWlnM0huQUxLQjRJSVJrdXJDaUpVRW1PODFwTS1QTHhZWXREQmNkenRSSzgzWTZSTlUwMldXckVjR01FMkJFOENwdXBzUWJZdmgxT3VnYk42WnJISlpSZE5KUW1fc0Y3LVZzbkJUWG81Vmx3Y1J4RlJFaXRUYmlNRWIyRUdTQ3BFOTJtbzY5UU82ZEFsWWc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/oklahoma-qb-jett-niu-plans-181927298.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "yardbarker.com",
-     "url": "https://www.yardbarker.com/college_football/players/jett_niu/937301",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5213355",
-    "name": "Jett Niu",
-    "team": "Oklahoma Sooners",
-    "team_short": "Oklahoma",
-    "abbr": "OU",
-    "color": "#990000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
-    "pos": "QB",
-    "jersey": "15",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5213355.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5213355/jett-niu"
-   }
   }
  ]
 }
