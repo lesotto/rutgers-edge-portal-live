@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "ca5101e2f9866d60",
+   "type": "news",
+   "player": "Men Basketball",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Men's Basketball falls on the road to #19 Indiana | The Rutgers Realm",
+   "url": "https://podcasts.apple.com/us/podcast/rutgers-mens-basketball-falls-on-the-road-to-19-indiana/id6800851768?i=1000805180157",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T17:08:07.339Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/us/podcast/rutgers-mens-basketball-falls-on-the-road-to-19-indiana/id6800851768?i=1000805180157",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "e0cf7dfc3e5b1aba",
    "type": "news",
    "player": null,
@@ -18586,34 +18609,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaml4MXpZUXQ5Ym1DUDVtZWZvc2c2ZTNpQlNGTWFJSzZ5djBhMXdaWWVmajZEN1lHY1k0Y0xuVHRvNEdBcFFIbW1WdlpaN2pvQS03Y1Fsb2ktVGhKMXl1WHFZYkwtWWdPYlI3Q00tby1EZi1GdnhHRGdBZS10V2pMa0xjWlg3WllUYXNDYmZOYy1ucWxwVUI0anJ3M1dUalVrWDlWTTE2NDBsNkh3bFJMVw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "5895b18300fe38c0",
-   "type": "visiting",
-   "player": "Chapel Hill",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Top in-state offensive lineman puts UNC in top five after latest visit to Chapel Hill for NC State game",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMXduRnp4TFZ0UWZ1dDJnYUN2MTYySmN4cC1HYk1pUV84bWlGZzFkaXNOcnJnMG9vRzRqOVNta1puTjYwVWhtS0ExRWtubUw2b281cDBUcGJ3VW8zRVBaV2otdzVIZVFHTnFoVUVtajdMZGJ6NDhnb1RFYzRUd3R0RDdkbENERC1wVXlVbGFTNklrUGFsbGh0X090cnFrVUhyNWl5RThZNWoybkNmTVpYQUY4OElvY3R4TXRqOWl0MlFtUzhTbERCdldsaTMtbnhZZllaX0NtZjlUbXFxVS1CQ0F1TUtIcDIyTUJDb0VxV3I3UUtDSHZ2Nk1yVTI?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T17:38:22.000Z",
-   "first_seen_at": "2026-11-29T17:38:22.000Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMXduRnp4TFZ0UWZ1dDJnYUN2MTYySmN4cC1HYk1pUV84bWlGZzFkaXNOcnJnMG9vRzRqOVNta1puTjYwVWhtS0ExRWtubUw2b281cDBUcGJ3VW8zRVBaV2otdzVIZVFHTnFoVUVtajdMZGJ6NDhnb1RFYzRUd3R0RDdkbENERC1wVXlVbGFTNklrUGFsbGh0X090cnFrVUhyNWl5RThZNWoybkNmTVpYQUY4OElvY3R4TXRqOWl0MlFtUzhTbERCdldsaTMtbnhZZllaX0NtZjlUbXFxVS1CQ0F1TUtIcDIyTUJDb0VxV3I3UUtDSHZ2Nk1yVTI?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT1R5Z0JwMlVjUzBDR2xwclZFR2s0a0ZQYnVLZVVmRXcxekstV01kZlZMRmtmM1ZDcTkweFB1MFVLd1djTFpjcGYtSlYwZW92VXVoZ014OTJUbmR1MTFrY3dPb29qX3MxSXlTWHNoME5POU9CSnNkZnFnci1iQWZzQzU1SXpBUFppZ3o1ZGVjTGU4VDJTdkJZeDBMb3NaaXpLS2JiSlFZTDFpeFh4Y1NOQ2pfTGJnc09mLVRQR2NvV2YwbVJ4TTQ4d2FkOHI3RjJyY0ppSDlidFRrZkMzaFZ4MjlUdnVLV3dRTWMzalpVYnpyeFpna2c?oc=5",
      "source": "Google News"
     }
    ]
