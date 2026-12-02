@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "4d4991625fc1dc70",
+   "type": "committed",
+   "player": null,
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Tennessee transfer tracker: How offseason portal additions performed for the Vols at Vanderbilt",
+   "url": "https://247sports.com/longformarticle/tennessee-vols-football-transfer-tracker-how-offseason-portal-additions-performed-vanderbilt-game-293683293/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T00:47:13.927Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/longformarticle/tennessee-vols-football-transfer-tracker-how-offseason-portal-additions-performed-vanderbilt-game-293683293/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "189a4df01e33770d",
    "type": "news",
    "player": null,
@@ -4532,6 +4555,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/article/rutgers-flips-old-dominion-commit-aj-fry-293576678/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYlRTR2haRHRGOHVNYlhJZ21aTU5GeTZibFFmdXJIbG5teHd1M3B3ZHJDWTZyWEVWcTdLMFViZ3JpTk1YSWdrNG1DSENPWXRLWGY3YnlWbGd3UzRJekFWcUZ5eDhyQ2RVMmQ0cUIzcjhSWFZKZkZLaXAwcTEzT0lOekpKTGxsM2xvdndZOHlhRmxfZmcyT1FNUkZQcVVwQQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
