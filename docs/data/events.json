@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "a4bddb8ee01ed2ab",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida Gators Football Transfer Portal Tracker",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU9DdlplcXdwYlFsRzFFakV5TTltXzVYNWxwQWY2RUxfaU9vbGpER21SZVlEVDZEVV9pMmtNeFhfTGQtcHBJWG95TDlubVBVd21lSGxScUZiVjlmclhLSk91VWtJUkYtbWtRVzY0MkdLTzktLWZQVWxCVkN4czFZZnhVd0M1SnRIT2xPMkVpUGhaVmxmSHdHSzdqRQ?oc=5",
+   "outlet": "WRUF 98.1 FM",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T16:25:29.000Z",
+   "first_seen_at": "2026-12-02T20:18:06.960Z",
+   "sources": [
+    {
+     "outlet": "WRUF 98.1 FM",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU9DdlplcXdwYlFsRzFFakV5TTltXzVYNWxwQWY2RUxfaU9vbGpER21SZVlEVDZEVV9pMmtNeFhfTGQtcHBJWG95TDlubVBVd21lSGxScUZiVjlmclhLSk91VWtJUkYtbWtRVzY0MkdLTzktLWZQVWxCVkN4czFZZnhVd0M1SnRIT2xPMkVpUGhaVmxmSHdHSzdqRQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ae2eec4a8ca1cbe4",
    "type": "committed",
    "player": "Red River Rivalry",
@@ -361,6 +384,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkFRQnRMRlRJbWdIUGd6d0hHRXVNQ0RfX295UU1kTndMVm1nSW1DLThnSkQ2Tk1Vd3dMV2NKRmZRTXBfd0MzLTRVRkFmOHJBSnI5dWxDQUktdjlFalpjTGZvMmF1RVM4bVNoVnZ2NEtjVnpBajY3VmZKWkc2cFJ5YnBDcnpNYmNWU3YwVjlCMFhraWlfelhIdUNzZlJGbHBxQzZ3a1dnQi1TUmw4a2c?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjd4Rm5OSmprQ2RUVWhKSVk1Qk5IVkVRWC03cW9Qdm45T2o0VldNUzRjaUtUUVFSVmNKbzlFdEs5OVZwbnlyRVhzbHBjWnhRWjdmQ1dZX1dVWF84X3dDdEhGclFySERHaFdsNTc1NUFFenlqdVpseEtUMEwtMTZqSjlEZ2traXBmV2tpNHpWUTN0XzBBZWhfRFVhcXYxZEJHYjBvaUQtVXFud2FoNzdz?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -444,6 +472,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTm85NzdkRElhd2VoaFFfRUo3QWpVN1ZpUFRfb0s0aFZUTXpNTGR6OFpodm9BN1J2dU9PZlVhS1ZaaUNKdFJFRkFOT2c1enBmZEtQaWVKa1didzVjdEk4MGNSU0F3NEN2SVhldWRXNkcxTVVUNXdpbkFrYm1Pbl9wQ2JfSDAxZkRQb19EUEZBc1ZTdGI1LWg4NklkMXRVbzNuYnZEMExNU08wRERh?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3ZPZnd1ZTJ0TmJDOEI5eHNKb256Z3l6T0NpVXpETldNN1phc2ZzdVJSUW8tY2FCaUtvWXI1ZTE2aTVTdjdkZWhHTGpWc0RwX0pGLU9uNE5VNlNqeGtUenBtbmdUTUhPVDc4eTNzeFNuWVR4eWZmTHNkaENPNEtYaG50Y2x2UnF3bzVrNlIxSi1PeUNHT25YZC1Mei1DX3cyWWZ5VkV3cWZSMjQz?oc=5",
      "source": "Google News"
     }
    ],
@@ -18642,34 +18675,6 @@
     {
      "outlet": "Big Red Louie",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFQxdTg3Slk4LUg2UnZHZGpsWWFpb3h6QUZqaFhnTlVFMGh6UmZlYUNzY1F4SEFOM1E3SXNpODBLb0pDN05XMjE3bmNhbC1zblpHT1RHQ1c1VU1Wa0RMRTU0UzA2ODNFUE4wS28zX29CcnY1VE5xSjZseDJsczdFT2w3U2cyYXV1VkZpOFl2dzdsajFvTEUxUGhTS0hXM0I1Ml8wRjVjYzlIMXBmbm9OcnVMWVB6QQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "823e221e91515013",
-   "type": "entered",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former No. 4 Running Back Plans to Enter College Football Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNWVycy0wWmR1NFRmbzlyYnJ4Zk5tQXlLUVV4ZFFIa0lfa2xPa2hCaDRObGE1MjVndjN5VUNkWk1OREZQZm44WkpKMDhLdFpzRVgxOWxDSmhCY0JucVVGUUtQLTJkRXQ2Z2NuM29Hb1ZrUXZVcTlaVWYxZVljX3JYUl9hNjE2U3JEb0tYdkVVUWVoVHk5UVFRV2Nfal9oS2x5cjRFRzdER204TnFJQVBmRFcydk00UWl4cWo1RGdRTmNjQTdxa3dVUg?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T14:47:09.000Z",
-   "first_seen_at": "2026-11-30T14:47:09.000Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNWVycy0wWmR1NFRmbzlyYnJ4Zk5tQXlLUVV4ZFFIa0lfa2xPa2hCaDRObGE1MjVndjN5VUNkWk1OREZQZm44WkpKMDhLdFpzRVgxOWxDSmhCY0JucVVGUUtQLTJkRXQ2Z2NuM29Hb1ZrUXZVcTlaVWYxZVljX3JYUl9hNjE2U3JEb0tYdkVVUWVoVHk5UVFRV2Nfal9oS2x5cjRFRzdER204TnFJQVBmRFcydk00UWl4cWo1RGdRTmNjQTdxa3dVUg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUo5a3VOS245SW5CN19fdFBJcW5hSEs5N2VMS012aEpzbjhRRHhFNTlFNUVuaGVNS1p1eXpNaEx6d1ZYUGRJYzVjZHVrWDJwaEpocTlWWHQ2cHZ6Wnp2QjZrc0lCd0xsNm5GU3RzYkx6Wlp1bHVSem9iOFFoVFlUdzVRSGJ2Wlpub3NxWHUtVlYyZTFw?oc=5",
      "source": "Google News"
     }
    ]
