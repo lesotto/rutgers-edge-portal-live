@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "37808cd36ede81fc",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "A look at the 15 early enrollees coming up for Minnesota Football on Signing Day",
+   "url": "https://247sports.com/article/minnesota-football-signing-day-early-enrollees-293679701/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T19:48:06.822Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/minnesota-football-signing-day-early-enrollees-293679701/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "8ea44c107020c5e0",
    "type": "committed",
    "player": null,
@@ -6934,7 +6957,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Former Clemson football commit hits transfer portal: Tigers trending?",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU2NMcWJvVFR3TzRIUVY5TGhGVEowUW9ZNjF3bEVWWHh0Umh0OUFtbXMwcV9kVHRJZm1MaEQ1LUk1NXR3VEJTclEzUTJVdGZCVHVfOUlOSktuTTNfVElBenZOalVEZnh1cjdwbHpuWjRWX2FJemNrQkdldEh6SEY1OFN0TGUxMEhJbmxreWRrVk9GVEpkMGlIM1VJbVRfT195MHV3UlVHQzBBMlpTeVVNUHh1ZUs1aGpKTTREUXh3aHM2X3lJZjlLdmRaWGU0M0FvODJUU2NXNXBjd1FyNjkxZ2JMb25BUQ?oc=5",
    "outlet": "Clemson Wire",
@@ -6948,6 +6971,11 @@
      "outlet": "Clemson Wire",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU2NMcWJvVFR3TzRIUVY5TGhGVEowUW9ZNjF3bEVWWHh0Umh0OUFtbXMwcV9kVHRJZm1MaEQ1LUk1NXR3VEJTclEzUTJVdGZCVHVfOUlOSktuTTNfVElBenZOalVEZnh1cjdwbHpuWjRWX2FJemNrQkdldEh6SEY1OFN0TGUxMEhJbmxreWRrVk9GVEpkMGlIM1VJbVRfT195MHV3UlVHQzBBMlpTeVVNUHh1ZUs1aGpKTTREUXh3aHM2X3lJZjlLdmRaWGU0M0FvODJUU2NXNXBjd1FyNjkxZ2JMb25BUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "cincinnati.com",
+     "url": "https://www.cincinnati.com/story/sports/college/clemson/football/2026/12/01/clemson-football-tae-harris-transfer-portal-georgia-tech/93037629007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -7559,6 +7587,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/florida-international/article/jaden-bayonne-commits-kentucky-wildcats-flip-dl-293696396/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/transfer-portal/article/jaden-bayonne-commits-kentucky-wildcats-flip-dl-293696396/",
      "source": "Perplexity Search"
     }
    ]
@@ -18647,29 +18680,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYlROdi1zNzRVYkVUZXhHMHo3Y0Yzc1VoX096NzQtUmVUV3F2eF9OQmttNXBNWk1DWXhiRUQ2V0FIN3R0YWkwSktxQjFFY3FUQkpvdndjR1VFbFR5RGIyanZsUGhWeWUtTGktVUpjWUozekprcDFZanN0ekdPdmpESnJUd25nX1kxSzlCb2JEQU1wTk9TdnZndml4RWNRTDZsRmRjSDdtcFJlcUIxYUhCSDJvUFlyMEZmM2IxUFJGcm5wSnYtaUZlY09DT3k?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "70f2c5fbada3e63a",
-   "type": "news",
-   "player": "Liquidity Stress",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Sky Opens Emergency Vote on $25M Transfer Amid stUSDS Liquidity Stress",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWllBaUtFQm1Uejhod0prdlZqQTU1X2dWWms4b3QweHZCU2xaX3ZMeUNILXBwRll2YUpSaEdIdjZNSVpOdHl2TjhXQ0RKZXFSaXhIWHRBSVNpLVFLTWxqQlpUcmZaSXNRQ0ZIdnE1VmppYWRYZHJXdTU4b0FnR1pRMDc0bkRESl85c29BdE1ocmw3YmJLYTNmSy05SWcwZw?oc=5",
-   "outlet": "KuCoin",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T10:15:00.000Z",
-   "first_seen_at": "2026-11-30T10:15:00.000Z",
-   "sources": [
-    {
-     "outlet": "KuCoin",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWllBaUtFQm1Uejhod0prdlZqQTU1X2dWWms4b3QweHZCU2xaX3ZMeUNILXBwRll2YUpSaEdIdjZNSVpOdHl2TjhXQ0RKZXFSaXhIWHRBSVNpLVFLTWxqQlpUcmZaSXNRQ0ZIdnE1VmppYWRYZHJXdTU4b0FnR1pRMDc0bkRESl85c29BdE1ocmw3YmJLYTNmSy05SWcwZw?oc=5",
      "source": "Google News"
     }
    ]
