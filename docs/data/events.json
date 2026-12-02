@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "b154121bd510af33",
+   "type": "entered",
+   "player": "Pro Wrestling",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Mark Henry’s Son Jacob Plans to Enter Transfer Portal, Says Pro Wrestling Is His Future",
+   "url": "https://bsky.app/profile/wrestlingheadlines.com/post/3n3otyqcxoa2g",
+   "outlet": "@wrestlingheadlines.com",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T13:19:16Z",
+   "first_seen_at": "2026-12-02T13:27:50.020Z",
+   "sources": [
+    {
+     "outlet": "@wrestlingheadlines.com",
+     "url": "https://bsky.app/profile/wrestlingheadlines.com/post/3n3otyqcxoa2g",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "382a14f0bae2a079",
+   "type": "entered",
+   "player": "Projecting Every Power",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Projecting Every Power 4 College Football Team’s Quarterback Situation for 2027",
+   "url": "https://www.informnny.com/sports/sports-illustrated/fd05c946/projecting-every-power-4-college-football-teams-quarterback-situation-for-2027/",
+   "outlet": "informnny.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T13:27:50.020Z",
+   "sources": [
+    {
+     "outlet": "informnny.com",
+     "url": "https://www.informnny.com/sports/sports-illustrated/fd05c946/projecting-every-power-4-college-football-teams-quarterback-situation-for-2027/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "4d6a0460add64d85",
    "type": "news",
    "player": null,
