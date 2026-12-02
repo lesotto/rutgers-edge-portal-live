@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "54638e3ccd0372c6",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Trio of Florida freshmen announce plans to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzRKQmtuOG8xbW0yRUdTbFJrUkJfUXNIQlRieW5URjVwMjZJT2dZY1pVU2tpbzgtUVF1YXlLM2hrRDVBc2ZaNkFVYmhZX1NDN3REOXAtc3g2VlJxOERCUC1pZTVPb1VPdGJpUXRtcEllUWRzLTBwaFQ4MV9CdVBhZDU4T1pOSTJhWDNmMTAzZmhHRV93RTJDQU92c3QzSi1OZjZKMlpXcUI4cjF5NnBtWGl5cW5KLTdPZXJvZndR?oc=5",
+   "outlet": "Saturday Down South",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T21:49:00.000Z",
+   "first_seen_at": "2026-12-02T02:27:13.570Z",
+   "sources": [
+    {
+     "outlet": "Saturday Down South",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzRKQmtuOG8xbW0yRUdTbFJrUkJfUXNIQlRieW5URjVwMjZJT2dZY1pVU2tpbzgtUVF1YXlLM2hrRDVBc2ZaNkFVYmhZX1NDN3REOXAtc3g2VlJxOERCUC1pZTVPb1VPdGJpUXRtcEllUWRzLTBwaFQ4MV9CdVBhZDU4T1pOSTJhWDNmMTAzZmhHRV93RTJDQU92c3QzSi1OZjZKMlpXcUI4cjF5NnBtWGl5cW5KLTdPZXJvZndR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "995b868306570427",
    "type": "committed",
    "player": "Are Tigers",
@@ -111,6 +134,11 @@
     {
      "outlet": "Spartans Wire",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSGt2Vjg5UktwR1VMM2RsTTdvZE1Ib2pyUzRZc2QzQkJRTFJkOTZXbDAzdjNUNWtaUnRTaXNZRnB2bl9OU3JEMk9ncUNPVFVfcjNQQXNxSHVsYWh6Z0h3eFRlT3o4c0ttVEFVcmFsZG1KRHFyQU5nb0lCNVRIT0k2V1hPQmNvcE5fVEllRWhfX3V1OGwyWFFLSEJKc0N3WHpzc3IwSHVuYUJXQmVaODR4Smh5a0Fka0VyWVFQWC1pTUtkZDQ2OUc1dkdTTzBwWjZqRG1hQWZ5aDFJcTQ2ZVdoMUxkamlKUQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQjVKbkFsaldhSUV2TktIV28za1pLWS14VkRFcld6aVZIcmVaenF0dnpWUnVVcU5NMjJJSmpEZG1pb2RFbDVXWnZYMWVpZmFyNm1lVFlNaW1vYjlSWlByRkI3QnZVLWtxNmVTMldhdmUwUzJLN0dUVDdRdWlhYzJVZFdMcHVoeE13bDBfVU1fZjc?oc=5",
      "source": "Google News"
     }
    ]
@@ -1401,6 +1429,11 @@
      "outlet": "star-telegram.com",
      "url": "https://www.star-telegram.com/sports/article318344975.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sacbee.com",
+     "url": "https://www.sacbee.com/sports/article318344975.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -1688,7 +1721,7 @@
    "player": "Tristin Hughes",
    "position": "S",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Blue-chip safety Tristin Hughes flips commitment back to Kentucky",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX0xIeHBfb2ZaVzFEajJFYXo0U1l4OWhidTV3MW4zVkdTY2F4V2lWT1FqNjk0SExSOUVNZ3Fud0RFeG1aT1RiNndFMkZ5Vk1XVlF0Ymh6ZEhVcG9NbVRSYUpvaFJjTWR3d0Z5N3Z2cDR6N29tdUZvNEd5YnhmMjg5M25BMjdFN1lXdFZpWVY0OEcwVzFmQzlTZDN0Mk1NY2JnLXJCRm5SbEV4dDF0Qkt0ZW1qbw?oc=5",
    "outlet": "On3",
@@ -1701,6 +1734,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX0xIeHBfb2ZaVzFEajJFYXo0U1l4OWhidTV3MW4zVkdTY2F4V2lWT1FqNjk0SExSOUVNZ3Fud0RFeG1aT1RiNndFMkZ5Vk1XVlF0Ymh6ZEhVcG9NbVRSYUpvaFJjTWR3d0Z5N3Z2cDR6N29tdUZvNEd5YnhmMjg5M25BMjdFN1lXdFZpWVY0OEcwVzFmQzlTZDN0Mk1NY2JnLXJCRm5SbEV4dDF0Qkt0ZW1qbw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0tFa1FkSzZFelhTc1lBalQ3ODB4clNHcERGVF81dWxnb2VFMk1ZdzlXbjE2M1J5YzNwTXRKUFdXQ25PQmNiZXJVamxpZ1VSbFJ3dXRNdFJkekNGcW9ZU3pKVi1kMmdBZHlkUzl5Rm5YRE1SSFg0ME5PMkx6ZW5hMGhxNXo5d05QU3drb19zMUJhSkpGMFRQWkZGMzNRc1BNWW9INWNpZExrMTBRdmc1X040OTQ4d2FvOHc?oc=5",
      "source": "Google News"
     }
    ]
