@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "56b27489940820bd",
+   "type": "news",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Purdue WR Leaving for Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaFY4V0pSdFRQc3ktZmVVMjRZVU84VU41UlhzY3RjN2c0eHZlSl96Z0hDWTV6MDYyRnJ0Q3RpSFVLMWhkWFZZcll0LUFTRV9iSmVxenYxdENDMVFyaHJQV3A2dVdzblljc2s3YS1OSHFJeDliZzBEQzN4aUZXM0k5WmFOaTNEZTY5WmJ4UDNtUnR5MG9HMGEteTN5TDJsQzg2UVlGY3JyY19RZjA?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T20:14:24.000Z",
+   "first_seen_at": "2026-12-02T20:28:07.356Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaFY4V0pSdFRQc3ktZmVVMjRZVU84VU41UlhzY3RjN2c0eHZlSl96Z0hDWTV6MDYyRnJ0Q3RpSFVLMWhkWFZZcll0LUFTRV9iSmVxenYxdENDMVFyaHJQV3A2dVdzblljc2s3YS1OSHFJeDliZzBEQzN4aUZXM0k5WmFOaTNEZTY5WmJ4UDNtUnR5MG9HMGEteTN5TDJsQzg2UVlGY3JyY19RZjA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "a4bddb8ee01ed2ab",
    "type": "news",
    "player": null,
@@ -18653,29 +18676,6 @@
      "outlet": "troymessenger.com",
      "url": "https://www.troymessenger.com/sports/trojans-entering-the-transfer-portal-da6f9e16",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "b1c92b8c8728833e",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Louisville and Jeff Brohm hit with first Transfer Portal exit ahead of a crucial offseason",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFQxdTg3Slk4LUg2UnZHZGpsWWFpb3h6QUZqaFhnTlVFMGh6UmZlYUNzY1F4SEFOM1E3SXNpODBLb0pDN05XMjE3bmNhbC1zblpHT1RHQ1c1VU1Wa0RMRTU0UzA2ODNFUE4wS28zX29CcnY1VE5xSjZseDJsczdFT2w3U2cyYXV1VkZpOFl2dzdsajFvTEUxUGhTS0hXM0I1Ml8wRjVjYzlIMXBmbm9OcnVMWVB6QQ?oc=5",
-   "outlet": "Big Red Louie",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T15:38:44.000Z",
-   "first_seen_at": "2026-11-30T15:38:44.000Z",
-   "sources": [
-    {
-     "outlet": "Big Red Louie",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFQxdTg3Slk4LUg2UnZHZGpsWWFpb3h6QUZqaFhnTlVFMGh6UmZlYUNzY1F4SEFOM1E3SXNpODBLb0pDN05XMjE3bmNhbC1zblpHT1RHQ1c1VU1Wa0RMRTU0UzA2ODNFUE4wS28zX29CcnY1VE5xSjZseDJsczdFT2w3U2cyYXV1VkZpOFl2dzdsajFvTEUxUGhTS0hXM0I1Ml8wRjVjYzlIMXBmbm9OcnVMWVB6QQ?oc=5",
-     "source": "Google News"
     }
    ]
   }
