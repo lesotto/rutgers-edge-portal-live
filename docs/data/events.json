@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "8782f4603d5cb71b",
+   "type": "news",
+   "player": "Window Dates",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "College Football Transfer Portal 2027: Window Dates and Rules | RFE",
+   "url": "https://recruitfitengine.com/transfer-portal",
+   "outlet": "recruitfitengine.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T01:57:14.107Z",
+   "sources": [
+    {
+     "outlet": "recruitfitengine.com",
+     "url": "https://recruitfitengine.com/transfer-portal",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "bb45bcf4e88a4c0e",
    "type": "entered",
    "player": null,
