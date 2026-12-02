@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "61fee325ad784951",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "What has ASU done in the transfer portal?",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem90M29VQUFnM1NrVENZY3V1cFVrLVlWT0s0SUlsaHBSaFBLNDZCZkxObmlLVjBkeFBXY05KX0NxZy0tZnhGNHdEeHViRjQ1TWNHY3c3MmgwRXFwc1BfQUdkMzFpVzdsRUw2Rnd1RTY5aEVKRDkxcU9iaVdKMjgxS3FFQlVHejU5?oc=5",
+   "outlet": "Arizona Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T23:21:38.000Z",
+   "first_seen_at": "2026-12-02T00:07:14.145Z",
+   "sources": [
+    {
+     "outlet": "Arizona Sports",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem90M29VQUFnM1NrVENZY3V1cFVrLVlWT0s0SUlsaHBSaFBLNDZCZkxObmlLVjBkeFBXY05KX0NxZy0tZnhGNHdEeHViRjQ1TWNHY3c3MmgwRXFwc1BfQUdkMzFpVzdsRUw2Rnd1RTY5aEVKRDkxcU9iaVdKMjgxS3FFQlVHejU5?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "dc55fbbef83f5a57",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Tulsa quarterback Baylor Hayes plans to enter NCAA transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFhVb1o2TEZMcXVVWVFPQjlNWmpFc004RWFiUjVRZmtMYkNra2l4YUkxcm1MWmNJcS0tS0dSZDg5NGJoNUh1VXM0bDNYUGZaWk15OEoxTU5qd1VKTzQ3SVVHbklzZE1YS3BxWDBfUE42bDJwSE56SkVESnJLc3NfbFZMaVdGT2lyMVJfNXBPdHVMSll0TjVwLUZSWkQ4Q3VZNlQzNWpORUFWNzF3eUV3?oc=5",
+   "outlet": "News On 6",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T23:15:00.000Z",
+   "first_seen_at": "2026-12-02T00:07:14.145Z",
+   "sources": [
+    {
+     "outlet": "News On 6",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFhVb1o2TEZMcXVVWVFPQjlNWmpFc004RWFiUjVRZmtMYkNra2l4YUkxcm1MWmNJcS0tS0dSZDg5NGJoNUh1VXM0bDNYUGZaWk15OEoxTU5qd1VKTzQ3SVVHbklzZE1YS3BxWDBfUE42bDJwSE56SkVESnJLc3NfbFZMaVdGT2lyMVJfNXBPdHVMSll0TjVwLUZSWkQ4Q3VZNlQzNWpORUFWNzF3eUV3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "91deb8b815cd7e94",
    "type": "committed",
    "player": null,
@@ -610,6 +656,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzI2X2hmZnpPN2NPSWp6N29SNlZXTUVldWJKWWY2YTVyMGNVRndwVzhTaWxMemZlVUVRV21lMmVIVFVzSGtBZy1lOW8zaHRQZ1hONGdkdUZrWWZmRUtqWU1rVEZ2MVV1UGtqLU04UTlyZU5MZWlBMG9xU2Y4X3VHX19PckpvRjlGcjFCNFk4UkhabFlScUJaOVJZRVZKd0xE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZUmh3V19tUGoyeGNTSkNfS01pRVFMVllNLXlsbFpYcWlnZ1FSVEFhT1huMWFxd19LelppMlZZOWJUbTdYOUJoX3NXN2d2enhleEotRVFXSjN3Qk9lN0NNRkdKOHZ1dENsMTF3WE1ZTXdFMEU?oc=5",
      "source": "Google News"
     }
    ],
@@ -1444,6 +1495,11 @@
     {
      "outlet": "Denver Sports 104.3 The Fan",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfYVc5YW9EWGFwWVZIYnAxSnNxS2Q5ZjFSUlhsMFBzZ0szdEtXRGRkZlBoZ2Y1TWx6c0gwZV9PMUxDQXpCVVJQVXN0UjZjSUxWaWFYQktpMUYtdjZtbkZPMDBKU0ttRDhURC1VU2xjTnY1d1Q2cGRfMFlSLW8?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Buffaloes Wire",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQa2l3SGJPa1dveHpUQjN2Wk1hY1Izb0pjV3I0bWxpOC1CelRxZ2pnSFdGYVBzaEwyeHBpWG9UYUJxV3dVZjd5TmhsM19PXzIwODZDMFVkdi1WNGVSQzdpN3VEQ2Y2eG1NYXIzSmZNMHNkS2V1QzRUQ1VoemJKTG9jSnFiS0JqNGlhcExUX1pVanVONUFXQmY2Wlc5cXpCbEFHZGJiUEVmRjlCcjRhX0ZNblllcnZWeHE2d2xucm5BX05oaFhpc1F2emxzNk5kQW9JbG1qTHhONTFfTDRIdkVWaEpYYjEwOGE3Rl90cTVxQS1KbE1KWUNiWg?oc=5",
      "source": "Google News"
     }
    ],
