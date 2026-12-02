@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "a862bf389b61b46a",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "UMaine football co-captain enters NCAA transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTTlHQjhHYlFvR3hvTmJlQjZqUmhDQ3ozRUpUR1I4amFJOVlYNDZiUm1yMHlzVXVKQTM2QWZmZk0wNkM3Y3RxakRjWno0N2VWSWVDVVA0ZTZzRGVVUmdUUXVqVS1OTVlxYlNYdWgwQ296WGszMXJMZ1VPaTBFUnV5eDlyNXdYTGhhUE9LcS1xTVZXbHlnSDZqa1dCcUVzYktRUzF5NnhwMVd5Y19MbGpjV0VCZ1lxNHJQbzFudmJHaw?oc=5",
+   "outlet": "Bangor Daily News",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T23:08:33.000Z",
+   "first_seen_at": "2026-12-02T23:28:25.179Z",
+   "sources": [
+    {
+     "outlet": "Bangor Daily News",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTTlHQjhHYlFvR3hvTmJlQjZqUmhDQ3ozRUpUR1I4amFJOVlYNDZiUm1yMHlzVXVKQTM2QWZmZk0wNkM3Y3RxakRjWno0N2VWSWVDVVA0ZTZzRGVVUmdUUXVqVS1OTVlxYlNYdWgwQ296WGszMXJMZ1VPaTBFUnV5eDlyNXdYTGhhUE9LcS1xTVZXbHlnSDZqa1dCcUVzYktRUzF5NnhwMVd5Y19MbGpjV0VCZ1lxNHJQbzFudmJHaw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "66cc3a32639ba210",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Alabama DB plans to enter transfer portal, per report",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVDdUOGw4d2pmUlNlS2VCSUQ5ckNvREFvUlVnRGpjbGFhZ0tPcC15MFRIX2FkQ2c4aklIbUNTYlVZMmJPQVBGWEk3cGpnV0prVUxXMGJBdEZtdUpWemh3LUlMaGdmTUN1UUN3eFJ2MmIxNkZhLWJrUE9LOEc5UlNob3M0NzBEMWh0MGZnMjltcWVSVUZqYVFWUW4yc0U?oc=5",
+   "outlet": "Touchdown Alabama",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T22:50:34.000Z",
+   "first_seen_at": "2026-12-02T23:28:25.179Z",
+   "sources": [
+    {
+     "outlet": "Touchdown Alabama",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVDdUOGw4d2pmUlNlS2VCSUQ5ckNvREFvUlVnRGpjbGFhZ0tPcC15MFRIX2FkQ2c4aklIbUNTYlVZMmJPQVBGWEk3cGpnV0prVUxXMGJBdEZtdUpWemh3LUlMaGdmTUN1UUN3eFJ2MmIxNkZhLWJrUE9LOEc5UlNob3M0NzBEMWh0MGZnMjltcWVSVUZqYVFWUW4yc0U?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "b9e943887df3fc23",
    "type": "entered",
    "player": "Jon Sumrall",
@@ -79,6 +125,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHFuYjlUal9XWDZna3ZaYmtGbnlYcHFTd3ZCUExGMTBKbmpLSV9acVhhdHR1a0c3SWdLTnNmVnpqQU5SV2lDaDNzZ3o2UnVvUkFxbnYwVXNBNUY4Um1RUFdCcWR4MXBmU0hsYVF4RWtuMmV0Y0ZTUUxwSWlqTXRzZ0Zxbmt5WTd6Q1c2SEptaUU4ZUN2SFo4YTQzYzBQSHBzdlFZbDliaEdaWEtqdENiT0hIaHB5OUR3STFpWWRnZw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2JJTGZqcU1ZeDduSmFZUWZVdU45aHQxSllMbHdGcDR1cENJc01NSVlUMklraXJwWTRBNk9SMkQ0ZnlRQVl3MGF0VFgtVmo2bEVPc2wyRng0YUhYeGxvejlibFZEU3k3OVBqS21TZ3B6Rmx6dFVpdnE2Q3lZcUtpS0hobWFrN0VrTllRd0dRWnd5VmRyOWZnd3U0Yw?oc=5",
      "source": "Google News"
     }
    ],
@@ -312,7 +363,7 @@
    "player": "JaMichael Garrett",
    "position": "LB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Former Ole Miss LB JaMichael Garrett plans to enter NCAA Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU1FnU3p6ODlLM2dxai1wb2lvUzQ4RjRQdnFGa3o4ZnB4ZDhqdTZBWUh6MzVZNFZ1TS1pdHBVamsyMmJmeVFtdG9wOGM2QkZJSVdFMkV5MmctUGh4UTBleENVN1F2bE40QU16NWdBZXBtZ3lKWlNVZWJlTkxYZlZyMmFwV2RJQXpvdGlDQUY3dUhHZVhBSWkweGhR?oc=5",
    "outlet": "Yahoo Sports",
@@ -325,6 +376,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU1FnU3p6ODlLM2dxai1wb2lvUzQ4RjRQdnFGa3o4ZnB4ZDhqdTZBWUh6MzVZNFZ1TS1pdHBVamsyMmJmeVFtdG9wOGM2QkZJSVdFMkV5MmctUGh4UTBleENVN1F2bE40QU16NWdBZXBtZ3lKWlNVZWJlTkxYZlZyMmFwV2RJQXpvdGlDQUY3dUhHZVhBSWkweGhR?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWhSbGsybVFidTNJazNhV1lXcUxLdDZqQTdaT2VWNHRBT0pNS1JCYzN2WTNtWjlmenVRYnJXN2E2RTNnV0g4enI3Sjk1Q0xaNjVaaW1DazU5dlVMNlVoRVFSUmdvZ3c2RTRYNjJ3SDlEajF6V0IydzdlOGdfaXFGb1JQLXBGdkI2NnB2dkNLUW83WU82YkE?oc=5",
      "source": "Google News"
     }
    ],
@@ -18394,52 +18450,6 @@
     {
      "outlet": "Yardbarker",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRmtSd0k2U25VdHFHODl4eFlRU3RzMW10c0JOSWFzaVU2OXZqdWtuYXhqR0VHb2RDLUUzanJpZmZsc1huZk9sdGQwTWZLRVJJak9DWklyVlJONmlkWk5QeDJSTEswWWZWMFZiS19MMWhVcXZLRTJKYThiYktqZTNUb3h0elowX0ptbGgzVVV6U2Q1RVhHTlFkWUtZNWduaGdObW9jcWFxWkFTeVlKaGkzWUI5YjF4YkpXME1qZHhkeUYxeEh5cWFnY25oa1BhN29ER3pRM2E5bllLU3VOMzV6WA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bdf08255f5d1bb00",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Oklahoma QB Makes Decision to Enter the College Football Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOG4tV0t3Y3lWZmdwUHVBejNBVEZ4S1VPUzlGUWxjOU5BeU1OYl8xYWU4YkVxell1cmFXVlROejFZdWhkcDRtTUxKaWhJQ3BnTkFHUjRYZkhRcUFVeWIxd2RzQWZmUm5YVnRqc21CUU5NdVFEVlVNaS16SHpXT3EzeDYyMTlzMkh1cUNNelVtMVVVMnUxdGZJSTVheGxIYll1Y2t6UzlyYw?oc=5",
-   "outlet": "Athlon Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T19:43:50.000Z",
-   "first_seen_at": "2026-11-30T19:43:50.000Z",
-   "sources": [
-    {
-     "outlet": "Athlon Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOG4tV0t3Y3lWZmdwUHVBejNBVEZ4S1VPUzlGUWxjOU5BeU1OYl8xYWU4YkVxell1cmFXVlROejFZdWhkcDRtTUxKaWhJQ3BnTkFHUjRYZkhRcUFVeWIxd2RzQWZmUm5YVnRqc21CUU5NdVFEVlVNaS16SHpXT3EzeDYyMTlzMkh1cUNNelVtMVVVMnUxdGZJSTVheGxIYll1Y2t6UzlyYw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "44c234a106aaa73a",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Big Ten starting quarterback reportedly entering transfer portla",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYlM1WnpLNk1EbkwwZGdINWNBeHk5NkFLVXhkaFBNdW9OYUVEWVRkaXNvaS1DNzRIV0FBenhmQ0thRlJsTS1kaEdXTGVJeGo4LUlid193cDMyUDJSM3lwVWtkLWstbmVwcE9NVVZGc0t4Y0d6TDdWd0ZmMGx2NFdDUl9reklWUXdYak9YbEhJMWF5SnJhYXBPM2psZ3pMbGc4UGRlSzQzLW8?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T19:39:35.000Z",
-   "first_seen_at": "2026-11-30T19:39:35.000Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYlM1WnpLNk1EbkwwZGdINWNBeHk5NkFLVXhkaFBNdW9OYUVEWVRkaXNvaS1DNzRIV0FBenhmQ0thRlJsTS1kaEdXTGVJeGo4LUlid193cDMyUDJSM3lwVWtkLWstbmVwcE9NVVZGc0t4Y0d6TDdWd0ZmMGx2NFdDUl9reklWUXdYak9YbEhJMWF5SnJhYXBPM2psZ3pMbGc4UGRlSzQzLW8?oc=5",
      "source": "Google News"
     }
    ]
