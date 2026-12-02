@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "0ad3ba3fa8834ff5",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Buckeyes Transfer Portal Report: Offseason Week One",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczN6MzF4Z1E0S0t0QlRRZmRSMGFZdW9FWmw4U3U5Mk5WMjkxcTZybGJlOG5vUzZ2clNIb1pXN1F6anR3YlB3UklNeXl2ZC1yb19QQlE2OENEYllnaDhRV2JRUUlFUlNQM0s2Y2ZoY2NvLWFVbHNvMENEemNDUENldG9wenJ6eVo0ZlY4allXaUFhdnVFbGlfYmVJV09pYzhPT1daQTdQaw?oc=5",
+   "outlet": "roundtable.io",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T02:49:35.000Z",
+   "first_seen_at": "2026-12-02T02:57:14.180Z",
+   "sources": [
+    {
+     "outlet": "roundtable.io",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczN6MzF4Z1E0S0t0QlRRZmRSMGFZdW9FWmw4U3U5Mk5WMjkxcTZybGJlOG5vUzZ2clNIb1pXN1F6anR3YlB3UklNeXl2ZC1yb19QQlE2OENEYllnaDhRV2JRUUlFUlNQM0s2Y2ZoY2NvLWFVbHNvMENEemNDUENldG9wenJ6eVo0ZlY4allXaUFhdnVFbGlfYmVJV09pYzhPT1daQTdQaw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "7e45b756c8b19ba0",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State Spartans transfer portal tracker 2027: Who's in, who's out",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JWW1NaE5RYzJpV0ZUYjEtS19YMm1GNmlRV3hfbXhpMlpxbjMzUXN6anVSenlFaXZZbUF6cFJOVTl1T3l4NlQzenhZNnl6WExVeTk5dFREYmN3T3lDLUZZaVVFMUg?oc=5",
+   "outlet": "Bradenton Herald",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T22:11:00.000Z",
+   "first_seen_at": "2026-12-02T02:57:14.180Z",
+   "sources": [
+    {
+     "outlet": "Bradenton Herald",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JWW1NaE5RYzJpV0ZUYjEtS19YMm1GNmlRV3hfbXhpMlpxbjMzUXN6anVSenlFaXZZbUF6cFJOVTl1T3l4NlQzenhZNnl6WExVeTk5dFREYmN3T3lDLUZZaVVFMUg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "54638e3ccd0372c6",
    "type": "entered",
    "player": null,
@@ -237,7 +283,7 @@
    "player": "Andrew Brinson",
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "MSU cornerback Andrew Brinson to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmxyeXVuN1Q0dk43LVBkaHdkdzhBZzNLWTVJUGxkd0thNV91MzNUdVpzUXlWalFpVHkzWVNxU1J3dDJTdGMxN2dWS2NJdDh3ZkVjRzVVNDNJNE04N1NCUGlocjN1QThRS3pkN0ZYWnB1aUJXSE1BVlVxWkNDTXhaWGEyWXFwWTJRWUZiWWs0OTB4OWsxRFRhWklERGU1bS1fQ3pv?oc=5",
    "outlet": "Yahoo Sports",
@@ -250,6 +296,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmxyeXVuN1Q0dk43LVBkaHdkdzhBZzNLWTVJUGxkd0thNV91MzNUdVpzUXlWalFpVHkzWVNxU1J3dDJTdGMxN2dWS2NJdDh3ZkVjRzVVNDNJNE04N1NCUGlocjN1QThRS3pkN0ZYWnB1aUJXSE1BVlVxWkNDTXhaWGEyWXFwWTJRWUZiWWs0OTB4OWsxRFRhWklERGU1bS1fQ3pv?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdnhXYkNzcmhmMjh0YmtUSVZ0UGdPQ2V0TFkzMXpoS1R2eVZCZkY0Q0NrWm15OE9BYW0xOEJUSUNZZ3ZwMXBOUFp1bFBjaWg0RlIwZTM4b0piN2NoVHVfaUJ1MDNvSWg2YWFaSFBOZXZTcXAzTDBuZWZDQWJ4NHJnTVFrUUVpOVJpQkdJSTNtcElYS2xiS3F0cjhndHRMeTVKbm85ZnU2NUtYeUhLYlZGbUxFUW53QkkxMTQ1WXhn?oc=5",
      "source": "Google News"
     }
    ],
@@ -8624,6 +8675,11 @@
     {
      "outlet": "localmemphis.com",
      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNRXlIajZJZ21iLUJhYVRfekdrdWVNVGJLYXo5VlN0R3dYSk5vQ200SDMzNUUtM1hyclpETHY1Umc5dTdtUUVlR0ltTVBDdzNtaWFYOFJzbXBMU0JBV1NJVzU2aVVUV2h5OXZ1bmNFOF9lZDE4WVFsMEZfNjlUZmdMcW1SY0QyWllBQnhDR1VjTGpZQjI4S0VMUWcxNDFueURSUzVEWGQwaTlDdGp3VmxLQlpXVlI2LVdjQWJqX202c21sbS13S0JKMmgxMFFYLS1iS21tWnRQM0tnVUZoTXJueWJxeUZsekI5eVdJa3FYN2xOcXE1MEdIal80UDljUHR2eE1QSm82LWxuVzRHRUp0YWRvY3ZrRFM4QUlXMVQ5NGNXQ1J0Mlpsd0ZCRDJBLWFVMlE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "5newsonline.com",
+     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQUVJTlp4d3N3QjZ6a0c2TXhYSWd5VDVVdTJ4M0pMMFY1bjNycGNmV1IycTBjZjJTdVBXTTNRYzQ4dXdNWnJEV21SUXdRV1ctRWRSNzVIQmRHRTd6SzNOa0E2Tkd3Q2xuZ2VfSDBROE0wemdwOWFOdnk3MWJfZFZobjFxV1VaZU9xTGdoN3djOUtvSG5jTDA3V1VROWpPanNiWnlQQUt5N05XajFELUdQbTMwR01LQXRwQ0pyX1pkZlRfbV90SkZMa2t6bVlTUzk3UGlfbG41aGhnZTBkQ1B4MjNkaU5Fby1CSmFjUEZkZFJtZnJIeW54RjZFYkdzSi1FOEdVZXBCVnhUZW9SRnJ2YXAtQ0tXOTZkRnA1dzlMd0Z2ZW1NbmdlcmpiN1RMMVRX?oc=5",
      "source": "Google News"
     }
    ]
