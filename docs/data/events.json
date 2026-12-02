@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "189a4df01e33770d",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Who's on the College Football Playoff bubble after committee's fifth ranking?",
+   "url": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:25:27.000Z",
+   "first_seen_at": "2026-12-02T00:37:14.023Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
+   "key": "3136c5b93f13757e",
+   "type": "committed",
+   "player": null,
+   "position": "S",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers football lands commitment from grandson of program's former head coach",
+   "url": "https://www.app.com/story/sports/college/rutgers/2026/12/01/rutgers-football-lands-commitment-from-recruit-with-family-tie-to-program/93035483007/",
+   "outlet": "app.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T00:37:14.023Z",
+   "sources": [
+    {
+     "outlet": "app.com",
+     "url": "https://www.app.com/story/sports/college/rutgers/2026/12/01/rutgers-football-lands-commitment-from-recruit-with-family-tie-to-program/93035483007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "2cabf5fa65737bee",
    "type": "news",
    "player": null,
@@ -7039,7 +7085,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Three Players Oregon Can't Afford to Lose in Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm5fVk4wOEZhLXptMjV5VnQxS2ktN2NSemFKMlpRUzg0ZE5yakRxM3h4WEQ3dGpRaTMweDhBSlB1MERfa1hEdWhzdWhrZ011czNGVHVmak9FcmRXdE5MWkNKX09paEZjbGkzTGktUXIxUXN0ckRPaXQtbmVJNWRRMzRsVENyY1FETXp1VGZ0MmpRamlJbkNmNktiX0Jjb0ZwNUtFMw?oc=5",
    "outlet": "Sports Illustrated",
@@ -7052,6 +7098,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm5fVk4wOEZhLXptMjV5VnQxS2ktN2NSemFKMlpRUzg0ZE5yakRxM3h4WEQ3dGpRaTMweDhBSlB1MERfa1hEdWhzdWhrZ011czNGVHVmak9FcmRXdE5MWkNKX09paEZjbGkzTGktUXIxUXN0ckRPaXQtbmVJNWRRMzRsVENyY1FETXp1VGZ0MmpRamlJbkNmNktiX0Jjb0ZwNUtFMw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMnJiUUFnS3paQlRLalJxSllmTTV5QlZEYWh5SFVrM3c5Wm02dEFublR3MjctRlU3b0F2TS0zNWg2Y2VFQ0ZJVWpEYldIRF9wQXAta0RqUTZRa0FxYjZ0ekRnWnRweXhqYTI0em5TakMxR0dDeEdHMkJlZWhnZjhJLUpEeFE5TXdXaUZzWkJ3R3VFZ3F6SGpoaVdLR2YyeWc?oc=5",
      "source": "Google News"
     }
    ]
