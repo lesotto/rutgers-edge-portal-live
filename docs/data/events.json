@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "eebbfb7eb08bb18f",
+   "type": "committed",
+   "player": "Recruiting Class",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Texas A&M Recruiting Class 2027: Commits and Rankings",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5obGZONWptQ0YxMUsyaTlRVG9OT1RCTDhBSG9YRW9ZUWFwaUg5a1AyWUVsWU9DVUlibjZUemhRSnJITF8wNlkxaUNIQ0pQdW5WV0NGQWVsM05xYnFaR0c5NEg4TDBIWGRId2w2T1R0OHMxUXhORjdN?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:49:28.000Z",
+   "first_seen_at": "2026-12-02T18:38:07.196Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5obGZONWptQ0YxMUsyaTlRVG9OT1RCTDhBSG9YRW9ZUWFwaUg5a1AyWUVsWU9DVUlibjZUemhRSnJITF8wNlkxaUNIQ0pQdW5WV0NGQWVsM05xYnFaR0c5NEg4TDBIWGRId2w2T1R0OHMxUXhORjdN?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "6526ac7ac987cfe1",
    "type": "committed",
    "player": "Gabe Jenkins",
@@ -181,7 +204,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "College football early signing period live updates: 2027 commits, recruiting",
    "url": "https://collegesportswire.usatoday.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
    "outlet": "collegesportswire.usatoday.com",
@@ -194,6 +217,11 @@
     {
      "outlet": "collegesportswire.usatoday.com",
      "url": "https://collegesportswire.usatoday.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "dispatch.com",
+     "url": "https://www.dispatch.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
      "source": "Perplexity Search"
     }
    ]
@@ -5811,7 +5839,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan State Spartans transfer portal tracker 2027: Who's in, who's out",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JWW1NaE5RYzJpV0ZUYjEtS19YMm1GNmlRV3hfbXhpMlpxbjMzUXN6anVSenlFaXZZbUF6cFJOVTl1T3l4NlQzenhZNnl6WExVeTk5dFREYmN3T3lDLUZZaVVFMUg?oc=5",
    "outlet": "Bradenton Herald",
@@ -5825,6 +5853,11 @@
      "outlet": "Bradenton Herald",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JWW1NaE5RYzJpV0ZUYjEtS19YMm1GNmlRV3hfbXhpMlpxbjMzUXN6anVSenlFaXZZbUF6cFJOVTl1T3l4NlQzenhZNnl6WExVeTk5dFREYmN3T3lDLUZZaVVFMUg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "detroitnews.com",
+     "url": "https://www.detroitnews.com/story/sports/college/michigan-state-university/spartans/2026/12/01/michigan-state-spartans-football-transfer-portal-tracker-2027/93034818007/?taid=6b0f805cc5a9b00001ad8bf0",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -9265,7 +9298,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Texas Longhorns Losing 2 Players to Transfer Portal Before CFP",
    "url": "https://heavy.com/sports/college-football/texas-longhorns/texas-longhorns-lose-2-players-transfer-portal-cfp/",
    "outlet": "heavy.com",
@@ -9278,6 +9311,11 @@
     {
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/texas-longhorns/texas-longhorns-lose-2-players-transfer-portal-cfp/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-losing-2-players-185553042.html",
      "source": "Perplexity Search"
     }
    ]
@@ -10209,6 +10247,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM3VOOGJVaGNJX2l4RElsYWlyNmlDUmY3V0doT3BLY1E5aWhETHQtbVNJdWVSRzFTUzVPNGk2UkQ4TW1ZUGVkUmF3eTQwLUdwUzZzdlItNzRNYzNOVkxHZGNPbEFqa2ZPYVcxSnI5c0NmQ3JiSGRyQWdsQ2tsUlhhNTdRdG1jSDRvUjZ3WXZzakFoTXc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/2-former-alabama-4-star-192507471.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18571,43 +18614,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "f147eac1da77d98c",
-   "type": "entered",
-   "player": "Peyton Lewis",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Report: Virginia RB Peyton Lewis Intends to Enter the Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNzA5TzJNbGNJQWVHa0NjNTk2X2tvR1Zkc1dfX3BYTkUtWVdxMGNuRDVYM2ZSSVJoNG0ycUNKVGNqUGpjcWxONlpMOHJzZGtUNXJMbEdhTG04RTRDczYyQ3NqXzZUZG1sRzNzZ3g2ckJjckNuQl9HaHFGNUhuUnhYV3E2M2E4VVVDdmxsTml3cktRTzIxVXR2WDBXSlVFVUFmYTZ5ZmpsbkJkTnVOTzZGZ0RoQV9YSXJlZ3ZmdDEtdGdlZ2d1?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T23:35:34.000Z",
-   "first_seen_at": "2026-11-29T23:35:34.000Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNzA5TzJNbGNJQWVHa0NjNTk2X2tvR1Zkc1dfX3BYTkUtWVdxMGNuRDVYM2ZSSVJoNG0ycUNKVGNqUGpjcWxONlpMOHJzZGtUNXJMbEdhTG04RTRDczYyQ3NqXzZUZG1sRzNzZ3g2ckJjckNuQl9HaHFGNUhuUnhYV3E2M2E4VVVDdmxsTml3cktRTzIxVXR2WDBXSlVFVUFmYTZ5ZmpsbkJkTnVOTzZGZ0RoQV9YSXJlZ3ZmdDEtdGdlZ2d1?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5122553",
-    "name": "Peyton Lewis",
-    "team": "Virginia Cavaliers",
-    "team_short": "Virginia",
-    "abbr": "UVA",
-    "color": "#232d4b",
-    "alt": "#f84c1e",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
-    "pos": "RB",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5122553.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5122553/peyton-lewis"
-   }
   }
  ]
 }
