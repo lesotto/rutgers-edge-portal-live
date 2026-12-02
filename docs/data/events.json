@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "6f45a4dc0bd2335b",
+   "type": "committed",
+   "player": "Olivier Leonard",
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers adds to class with signing day commit of re-classified OL Olivier Leonard",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWprdTVmd1FHZUJBR1poeURGbTcxMU9vbjZPWmRRLTRTa29rdkNOS2ZSeGNKTXlwbUhNTk83TzJ3MC1NcHVEVU1La1lLVXRhQ2RVUnpDS1lJMWdBaFNDczFwSmNFMXVzSEFwSGlmQS1NT0duZkl1eENXUmEycDJMdTBYN2F5M1dHOV9jNnA1cjcwWEcwQUN4UnZNQm9oYjRLNklzS3EzYXlQcE96TWZJbzc3Y1ZUeEZZdVpHUFZGOFVwZw?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T14:10:25.000Z",
+   "first_seen_at": "2026-12-02T14:17:49.975Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWprdTVmd1FHZUJBR1poeURGbTcxMU9vbjZPWmRRLTRTa29rdkNOS2ZSeGNKTXlwbUhNTk83TzJ3MC1NcHVEVU1La1lLVXRhQ2RVUnpDS1lJMWdBaFNDczFwSmNFMXVzSEFwSGlmQS1NT0duZkl1eENXUmEycDJMdTBYN2F5M1dHOV9jNnA1cjcwWEcwQUN4UnZNQm9oYjRLNklzS3EzYXlQcE96TWZJbzc3Y1ZUeEZZdVpHUFZGOFVwZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "51aa8f1ccafa3649",
+   "type": "entered",
+   "player": "Zahir Rainer",
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Minnesota safety Zahir Rainer plans to enter the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBmQjJVQ2RwTUI2YTgxaE0zelBDWUwyY1hVYWRuWjh1UnhaakVCS2gtalNGOFpfZjdpdWJwSFJFNXdrOTBlOHVTZVpIZXBJTnh1NF9jTWlHYXZmOXpZOGkyUUFpY1VuX09CWXE3R216ZlA3dTIzLTZKX2h2T3lBVG1aUHZELTZYODB6M0xkdkJFWWgyaU9Yd2VGOVFTczltOC1MbkZsbzBEbmZWRkVIWXhUQm5obGM0TzFkb3dPTWo?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T13:55:44.000Z",
+   "first_seen_at": "2026-12-02T14:17:49.975Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBmQjJVQ2RwTUI2YTgxaE0zelBDWUwyY1hVYWRuWjh1UnhaakVCS2gtalNGOFpfZjdpdWJwSFJFNXdrOTBlOHVTZVpIZXBJTnh1NF9jTWlHYXZmOXpZOGkyUUFpY1VuX09CWXE3R216ZlA3dTIzLTZKX2h2T3lBVG1aUHZELTZYODB6M0xkdkJFWWgyaU9Yd2VGOVFTczltOC1MbkZsbzBEbmZWRkVIWXhUQm5obGM0TzFkb3dPTWo?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5127739",
+    "name": "Zahir Rainer",
+    "team": "Minnesota Golden Gophers",
+    "team_short": "Minnesota",
+    "abbr": "MINN",
+    "color": "#5e0a2f",
+    "alt": "#fab41c",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+    "pos": "DB",
+    "jersey": "13",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5127739.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5127739/zahir-rainer"
+   }
+  },
+  {
    "key": "8cafb50f26a55862",
    "type": "entered",
    "player": "Fantasy CFB",
@@ -4932,7 +4992,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Florida Gators 2027 outgoing transfer tracker",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
    "outlet": "247Sports",
@@ -4946,6 +5006,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/florida/longformarticle/florida-gators-football-2027-outgoing-transfer-tracker-293702530/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18606,29 +18671,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbU9sUHh2VXdueUR4RDZfeG1vcHRRbjM2WkMwYUZZQThRUTY4LWJYMUp4dUlXUFg4MDV6UWcyVzdwam5scTBvYjZfREVIYWhCWk5TSmpDOHBfNkJfODVORGo5UzUzY2ZocmtUdHZtaUgydXdBMjJ1emJtbmVNcTBvbDJrOGsxQ2MxN04zMVdYZGJmSzRCaWJuaDA1SHF5NzRMRGRpTVJwZ3REa1dxbm1aZ2tCYkh2cnJrTTVKY3NfQ3owMFo1dVNOTlpkeTRSSFNpNkNvR3M2TzZKUE4yenZjQnBvZTY4YnBxclpsSUNidS0xNVljV2c?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "415962ce2e0a5744",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ohio State commits react to Buckeyes' monster 45-0 rivalry victory over Michigan",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZFo3bDh0MDRZUmJrbldWMGJzU3NueDBEclREeGJfbVhackIwdVJjVU9nT1hhY0Fkdy1wTFJHU1FyM2xiZHliaVFVX21YYmREaDUwMkhhUDRhTEFUeTdialgxU2ZKNXNWbGJlSmtDWW5sU0U0S0k0UWIxcE5jRWVtUWRtZlBlVVRadTY5dG5wdnVLOThiMjJXU19VOWxRV3k2dWRqcURJZDZ0Rm42c1lMS0JVNk1DdldNM29QVGxLUWtSbjBBSXVSYUhudGlKMUNIOExBai13U2dySW9wVV9Dbg?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-28T21:34:00.000Z",
-   "first_seen_at": "2026-11-28T21:34:00.000Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZFo3bDh0MDRZUmJrbldWMGJzU3NueDBEclREeGJfbVhackIwdVJjVU9nT1hhY0Fkdy1wTFJHU1FyM2xiZHliaVFVX21YYmREaDUwMkhhUDRhTEFUeTdialgxU2ZKNXNWbGJlSmtDWW5sU0U0S0k0UWIxcE5jRWVtUWRtZlBlVVRadTY5dG5wdnVLOThiMjJXU19VOWxRV3k2dWRqcURJZDZ0Rm42c1lMS0JVNk1DdldNM29QVGxLUWtSbjBBSXVSYUhudGlKMUNIOExBai13U2dySW9wVV9Dbg?oc=5",
      "source": "Google News"
     }
    ]
