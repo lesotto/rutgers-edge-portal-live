@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "37f1c5ae7245fc7a",
+   "type": "entered",
+   "player": "Ryder Kurtz",
+   "position": "TE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Cornell Tight End Ryder Kurtz Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVVBdHdWWDBiUkZ1U1JmckNFbElKYXFRMS0zQWZpS0JPUy13djNLRk50THZYMTBWZVFUNVZnUlVjUER4UGZzRmdsaEU5Y05FQVVuZDAyajlWVHdsaWpVMVdhclVySktjbTZZZkRSQTNWX25LOS1HLWFfWTRHMHIyaGw2ODAwTEpQUmExazRxcw?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T01:00:14.000Z",
+   "first_seen_at": "2026-12-02T08:17:34.750Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVVBdHdWWDBiUkZ1U1JmckNFbElKYXFRMS0zQWZpS0JPUy13djNLRk50THZYMTBWZVFUNVZnUlVjUER4UGZzRmdsaEU5Y05FQVVuZDAyajlWVHdsaWpVMVdhclVySktjbTZZZkRSQTNWX25LOS1HLWFfWTRHMHIyaGw2ODAwTEpQUmExazRxcw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5154184",
+    "name": "Ryder Kurtz",
+    "team": "Cornell Big Red",
+    "team_short": "Cornell",
+    "abbr": "COR",
+    "color": "#b31b1b",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
+    "pos": "TE",
+    "jersey": "86",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5154184.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5154184/ryder-kurtz"
+   }
+  },
+  {
+   "key": "5998078bcaa17f73",
+   "type": "committed",
+   "player": "Kevin Verpaele",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "USF football commit Kevin Verpaele putting up big numbers in final prep season",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcThTa1NnMTZ2eEhWMENKOFpodHo4SndpTklJWjN6MGJLdU1UeU80Q2w3d2ZVUXk1cUNabEZCWlZCWFpuSU4zengwZ2ptaWViWXpGbzRWUEpYbU5vTnlSQUlFUnZsQk4yXzZaMmE0eVhOYlZ1U19zQ2dJalBORVR6QV84UWMta3hVMGN2WnRjT3VCcDROMUQ5anExbnJuc0MyeUN0eDNSRk1ZQk1tOUdLQkF6UWpVLUlNamMtLQ?oc=5",
+   "outlet": "Green, Gold, and Bold",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T18:23:29.000Z",
+   "first_seen_at": "2026-12-02T08:17:34.750Z",
+   "sources": [
+    {
+     "outlet": "Green, Gold, and Bold",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcThTa1NnMTZ2eEhWMENKOFpodHo4SndpTklJWjN6MGJLdU1UeU80Q2w3d2ZVUXk1cUNabEZCWlZCWFpuSU4zengwZ2ptaWViWXpGbzRWUEpYbU5vTnlSQUlFUnZsQk4yXzZaMmE0eVhOYlZ1U19zQ2dJalBORVR6QV84UWMta3hVMGN2WnRjT3VCcDROMUQ5anExbnJuc0MyeUN0eDNSRk1ZQk1tOUdLQkF6UWpVLUlNamMtLQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "b6386ffa02c01ba5",
    "type": "entered",
    "player": null,
@@ -6694,6 +6754,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/south-florida/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/mississippi-state/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
      "source": "Perplexity Search"
     }
    ]
