@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "8b6e9394087609f2",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State enters a critical retention window before the transfer portal opens",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR2gzcTVMNHBGUmpiMnBhbzc4VnY3UnprcXFmYnRQNTU0UXpSR0RIZzdORFZFd0JMcVViVUNZbWlpZzVPdlRYN29MTnVuV2x6QkpLeG96ZE9takRUX05vdFJnOE1vLUNMU2dORjVPakpxcUJ2Ynd2UnkzbHNxZWs2bHJGZzQ1NlQtMkEwUlYzRk1sd0l2X2tQdDdlYlNXN2RvbVhqRXNqZERUY2hTbmgzc1ZiU0F0dGNmakdPZGhnNHB6X0RETEVQY3MxRVc0bzRneUptQmx6WEdzRFkyMTlhcQ?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T23:31:56.000Z",
+   "first_seen_at": "2026-12-03T23:39:36.880Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR2gzcTVMNHBGUmpiMnBhbzc4VnY3UnprcXFmYnRQNTU0UXpSR0RIZzdORFZFd0JMcVViVUNZbWlpZzVPdlRYN29MTnVuV2x6QkpLeG96ZE9takRUX05vdFJnOE1vLUNMU2dORjVPakpxcUJ2Ynd2UnkzbHNxZWs2bHJGZzQ1NlQtMkEwUlYzRk1sd0l2X2tQdDdlYlNXN2RvbVhqRXNqZERUY2hTbmgzc1ZiU0F0dGNmakdPZGhnNHB6X0RETEVQY3MxRVc0bzRneUptQmx6WEdzRFkyMTlhcQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d3bc10a6151ae5b0",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "WVU Football Transfer and Roster Tracker - Two players, two commits also gone",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOekw3dGNVaXVuT1NpM3ZjaW5MdzdubF91MlhIQmFsc1hqXzZIWGVRNks2aF9rQlc4SGgwQS1mTGoyVlZVY1pVeEZjbktObkRPTzB0T1FjS2ctUEFVZXh5dEJLVHFBMHlsSGdveVk1bm9xMEpQWnI2OGZtYXQtMmhuOUpjSG56WGpvQ1VlUG83anVkcnpOUjRCeUVjbHpkb2xOMktMMV9QUTEtVHoxTVRJc0hKLWdLMGZLMjRyakJKZ01FTzhhcVZvVUdBaHpYdGg5bldmSnN4c3VYSEdoR2c?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T01:30:00.000Z",
+   "first_seen_at": "2026-12-03T23:39:36.880Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOekw3dGNVaXVuT1NpM3ZjaW5MdzdubF91MlhIQmFsc1hqXzZIWGVRNks2aF9rQlc4SGgwQS1mTGoyVlZVY1pVeEZjbktObkRPTzB0T1FjS2ctUEFVZXh5dEJLVHFBMHlsSGdveVk1bm9xMEpQWnI2OGZtYXQtMmhuOUpjSG56WGpvQ1VlUG83anVkcnpOUjRCeUVjbHpkb2xOMktMMV9QUTEtVHoxTVRJc0hKLWdLMGZLMjRyakJKZ01FTzhhcVZvVUdBaHpYdGg5bldmSnN4c3VYSEdoR2c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "cddb89cdec31d2bd",
    "type": "rumor",
    "player": null,
@@ -2299,7 +2345,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "UCLA Football Transfer Portal Tracker: Who's In, Who's Out",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kWU1UbDZmbDRKVTZHcHRyazBRV0JoRkRoQi16bS1Sb3o2T1k4VE90amdScUFjZDNCQi1acS1WdDQ1MTVxYm1Wb0ZTTjk1UTM2eUg3VjFveGtmc0FpNE9yWE1nVVBwSXUwT2xrVy15eWkxTkxXS0NWWnlFWQ?oc=5",
    "outlet": "Sports Illustrated",
@@ -2312,6 +2358,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kWU1UbDZmbDRKVTZHcHRyazBRV0JoRkRoQi16bS1Sb3o2T1k4VE90amdScUFjZDNCQi1acS1WdDQ1MTVxYm1Wb0ZTTjk1UTM2eUg3VjFveGtmc0FpNE9yWE1nVVBwSXUwT2xrVy15eWkxTkxXS0NWWnlFWQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVpBaVBTY0dZSFJodll2ZjRYRzJjd01GOXgyM0hJOHpJN2RqU0lnbUd4LWprR2M3TlQ3Wm1qTXJmNFBKZ1g3VVEzbHNXUEd2UzFjQVg5bjAtT1I3ZlFHTEo3X2d6RVZJUVU3UklPdTNDdG5Qd093aEpUa2hVSXFhSEVSVzlIR044ZlQzX1FvZHloR2ZkZzkyb3FXUW52ekxKSEtQWDVn?oc=5",
      "source": "Google News"
     }
    ]
@@ -18410,52 +18461,6 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPajNRdGxxaE81a21ZeDY5X1BmdFpNTHB6QnFSc0NQVmYzSFJfVjBwOVp4VUczMUMyb3J2R2NSQ2xhVDNodXFaMGpnd1owMzl6OXRpc3hKWDNURk53QlVfQ1BSemM3Q0hOM21CVC1wOFctX3FoaEFsSVpnTGlpOXJ6ZWxXTGY1TXZYbUEwQUdiSEFmZTlfVFhRWnZBaDA1bk5faksycExHeS1Ic0sxb3VYZlRMcUVzQk9iMWRJVG5jOVdFSXFrbGphUm5GaGhEcEFFR3hkUnQtRTBVMXgtZFN1bjlCTG1oSWdna3Nz?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ed923584c9339b99",
-   "type": "committed",
-   "player": "Weston Port",
-   "position": "LB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "BYU Football Flips Michigan Linebacker Commit Weston Port",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOEE3SE8xem9YXzY3MXFoLVh0OTB2bVNxamI4WVNUYXJKbDNNRjd5Z0ZQWHVtek1UOFAxUXFBaHdtQzhFdjkxcUpkcHVrZWd3a0FjZnVHMVlGUVFGbDFMVXFuc2JUcDhEUFA2eVdsQXJnVGgxR2x2Zzl0NHEyQlZhZmNkajZldDVjS1hxdTJqemRZOVNqZEVlbE42c2F3N0FjY1M2WnJUWQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T03:31:00.000Z",
-   "first_seen_at": "2026-12-01T05:21:17.144Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOEE3SE8xem9YXzY3MXFoLVh0OTB2bVNxamI4WVNUYXJKbDNNRjd5Z0ZQWHVtek1UOFAxUXFBaHdtQzhFdjkxcUpkcHVrZWd3a0FjZnVHMVlGUVFGbDFMVXFuc2JUcDhEUFA2eVdsQXJnVGgxR2x2Zzl0NHEyQlZhZmNkajZldDVjS1hxdTJqemRZOVNqZEVlbE42c2F3N0FjY1M2WnJUWQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "6db16e43f8fb95f3",
-   "type": "news",
-   "player": null,
-   "position": "DL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "WVU Football Transfer and Roster Tracker - Another DL to the portal",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVVJYa29VUlRHaWpFaV84aXhtTkltc0t0cGdSSzRnSkl3MEUydkd0TjJscEg3cUpmWE0tMExuNjZic3lpd255ZUdYcFlMR1kza2ZmT2tuZXFhYzVlVk5ab1lRcVQ1cS1DTmZYTGs0a1FMemZKYlByc3pHYno0bkJ2ZmVjMDVPM3BfeF90OU5Ub0lwSDZ0VTUyUDJ4Y204ZXl0NmQtR2dXblJGUmVrM0tmNEhWc1QtUW9BaWZHZWZ0V3RyQzVzOGNUY2F5VEh5VEE0OHc?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T15:45:00.000Z",
-   "first_seen_at": "2026-12-01T05:21:17.144Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVVJYa29VUlRHaWpFaV84aXhtTkltc0t0cGdSSzRnSkl3MEUydkd0TjJscEg3cUpmWE0tMExuNjZic3lpd255ZUdYcFlMR1kza2ZmT2tuZXFhYzVlVk5ab1lRcVQ1cS1DTmZYTGs0a1FMemZKYlByc3pHYno0bkJ2ZmVjMDVPM3BfeF90OU5Ub0lwSDZ0VTUyUDJ4Y204ZXl0NmQtR2dXblJGUmVrM0tmNEhWc1QtUW9BaWZHZWZ0V3RyQzVzOGNUY2F5VEh5VEE0OHc?oc=5",
      "source": "Google News"
     }
    ]
