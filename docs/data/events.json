@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "05b83f41c767fb10",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Mississippi State football transfer tracker",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRldqdjQ4MVhpSE53Mm1nby1TX1V6T2V4LU9FQjR6YUNNS3NhUUtxNDE3cUpIX1ltYWpDTUFEdkxZc25ZaGtvX09lUTNsVVI1TnE2R2tNMjZhUUtsNlRRdHIzbmtieWppdExuVmNHaVRmT1AxUmk0UHVJQXhpNFpRWEFmNmUyX2dXN3JxalJEUlE3SE5vSUE2MG53UHROVkd1b29halJyb3V5TTd5bHcw?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T15:22:48.000Z",
+   "first_seen_at": "2026-12-03T15:29:20.153Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRldqdjQ4MVhpSE53Mm1nby1TX1V6T2V4LU9FQjR6YUNNS3NhUUtxNDE3cUpIX1ltYWpDTUFEdkxZc25ZaGtvX09lUTNsVVI1TnE2R2tNMjZhUUtsNlRRdHIzbmtieWppdExuVmNHaVRmT1AxUmk0UHVJQXhpNFpRWEFmNmUyX2dXN3JxalJEUlE3SE5vSUE2MG53UHROVkd1b29halJyb3V5TTd5bHcw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "e324b3c7770ec5f7",
    "type": "news",
    "player": null,
@@ -1992,7 +2015,7 @@
    "player": "Four Quarterbacks Across",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Four Quarterbacks Across Big 12 & G6 Enter Transfer Portal in Less Than 24 Hours",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1J2U2Y4ZmZ5dnBFTElqNzh1dmQxYXF6NHhYZTFpUGRnNjFOd0dmbE9Dc1E5YmdfYU44M0pUY1ZveDlBM1puc2xtZ3VWV00ySHpoUWF4cXBkOGpfSWlpX0xmTVE0b3ZqcC03eGl3S3Q0alFWcFlyRnNvVDlNdC1EbDd1YlM0NGdQVGw2RGpOVThhVS14SVNjXzRXdUlvLXlrLVl1OWVxbXhuLUFxSEtJZXNWUXY1dzRNdDlZOGtFU1E5ellhM0JmNnNEcFhkNk56SzEyYXNodDlIWXdMRVhlYQ?oc=5",
    "outlet": "NewsBreak: Local News & Alerts",
@@ -2006,6 +2029,11 @@
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1J2U2Y4ZmZ5dnBFTElqNzh1dmQxYXF6NHhYZTFpUGRnNjFOd0dmbE9Dc1E5YmdfYU44M0pUY1ZveDlBM1puc2xtZ3VWV00ySHpoUWF4cXBkOGpfSWlpX0xmTVE0b3ZqcC03eGl3S3Q0alFWcFlyRnNvVDlNdC1EbDd1YlM0NGdQVGw2RGpOVThhVS14SVNjXzRXdUlvLXlrLVl1OWVxbXhuLUFxSEtJZXNWUXY1dzRNdDlZOGtFU1E5ellhM0JmNnNEcFhkNk56SzEyYXNodDlIWXdMRVhlYQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "essentiallysports.com",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-four-quarterbacks-across-big-twelve-g-six-enter-transfer-portal-in-less-than-twenty-four-hours-david-mccomb-baylor-hayes-isaac-wilson-marcus-stokes/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18321,29 +18349,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870971.png",
     "url": "https://www.espn.com/college-football/player/_/id/4870971/marcel-reed"
    }
-  },
-  {
-   "key": "d7774af235ad4b07",
-   "type": "committed",
-   "player": "Tranard Roberts",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "COMMITMENT: 2027 RB Tranard Roberts commits to Alabama",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONjV6WmxEUC1BVnN1Nnl6UkE2YWRKdEJ2S09nY0lhdVQwcGxEeGxjMjAzUGcyN0ZwUWozOTMxbldlaV91S2lCM0pJLUdNazg0Rk5xU2Z6bV9VM2pVYnhHZE9JZGhtRG9BRlByWUs0RnlnQTJ1c0hnZ0ZpUjZISDdGZm1wSy1vVktzYUl6UE5TdEZWb2k4YjUxdkRVR2UxMjFaY0xRLVRXSWdKbC1LR1ZfOVRuRQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T20:20:23.000Z",
-   "first_seen_at": "2026-11-30T22:41:03.431Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONjV6WmxEUC1BVnN1Nnl6UkE2YWRKdEJ2S09nY0lhdVQwcGxEeGxjMjAzUGcyN0ZwUWozOTMxbldlaV91S2lCM0pJLUdNazg0Rk5xU2Z6bV9VM2pVYnhHZE9JZGhtRG9BRlByWUs0RnlnQTJ1c0hnZ0ZpUjZISDdGZm1wSy1vVktzYUl6UE5TdEZWb2k4YjUxdkRVR2UxMjFaY0xRLVRXSWdKbC1LR1ZfOVRuRQ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
