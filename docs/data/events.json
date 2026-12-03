@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "f563bdea73ff1cf6",
+   "type": "news",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse offensive lineman to become third Class of 2025 player to transfer (report)",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2R2czM0SmNXUEl1WS1zMVhyM2FEM1E0Y0JMYjJ3cWFCX2JsRzYzYnlVYzhtMjJRV1BOUlFJcEFPZmx1N3BRSWE1NVlYSVVMdFN3dlN0X2hWaVhnTnZDdGREY0RfeHNFejNCSUlpSnZiQVcxMWRxUl82czJ4SDlXcGFWa29RR245clFTTmdRWXdNaXM0c2h6SEtETm9NdHZzd3ZoclFTblVvNnBYVEdYX0d6SjBVRXd0UmJhbE4zdUd6azNnWlBIVjVWQjdGYkFOVXBfT1cyZw?oc=5",
+   "outlet": "Syracuse.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T20:24:00.000Z",
+   "first_seen_at": "2026-12-03T20:49:20.271Z",
+   "sources": [
+    {
+     "outlet": "Syracuse.com",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2R2czM0SmNXUEl1WS1zMVhyM2FEM1E0Y0JMYjJ3cWFCX2JsRzYzYnlVYzhtMjJRV1BOUlFJcEFPZmx1N3BRSWE1NVlYSVVMdFN3dlN0X2hWaVhnTnZDdGREY0RfeHNFejNCSUlpSnZiQVcxMWRxUl82czJ4SDlXcGFWa29RR245clFTTmdRWXdNaXM0c2h6SEtETm9NdHZzd3ZoclFTblVvNnBYVEdYX0d6SjBVRXd0UmJhbE4zdUd6azNnWlBIVjVWQjdGYkFOVXBfT1cyZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "6bb10cdb95a82b93",
+   "type": "entered",
+   "player": "Bryon Washington",
+   "position": "OL",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Syracuse OL Bryon Washington reportedly plans to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkZ1NTNnWEFFS1JkQlFiME9lREhCaF9nQVBEYUZGZ2Z2cmdIaW5oRTBpZ2txOW5MdkYtQXdJWjVNMFcweUM2RHlzMG5WYlZzQlJhZ0ZIYmhTRTQ1dFhKY1dhUVhfUDRmY0dKQzNqTTRYa1BWekd2dnVrWXRPcEVHdjRQbURhY3FGbjYw?oc=5",
+   "outlet": "The Daily Orange",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T20:20:47.000Z",
+   "first_seen_at": "2026-12-03T20:49:20.271Z",
+   "sources": [
+    {
+     "outlet": "The Daily Orange",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkZ1NTNnWEFFS1JkQlFiME9lREhCaF9nQVBEYUZGZ2Z2cmdIaW5oRTBpZ2txOW5MdkYtQXdJWjVNMFcweUM2RHlzMG5WYlZzQlJhZ0ZIYmhTRTQ1dFhKY1dhUVhfUDRmY0dKQzNqTTRYa1BWekd2dnVrWXRPcEVHdjRQbURhY3FGbjYw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "6e1f9f822da8efe8",
    "type": "entered",
    "player": "Martel Hight",
@@ -869,6 +915,11 @@
      "outlet": "NOLA.com",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMkd6MW03MzlhVzVtNjE5ZUNzQlA4emNRM0xSQVpwcVdlY1I4OUFPLXJfTmd4dUVXZWpSVGNBZjZJZEU3WmJ5Nk5SMndPTkF2TThTaUlMdnFIbjVqYUU4My16NnFERUFleEtBWVNucXNhUEdocEhWNEVHRnRmblRkM0kxZGk2MURMaXhNMGkwS3ZxZm1yMlpBNGVkLWNFclhsdkVrckNOMG1tOGdtQTlpV3pNVDVoRGxBb1d1MVA2bWo3YkFsUDJ2VklYcDJPenRCY2NNUTV2X3hGWVU4QUpF0gHkAUFVX3lxTFBiNzJrYU1aQjNsR2dIQjJ4Szc3cmxrVFN3bUg0bFFfNk1yRUNTZXQ4a2R6ZnF5Y3prM2toMWZCM3NtY2xwa25WV1dFaFRNZGdzaTJBVUJwMk1NU1ZfRmtsbGhXRWxpSk9oU1FjeHJLOFlybzM3TmlzWlUtTHVyNlZ0M2Q5cU1HRFkxWS1mX2thMXZIOUcxZFBsZGdza3lmR3BCRlJjRVJiUlNxbWJBNE5DM1ZYWTBvM0phakZHei0wY2YtVlBfb0NxczA5YkxvV1IxTUExRmtaNGlfMF9iOC1YRXp0dg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "The Advocate",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQc0ZNSU03YXA5dDBVYmxHQmxYMU56TmZjVHNER1hBbnFiWlFaRC14cExzNkxyM0ZKRFFHcm9yMDdRVWtfSEtudzFwWmYtVVVDT2FIdVhDQW1meGI0MWZVSnJQeVU3RDMzUzBvM01qTWJ0Y0dWTHp3QXFYN3g4TUFlZDFaaFZCM05hUmVjM2pMTjBfem5WbGpaZFFXYzYzbnlGVGdsclNJa0tnR0VSVFl6Y2ZvenMyMzFZSnNkQUMteGdtdTI1MFdTbnVyZDdpYTZ0S0FRVklWSWd1aVBtZlZYbXItWU1sSng0bFBZRWxQQ1ItVTlGZ2MwUm91cWJEUQ?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -1111,6 +1162,11 @@
     {
      "outlet": "Hail WV",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkxxQlhQRHZ1eFZ0UEdleU1UUE9ieU1XLUhGOUhZV09hcVY4alpJSWtOdW9KVGpoUGM2N3BFcEFwUmZqd3JiSjRGS1g5TkN2Nng1RUg4alhKS1RiTTBRanYyY09FWUVqeExUenJSR041V3hVNU4wQWhuXzNVWmNBRmRHQ29xUGRGNVd1Vkk1LW9JdXd1dGZTNWhwb1kyX1k?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "www.dominionpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQzNtQWpmaEVDQWVPQWNRWUNzbzlqMVY3VFhmdHB2TzBRX2J6M1FpQzJaelhNWXpGQ25NY2RoTklKd3FMV0Y2V2lJTDZqTmNBT04wZ01FZC1BRENCZzBPNTJ5dHRKajJCZ0ZKVDhUODAxR0M0VXYxTkt5MzNOZV9hSmN2WFV5QWNyUVlrYmtSSWpDWWYzMWgxSjBUbU5qS0trUDdZ?oc=5",
      "source": "Google News"
     }
    ],
@@ -2432,6 +2488,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM0l4dWVrTnNYRVZ6bXlMV0planFndkdsVjNFWVUzYXJLOXR3TVN4UUpPeklDNnE1VWZuZVUzTWFlQXFWMFdqU1hIODZOeDlOS211UEQyOWRqamsxam9oUmhjc2hWRjVqSUtFeTN1b3FEbHZQZnRYSEdfWElLRzdONUlhVTBGZXN4NER3VVV0UTJSaTh0NzdLTnVzZHp3dkdkMlZJUFN3V1JvLVR0dkJHcUpuMF9KdDE0Um01eU5YMEJ1N2piOXJPYkw0R2pMWlVDUExfTEMybzY?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/rutgers-footballs-recruiting-class-might-provide-a-hint-about-greg-schianos-transfer-portal-approach-293813302/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -14454,6 +14515,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/florida/article/florida-football-gators-freshman-davian-groce-plans-enter-ncaa-transfer-portal-293702755/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSnBjcjRKYUt6cHR0d19HZXBLQS1ObmtRUWhoYU1HQUszWVlmX2E5RHk5U012cnhfOGlOSG5lZXRDRENXazl0YkNsYTBtbkExelduZkhzRHZrX3UxSTRNV1BtazZ0N3FocW01N3ZrQmUxU0x1LVNOcHpocVVwR2lBT1hsb2xkNzFPYk5PQVZhaEtmU0VUT0xoMEpFN19aUzQ?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18290,57 +18356,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5384816.png",
     "url": "https://www.espn.com/college-football/player/_/id/5384816/damun-allen"
    }
-  },
-  {
-   "key": "8799b34314a5b108",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Stevens Enters Transfer Portal After Strong Season",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0x1dTVhdk5OUlMyRE03RXRWMkJiUm5nQ2EtYi1od28xaXRtLUx4RzRjWmh0Y0NIaVVZSDF1dDJZcWhheHFLcEoxdk02eEEyRTVoeTBCZjlXQlF3am5ETENTY1dYZ1hBVVI0REpGaHFhUXlMU0lFeFNSM2JkNk1UazhlS1J1dndjX2xMTw?oc=5",
-   "outlet": "Wisevoter",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T22:57:10.000Z",
-   "first_seen_at": "2026-12-01T01:51:03.506Z",
-   "sources": [
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0x1dTVhdk5OUlMyRE03RXRWMkJiUm5nQ2EtYi1od28xaXRtLUx4RzRjWmh0Y0NIaVVZSDF1dDJZcWhheHFLcEoxdk02eEEyRTVoeTBCZjlXQlF3am5ETENTY1dYZ1hBVVI0REpGaHFhUXlMU0lFeFNSM2JkNk1UazhlS1J1dndjX2xMTw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "0215946e1d2befee",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former Tennessee Football Defensive Back Plants to Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZXR4cUpSa3NFeUo2Q0FGcDJfbWdqSXJHTTdTaEI5M1hVS0h0MWgtalpsdS10Y0VFNnc0NkJiQk1ucTcwWVM0elZDZ2VmcHFkNGRqR2kydXdYNER5ZHAyRHlQamthSnlWa0NkTlVxOFF3Z1lIWUx3TktWR1FZWm5VNEY2OVdPSjZQVTRKMEU2M0pMcW5kNDZndV9iNU1UNjRicFhEMU9nRnNEdm05RFlIb2VrUWp2SmVGMDVMVDZOZE0zN21weXNWcmRNNA?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T22:45:48.000Z",
-   "first_seen_at": "2026-12-01T01:51:03.506Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZXR4cUpSa3NFeUo2Q0FGcDJfbWdqSXJHTTdTaEI5M1hVS0h0MWgtalpsdS10Y0VFNnc0NkJiQk1ucTcwWVM0elZDZ2VmcHFkNGRqR2kydXdYNER5ZHAyRHlQamthSnlWa0NkTlVxOFF3Z1lIWUx3TktWR1FZWm5VNEY2OVdPSjZQVTRKMEU2M0pMcW5kNDZndV9iNU1UNjRicFhEMU9nRnNEdm05RFlIb2VrUWp2SmVGMDVMVDZOZE0zN21weXNWcmRNNA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb2VFNC1OOC1mdTJlZFFaczZLMGhCSWZucmNQd01weTFaOFpySzRMZWJBZlRrN2JjdHdmeEFvbFlzS1pCZHd3VXFZeldEMlZGTXF3bHVkSXFYLW03azFTTkdLMzJDcHZlVG83Q1ZhWHdyNndVZUotSFYzSlNxaThucElDSE5Ua194OU9EdU5YVmExQQ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
