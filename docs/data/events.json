@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "89d4b57094fabfcf",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "High school class raises pressure on Arkansas football in transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT3d6STNzUWtTZVpNMEdKeWVSaW5aOXd5Y2MxcDREM042dmEwV0RlSUh6VnRfVWw4RllZLU1TWHUwcXh5aWhJNDVsZVN4bWJlRXU2bmR3d3VvWWtDX2ZqV3p4Zmh2Y19XWkxXVG1OaFcyNWJEZlF5X2hSX1YwbEVTZkxyNmstalo1T2JoV2w3YnlHdFBKVWFocFhpTExpOUk3?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T14:01:02.000Z",
+   "first_seen_at": "2026-12-03T14:39:04.170Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT3d6STNzUWtTZVpNMEdKeWVSaW5aOXd5Y2MxcDREM042dmEwV0RlSUh6VnRfVWw4RllZLU1TWHUwcXh5aWhJNDVsZVN4bWJlRXU2bmR3d3VvWWtDX2ZqV3p4Zmh2Y19XWkxXVG1OaFcyNWJEZlF5X2hSX1YwbEVTZkxyNmstalo1T2JoV2w3YnlHdFBKVWFocFhpTExpOUk3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a9bca39f3ed2a419",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alabama football signs 22 of 23 commits, loses 5-star to Washington on first day of early signing period",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdy0zV2VlUmo4RzhUUzN2REVtYU9OYVljX0ZoVHc5WVhfc0cxZ1hpVU9JTTlLM0R4SWdCLXVDUFlIbTJHQVBGS1FMbzdlbjBmbmJCX2Y4R3ZiX29GRGhEd0VBMnZLbC1XamFiWl80SGxLeldaS1ZMUHBuQlNKM0d3a0hubnhuRXhfVFQ0a1dpRklHMVRKMU02MkNiOHlYdHN1OUFUSzZhTEktb2NXYkJYWHZSekt6aEdzaDdWazlURk1FQllPY1ZFTGU1Zlp1LXhWNmFkR3lram1ubUJ0OW1XV04weFVRdw?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T04:01:57.000Z",
+   "first_seen_at": "2026-12-03T14:39:04.170Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdy0zV2VlUmo4RzhUUzN2REVtYU9OYVljX0ZoVHc5WVhfc0cxZ1hpVU9JTTlLM0R4SWdCLXVDUFlIbTJHQVBGS1FMbzdlbjBmbmJCX2Y4R3ZiX29GRGhEd0VBMnZLbC1XamFiWl80SGxLeldaS1ZMUHBuQlNKM0d3a0hubnhuRXhfVFQ0a1dpRklHMVRKMU02MkNiOHlYdHN1OUFUSzZhTEktb2NXYkJYWHZSekt6aEdzaDdWazlURk1FQllPY1ZFTGU1Zlp1LXhWNmFkR3lram1ubUJ0OW1XV04weFVRdw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "5916808f90d992a4",
    "type": "news",
    "player": null,
@@ -224,6 +270,11 @@
      "outlet": "6abc.com",
      "url": "https://6abc.com/post/twenty-teams-watch-weird-qb-transfer-portal-market/20113327/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3FOQ3hEUy02N0tIdzhVQ29mMENvOWo0dV93V3JxR0QzbTRTNVJNNzhuT2xUMU5lUGRmTS1pWGJqR2tUeDBjS3ZORkNyMFNucXFKUGhSSzdJbEJyTjhaZVdrZ3EwbVVseDFPTDBSX0h6VmQxM3RpZF8tY1p0OFQwTUs4d25wYzlIcmh4N29B?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18296,52 +18347,6 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/oklahoma-loses-1st-entry-transfer-204214321.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "42615b87ae45388b",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Transfer Targets",
-   "url": "https://www.elevenwarriors.com/forum/ohio-state-football/2026/11/165965/transfer-targets",
-   "outlet": "elevenwarriors.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-11-30T22:41:03.431Z",
-   "sources": [
-    {
-     "outlet": "elevenwarriors.com",
-     "url": "https://www.elevenwarriors.com/forum/ohio-state-football/2026/11/165965/transfer-targets",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "4d00b354ac8eb474",
-   "type": "news",
-   "player": null,
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former 4-Star Edge Rusher Set to Leave Michigan Football for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd1lGNHAwZ2tpQTZKN3R5UXdwT2lPR3lHNEZYUDhDTHh6OU9EMVVJSVplQ2x1YlNaRlE1ZTRLeHQyMnZUcGdmM0UzRTczNmN4NnN5Y2c3bjFwbklPUXZwWTh2RzM0QVc1aE1pZWUya0xxVFlQZlpHVnl1LXIwX3RWUWcyNUhQZHpuS0hnNzJhZTNPZWk1V3c?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T15:00:04.000Z",
-   "first_seen_at": "2026-11-30T22:41:03.431Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd1lGNHAwZ2tpQTZKN3R5UXdwT2lPR3lHNEZYUDhDTHh6OU9EMVVJSVplQ2x1YlNaRlE1ZTRLeHQyMnZUcGdmM0UzRTczNmN4NnN5Y2c3bjFwbklPUXZwWTh2RzM0QVc1aE1pZWUya0xxVFlQZlpHVnl1LXIwX3RWUWcyNUhQZHpuS0hnNzJhZTNPZWk1V3c?oc=5",
-     "source": "Google News"
     }
    ]
   }
