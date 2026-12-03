@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "6e4f6e9b03f20220",
+   "type": "entered",
+   "player": "Trey Holly",
+   "position": "RB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Southern football star RB Trey Holly plans to enter the transfer portal after two seasons bit.ly/4AbqcMo",
+   "url": "https://bsky.app/profile/theadvocatebr.bsky.social/post/3n3rwdb4rpq2y",
+   "outlet": "@theadvocatebr.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T18:38:56Z",
+   "first_seen_at": "2026-12-03T18:39:19.963Z",
+   "sources": [
+    {
+     "outlet": "@theadvocatebr.bsky.social",
+     "url": "https://bsky.app/profile/theadvocatebr.bsky.social/post/3n3rwdb4rpq2y",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870784",
+    "name": "Trey Holly",
+    "team": "Southern Jaguars",
+    "team_short": "Southern",
+    "abbr": "SOU",
+    "color": "#004B97",
+    "alt": "#ffc82d",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
+    "pos": "RB",
+    "jersey": "6",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870784.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870784/trey-holly"
+   }
+  },
+  {
    "key": "9c32fd194360248e",
    "type": "entered",
    "player": null,
@@ -2463,6 +2500,11 @@
     {
      "outlet": "wcti12.com",
      "url": "https://wcti12.com/news/local/tarboro-to-host-edenton-holmes-in-10th-straight-regional-final?teaserSource=trending",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "wcti12.com",
+     "url": "https://wcti12.com/sports/content/tarboro-to-host-edenton-holmes-in-10th-straight-regional-final",
      "source": "Perplexity Search"
     }
    ]
@@ -18269,58 +18311,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "0efabaa7cdf0fc6b",
-   "type": "news",
-   "player": "Marcel Reed",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Marcel Reed adds to the Texas A&M drama by shutting down report he's transferring",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbEp6ZWpEOGV3WkJhdzRidjZDUUxwV1RaWnN2SkJab21oM3lYTGlYWndycU5aUWhRYWtkUzVxa1U1VTVINkYxWWY5MFNzMy04NnVFTWo0YmhEWU1yN3hTUU1GNWl1aGdsM3pTWndIbDl5R2ZSRWdYWjUzM1JLYnlmaFBYZnNMRUFXTjg1clM4OWR5VVRjclJ3NzAtTHQwcXQ4azdHX1JBNExCZw?oc=5",
-   "outlet": "Gig Em Gazette",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T23:13:04.000Z",
-   "first_seen_at": "2026-12-01T00:41:03.507Z",
-   "sources": [
-    {
-     "outlet": "Gig Em Gazette",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbEp6ZWpEOGV3WkJhdzRidjZDUUxwV1RaWnN2SkJab21oM3lYTGlYWndycU5aUWhRYWtkUzVxa1U1VTVINkYxWWY5MFNzMy04NnVFTWo0YmhEWU1yN3hTUU1GNWl1aGdsM3pTWndIbDl5R2ZSRWdYWjUzM1JLYnlmaFBYZnNMRUFXTjg1clM4OWR5VVRjclJ3NzAtTHQwcXQ4azdHX1JBNExCZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcENBTHQxZVJDYUJvYjRGNEpXS213WFZjMmp4RUFqN0dmT3BVMkRYRnZhV1lyNWg3RFdKTG9CelZVZWFKTWtlSHIyQ2stc3ZOdUN6QjZnYnN4M3hDNXRQQ1NMRTAxbGZFRFA4eDA5ZG1SNnNraF9lQXNYLXRacmdyRS1YVWw2ZDFBUG84dUVOTVk2N1Z1UmV0ZUQ1dW40TjNPSlVYeFZSWQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOakVtRk1OY0xpM1FaUFBiXzVKTUZDSlJzZE1ZNGkwSDVYU0xoTklvNjFwdHVVYTBLMUI2Mm56ZlMzZXdzaGlHQ1NXZWdkYW85NzZaQlFpZWlfRXU0T1N5dnhhUTRmSGRNNUpTUWlMVFZNRl9jcUVNdHdBVkcyQ3ltejREVDlOYkVMcU5hS0hUT2tQTHVQRDZxMlFvSG1IVGt2R2tQVGhfSTUydTRtTU1sWWdJQWYzOUQ4X29vZjVILXkycVdBVmpmYURYYlRWRVQ2aWVaR1ZwN1hNU3B5ZVVOTmdCNmdMaUhWRGh2RUhnTzM0dDJZRnNfbWhucG9zY0paN2FYLUV2SU80SzREbHA0VVA1SW43UQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Athlon Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdm9CMy15S1o0cTNqVVhXaVRVcVpmTTIzZU5iVVlHNk1uU0hSVVAtaVZOUHBzcjlyQmVQZFk4Y0IwRlJQcGZRTkRnMi1WZl9OVHdtQkxLSmpldW1vN1Vma2hzZmV0SlNhWVBVcGt0Q2Y0a2oydXR5V2ViZlUxM0wtYTRmVjJmT0VKZVFGcmJlb1hlQ1dyTW14c0FwZGdvN1BldFE?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4870971",
-    "name": "Marcel Reed",
-    "team": "Texas A&M Aggies",
-    "team_short": "Texas A&M",
-    "abbr": "TA&M",
-    "color": "#500000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
-    "pos": "QB",
-    "jersey": "10",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870971.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4870971/marcel-reed"
-   }
   }
  ]
 }
