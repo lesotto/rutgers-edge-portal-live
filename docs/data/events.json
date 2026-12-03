@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "8440d9fa4dce3db7",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Scarlet Knights Transfer Portal",
+   "url": "https://atozsports.com/cfb-roster-builder/teams/rutgers/transfer-portal/",
+   "outlet": "atozsports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T06:58:44.640Z",
+   "sources": [
+    {
+     "outlet": "atozsports.com",
+     "url": "https://atozsports.com/cfb-roster-builder/teams/rutgers/transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "d8845e779e628573",
    "type": "rumor",
    "player": null,
@@ -18375,34 +18398,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144959.png",
     "url": "https://www.espn.com/college-football/player/_/id/5144959/drake-lindsey"
    }
-  },
-  {
-   "key": "c5cca61d1e4209ad",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Texas A&M Losing Tennessee Transfer After Just 1 Season",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQanJsRkcxSXpObGdrdWRKNWxzc2hHU2F2LWQtblZNYjFGaXVyMUUyM1RhR3JhY0pRYmlheWFDM2RYa3VtaTlMWnV6RHhYQzNQMnZyNXltY3JQdnZQME1FbThMQURRNHNDSUV0TkU0TUZoUm1Lc0ZUUWZNUS1uWDdSeWVUV2JnMzFNWVRvNDc2b0pTME9zSi12UlhMOUpTaFZaeTQyOA?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T20:34:02.000Z",
-   "first_seen_at": "2026-11-30T21:41:03.783Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQanJsRkcxSXpObGdrdWRKNWxzc2hHU2F2LWQtblZNYjFGaXVyMUUyM1RhR3JhY0pRYmlheWFDM2RYa3VtaTlMWnV6RHhYQzNQMnZyNXltY3JQdnZQME1FbThMQURRNHNDSUV0TkU0TUZoUm1Lc0ZUUWZNUS1uWDdSeWVUV2JnMzFNWVRvNDc2b0pTME9zSi12UlhMOUpTaFZaeTQyOA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2lYUXRmRDRTM3RkNUZDc2FfRlg3YnQ4Qm9EOHNValloUzJFVC1UelVaYnNVNkJJdGdXLUYyWUJvd2tzYzhRbm81TnVsT2NjLUN4aVZ6aThRRG5jZGtlQW5iblVQdkpqeFViWGRaZjdLaWZpaEd6TkwxM3Raa0wtZ01SWWJ4TlFRS0RIbGRmeVlCdkJ3d0hSU0FvdFFIR3VM?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
