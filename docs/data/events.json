@@ -1,12 +1,58 @@
 {
  "events": [
   {
+   "key": "7e032a3ddc4ca976",
+   "type": "news",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "App State 50-Catch WR Makes Transfer Decision",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcFZYZ2RDc3otUDVoNXRhS1VjNGViRmZvcDJJMnlaU2lQVVRJVzF0M1FBMjgzREIwWEJIZEstd3ROZGgxTHZNNG5oSDM5a2dVWHpUeDUycFl4V0RwSFpWZUExeXNQMXFYSURxbGJsc01MZmFZb0h4eWdWQV9FTkJCcDdQRTdTc3VwZ2ExNWthWHo?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T02:15:46.000Z",
+   "first_seen_at": "2026-12-03T03:08:25.145Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcFZYZ2RDc3otUDVoNXRhS1VjNGViRmZvcDJJMnlaU2lQVVRJVzF0M1FBMjgzREIwWEJIZEstd3ROZGgxTHZNNG5oSDM5a2dVWHpUeDUycFl4V0RwSFpWZUExeXNQMXFYSURxbGJsc01MZmFZb0h4eWdWQV9FTkJCcDdQRTdTc3VwZ2ExNWthWHo?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a160661298dd6c49",
+   "type": "committed",
+   "player": "Isaiah Alvarez",
+   "position": "DL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Isaiah Alvarez can't wait to represent New Jersey in the Big Ten, believes in the direction of Rutgers",
+   "url": "https://247sports.com/college/rutgers/article/isaiah-alvarez-cant-wait-to-represent-new-jersey-in-the-big-ten-believes-in-the-direction-of-rutgers-293777322/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T03:08:25.145Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/isaiah-alvarez-cant-wait-to-represent-new-jersey-in-the-big-ten-believes-in-the-direction-of-rutgers-293777322/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "684c111f98160dc7",
    "type": "entered",
    "player": "Another Texas",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Another Texas A&M Defensive Back Enters Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3hDNG5MWWYyblVTNHo1VTE2VjQ5VkVFVVhZREt5WUZTMWpJSDFTbFYwLWdQeFhjX0V1dGRtajVEWEdlU0JwMThyUDlnTG9ObEo2TnFPU04zeTNuU1VqNWthaFlRSWx3dmRWQ3hoNENwZF8tWURubVZMYVpLdFJOb1kyRzZWTmYwV0tQZm9jRmxHVlltUHZtRm82WQ?oc=5",
    "outlet": "Sports Illustrated",
@@ -20,6 +66,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3hDNG5MWWYyblVTNHo1VTE2VjQ5VkVFVVhZREt5WUZTMWpJSDFTbFYwLWdQeFhjX0V1dGRtajVEWEdlU0JwMThyUDlnTG9ObEo2TnFPU04zeTNuU1VqNWthaFlRSWx3dmRWQ3hoNENwZF8tWURubVZMYVpLdFJOb1kyRzZWTmYwV0tQZm9jRmxHVlltUHZtRm82WQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/tamu/football/another-texas-am-defensive-back-enters-transfer-portal",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -2327,6 +2378,11 @@
     {
      "outlet": "jacksonville.com",
      "url": "https://www.jacksonville.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "newsherald.com",
+     "url": "https://www.newsherald.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
      "source": "Perplexity Search"
     }
    ]
@@ -18358,71 +18414,6 @@
     "jersey": "1",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079653.png",
     "url": "https://www.espn.com/college-football/player/_/id/5079653/demond-williams-jr"
-   }
-  },
-  {
-   "key": "32d58fd931cedf03",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Minnesota Football Transfer Portal Tracker: Live Updates, Additions, Departures",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3hhMUNNQ3dOaHhVdXIxN0JDS3NlT19GYVZOVVRLVUFIRFFHU3VaWHcyOEd2X3VFM3hjZmEtdWRweFQwSXVhbS1Vc2JWQlNSVzl5Y204bGpCQ0dab014dHdvaGR1eFhyeWM4cnF6Y3N4UnRKb01jcWVHNkE1azNQakItZzJ1VGZhZ2Fyb3VsbFNMRWNoQnc1SWN3?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T18:34:29.000Z",
-   "first_seen_at": "2026-11-30T21:34:13.946Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3hhMUNNQ3dOaHhVdXIxN0JDS3NlT19GYVZOVVRLVUFIRFFHU3VaWHcyOEd2X3VFM3hjZmEtdWRweFQwSXVhbS1Vc2JWQlNSVzl5Y204bGpCQ0dab014dHdvaGR1eFhyeWM4cnF6Y3N4UnRKb01jcWVHNkE1azNQakItZzJ1VGZhZ2Fyb3VsbFNMRWNoQnc1SWN3?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a02a9831d738218f",
-   "type": "news",
-   "player": "Austin Simmons",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Missouri QB Austin Simmons' best career move: 2027 NFL Draft vs. 3 transfer portal destinations",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlgwLXRDanlWc2huOG90cV9wUDY5SENEQkZrRVgyMkZjZ0pDVnBIcEF5Nl81MHJFUHB1Z3J1NGN2VUd6dEE2bHlaQnVIUGk2bHItRVltOUxsUDh0aWxnUG85UGdpYmRuX1RnN1pCQ1lHT0xkb0RkNXI2S3pXMThzUWh1Unc4UnlMcEZyZzl1Z0xxYVBTcWltQXhrV1IwQmJKeHBEd1Rna0tkSGxPSmI4WE9zUnR6RG1yZVBZcTY2ek9YV2cyNEZGZll5aw?oc=5",
-   "outlet": "ClutchPoints",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T18:11:15.000Z",
-   "first_seen_at": "2026-11-30T21:34:13.946Z",
-   "sources": [
-    {
-     "outlet": "ClutchPoints",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlgwLXRDanlWc2huOG90cV9wUDY5SENEQkZrRVgyMkZjZ0pDVnBIcEF5Nl81MHJFUHB1Z3J1NGN2VUd6dEE2bHlaQnVIUGk2bHItRVltOUxsUDh0aWxnUG85UGdpYmRuX1RnN1pCQ1lHT0xkb0RkNXI2S3pXMThzUWh1Unc4UnlMcEZyZzl1Z0xxYVBTcWltQXhrV1IwQmJKeHBEd1Rna0tkSGxPSmI4WE9zUnR6RG1yZVBZcTY2ek9YV2cyNEZGZll5aw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQczNqOWFXaTFZOXZ5U3loVHAxakd1ZGpkekJIMDY0QmllWnJTaHhzOXNOa3NTSHdSNlY0OUJVM1dKRjdYVzFtNXlsbzBwdXlZVWs4WnA2MkpvREwwMWRvdTZBMTcweEVVQVZ3VXFOZm10VmtoeUVZVTRZSzd2czZnempWTFFUdzZUTDhXN1RGYkY0Ty1WMGtFY0hxOWJTUQ?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141684",
-    "name": "Austin Simmons",
-    "team": "Missouri Tigers",
-    "team_short": "Missouri",
-    "abbr": "MIZ",
-    "color": "#f1b82d",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
-    "pos": "QB",
-    "jersey": "13",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141684.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141684/austin-simmons"
    }
   }
  ]
