@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "110a8d7a4b11716e",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Big Ten recruiting class rankings after signing day 2027",
+   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93064216007?channel=med415",
+   "outlet": "rmb.reuters.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T21:29:36.533Z",
+   "sources": [
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93064216007?channel=med415",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "d0a9a96e291aef4b",
    "type": "committed",
    "player": "Lincoln Fa'alafi",
@@ -1828,6 +1851,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-blake-barnett-293827355/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "themercury.com",
+     "url": "https://themercury.com/k_state_sports/k-state-qb-blake-barnett-announces-transfer/article_4855b492-5647-4c07-9b03-0b7fb9c2d823.html",
      "source": "Perplexity Search"
     }
    ],
@@ -18326,29 +18354,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY2otSkJMajFfUV93b3N3ZUhxSGVjSFpkLWVjdWhCbVBPM2s5VS1ETWlQWUNnRGdNZFVLUTFGdDRGbzdxcVZNeldQWkRabW9qeW1KTmczbV81bGhUWVdnSEUtZXBTYXQxS1QtMm9XUVRzdWk4Wl82RXRrN1htVTJzLTV1LVVvem85OU1LMmh2bWdxaXlBT19TOUpvTGx5NDRuZHc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "dd147ba9672b9626",
-   "type": "news",
-   "player": "Lady Vols",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Lady Vols soccer players hit portal after coaching change",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGdrWFRtMENBRXpnVGNDVjZ5X3pFZFp1cGZ1OTA4dE1DZ2owWTFaVUgzaVR4NGUzcHBUVlJfRndJaTR1LWtmTXh3TVg2ajFuZ0ZoZHRCOXgyRE5IM2daY0NoaFNmQTZHdW5PalhlMEk3bzU2YTZnR2RfZ0picTVJMXRhcGJkX1I1M3R0SVRPZXp0d09jclhUM3M4WU4xVkMxQ3pDU2JJY2VFZGMxVHI2NmFDTXI?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T02:25:16.000Z",
-   "first_seen_at": "2026-12-01T02:31:03.919Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGdrWFRtMENBRXpnVGNDVjZ5X3pFZFp1cGZ1OTA4dE1DZ2owWTFaVUgzaVR4NGUzcHBUVlJfRndJaTR1LWtmTXh3TVg2ajFuZ0ZoZHRCOXgyRE5IM2daY0NoaFNmQTZHdW5PalhlMEk3bzU2YTZnR2RfZ0picTVJMXRhcGJkX1I1M3R0SVRPZXp0d09jclhUM3M4WU4xVkMxQ3pDU2JJY2VFZGMxVHI2NmFDTXI?oc=5",
      "source": "Google News"
     }
    ]
