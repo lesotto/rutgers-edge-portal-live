@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "797d1d62dcf1e1c9",
+   "type": "committed",
+   "player": "Osani Gayles",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Sources: Receiver recruit Osani Gayles flips from Alabama to Washington",
+   "url": "https://www.espn.com/college-football/story/_/id/50668999/sources-recruit-osani-gayles-flips-alabama-washington",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:05:23.000Z",
+   "first_seen_at": "2026-12-03T00:08:25.066Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50668999/sources-recruit-osani-gayles-flips-alabama-washington",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
+   "key": "aeb52011745e8221",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Brown details recruiting approach, SU’s 2027 commits at signing day presser",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFJxNjVFLUwxNVVOSURxY2dEelhMZ2NDT3oxSC00Y05nSTRUcnVacnllZ2FoNjU0amJmVGpuYVBCZ1QzanA3SkhTNklacEhzaU4yZERtSmN2X1l3MngwYmdpdGt4NUtvdXhSX19uQVRfTWFRanprTHd2bzZESVRTX2pONmlzM0NLb0dZajVBNG81M3ZibGhnd0RDRFpwQQ?oc=5",
+   "outlet": "The Daily Orange",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T23:48:41.000Z",
+   "first_seen_at": "2026-12-03T00:08:25.066Z",
+   "sources": [
+    {
+     "outlet": "The Daily Orange",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFJxNjVFLUwxNVVOSURxY2dEelhMZ2NDT3oxSC00Y05nSTRUcnVacnllZ2FoNjU0amJmVGpuYVBCZ1QzanA3SkhTNklacEhzaU4yZERtSmN2X1l3MngwYmdpdGt4NUtvdXhSX19uQVRfTWFRanprTHd2bzZESVRTX2pONmlzM0NLb0dZajVBNG81M3ZibGhnd0RDRFpwQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c4e3f2d223f80eec",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Tarboro to host Edenton-Holmes in 10th straight regional final",
+   "url": "https://wcti12.com/news/local/tarboro-to-host-edenton-holmes-in-10th-straight-regional-final",
+   "outlet": "wcti12.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T00:08:25.066Z",
+   "sources": [
+    {
+     "outlet": "wcti12.com",
+     "url": "https://wcti12.com/news/local/tarboro-to-host-edenton-holmes-in-10th-straight-regional-final",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "3a9e86dc604df6e2",
+   "type": "news",
+   "player": "Maintenance Advisory",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Maintenance Advisory: Server Migration and Changes to Map Layer Endpoints",
+   "url": "https://portal.midatlanticocean.org/news/maintenance-advisory-server-migration-and-changes-to-map-layer-endpoints/",
+   "outlet": "portal.midatlanticocean.org",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T00:08:25.066Z",
+   "sources": [
+    {
+     "outlet": "portal.midatlanticocean.org",
+     "url": "https://portal.midatlanticocean.org/news/maintenance-advisory-server-migration-and-changes-to-map-layer-endpoints/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "54a99047b090affe",
    "type": "committed",
    "player": "Sam Ngata",
@@ -628,7 +720,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Purdue Football 2027 Transfer Portal Tracker",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR2dxQ3duU29kQ2VSeHhkcFlheWl2ejdoNGJjVUVwby03N0JqVFF0anVkeUlhdmNoZHpwWnh5MzVRQmRlOFF1UlJGZ1pWTTBLWlkyRjBHaEI4bVBtZzBoc2lvUU1xWGZma0tUTWs2TmNMQnFVMEVVRnFMczJjcVU5Ymp3NEtWclB3TW56ajd3WVc?oc=5",
    "outlet": "Sports Illustrated",
@@ -642,6 +734,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR2dxQ3duU29kQ2VSeHhkcFlheWl2ejdoNGJjVUVwby03N0JqVFF0anVkeUlhdmNoZHpwWnh5MzVRQmRlOFF1UlJGZ1pWTTBLWlkyRjBHaEI4bVBtZzBoc2lvUU1xWGZma0tUTWs2TmNMQnFVMEVVRnFMczJjcVU5Ymp3NEtWclB3TW56ajd3WVc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/purdue/football/purdue-football-2027-transfer-portal-tracker",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1373,6 +1470,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSHcyN0paTS11UHBFUUp5a0xCM29qWnRMVGdiaVhqYnFTOThuSTdMY0N4cjN0emN4WTl4RlM2ZVl1bHNWa09OeUhqSFNzdXpxaFE5a2pGMkFoU0w5NDU1SWhBVktBZm85MjRNTFZFZWFBbjR6X0xYVFNSN3J0YlhFYnJlODVzOWtZcTlLbUcxVGw1Qkh3LWN3YzRuQUFVTVpkYXVnbEJnSWdVN1ZxQmZ3aWJjUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/vanderbilt/football/vanderbilt-quarterback-blaze-berlowitz-enters-transfer-portal",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -1865,6 +1967,11 @@
      "outlet": "nbc4i.com",
      "url": "https://www.nbc4i.com/sports/sports-illustrated/fd05c946/projecting-every-power-4-college-football-teams-quarterback-situation-for-2027/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "cbs17.com",
+     "url": "https://www.cbs17.com/sports/sports-illustrated/fd05c946/projecting-every-power-4-college-football-teams-quarterback-situation-for-2027/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1972,6 +2079,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/article/olivier-leonard-rutgers-scarlet-knights-commitment-signing-day-2027-293755248/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelJqNzEtTWJleEh0RmlBWk1fLTk4Z04zcFcwTm1aYTFsRmlxWENoaXdBTHlSeWVGeUg5N250alpQS2pLRkUzVUdRX2lqXzVSQ0lfb1ViN2M1TkZ1T2JuNGFZbUE0ekQtUWVBajVncmxETnVkVHhCczZFYXZzMWdzamZOSTlMYUY0OVZyaVlpZXk0RzZSd2c3SXJWckgxWVVQV3BhVjVXOHB2dENQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -2256,6 +2368,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWlBOdl8zcFFlZmdyRjBNYTFzMVo3dkhsZHF6M2VYcjdTMndYYjMxRlhVSklpS3NYcVBJWlV2bU1lSjNwT3dheWlEcFVaak9tTmtZc3lSc25CYi12Vld5TVBaV2dNaXp3WE5rVy1hTExfZGs1dmJMOWQwckxDRmxJTG1HeXhkeEtwSEVZcDJKTkZvVk1DZ2pja2FyZw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "fsuwire.usatoday.com",
+     "url": "https://fsuwire.usatoday.com/story/sports/college/fsu/football/2026/12/02/fsu-football-transfer-portal-qb-option-marcus-stoles-enter/93046988007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -7120,6 +7237,11 @@
      "outlet": "Hail Florida Hail",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUWllVU9NLXJCM0JqdUJaM1N0aWxzTFBYaGRTME9PRVRsQmlwM2ZEZnZqZGd3ZWlGTmZsN0Mwb01qelZrQnRPMGNBbk81d0JBcmdSeDBCc3RrZjFZeE80TUVaWmE4cnVkeHppeFlzWlJLYnVFNmcxWUxsZnIzRTRrYTlnVnFlYlBtTXhWNGQ3SUcxN0hfelVaY3hhdXNEVlU1OWRtRW14TjN1YXJmVEd5bjJ6NUFTdGc4bENjYzMtblk5LXJFVUJPVXloNjY?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/florida-jon-sumrall-set-lose-220144283.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18258,132 +18380,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5122553.png",
     "url": "https://www.espn.com/college-football/player/_/id/5122553/peyton-lewis"
    }
-  },
-  {
-   "key": "6d8f2dd5d2f79181",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan Wolverines Land Disappointing Transfer Portal News",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcDFIMkhoSkxHMUp3UmFTa2hCS0czLWhyYTFUaDBtazhhdmZ5Q1AzMDJSaGlXT0ZBTnMzTDJWMFNaNlBaNDFJS0NkRmJTMUlBNXNIRlQzT0xBSU4tTjExSHQ2SDFDTFNiWVFiVWF5QTFLdkd3OXV5XzN2Z2JlZmpNbG1Rc05IVzN4Q1pHODA3LVdXR2JvOVh6RTB4NTZTcFBPNDNsbW93amlLdWJIWWtZNE9mVDV5TTdoUF9qQmRsMUw4R0dXSFNVb0lB?oc=5",
-   "outlet": "Yardbarker",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T18:10:38.000Z",
-   "first_seen_at": "2026-11-30T21:19:18.049Z",
-   "sources": [
-    {
-     "outlet": "Yardbarker",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcDFIMkhoSkxHMUp3UmFTa2hCS0czLWhyYTFUaDBtazhhdmZ5Q1AzMDJSaGlXT0ZBTnMzTDJWMFNaNlBaNDFJS0NkRmJTMUlBNXNIRlQzT0xBSU4tTjExSHQ2SDFDTFNiWVFiVWF5QTFLdkd3OXV5XzN2Z2JlZmpNbG1Rc05IVzN4Q1pHODA3LVdXR2JvOVh6RTB4NTZTcFBPNDNsbW93amlLdWJIWWtZNE9mVDV5TTdoUF9qQmRsMUw4R0dXSFNVb0lB?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "b512bccc7e2406bf",
-   "type": "entered",
-   "player": "Keyshawn Robinson",
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "West Virginia cornerback Keyshawn Robinson plans to enter NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzR5eTNsdHNNbEpXVXk1UWxQVUtqT3JXakdDUkU4VGFmSVozeXZYbzN4WHhWRHBQTjdLb1BQZGtTVzlLT2Y3bnNBWTMzZmNER0JGU29FamNsNWxuTEl6ckZlcloxR1NndTE5M1NXRmJYeTBUY3JEM1BNcjRTRy1WNXZ3bkdEVUZiOTM5SVhUa1FYSWN4NnEzYWlGaWxjQTNtQWZmdGM4QQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T21:06:10.000Z",
-   "first_seen_at": "2026-11-30T21:06:10.000Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzR5eTNsdHNNbEpXVXk1UWxQVUtqT3JXakdDUkU4VGFmSVozeXZYbzN4WHhWRHBQTjdLb1BQZGtTVzlLT2Y3bnNBWTMzZmNER0JGU29FamNsNWxuTEl6ckZlcloxR1NndTE5M1NXRmJYeTBUY3JEM1BNcjRTRy1WNXZ3bkdEVUZiOTM5SVhUa1FYSWN4NnEzYWlGaWxjQTNtQWZmdGM4QQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeko2YWE2THA5X3lvZU1neDQyR3ozYmRFdVlGbUtKR1ZCZG1WUE1WTDdRUDd1MWVYc1hUYWgzMUc3ZWV4SFBCTmk2Y0xxYzRsZHJxV1dqelpMWl95S1NUbmlINU9YMFdtSnBkLURyUU00STVNaUFpb3NkbmJCY1NxVVlkUlFOaTM1VHBLVzNtOG1yQTIyWjkwRjBvenhmVjhxWFJ1ODVLZFpWc25LRVZhX0l1SmJja0g2Z1MxWQ?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5142260",
-    "name": "Keyshawn Robinson",
-    "team": "West Virginia Mountaineers",
-    "team_short": "West Virginia",
-    "abbr": "WVU",
-    "color": "#eaaa00",
-    "alt": "#002855",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-    "pos": "CB",
-    "jersey": "20",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5142260.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5142260/keyshawn-robinson"
-   }
-  },
-  {
-   "key": "d96dad6831718f5a",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Transfer portal preview: Who are the most important players Gophers football must retain this offseason?",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbUF2ZkwyRHVHdHRGVFlleEZEU3VJdTlrSGI5NGNJS09xTm5qcUpfWFl0TXdrLXBER3lrLXVwR0pyS2ZjSVZkUWNFU1IyLUNvNVFOeXRPU1J5R3dMYnliNHJMcEpwa1FYa1RkbXo4WEVKUjRQNlIxZ2JkcTdaa003QzhfWTA3aUowQ0RNSDBxOW1keWlhMGFrQm52OXNsR05xOUMwN0ZCc2RPa2N5ZmpKZDAwTzBYMWEtM2RuZ1o4UU5iQkYzWTJvVmprdHEySTFQM0VFMlJpeEFnLVQzRTNn?oc=5",
-   "outlet": "Bring Me The News",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T20:29:48.000Z",
-   "first_seen_at": "2026-11-30T20:29:48.000Z",
-   "sources": [
-    {
-     "outlet": "Bring Me The News",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbUF2ZkwyRHVHdHRGVFlleEZEU3VJdTlrSGI5NGNJS09xTm5qcUpfWFl0TXdrLXBER3lrLXVwR0pyS2ZjSVZkUWNFU1IyLUNvNVFOeXRPU1J5R3dMYnliNHJMcEpwa1FYa1RkbXo4WEVKUjRQNlIxZ2JkcTdaa003QzhfWTA3aUowQ0RNSDBxOW1keWlhMGFrQm52OXNsR05xOUMwN0ZCc2RPa2N5ZmpKZDAwTzBYMWEtM2RuZ1o4UU5iQkYzWTJvVmprdHEySTFQM0VFMlJpeEFnLVQzRTNn?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORFlhZkdhLTRCY0p2WllWRm1SNEJGeEZ2RjVSdnV0bURWN2cwRjlOR0JBVnh2ZHp6NnhsaW5VYWh1V1dJTXZvMjAzNWFjX0c5eWtSeHl2VFhFYWd0WjdkallxZ1RNMnZYTmJiUUF4Uk04T3NqTjJ4NU52QmFoekNDTW5qZ0JoVUg3c3lvQ1VnTlQ5M3k5ZGRzT3pweUp4NnFCQW14MlVibHRsbEMybmZCS0tMSHF6VDJHLUN0ekJ4SHFuTlg0WlFrMl9RWHRvZ05iNVBGVml6THRMMVJWUTN1Rm5USnd0Z2FhcFJIdVRzN1dFSjVaVFI2azZRdw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaWRjLUt0WFZJYmxUMVN6QllFLUNZb1RXbmVSYUJsYmloM3ZUZTZhb3hwM2xCLXhPcW9rNGxJa2llaFktczVJLTNBNmctLXFpWHc1TkV0QVBBZVFsaHVDTll4bmFJMUtMQ2F1UjlnNjg3am51dWw1SDkwci0wOWNXMkRyVTJiX3ZORThfZ2wwVzFVNlN6WkowNHk1U0k4VjU5YmRsSXVOcw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "3acb8981ee0fafb3",
-   "type": "committed",
-   "player": "Moses Poku-Kankam",
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "What did Rutgers commit Moses Poku-Kankam think following his game-day visit?",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa0N3RS1fUnJ2Q0NvQ2d5ZnBnZUtrYW5VcVgxdnZobGZGVnBvbl9FYVp3b0l2RnZ6U2pRV05IMXc2aW5qek85QS1iMUFaTmNzeFQzMEE2Y0JoVGNZUHFJOTNWOUpfRTFTeXZrLVNkWWV1ekJMVnVXakc5TGQ2b3lWenZLWHd6WVlUTUdvZDMxWkFRNVFHQWtYSVEyLUtoNGdJZ0tRX3lMejB3dm5xX0czZmNpemx4V1FuNl92cWozeGUzYk9XMWlOYkFHQ2V6MFUyT0NERmwzRlF2QQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T20:04:56.000Z",
-   "first_seen_at": "2026-11-30T20:04:56.000Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa0N3RS1fUnJ2Q0NvQ2d5ZnBnZUtrYW5VcVgxdnZobGZGVnBvbl9FYVp3b0l2RnZ6U2pRV05IMXc2aW5qek85QS1iMUFaTmNzeFQzMEE2Y0JoVGNZUHFJOTNWOUpfRTFTeXZrLVNkWWV1ekJMVnVXakc5TGQ2b3lWenZLWHd6WVlUTUdvZDMxWkFRNVFHQWtYSVEyLUtoNGdJZ0tRX3lMejB3dm5xX0czZmNpemx4V1FuNl92cWozeGUzYk9XMWlOYkFHQ2V6MFUyT0NERmwzRlF2QQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/rutgers/article/what-did-rutgers-football-commit-moses-poku-kankam-think-following-his-game-day-visit-293613795/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
