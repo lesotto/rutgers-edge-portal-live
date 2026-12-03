@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "11027b7db7c8b3fe",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "PODCAST: What did we learn about Penn State's transfer portal class this season?",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2F3YXc4M1J4R1EwcGRIVUVPUlV3YVRBWVF4VkZtVGlkNEUzX3RoNk85d2FJQWliM08ycmlMbzZLV3U2QU4zakdXMXlMNWluWEh0eEtpOC12bEhiUGQ0TUVINmV0UE14a1FQRVVkUzVkMzdzdnpNRWN3eEhEcGpGZlZyRTNRZ1ZfenRSeVhJenpBTW5Ec0lpUXhxWWtvUzVyc1VvbGhEUFc3OWFacmNMOVZ1Q25VQ1ppYnc?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T18:11:21.000Z",
+   "first_seen_at": "2026-12-03T22:29:36.852Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2F3YXc4M1J4R1EwcGRIVUVPUlV3YVRBWVF4VkZtVGlkNEUzX3RoNk85d2FJQWliM08ycmlMbzZLV3U2QU4zakdXMXlMNWluWEh0eEtpOC12bEhiUGQ0TUVINmV0UE14a1FQRVVkUzVkMzdzdnpNRWN3eEhEcGpGZlZyRTNRZ1ZfenRSeVhJenpBTW5Ec0lpUXhxWWtvUzVyc1VvbGhEUFc3OWFacmNMOVZ1Q25VQ1ppYnc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "da7fb6af063dd320",
    "type": "entered",
    "player": "Larry Porter IV",
@@ -5165,6 +5188,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbW9yMzRfMzZRN2JyYnIwbnVGVkVmN0F4TG9ZcFhkc191QmhkdjZHeTAzWi1nNXViLXRFdy1mQnlZUDR5eDhKVnFxUGlVaEJzcm5pTl9lS2RleEJGbVRfWjZaRkdWNkFCbFQwRFotSi1RUzAwV0VWV0Q4OXlJTlZxS2FubEYweFlXQUNYVF95VGNiZWU2dklJcVRaSVZWQQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmFRTk5VWkQ1SDFkem92LUk5VVBIeFEyTjN2VFlNaW5LT29NeG1FdXNpMHY0akJNWHN2b0hoNFRBeDBTVndaUDNTb2laLWFJbkJiTzlfaTJOVzhwdE56RGxBbDZBNkcwRExPVXpGVjlFWXFUUmktZXhoVHNQaTlQZVQzckVfUUlLR0Rydlp5emxZazFyLVY2WVdMR0M0c2YxcEFzY3R2TQ?oc=5",
      "source": "Google News"
     }
    ]
@@ -18390,29 +18418,6 @@
      "outlet": "tucson.com",
      "url": "https://tucson.com/sports/college/football/wildcats/article_aff747aa-7753-40d3-b6f0-b53bdc66d1a6.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "dc15e6d4b535420f",
-   "type": "committed",
-   "player": "Reveals New",
-   "position": "LB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Top WVU Football LB Commit Reveals New Mentality After Staff Dismissal",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQclZ2M0t0dW1PdHBnR1ZWVTJEUm9zRnZEeE9ZTnhjemo5d0hrNWg1MFR0ZFVYSnY3akdjbklyU3V0NVVCaElNSjV1NlU2UTd2cEdqQzVKVElZSEppVkdqLTlObkY4TUsxWndCa3NMN1lQM0hMV0JpSzdMRnNPampyNXQ2OUM5LU92RDl5QlFrMVByY2I2YldWV3laOA?oc=5",
-   "outlet": "WV Sports Now",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T16:05:24.000Z",
-   "first_seen_at": "2026-12-01T03:51:17.102Z",
-   "sources": [
-    {
-     "outlet": "WV Sports Now",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQclZ2M0t0dW1PdHBnR1ZWVTJEUm9zRnZEeE9ZTnhjemo5d0hrNWg1MFR0ZFVYSnY3akdjbklyU3V0NVVCaElNSjV1NlU2UTd2cEdqQzVKVElZSEppVkdqLTlObkY4TUsxWndCa3NMN1lQM0hMV0JpSzdMRnNPampyNXQ2OUM5LU92RDl5QlFrMVByY2I2YldWV3laOA?oc=5",
-     "source": "Google News"
     }
    ]
   }
