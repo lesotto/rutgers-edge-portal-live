@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "f8d1389f7603ab19",
+   "type": "news",
+   "player": null,
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Auburn 2305-Yard RB Leaving for Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/auburn-2305-yard-rb-leaving-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T19:29:19.704Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/auburn-2305-yard-rb-leaving-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "2a5df2b9001d05e6",
+   "type": "entered",
+   "player": "Nick Saban Only",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nick Saban's Only Legacy Recruit Enters Transfer Portal After Being Dismissed by Kalen DeBoer Over Multiple Arrests",
+   "url": "https://www.essentiallysports.com/ncaa-college-football-news-nick-sabans-only-legacy-recruit-enters-transfer-portal-after-being-dismissed-by-kalen-deboer-over-multiple-arrests-dre-kirkpatrick-jr/",
+   "outlet": "essentiallysports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T19:29:19.704Z",
+   "sources": [
+    {
+     "outlet": "essentiallysports.com",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-nick-sabans-only-legacy-recruit-enters-transfer-portal-after-being-dismissed-by-kalen-deboer-over-multiple-arrests-dre-kirkpatrick-jr/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "81323e3c912e5ad5",
+   "type": "entered",
+   "player": null,
+   "position": "CB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "In-State Native, WVU Football CB to Hit Transfer Portal",
+   "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3kuiwtpp22m",
+   "outlet": "@mountaineersfandom.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T23:17:40+00:00",
+   "first_seen_at": "2026-12-03T19:29:19.704Z",
+   "sources": [
+    {
+     "outlet": "@mountaineersfandom.bsky.social",
+     "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3kuiwtpp22m",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
    "key": "1b47b13b507535c9",
    "type": "entered",
    "player": "Corbin Laisure",
@@ -43,7 +112,7 @@
    "player": null,
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Auburn running back enters the transfer portal after one season on the Plains",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2pwOFYwOHJEUVlQRUt4TVVaUXpnR1k4cy1qblZRX2pEYlBSeTFHbjJpbEdtbkZHN1pxU1NhM0RQSF9mSWNPRmR6YkRzZ3J5b3hlazZ2aDBJLWxRN2NvSENJdmJTXzYwTEFEZ0JkcXlvdzByZXhiYnBrQnhKSm51M1Q0RVRiSXlzbUdUR19ld3kwOVJRLVNhckNYT2FPcnBlaFU2QjZMUzZoNjhYTUdNakRscVFUWlVUam0zUmV0MTdMQQ?oc=5",
    "outlet": "AL.com",
@@ -57,6 +126,11 @@
      "outlet": "AL.com",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2pwOFYwOHJEUVlQRUt4TVVaUXpnR1k4cy1qblZRX2pEYlBSeTFHbjJpbEdtbkZHN1pxU1NhM0RQSF9mSWNPRmR6YkRzZ3J5b3hlazZ2aDBJLWxRN2NvSENJdmJTXzYwTEFEZ0JkcXlvdzByZXhiYnBrQnhKSm51M1Q0RVRiSXlzbUdUR19ld3kwOVJRLVNhckNYT2FPcnBlaFU2QjZMUzZoNjhYTUdNakRscVFUWlVUam0zUmV0MTdMQQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "al.com",
+     "url": "https://www.al.com/auburnfootball/2026/12/auburn-running-back-enters-the-transfer-portal-after-one-season-on-the-plains.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18201,94 +18275,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHBZYUVGRzJjQjVSLW41dDJFLV9DZjB3SVo1Vjg3a0NUZU5zRlcyNG1uekFGaHRSby1ad1BsZVFVUmNRa1dCX1JUczNyZTBoQXkxZHhmdzJiUHdoYTlWLTZqYkJTTTlPQ1BreW81WDExR2JHclhubzV6MXl6NTdoVGgwaS1iZzBfb0JDVXQtS2VyZ1hlLUMySTdOc1hZQ25zQVgzbHlRWG1LOFhab2t3?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8a82dce9a5998b79",
-   "type": "committed",
-   "player": "Jaden Jefferson",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Hawaii QB commit Jaden Jefferson's recruitment has exploded and National Signing Day is coming fast",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQUZRUkhLOU9MWFh1aElGYTgyQ01rT09RcGc0ekFQVkljZnFGRE9FNlJPc1hxeTFqNXU5THczQm90WjItU2pNdHgtdF9ZdUpRWFN4LWdmcGlMcW14ZUNMbGdsb2V3N0NIUGllN1A2UXVBN1JLQUZWejVhMmN1Zk15SE54dTJzbC1lZ0s3c1BlSGVBS1diU0Y0d1VRYUYySXJ2anVONDZJMkdJVmw3dmwwNU9sMXQ1UC1mNVZwQTlHMkZWUQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T18:38:50.000Z",
-   "first_seen_at": "2026-12-01T01:31:04.136Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQUZRUkhLOU9MWFh1aElGYTgyQ01rT09RcGc0ekFQVkljZnFGRE9FNlJPc1hxeTFqNXU5THczQm90WjItU2pNdHgtdF9ZdUpRWFN4LWdmcGlMcW14ZUNMbGdsb2V3N0NIUGllN1A2UXVBN1JLQUZWejVhMmN1Zk15SE54dTJzbC1lZ0s3c1BlSGVBS1diU0Y0d1VRYUYySXJ2anVONDZJMkdJVmw3dmwwNU9sMXQ1UC1mNVZwQTlHMkZWUQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Arizona Sports",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQThncnZ1eld0Z2VDOGRsVXB3NE5CVjZfSzlPdHhKSnBra2FGb185eG95ZlZVbERkOU1CVElPSjM2S0lJN2w4em8ya2t3OG45cS0yTzNtQkxVd2hxRkZQcDJka1RzR3FOdnRNUWl2aFNHMzZlVy1iS2hJLVMyZDUwbVByZDdJaW80aXBLY055elhFUQ?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5215379",
-    "name": "Jaden Jefferson",
-    "team": "North Carolina Tar Heels",
-    "team_short": "North Carolina",
-    "abbr": "UNC",
-    "color": "#7bafd4",
-    "alt": "#13294b",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
-    "pos": "WR",
-    "jersey": "24",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5215379.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5215379/jaden-jefferson"
-   }
-  },
-  {
-   "key": "33ad7e444bb7c24f",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "3 former Texas Longhorns who realized the grass wasn't greener in the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVo2SkYyLTFseXVLdVJsSUlfZkZpUzVtMEFINW44cVJGYkstSU9JS1lBZUJGRW84SW5jWjZWdGZ2RmxxRGdoVEJ4aWxTbDZCZk9PMEFNeHJjM250MEl2RjhEcmQ4S0FuMFMxc3dsRGVJaTVFcjR3MF83R0tnM2FLU0NJbGt2TktQQ1BRcG5ka2g3V2dKbWxGS0NjWWtkb0U2NFVyTHJNNA?oc=5",
-   "outlet": "Hook'em Headlines",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T18:00:01.000Z",
-   "first_seen_at": "2026-12-01T01:31:04.136Z",
-   "sources": [
-    {
-     "outlet": "Hook'em Headlines",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVo2SkYyLTFseXVLdVJsSUlfZkZpUzVtMEFINW44cVJGYkstSU9JS1lBZUJGRW84SW5jWjZWdGZ2RmxxRGdoVEJ4aWxTbDZCZk9PMEFNeHJjM250MEl2RjhEcmQ4S0FuMFMxc3dsRGVJaTVFcjR3MF83R0tnM2FLU0NJbGt2TktQQ1BRcG5ka2g3V2dKbWxGS0NjWWtkb0U2NFVyTHJNNA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "138ab802a6f2a312",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "South Carolina loses local four-star commit ahead of early signing period",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUd2dHVpSEFFNFRFaDUzRlJ0cXdtdE5ZTVVzaUp6d1NuMDhMZWJfQ1M2dDRBM0VvQnEyUmV1VmZDMkFMMkNUbC1LX3pMR3Z0WFc1U2ZzR2pwNmtiTUpGM0ZXZ1pYV2xBVDBXTGw3VWExUjgwd2Qzdm5zdW9EbV94YXRUeEpaZDJBQlNwcFZaTWg3QmM5UzY5QWptV3k1emhvWFVwakZ5eUhDNmhHOFRMOTRieGxsa2c?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T15:05:01.000Z",
-   "first_seen_at": "2026-12-01T01:31:04.136Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUd2dHVpSEFFNFRFaDUzRlJ0cXdtdE5ZTVVzaUp6d1NuMDhMZWJfQ1M2dDRBM0VvQnEyUmV1VmZDMkFMMkNUbC1LX3pMR3Z0WFc1U2ZzR2pwNmtiTUpGM0ZXZ1pYV2xBVDBXTGw3VWExUjgwd2Qzdm5zdW9EbV94YXRUeEpaZDJBQlNwcFZaTWg3QmM5UzY5QWptV3k1emhvWFVwakZ5eUhDNmhHOFRMOTRieGxsa2c?oc=5",
      "source": "Google News"
     }
    ]
