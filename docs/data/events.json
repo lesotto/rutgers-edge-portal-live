@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "6e9ad619d80ab0a7",
+   "type": "committed",
+   "player": "UNLV Recruiting Class",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "UNLV Recruiting Class 2027: Commits and Rankings",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhNDRjS3kzSGNFQUpfUnM2SmZXdlBpRmZSVmhad3g3TjZZUnlXRUY2Sl9lQ3FmM3lhb2RwZU5fMldoZlpuVFRxTnlMZU5USUtNN2JGdVRpbW9zb1ZZcFF1bTAzUXlhTHF6R29EZGU2UWhvZw?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T21:26:02.000Z",
+   "first_seen_at": "2026-12-03T19:59:20.319Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhNDRjS3kzSGNFQUpfUnM2SmZXdlBpRmZSVmhad3g3TjZZUnlXRUY2Sl9lQ3FmM3lhb2RwZU5fMldoZlpuVFRxTnlMZU5USUtNN2JGdVRpbW9zb1ZZcFF1bTAzUXlhTHF6R29EZGU2UWhvZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "d7774af235ad4b07",
    "type": "committed",
    "player": "Tranard Roberts",
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Alabama commit Tranard Roberts goes viral for hat toss video",
    "url": "https://www.tuscaloosanews.com/story/news/2026/12/03/why-alabama-commit-tranard-roberts-is-going-viral-online/93069700007/",
    "outlet": "tuscaloosanews.com",
@@ -19,6 +42,11 @@
     {
      "outlet": "tuscaloosanews.com",
      "url": "https://www.tuscaloosanews.com/story/news/2026/12/03/why-alabama-commit-tranard-roberts-is-going-viral-online/93069700007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "montgomeryadvertiser.com",
+     "url": "https://www.montgomeryadvertiser.com/story/news/2026/12/03/why-alabama-commit-tranard-roberts-is-going-viral-online/93069700007/",
      "source": "Perplexity Search"
     }
    ]
@@ -1367,6 +1395,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmNWRERPOGVjemFFLU1xOG5JWUhqS1dPX1QtVUxSWFlRbGxmTlFDelViOUJFclRtdWhVN1ljODl1dHlGSEw5MEJkVXBoQ1o4d0pEb0s5N1FtV1JfcWE2eDRYUE4ydEFsVDgyTHB3S1IzUzAxOEJwQ3AzOURIVWwwVWhlU25iZGhNWnJCOHE5Vzk1dld6M3RQOHJtd21Jc3V0LWVTYVFpeEgzMFZXOTFvT0FpQjhFTnlzSWFiQmxsQ20?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-blake-barnett-293827355/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18247,34 +18280,6 @@
     {
      "outlet": "Aggies Wire",
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU0Z6Q0VBWEU0NEc5SXVKWnZXY2t4X19IeHRrSFBwTXRUVmpMQS1kYWZkSE1XUEZmc0MyblkxbnVTWTJ3N3BHLW4tNG9mVFJKdnBaaEVVVldicTBLSFFzT3hsdEtnN3lMc0R2eWxiZEZJenlldlN5TndFQjNEMU1LRUVMNEFtZ0lCLTRkdmtNN1Q4X1JoTDM2NHJFeGZ5U3o0ejRLU1ZyU2NpOFEyb3k0Z1ZBOU1xTUVPMWZTVVEyV2dZODdScHdpU3Z0YmlIM19iTDBXbHo4QnVOOHVFdTJxREhheS04MTdOci14QV9RdWE2TDRPSXlOSw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "3cbaa7508c89edec",
-   "type": "committed",
-   "player": "Early Signing",
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Colorado Buffaloes Early Signing Day Preview: Every Commit and Flip Target to Watch",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTUtyNVg2bF9sSmtMUHhnbXRNRmh0ZDItZlRlU3FtSHVLaUJnUHZEZXlsbERNR3R3VVFWZ2NfRTZtMmlSdjJENDllQmZHVkV4NWpVTHFxRllCb29ZdmRCem1NaEUyOFk2eWRJc3JnMklHWGR4c0FnSkc0eWNxR1hyMTdJLU5ENVpNSWJaejl2R3kzeHZGM3FhTk5SRkE4OG41ZFBhSHJyeW9tYWVxWlhibFg1eTlrV3llbDJMVXZGOXV5dWFfRlEyZDZWOA?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T01:00:00.000Z",
-   "first_seen_at": "2026-12-01T01:31:04.136Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTUtyNVg2bF9sSmtMUHhnbXRNRmh0ZDItZlRlU3FtSHVLaUJnUHZEZXlsbERNR3R3VVFWZ2NfRTZtMmlSdjJENDllQmZHVkV4NWpVTHFxRllCb29ZdmRCem1NaEUyOFk2eWRJc3JnMklHWGR4c0FnSkc0eWNxR1hyMTdJLU5ENVpNSWJaejl2R3kzeHZGM3FhTk5SRkE4OG41ZFBhSHJyeW9tYWVxWlhibFg1eTlrV3llbDJMVXZGOXV5dWFfRlEyZDZWOA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHBFT1BGYVZOdi1rckVra1AxRFpvYklSaG9uQXB4OUN3Zkk3OVo4NTdtRnBESk1na1hMaFByamRmc29uSko4NDdmWlJiQkFEVHRISmo5M05GZXo4SWZxc2xqOEs3OGR0Vjh2UFFCcjBTTmNWVzdVTlo0dXRwNk5qdVdjSW5pX1RlY1RJLUV5d29aSk1yLWhIdmNQT05hLVpNbW5ScjNSb0JzemdSamc?oc=5",
      "source": "Google News"
     }
    ]
