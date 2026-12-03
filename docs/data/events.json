@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "38b65332b0453c66",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "WVU Football Transfer and Roster Tracker - Four new additions, one more out",
+   "url": "https://247sports.com/college/west-virginia/longformarticle/wvu-football-transfer-and-roster-tracker-fourth-cornerback-enters-the-portal-293615444/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T13:59:03.249Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/west-virginia/longformarticle/wvu-football-transfer-and-roster-tracker-fourth-cornerback-enters-the-portal-293615444/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "09829f713be21cb6",
    "type": "committed",
    "player": "Micah Fleming",
@@ -18330,29 +18353,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5084293.png",
     "url": "https://www.espn.com/college-football/player/_/id/5084293/kamorreun-pimpton"
    }
-  },
-  {
-   "key": "8a360355c252df49",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "TRANSFER FRENZY: Indiana Hoosiers Must Add BIG-TIME Portal Quarterback Despite High NIL Costs",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNQVVXc2N1bXJXQklqNXlZeFdfeW9MTUROZzctWExvVG9scHA0NGV3U1ctS3VPUDk2Z2ljeUNxR0RpN1QzRldpWUJ0X2RpbVJVOU9wOUhmdEVoeDRKbFZnSmNuU2RXdlNWVy10QlAzWVpfemlMUDFVSjUzTTBlSW1GTXN2X245UDMtMHU0UzVfWHBxcFJCYVhyOVFwb0tlemJoXzFmNWM4MWg1NWZsMEFGdHo4djdHSlAtalZaVDBYaHk5ZDJUMlNYb0xncDFUa3hhd3JpdTdMZVpDS0YzbURKQ1M0SDVkQy11QkxPSW9ocF94NGtlMnRUdFI0VTUtR2diMV9pMlk5a3o3R3M4U0ZYVWFlYjRadVI5LUtTYkFNNUt3Rm1sTTBJ?oc=5",
-   "outlet": "WNEP",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T22:21:00.000Z",
-   "first_seen_at": "2026-11-30T22:31:03.471Z",
-   "sources": [
-    {
-     "outlet": "WNEP",
-     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNQVVXc2N1bXJXQklqNXlZeFdfeW9MTUROZzctWExvVG9scHA0NGV3U1ctS3VPUDk2Z2ljeUNxR0RpN1QzRldpWUJ0X2RpbVJVOU9wOUhmdEVoeDRKbFZnSmNuU2RXdlNWVy10QlAzWVpfemlMUDFVSjUzTTBlSW1GTXN2X245UDMtMHU0UzVfWHBxcFJCYVhyOVFwb0tlemJoXzFmNWM4MWg1NWZsMEFGdHo4djdHSlAtalZaVDBYaHk5ZDJUMlNYb0xncDFUa3hhd3JpdTdMZVpDS0YzbURKQ1M0SDVkQy11QkxPSW9ocF94NGtlMnRUdFI0VTUtR2diMV9pMlk5a3o3R3M4U0ZYVWFlYjRadVI5LUtTYkFNNUt3Rm1sTTBJ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
