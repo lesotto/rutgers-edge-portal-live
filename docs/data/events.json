@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "5916808f90d992a4",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Position by position breakdown of how the 2027 Rutgers recruiting class fits into the roster",
+   "url": "https://247sports.com/college/rutgers/longformarticle/position-by-position-breakdown-of-how-the-2027-rutgers-recruiting-class-fits-into-the-roster--293771169/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T14:09:03.596Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/longformarticle/position-by-position-breakdown-of-how-the-2027-rutgers-recruiting-class-fits-into-the-roster--293771169/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "38b65332b0453c66",
    "type": "committed",
    "player": null,
@@ -18316,43 +18339,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "fb8b792a091f97fd",
-   "type": "entered",
-   "player": "Ka’Morreun Pimpton",
-   "position": "TE",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "TCU senior tight end Ka’Morreun Pimpton will enter the transfer portal, according to multiple reports. Pimpton had four touchdowns this season.",
-   "url": "https://bsky.app/profile/star-telegram.com/post/3n3fk7njwym2h",
-   "outlet": "@star-telegram.com",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-28T20:30:13Z",
-   "first_seen_at": "2026-11-30T22:41:03.431Z",
-   "sources": [
-    {
-     "outlet": "@star-telegram.com",
-     "url": "https://bsky.app/profile/star-telegram.com/post/3n3fk7njwym2h",
-     "source": "Bluesky"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5084293",
-    "name": "Ka'Morreun Pimpton",
-    "team": "TCU Horned Frogs",
-    "team_short": "TCU",
-    "abbr": "TCU",
-    "color": "#4d1979",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
-    "pos": "TE",
-    "jersey": "88",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5084293.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5084293/kamorreun-pimpton"
-   }
   }
  ]
 }
