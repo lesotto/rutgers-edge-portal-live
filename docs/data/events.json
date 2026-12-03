@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "26f0bba364da6bfa",
+   "type": "entered",
+   "player": "Rocket Ritarita",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "MM 12.3: Maryland men’s soccer’s Rocket Ritarita enters transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd2hrUlJqZ19rdThid1BaX2RNcGVmTkdYdlJ2UVoxbUhWbnRvcGc4T05DTEVYY1hKWXNWTWFCTk13LXAzWE5OWEdFcW5HZ0hYQ1FsRUlLOHdqRFVSUW52Ykx4d2NtQXE2NXpkaWIzQU5nWHNOSUlSOXBEcTZfOVhZVk5zSGlDWFFNT3E1Yg?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T11:30:00.000Z",
+   "first_seen_at": "2026-12-03T11:59:03.721Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd2hrUlJqZ19rdThid1BaX2RNcGVmTkdYdlJ2UVoxbUhWbnRvcGc4T05DTEVYY1hKWXNWTWFCTk13LXAzWE5OWEdFcW5HZ0hYQ1FsRUlLOHdqRFVSUW52Ykx4d2NtQXE2NXpkaWIzQU5nWHNOSUlSOXBEcTZfOVhZVk5zSGlDWFFNT3E1Yg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "1db61474e8676195",
    "type": "entered",
    "player": null,
@@ -3569,6 +3592,11 @@
     {
      "outlet": "snntv.com",
      "url": "https://www.snntv.com/sports/sports-illustrated/fd05c946/projecting-every-power-4-college-football-teams-quarterback-situation-for-2027/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "fox59.com",
+     "url": "https://fox59.com/sports/sports-illustrated/fd05c946/projecting-every-power-4-college-football-teams-quarterback-situation-for-2027/",
      "source": "Perplexity Search"
     }
    ]
@@ -18380,29 +18408,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5384830.png",
     "url": "https://www.espn.com/college-football/player/_/id/5384830/emerson-joy"
    }
-  },
-  {
-   "key": "e8a6336b6f1a9c87",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "3 former Texas Longhorns who realized the grass wasn't greener in the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVo2SkYyLTFseXVLdVJsSUlfZkZpUzVtMEFINW44cVJGYkstSU9JS1lBZUJGRW84SW5jWjZWdGZ2RmxxRGdoVEJ4aWxTbDZCZk9PMEFNeHJjM250MEl2RjhEcmQ4S0FuMFMxc3dsRGVJaTVFcjR3MF83R0tnM2FLU0NJbGt2TktQQ1BRcG5ka2g3V2dKbWxGS0NjWWtkb0U2NFVyTHJNNA?oc=5",
-   "outlet": "Hook'em Headlines",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T18:00:01.000Z",
-   "first_seen_at": "2026-11-30T22:21:04.387Z",
-   "sources": [
-    {
-     "outlet": "Hook'em Headlines",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVo2SkYyLTFseXVLdVJsSUlfZkZpUzVtMEFINW44cVJGYkstSU9JS1lBZUJGRW84SW5jWjZWdGZ2RmxxRGdoVEJ4aWxTbDZCZk9PMEFNeHJjM250MEl2RjhEcmQ4S0FuMFMxc3dsRGVJaTVFcjR3MF83R0tnM2FLU0NJbGt2TktQQ1BRcG5ka2g3V2dKbWxGS0NjWWtkb0U2NFVyTHJNNA?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
