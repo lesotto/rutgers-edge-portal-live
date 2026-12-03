@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "b099cc5a6a17802a",
+   "type": "entered",
+   "player": "Sahvir Wheeler",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kentucky point guard Sahvir Wheeler enters NCAA Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdmx5R3FJMUpRMTJLVS1paXA0bURGUjRXMTNHR1QtbmszUk1YZFF3NElNYUxQSERmQW5aVnVhMjNHSUpzZTlLUWpPNlBWcmxxdjFNbWRyMGc3VmpyNENzYUJkWElBSldkUlAtNjNhbEhydUVPVUJoMFhIVUdkT1Y1RjJsX3h6UlZNSGxaX0dIYlN6ZFhOTmV4di1qaC1sLXFmYUlONmloNlpJX3d1V01fRV9QX0d3QQ?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T18:57:37.000Z",
+   "first_seen_at": "2026-12-03T09:59:03.424Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdmx5R3FJMUpRMTJLVS1paXA0bURGUjRXMTNHR1QtbmszUk1YZFF3NElNYUxQSERmQW5aVnVhMjNHSUpzZTlLUWpPNlBWcmxxdjFNbWRyMGc3VmpyNENzYUJkWElBSldkUlAtNjNhbEhydUVPVUJoMFhIVUdkT1Y1RjJsX3h6UlZNSGxaX0dIYlN6ZFhOTmV4di1qaC1sLXFmYUlONmloNlpJX3d1V01fRV9QX0d3QQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "f448065652b889df",
    "type": "rumor",
    "player": "Drake Lindsey",
@@ -445,6 +468,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkllbVBQaDFiVTROMTBGdmQ2WkVqVzFWRFZqUjRib09NMU4wTTQ5Si1paFNTbXJpc0N6VHBhakYwOEhORTNkYlhPUWFRanFoQ0o1LWFTMDdYT0k3MWFjZmprOTRXVGhSM0JRVVBuYVpDc0JzR0dzTlVUbnNjZXRfWTVqemZWdllRQnJjb3VhR25xTEZSVW5vTGJCcno?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "football-techs.com",
+     "url": "https://football-techs.com/story/another-texas-a-m-defensive-back-enters-transfer-portal-f6b224773e/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18367,29 +18395,6 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/arkansas/article/jourdan-butler-arkansas-flips-mississippi-state-football-recruiting-commitment-293623273/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "4195885a5e457af1",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Transfer Portal",
-   "url": "https://www.elevenwarriors.com/forum/ohio-state-football/2026/11/165940/transfer-portal",
-   "outlet": "elevenwarriors.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-11-30T22:11:04.020Z",
-   "sources": [
-    {
-     "outlet": "elevenwarriors.com",
-     "url": "https://www.elevenwarriors.com/forum/ohio-state-football/2026/11/165940/transfer-portal",
      "source": "Perplexity Search"
     }
    ]
