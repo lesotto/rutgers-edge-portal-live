@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "bc48f7bbafbe3d11",
+   "type": "entered",
+   "player": "Women Basketball",
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Women's Basketball Opens Big Ten Play Against No. 19/19 Ohio State - Rutgers University Athletics",
+   "url": "https://scarletknights.com/news/2026/12/3/womens-basketball-opens-big-ten-play-against-no-19-19-ohio-state",
+   "outlet": "scarletknights.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T19:09:19.499Z",
+   "sources": [
+    {
+     "outlet": "scarletknights.com",
+     "url": "https://scarletknights.com/news/2026/12/3/womens-basketball-opens-big-ten-play-against-no-19-19-ohio-state",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "cd375088ebd96036",
    "type": "entered",
    "player": null,
@@ -20,6 +43,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNzYyZWd6emE3T2NuMkNrSFZMWnJfMktISHlhcVFCYk1TdXFMS0dPNUtXcEx4NnZtakZKdV9IVDByN2YzUzd2MGdWSktIM3RNbkpOSTAtRnJmNEhHRlpyU2dZR21IR25aSnE2dWF2aEFMcG5VbHRTZ012Y29PRXJJcVZ1SjNKOGVoUUI1amIwelA3aGo0emVhalBVNHdGTi1YdXdRUGM5YlhlOF9jTGI0LVNDSURLZUZnMURSdFNsRlBqcDdWQ2YxVHJzWDB5ZWc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/sites/aggie-yell/news/texas-am-aggies-reserve-defensive-lineman-kendall-jackson-expected-to-enter-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -209,7 +237,7 @@
    "player": "Jeremiah Johnson",
    "position": "EDGE",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "WVU Edge Rusher Jeremiah Johnson Set to Enter the Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0R4TVVodXBVVEpSbk45RFNGcENfbjFnNENfTGlZZUpTeXFUeVQwLVBYXzFMVEh6RHIxanlBSU1FbkNNVFhEUFFicWdXekFXWmdIbXFST1VVSnlZMm1QZzRseVVmZ3p3bklpMFpsOUJXU1NkQVk0aUFPaUk5elpKZnRDdndFOW5oQ0FkUFh5Zi1iTHZBMnBmWWl6NDNlXzk3amZ4dnRpTnR4U2VxblJsR3ZkZmk?oc=5",
    "outlet": "Sports Illustrated",
@@ -223,6 +251,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0R4TVVodXBVVEpSbk45RFNGcENfbjFnNENfTGlZZUpTeXFUeVQwLVBYXzFMVEh6RHIxanlBSU1FbkNNVFhEUFFicWdXekFXWmdIbXFST1VVSnlZMm1QZzRseVVmZ3p3bklpMFpsOUJXU1NkQVk0aUFPaUk5elpKZnRDdndFOW5oQ0FkUFh5Zi1iTHZBMnBmWWl6NDNlXzk3amZ4dnRpTnR4U2VxblJsR3ZkZmk?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/westvirginia/football/wvu-edge-rusher-jeremiah-johnson-set-to-enter-the-transfer-portal",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -432,7 +465,7 @@
    "player": null,
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Cornerback Makes College Football Transfer Portal Decision After Dismissal From SEC Program",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmJ0TlN1QS1yNHVoYXkwRXQxY2tmZjd6Yl82UHVnbEMzVUZBVm90WWlyZnJfUFpZSjgtMGhjUThabVpSNDEtVjVUOGpHTFdCVXloSFFfVm95NERtckhlSkRRV19QZTJfUGliQ1J3LUltcmp3TGhxNHNpWW9oNWJ3TkU3TFY4Q3JnUlViYXNHV01XSnhOcVdHS3JYa0dQX2hrVmc0VzhxY0ZiTERJ?oc=5",
    "outlet": "Yahoo Sports",
@@ -446,6 +479,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmJ0TlN1QS1yNHVoYXkwRXQxY2tmZjd6Yl82UHVnbEMzVUZBVm90WWlyZnJfUFpZSjgtMGhjUThabVpSNDEtVjVUOGpHTFdCVXloSFFfVm95NERtckhlSkRRV19QZTJfUGliQ1J3LUltcmp3TGhxNHNpWW9oNWJ3TkU3TFY4Q3JnUlViYXNHV01XSnhOcVdHS3JYa0dQX2hrVmc0VzhxY0ZiTERJ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "trending.thespun.com",
+     "url": "https://trending.thespun.com/college-football/alabama-dre-kirkpatrick-jr-transfer-portal-decision",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -654,6 +692,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/maryland/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/alabama/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
      "source": "Perplexity Search"
     }
    ]
@@ -2282,6 +2325,11 @@
     {
      "outlet": "zerolabskorea.com",
      "url": "https://www.zerolabskorea.com/news/9301f72a-4fad-48f1-bb67-2653eec33725",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/alabama-cb-dre-kirkpatrick-jr-235351353.html",
      "source": "Perplexity Search"
     }
    ],
@@ -18232,39 +18280,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMnJiUUFnS3paQlRLalJxSllmTTV5QlZEYWh5SFVrM3c5Wm02dEFublR3MjctRlU3b0F2TS0zNWg2Y2VFQ0ZJVWpEYldIRF9wQXAta0RqUTZRa0FxYjZ0ekRnWnRweXhqYTI0em5TakMxR0dDeEdHMkJlZWhnZjhJLUpEeFE5TXdXaUZzWkJ3R3VFZ3F6SGpoaVdLR2YyeWc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "08f4cce5d9c301a1",
-   "type": "committed",
-   "player": "Gio Jackson Jr.",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "In-state 2027 WR Gio Jackson Jr. commits to Ohio State",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamkzRUR3MGtLVmg4WkJaTDI4S05EMGM2NkZlZkdkaTlScDJ3TUVCbzUtdk1jZEFYWUllS1hmelFyUVBrOW9jTVhQV2ZkdUxsQjNhOWkwTTdnZS1aYnRBRXpST25PMU1nZEswSW01akxHNTF6eU9MOGxLUkZNZmt3ZW01NWhyUHJkVXp6V2w5ajlHcVI1TVl3RTk4bVNkcklpTkxLaml5NkVLcWxzLS1WWHdyOA?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:57:42.000Z",
-   "first_seen_at": "2026-12-01T01:01:04.091Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamkzRUR3MGtLVmg4WkJaTDI4S05EMGM2NkZlZkdkaTlScDJ3TUVCbzUtdk1jZEFYWUllS1hmelFyUVBrOW9jTVhQV2ZkdUxsQjNhOWkwTTdnZS1aYnRBRXpST25PMU1nZEswSW01akxHNTF6eU9MOGxLUkZNZmt3ZW01NWhyUHJkVXp6V2w5ajlHcVI1TVl3RTk4bVNkcklpTkxLaml5NkVLcWxzLS1WWHdyOA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/ohio-state/article/in-state-2027-wr-gio-jackson-jr-commits-to-ohio-state-football-293603303/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdjNWclRxSUNnOUFtOGtFOEdWUDNELVdzQTE0ajlSQWdyZ1k5cWowcXI3VXQzaE4yOEFOWmhtcC1mSERwODZFckM3R2VXZmJrSEdQYXFUZmZMamtHSmt4U2t6czdjTWNPOERZNDVvU0xZOVVDU0NIUnRSQVlNXzJQYzdOaFZieklfQVFsQ2w4dUVvMTl5bXFQUGw4M0RIVTZ6TVZhdDQybWx0Y0FFeDR2a2VSWVp1bUhIS0txeE0yQQ?oc=5",
      "source": "Google News"
     }
    ]
