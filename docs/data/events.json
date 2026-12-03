@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "684c111f98160dc7",
+   "type": "entered",
+   "player": "Another Texas",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Another Texas A&M Defensive Back Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3hDNG5MWWYyblVTNHo1VTE2VjQ5VkVFVVhZREt5WUZTMWpJSDFTbFYwLWdQeFhjX0V1dGRtajVEWEdlU0JwMThyUDlnTG9ObEo2TnFPU04zeTNuU1VqNWthaFlRSWx3dmRWQ3hoNENwZF8tWURubVZMYVpLdFJOb1kyRzZWTmYwV0tQZm9jRmxHVlltUHZtRm82WQ?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T02:38:16.000Z",
+   "first_seen_at": "2026-12-03T02:58:24.345Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3hDNG5MWWYyblVTNHo1VTE2VjQ5VkVFVVhZREt5WUZTMWpJSDFTbFYwLWdQeFhjX0V1dGRtajVEWEdlU0JwMThyUDlnTG9ObEo2TnFPU04zeTNuU1VqNWthaFlRSWx3dmRWQ3hoNENwZF8tWURubVZMYVpLdFJOb1kyRzZWTmYwV0tQZm9jRmxHVlltUHZtRm82WQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "e24a43539ac7cf41",
    "type": "entered",
    "player": null,
@@ -52,7 +75,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Urban Meyer Urges Bryce Underwood to Enter Transfer Portal and Leave Michigan",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90SWs3akYtNy1FbU9EV3dYNUtGS2hmeU41UFpwYXljUDZwZHMybVpTR19oYm53bGtxaURCemtuUENaMVM1czE2WG1qeWdwc0pJN3NB?oc=5",
    "outlet": "شبكة تواصل الإخبارية",
@@ -65,6 +88,11 @@
     {
      "outlet": "شبكة تواصل الإخبارية",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90SWs3akYtNy1FbU9EV3dYNUtGS2hmeU41UFpwYXljUDZwZHMybVpTR19oYm53bGtxaURCemtuUENaMVM1czE2WG1qeWdwc0pJN3NB?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObUc1d18xcDZnWjhRNXMyaVN2M2xRZWFoSjBSUEpvTC1oVWN5dm83TlFwaG0tX2lPWTV5dmVpZWs2ekdyTGFROTdjM3lFd0xZTEN6TElQWGRUem8yM0xDRWY5N0NFT1ctRlZmM0pkU1EtX2E0eFFZZWVVWndUb0FEenpLV0thc2hEY0RMYzAwTDRiM2E5WHRSOExVZC1SdGZl?oc=5",
      "source": "Google News"
     }
    ]
@@ -1605,6 +1633,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWMtd242dmtwX01HVms0V3lnS3NhZzBzc0lSXzFSVHJaZkh2M2tpVWliRmloR0xlaHdVc3FBUnhSLWFueUdOWmlhQjk3aTFzMXlPZGZSUG9nV3NIdGp4eGlPX0Z0Mjd6YWhsd25oSDIyX1lJVWxtMG92Q0UyU2oyQmIzcUVZVnpkUlNYMkx1YWNucnBQU3FUVmdVZWZHNjA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWlNxV0Z5RWlWREI3S0gyZklWaEo1bG85UEpaV1JhSmRmZ3ptcGFVN2x2RTM1SHBBNk04b3ZkeXFUOFJWRTdZeVRqdDk1dUF2d1hUU1FDVTgzUHpFb2o5NzNKNkxES0tMYi1sWGpJWFpYZThQRlBiWHgyYlZKQmZmMFdvbHB2ZFdLaWRqelBQUTRzT1J5QldjQVdtai11QQ?oc=5",
      "source": "Google News"
     }
    ]
@@ -18391,34 +18424,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141684.png",
     "url": "https://www.espn.com/college-football/player/_/id/5141684/austin-simmons"
    }
-  },
-  {
-   "key": "80c588844cfe133f",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Rutgers Transfer Portal Outlook: Biggest Offensive Needs Entering 2027",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHBZYUVGRzJjQjVSLW41dDJFLV9DZjB3SVo1Vjg3a0NUZU5zRlcyNG1uekFGaHRSby1ad1BsZVFVUmNRa1dCX1JUczNyZTBoQXkxZHhmdzJiUHdoYTlWLTZqYkJTTTlPQ1BreW81WDExR2JHclhubzV6MXl6NTdoVGgwaS1iZzBfb0JDVXQtS2VyZ1hlLUMySTdOc1hZQ25zQVgzbHlRWG1LOFhab2t3?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T16:36:58.000Z",
-   "first_seen_at": "2026-11-30T21:34:13.946Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHBZYUVGRzJjQjVSLW41dDJFLV9DZjB3SVo1Vjg3a0NUZU5zRlcyNG1uekFGaHRSby1ad1BsZVFVUmNRa1dCX1JUczNyZTBoQXkxZHhmdzJiUHdoYTlWLTZqYkJTTTlPQ1BreW81WDExR2JHclhubzV6MXl6NTdoVGgwaS1iZzBfb0JDVXQtS2VyZ1hlLUMySTdOc1hZQ25zQVgzbHlRWG1LOFhab2t3?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR01DamJ6SkNQV0J2dDZfdUpic2tfb0FSRkg5d3cyaThzOWZ5bVExemV6c1YtbGJuYkdoUFNNNmVSNms5b05Dcnl5VmYwVVBNVHRHOGU2aVpIemdNd1FnUWNrSWsya0VUdEpGSk5VLWR6X3cxLUhtZ0ZYWEYxSmxTR29Eb0hWZC1mdkh2aHo3eXBqX1dreTR0N2hlSzc5OXl2b2RhMG01WjZWTF9VWkZPTWhMOHZBMDIyY3d1bnF6cFZGdTNp?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
