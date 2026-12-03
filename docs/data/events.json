@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "06bfaa903eac97f5",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Purdue football's signing day flip of Georgia commit shows 'night and day' difference in resources",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaG91ZjlyZGtaRElna19iYzU4TXg5bWlnbEIxdy0xYzhjbm90S3BkSWlmbDBJMEFtTXFrTkdPNFpxcEhxNTA5M2loY2xLdE53YXVrWjE4RklsQTRUUDRfa2I0NldSLXVidUhQSmRkSWtlODNJRk5fYURISjNHRjlfWEZFS2RxNFBhUkxOT2RKXzhOUFNFRWk1UXdlTXdNTks5c2hyTV82TkVOc1FPSTNYbktMeFNTWDlqR2t1d1Z1aWR1Y3NZMUwxUXZob0wwcXRjRjRNTUNLM1FQaEJJSlFINnQzYlNvVHNESTJjTDJtREUtU0JWT0JDZkJPcw?oc=5",
+   "outlet": "IndyStar",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T09:47:00.000Z",
+   "first_seen_at": "2026-12-03T10:49:03.474Z",
+   "sources": [
+    {
+     "outlet": "IndyStar",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaG91ZjlyZGtaRElna19iYzU4TXg5bWlnbEIxdy0xYzhjbm90S3BkSWlmbDBJMEFtTXFrTkdPNFpxcEhxNTA5M2loY2xLdE53YXVrWjE4RklsQTRUUDRfa2I0NldSLXVidUhQSmRkSWtlODNJRk5fYURISjNHRjlfWEZFS2RxNFBhUkxOT2RKXzhOUFNFRWk1UXdlTXdNTks5c2hyTV82TkVOc1FPSTNYbktMeFNTWDlqR2t1d1Z1aWR1Y3NZMUwxUXZob0wwcXRjRjRNTUNLM1FQaEJJSlFINnQzYlNvVHNESTJjTDJtREUtU0JWT0JDZkJPcw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "29f8fc5b680887a8",
    "type": "entered",
    "player": null,
@@ -65,6 +88,11 @@
     {
      "outlet": "Bring Me The News",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ19zMkdhNkVUanFYZHhDNnNfemNESGRIMFhZa2xQR3cxaTVXbXpvUF9mLUNiYUdoN244dmU2X1pxM2RXT3JqSlE3QkUxbGpOZF9Pa09hSS10a0M5VUl3d01qSTRTa0k3NzA3dHVnVjRJNHFsNk1jdEVXbWNCd1N0eTNoeEJYenpZWWxmUEZ3UjBKNUdKeGc5cklwdWVGdnlmNkJTRVdfVjY0aFhLZW9hYktobDRlaEZPVlI3dnBKYUtHWGJHbkNqQmg1N21VZWN0d1RJ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "The Big Lead",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUZ2N29SX0lkMy03bkN3V3RPYk9TTUROQ3Q3d0NHSkR2VVVnZGhoMm1vMVFwX3FWdmFNWGhCcFZQaGtzVnY0OV9yUHZhRW1EUG1jSnItMXN3Qm85SEJnLVpJSmptdkNIWVMtWkk5a0ZDeGd5RVdZRmI3OWtsbFUxZW5fSVowcVZQVUIxbjZTMHhCSjZSNGZ3anhBcGYtdw?oc=5",
      "source": "Google News"
     }
    ],
@@ -18367,39 +18395,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcEVNN1FTeE1KODdSeF9yZGttaE1jUXozVlJDRlBLY2NaOXM3RVQzV0ZNMlh1ZTN6eGVwVnNZOHdiYlhHOWNPTnRfYVpDY1RXT1RtVkpSUG9NdTJnUlBWZHF6OTVXUUg3WmkyNFNnUHhjRnRLUjd4NzJBdTVpNFJMdFJ6bTk3RkZYRGs2UUllaTJxakdW?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "b7d4aaceb679bcf3",
-   "type": "entered",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former Nebraska RB Recruit Enters Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaVFPWFRNeDJLWFN2NDJmQUhOOEN4OVRTNlNrUUNFOUp4UzZZcUtmWldVRWotbmU4Y0U0cTE5T1l3azF2TkVWUUZYM1lMSnQwcmRoc0wtQjF2S053UDJ1RlEyZGRXcEJHN1FxNEJ3YktjMEdBSElYajFabE1CUWM0MVZVS19sR1lQLUJEc1hhamJWY0xWRVVRQ2Vxc0dJbDV6cXhXSlNfTjJIYU85T3NPUkdIRQ?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T21:51:00.000Z",
-   "first_seen_at": "2026-11-30T22:11:04.020Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaVFPWFRNeDJLWFN2NDJmQUhOOEN4OVRTNlNrUUNFOUp4UzZZcUtmWldVRWotbmU4Y0U0cTE5T1l3azF2TkVWUUZYM1lMSnQwcmRoc0wtQjF2S053UDJ1RlEyZGRXcEJHN1FxNEJ3YktjMEdBSElYajFabE1CUWM0MVZVS19sR1lQLUJEc1hhamJWY0xWRVVRQ2Vxc0dJbDV6cXhXSlNfTjJIYU85T3NPUkdIRQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/nebraska-cornhuskers/former-nebraska-rb-recruit-enters-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMThGX1M0aTFtblYzYjhjallvOUY2SnUzQnBoMnBMMWJsVlYzRWs0WDlVaG15RlAwWGE3cXJSVC1LNUtUNmdnaTdOOG5tZ0hackhHb21pYnNSVWxwajFRWVFfd1BRNWJXLU8tWjlGVF9EM3lxcHRGc2JTQVNFS1E4dmhiMC1JU1Y1TWIybDJxZHREZTFGSUIyekZ0X2FKaEti?oc=5",
      "source": "Google News"
     }
    ]
