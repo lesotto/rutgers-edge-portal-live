@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "4cd236d44db0d3ba",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse Football: Orange Set to Lose Multiple Players to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2dsUHYzaFZkQ1N4WEpiWlpId1JPYWhZRTZ3UXQ2cTFiNDVmcGZRbEFsMmJZNDctUFZJUWx4SjB4bjJ2Q3hSaE5RTFpLUXhNNVFXaVIwSzg3SlYtRV94bVUyTXFUUzg5OFBnRkMyd0JPUmlKdGl3Q3JvTEdzZFk4aXg4cTlDTUVwQmcxOHJsZHk3RFZ6ZHA1bWpwM2VHOHJud2NZYjBLQ0Nuc0dGR1ZBZURPV1Y0d0Y4LUdtdGEyT1dyQQ?oc=5",
+   "outlet": "roundtable.io",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T22:46:37.000Z",
+   "first_seen_at": "2026-12-03T23:09:36.487Z",
+   "sources": [
+    {
+     "outlet": "roundtable.io",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2dsUHYzaFZkQ1N4WEpiWlpId1JPYWhZRTZ3UXQ2cTFiNDVmcGZRbEFsMmJZNDctUFZJUWx4SjB4bjJ2Q3hSaE5RTFpLUXhNNVFXaVIwSzg3SlYtRV94bVUyTXFUUzg5OFBnRkMyd0JPUmlKdGl3Q3JvTEdzZFk4aXg4cTlDTUVwQmcxOHJsZHk3RFZ6ZHA1bWpwM2VHOHJud2NZYjBLQ0Nuc0dGR1ZBZURPV1Y0d0Y4LUdtdGEyT1dyQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "2c7558e7d09e4fb7",
+   "type": "entered",
+   "player": "Tylik Hill",
+   "position": "RB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Syracuse RB Tylik Hill will reportedly enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYjBZXzBBVXozcVZWaFZoaFREX2h5NlBDNWZHbVdSWHE2eXBrUGg1V1dTVkVLcjZsV0IyeUg2aUtPM0tzdkJoMkdmZHIwbi02R1liWThSY2FZdTBMQmpUM09rOFl2eDZSTVhQaUJzVmFZMUQ5OUxxbU54UDVCeTJRRjFZVFZWV2dRZXJn?oc=5",
+   "outlet": "The Daily Orange",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T17:03:28.000Z",
+   "first_seen_at": "2026-12-03T23:09:36.487Z",
+   "sources": [
+    {
+     "outlet": "The Daily Orange",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYjBZXzBBVXozcVZWaFZoaFREX2h5NlBDNWZHbVdSWHE2eXBrUGg1V1dTVkVLcjZsV0IyeUg2aUtPM0tzdkJoMkdmZHIwbi02R1liWThSY2FZdTBMQmpUM09rOFl2eDZSTVhQaUJzVmFZMUQ5OUxxbU54UDVCeTJRRjFZVFZWV2dRZXJn?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5261613",
+    "name": "Tylik Hill",
+    "team": "Syracuse Orange",
+    "team_short": "Syracuse",
+    "abbr": "SYR",
+    "color": "#000e54",
+    "alt": "#ff431b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+    "pos": "RB",
+    "jersey": "20",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5261613.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5261613/tylik-hill"
+   }
+  },
+  {
    "key": "c1be9ee4635c72b9",
    "type": "news",
    "player": null,
@@ -499,6 +559,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMEJ3MzZ1V216ODdCbUlXY3dDQjN3RVVRa3R3X2FlRzRaSlY2TmtRb3UtaEI5Vm9VVzlzUU9rNlFtcUtaOTNDb1BYZnBYOW9zZnZIdkpfNGY4Y3o3M0VEaUdPZHZyektwNGFMcmRfMXJjQmhNOW9JNTdFbkIyTE9IV2NlcTNnNlAzWmJ5T1FrVmI1R3Q0RDJ0a1FFTQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcjg4UkFtWnBrY0NCZGNHeTluUmdJcWtKeWE5WUJwWjFmbVhFMkRuR0JZSDdMa0dlSmRVcUVVOWwtZHdCaW9wWWFySWl2OW9xRGZVN1F4S0gybkI5REJjbWtEZDd3cVNIM3hUNGVFRm05QU01ZUhMVEtWX25od3pDVm1PcmRzS2QxN2poZ3FjNjlPZjBSSktXY1VVTTl6Y2FicTN3?oc=5",
      "source": "Google News"
     }
    ],
@@ -12897,6 +12962,11 @@
      "outlet": "@clubhotashadultbar.bsky.social",
      "url": "https://bsky.app/profile/clubhotashadultbar.bsky.social/post/3n3pzdz43hg2z",
      "source": "Bluesky"
+    },
+    {
+     "outlet": "ClutchPoints",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNlVyLWMtRDZNTU9PX2U2cVJ4SnpHQVdFOHZWUk50dVd4aFpKR1lTTS13NUtrbS1UOTVrWXdPa2ZxcldGSThMaHIwa1JkYmVOaWNCWlNQblhEemhlTGZNSXc4Z0FVS01zV0NuM05IZWQ2SzZzZWZSaTVUSkZjZDFPTHFFUTVWNGwzcUdQX21DUy13RG45VkNSTnMtczBNUV8zOWRlWUQ4cXNGTkRYV21JVWJnaWpHd3R3cmc?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18386,52 +18456,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaksyM2VUaFNLX2pJX25LdlNtMjMzMkllMzVBVDZyTEJNVV8zZHVvanJYTVRPbVoxMXlTSlhjeFZmeC1lM3Qtdl9YNmJvYmZjUFlnMlVobk9zOFNHZXA2RHpHeHlLZDRQbWtfQjQtYzB6NzJORFZIYlhZLVo1RlV2dWpuZEx1RktUa2hDVlM3Z0c1UEVmU3AwaVVkTDM?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "716507779d836d1e",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Clemson WR Signee in Transfer Portal After Dismissal Saga",
-   "url": "https://heavy.com/sports/college-football/clemson-tigers/clemson-wr-signee-transfer-portal-dismissal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T04:31:16.589Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/clemson-tigers/clemson-wr-signee-transfer-portal-dismissal/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "dae8ec9173cedd72",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "'This is news': Texas A&M QBdebunks transfer portal report",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcEhvTFJKeWxMV09qTUdEVDNXaDBKNDA1d0EzMkNVbjd5eUg5UTNvOGlELWhSMVpaNmc3Q05LdTBQbGYwSXV4X0otNmFjOWR5LVRVQllBbmFZZ283REcwZnpmcXNGcEFlUXVVUVc1aE1xU25xN1Z1eWlPYkFlSUh2WG9wTWZ5dGdOYlRuYjdiQVNZNURYd2dLTEhrN3V5LUZsTGxKZW40UVRBUWd0VDFNc25HR2JvRHBua0s4cVFGMkJsalU3cXZPOUVpV2lLSi1paGFoNzFHV0lwM1gtQVJiVTdrMnEzeGwtd3FVc1VvMkx0QQ?oc=5",
-   "outlet": "Aggies Wire",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T04:11:16.961Z",
-   "sources": [
-    {
-     "outlet": "Aggies Wire",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcEhvTFJKeWxMV09qTUdEVDNXaDBKNDA1d0EzMkNVbjd5eUg5UTNvOGlELWhSMVpaNmc3Q05LdTBQbGYwSXV4X0otNmFjOWR5LVRVQllBbmFZZ283REcwZnpmcXNGcEFlUXVVUVc1aE1xU25xN1Z1eWlPYkFlSUh2WG9wTWZ5dGdOYlRuYjdiQVNZNURYd2dLTEhrN3V5LUZsTGxKZW40UVRBUWd0VDFNc25HR2JvRHBua0s4cVFGMkJsalU3cXZPOUVpV2lLSi1paGFoNzFHV0lwM1gtQVJiVTdrMnEzeGwtd3FVc1VvMkx0QQ?oc=5",
      "source": "Google News"
     }
    ]
