@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "f448065652b889df",
+   "type": "rumor",
+   "player": "Drake Lindsey",
+   "position": "QB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Gophers QB transfer portal preview: 15 options Minnesota could target to replace Drake Lindsey",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ19zMkdhNkVUanFYZHhDNnNfemNESGRIMFhZa2xQR3cxaTVXbXpvUF9mLUNiYUdoN244dmU2X1pxM2RXT3JqSlE3QkUxbGpOZF9Pa09hSS10a0M5VUl3d01qSTRTa0k3NzA3dHVnVjRJNHFsNk1jdEVXbWNCd1N0eTNoeEJYenpZWWxmUEZ3UjBKNUdKeGc5cklwdWVGdnlmNkJTRVdfVjY0aFhLZW9hYktobDRlaEZPVlI3dnBKYUtHWGJHbkNqQmg1N21VZWN0d1RJ?oc=5",
+   "outlet": "Bring Me The News",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T14:42:49.000Z",
+   "first_seen_at": "2026-12-03T08:58:45.938Z",
+   "sources": [
+    {
+     "outlet": "Bring Me The News",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ19zMkdhNkVUanFYZHhDNnNfemNESGRIMFhZa2xQR3cxaTVXbXpvUF9mLUNiYUdoN244dmU2X1pxM2RXT3JqSlE3QkUxbGpOZF9Pa09hSS10a0M5VUl3d01qSTRTa0k3NzA3dHVnVjRJNHFsNk1jdEVXbWNCd1N0eTNoeEJYenpZWWxmUEZ3UjBKNUdKeGc5cklwdWVGdnlmNkJTRVdfVjY0aFhLZW9hYktobDRlaEZPVlI3dnBKYUtHWGJHbkNqQmg1N21VZWN0d1RJ?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5144959",
+    "name": "Drake Lindsey",
+    "team": "Minnesota Golden Gophers",
+    "team_short": "Minnesota",
+    "abbr": "MINN",
+    "color": "#5e0a2f",
+    "alt": "#fab41c",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+    "pos": "QB",
+    "jersey": "5",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144959.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5144959/drake-lindsey"
+   }
+  },
+  {
    "key": "5f9f3c7323c5b58f",
    "type": "entered",
    "player": "In One",
@@ -18348,29 +18385,6 @@
     {
      "outlet": "elevenwarriors.com",
      "url": "https://www.elevenwarriors.com/forum/ohio-state-football/2026/11/165940/transfer-portal",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "404b61957694deac",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Oklahoma QB Leaving for Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/oklahoma-sooners/oklahoma-qb-leaving-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-11-30T22:01:04.045Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/oklahoma-sooners/oklahoma-qb-leaving-transfer-portal/",
      "source": "Perplexity Search"
     }
    ]
