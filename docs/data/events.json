@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "562bb5952562a7bc",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse football's second-leading rusher this season plans to enter transfer portal when it opens",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEt0dkFYZEFyWnUzb3Q0bGVMdFlqaDEwUUdsRTdpTUU3aVhWeGVqeTdaekIyRDUzVklyOGhPRGZRWUNpTEl3SFVIdDJJTTg2TU9LWXVyaEo1cTFiTGp1d3p6elpVSDVGWGZMcldUb3k2dVl1QndxNEEya2dGWk00LUtHVlhqa1VBLWExT3JmRjRoamZRRUpSVElkaFU0NTZ0cXNDQmYzaHZsNDBqM1ItWkR5a3VaLXkzUXRnRlhNMGstaDRqWjN2ag?oc=5",
+   "outlet": "Inside the Loud House",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T19:19:18.000Z",
+   "first_seen_at": "2026-12-03T19:39:19.637Z",
+   "sources": [
+    {
+     "outlet": "Inside the Loud House",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEt0dkFYZEFyWnUzb3Q0bGVMdFlqaDEwUUdsRTdpTUU3aVhWeGVqeTdaekIyRDUzVklyOGhPRGZRWUNpTEl3SFVIdDJJTTg2TU9LWXVyaEo1cTFiTGp1d3p6elpVSDVGWGZMcldUb3k2dVl1QndxNEEya2dGWk00LUtHVlhqa1VBLWExT3JmRjRoamZRRUpSVElkaFU0NTZ0cXNDQmYzaHZsNDBqM1ItWkR5a3VaLXkzUXRnRlhNMGstaDRqWjN2ag?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "f8d1389f7603ab19",
    "type": "news",
    "player": null,
@@ -75,7 +98,7 @@
    "player": "Corbin Laisure",
    "position": "TE",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Colorado football TE Corbin Laisure plans to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbExoc1UyckJoOU9sbFZRWnhBMnp1VS1nQk9JYWZYV1pqS1JnSUN6Rkljb0ZqTVBoU2FuQlhmR0Q0NlZfNnEwb1A4aTN2NUNIWHk4bWJtUTF3NmtkNFBZMVVxbEZsRURKazZBdm1JLVhoN1Y2VDZiVTJ5YmtraW43T1pyUEdUemtmUk9IdFdBTjZ0WDBydHZ4Smptc3ZjSGZfR1gw?oc=5",
    "outlet": "Yahoo Sports",
@@ -89,6 +112,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbExoc1UyckJoOU9sbFZRWnhBMnp1VS1nQk9JYWZYV1pqS1JnSUN6Rkljb0ZqTVBoU2FuQlhmR0Q0NlZfNnEwb1A4aTN2NUNIWHk4bWJtUTF3NmtkNFBZMVVxbEZsRURKazZBdm1JLVhoN1Y2VDZiVTJ5YmtraW43T1pyUEdUemtmUk9IdFdBTjZ0WDBydHZ4Smptc3ZjSGZfR1gw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/colorado-football-te-corbin-laisure-185014986.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18248,34 +18276,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/article/texas-am-transfer-portal-tracker-2026-roster-departures-additions-293654239/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "6efc38a026e91193",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Rutgers Transfer Portal Outlook: Biggest Offensive Needs Entering 2027",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR01DamJ6SkNQV0J2dDZfdUpic2tfb0FSRkg5d3cyaThzOWZ5bVExemV6c1YtbGJuYkdoUFNNNmVSNms5b05Dcnl5VmYwVVBNVHRHOGU2aVpIemdNd1FnUWNrSWsya0VUdEpGSk5VLWR6X3cxLUhtZ0ZYWEYxSmxTR29Eb0hWZC1mdkh2aHo3eXBqX1dreTR0N2hlSzc5OXl2b2RhMG01WjZWTF9VWkZPTWhMOHZBMDIyY3d1bnF6cFZGdTNp?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T21:26:35.000Z",
-   "first_seen_at": "2026-12-01T01:31:04.136Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR01DamJ6SkNQV0J2dDZfdUpic2tfb0FSRkg5d3cyaThzOWZ5bVExemV6c1YtbGJuYkdoUFNNNmVSNms5b05Dcnl5VmYwVVBNVHRHOGU2aVpIemdNd1FnUWNrSWsya0VUdEpGSk5VLWR6X3cxLUhtZ0ZYWEYxSmxTR29Eb0hWZC1mdkh2aHo3eXBqX1dreTR0N2hlSzc5OXl2b2RhMG01WjZWTF9VWkZPTWhMOHZBMDIyY3d1bnF6cFZGdTNp?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHBZYUVGRzJjQjVSLW41dDJFLV9DZjB3SVo1Vjg3a0NUZU5zRlcyNG1uekFGaHRSby1ad1BsZVFVUmNRa1dCX1JUczNyZTBoQXkxZHhmdzJiUHdoYTlWLTZqYkJTTTlPQ1BreW81WDExR2JHclhubzV6MXl6NTdoVGgwaS1iZzBfb0JDVXQtS2VyZ1hlLUMySTdOc1hZQ25zQVgzbHlRWG1LOFhab2t3?oc=5",
-     "source": "Google News"
     }
    ]
   }
