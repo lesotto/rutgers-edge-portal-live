@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "2441c2409b254685",
+   "type": "news",
+   "player": "Women Basketball",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Women's Basketball Opens Big Ten Play Against No. 19/19 Ohio State",
+   "url": "https://scarletknights.com/news/2026/12/3/womens-basketball-opens-big-ten-play-against-no-19-19-ohio-state",
+   "outlet": "scarletknights.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T21:09:36.521Z",
+   "sources": [
+    {
+     "outlet": "scarletknights.com",
+     "url": "https://scarletknights.com/news/2026/12/3/womens-basketball-opens-big-ten-play-against-no-19-19-ohio-state",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "6d76df7876e4cb5c",
    "type": "news",
    "player": null,
@@ -18316,29 +18339,6 @@
     {
      "outlet": "Peradaban.id",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuQ1V0TjRQN3ZHWkpfZVY5X3JUMVhPM2JnQy1zQ1NZalQ4TEZnQ3FjSGw1SVVuTDYxTm1vbVVlM3hZWVVsd0llbk5xbVJ4YVJKb3Z4dFE1VUZmQ3MzaEFQR1Fn?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "5c181b203dc99863",
-   "type": "news",
-   "player": "CFP Committee",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Curt Cignetti Sends Strong Message to CFP Committee on Two Big Ten Teams That Deserve College Football Playoff Spots",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQR0dzUzh1Q1dWMmN2T015VG1GcGpfTEo0VGhya05BbGNnbVJKby1SOFh3VXozNHJSREY2QW5CaTVWdUtuRE1hRkpPdkUybXJaeS1yRGpWaE5DSTVkVzljZG5sdFU0LUtKTnBTNmFGNWs3SlVscElwTmxLaGc5blEtZ1BsYk1md2hwa1RnY0k5ckw0WjVQNEM2cDh1VlM1aXJGcnFvb21tZWU1NzdfZWVNd2N0OEhnaGQ0TThMdHFpQ2RKcXVzLUplODktV00xckpUUXppSDBEemdvWS00NUJVdHFhTFk1TjIzZmRRczFqcVpJWTM2dUtBSGswTGp3SG1peXVsckJWOXRjc1RQNzBMUjhWbw?oc=5",
-   "outlet": "NewsBreak: Local News & Alerts",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T09:35:54.000Z",
-   "first_seen_at": "2026-12-01T02:01:04.104Z",
-   "sources": [
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQR0dzUzh1Q1dWMmN2T015VG1GcGpfTEo0VGhya05BbGNnbVJKby1SOFh3VXozNHJSREY2QW5CaTVWdUtuRE1hRkpPdkUybXJaeS1yRGpWaE5DSTVkVzljZG5sdFU0LUtKTnBTNmFGNWs3SlVscElwTmxLaGc5blEtZ1BsYk1md2hwa1RnY0k5ckw0WjVQNEM2cDh1VlM1aXJGcnFvb21tZWU1NzdfZWVNd2N0OEhnaGQ0TThMdHFpQ2RKcXVzLUplODktV00xckpUUXppSDBEemdvWS00NUJVdHFhTFk1TjIzZmRRczFqcVpJWTM2dUtBSGswTGp3SG1peXVsckJWOXRjc1RQNzBMUjhWbw?oc=5",
      "source": "Google News"
     }
    ]
