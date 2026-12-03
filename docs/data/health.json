@@ -1,28 +1,28 @@
 {
- "last_sweep": "2026-12-03T07:48:46.165Z",
+ "last_sweep": "2026-12-03T07:58:45.502Z",
  "every_minutes": 10,
  "topic_prefix": "rutgers-edge-live",
  "ntfy": "https://ntfy.sh",
  "sources": {
   "Google News": {
    "status": "ok",
-   "items": 97,
-   "ms": 6892
+   "items": 161,
+   "ms": 6925
   },
   "Perplexity Search": {
    "status": "ok",
    "items": 40,
-   "ms": 8288
+   "ms": 7632
   },
   "ESPN News": {
    "status": "ok",
    "items": 6,
-   "ms": 506
+   "ms": 95
   },
   "Bluesky": {
    "status": "ok",
    "items": 20,
-   "ms": 1304
+   "ms": 1289
   },
   "CollegeFootballData": {
    "status": "ok",
@@ -32,12 +32,18 @@
   }
  },
  "run": {
-  "at": "2026-12-03T07:48:46.165Z",
+  "at": "2026-12-03T07:58:45.502Z",
   "new_items": 0,
   "alerts_sent": 0,
-  "ms": 17016
+  "ms": 15970
  },
  "history": [
+  {
+   "at": "2026-12-03T07:58:45.502Z",
+   "new_items": 0,
+   "alerts_sent": 0,
+   "ms": 15970
+  },
   {
    "at": "2026-12-03T07:48:46.165Z",
    "new_items": 0,
@@ -895,12 +901,6 @@
    "new_items": 0,
    "alerts_sent": 0,
    "ms": 15225
-  },
-  {
-   "at": "2026-12-02T07:57:34.575Z",
-   "new_items": 0,
-   "alerts_sent": 0,
-   "ms": 14721
   }
  ]
 }
