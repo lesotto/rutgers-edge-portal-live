@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "fbeb29455f53fbfb",
+   "type": "committed",
+   "player": "Tucker Laslovich",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Carroll football lands commitment of Missoula Sentinel QB Tucker Laslovich",
+   "url": "https://406mtsports.com/college/frontier-conference/carroll-college/carroll-football-lands-commitment-of-missoula-sentinel-qb-tucker-laslovich/article_b9a34498-3613-4dce-a47b-a18e88c8ad0a.html",
+   "outlet": "406mtsports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T14:49:03.304Z",
+   "sources": [
+    {
+     "outlet": "406mtsports.com",
+     "url": "https://406mtsports.com/college/frontier-conference/carroll-college/carroll-football-lands-commitment-of-missoula-sentinel-qb-tucker-laslovich/article_b9a34498-3613-4dce-a47b-a18e88c8ad0a.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "89d4b57094fabfcf",
    "type": "news",
    "player": null,
@@ -18319,34 +18342,6 @@
      "outlet": "@mountaineersfandom.bsky.social",
      "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3ilc5wcrs2p",
      "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "c122e44fd63f2aa9",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Oklahoma Loses 1st Entry Into Transfer Portal",
-   "url": "https://www.sports.yahoo.com/college-football/articles/oklahoma-loses-1st-entry-transfer-204214321.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-11-30T22:41:03.431Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://www.sports.yahoo.com/college-football/articles/oklahoma-loses-1st-entry-transfer-204214321.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/oklahoma-loses-1st-entry-transfer-204214321.html",
-     "source": "Perplexity Search"
     }
    ]
   }
