@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "1255811205e4d8a6",
+   "type": "entered",
+   "player": null,
+   "position": "S",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Texas A&M junior safety will reportedly enter the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3NUbVJJSjVuR1FZdlJkQmNjYWRsZUdRTHlwdlRCcUtteHZMX281b1RRZG9RTG13YjgzaXRqU2RVU2FDTjdfMzZicXFKTWExeXdjOGZKenlaaXVXcm8zLUFJWVhrSEg3YkRvVlNRVXFBRnk3a1RCd0c3OXdTU2pTdUJUZmt6RVRJRHdieS1YakI4R0kyQzVDdThaaWRVdUU?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T10:13:12.000Z",
+   "first_seen_at": "2026-12-03T11:09:04.052Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3NUbVJJSjVuR1FZdlJkQmNjYWRsZUdRTHlwdlRCcUtteHZMX281b1RRZG9RTG13YjgzaXRqU2RVU2FDTjdfMzZicXFKTWExeXdjOGZKenlaaXVXcm8zLUFJWVhrSEg3YkRvVlNRVXFBRnk3a1RCd0c3OXdTU2pTdUJUZmt6RVRJRHdieS1YakI4R0kyQzVDdThaaWRVdUU?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "8dada08e60903c00",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Signing day's strong finishers, overachievers, impact QBs - ESPN",
+   "url": "https://www.espn.com/college-football/recruiting/story/_/id/50658011/2027-signing-day-notre-dame-miami-alabama",
+   "outlet": "espn.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T11:09:04.052Z",
+   "sources": [
+    {
+     "outlet": "espn.com",
+     "url": "https://www.espn.com/college-football/recruiting/story/_/id/50658011/2027-signing-day-notre-dame-miami-alabama",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "06bfaa903eac97f5",
    "type": "committed",
    "player": null,
@@ -18345,57 +18391,6 @@
      "outlet": "ascintranet.osu.edu",
      "url": "https://ascintranet.osu.edu/sites/default/files/2026-11/2027%20UG%20Recruitment%20Guidelines%20edited%20110426.docx",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "71c8a9e3ccde1cf3",
-   "type": "news",
-   "player": "Class Evaluation",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "2026 Transfer Portal Class Evaluation",
-   "url": "https://www.elevenwarriors.com/forum/ohio-state-football/2026/11/165971/2026-transfer-portal-class-evaluation",
-   "outlet": "elevenwarriors.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-11-30T22:21:04.387Z",
-   "sources": [
-    {
-     "outlet": "elevenwarriors.com",
-     "url": "https://www.elevenwarriors.com/forum/ohio-state-football/2026/11/165971/2026-transfer-portal-class-evaluation",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "6b8f6a852f897959",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Big Ten QB hits transfer portal following 6-6 season in 2026",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWHd2RjRBTEJFaWFUQXQ3VGZocElyVl94a3c5Y09VX2tJSU5EOFhOM3Axd3QxOUdQbEtHMDNId1QtLWRUMWJsM1dSZDFOdHVaS3JiU1lUdFZzVGNDYXVuYkMxVE5WVXZYb1o5QlNqZml4MGJrMzZJTFhKUWtnYkVSV2FYZGZoQkp4OVRlUFRsM1FqRHNPQ2c1VG04czhRZWN0d2JLTUpqZDRPOU9yb09NbDVDREMxQmhTYkJ1emdTUkZXZGJUbnN4Tk9xRmc?oc=5",
-   "outlet": "Sporting News",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T22:03:00.000Z",
-   "first_seen_at": "2026-11-30T22:11:04.020Z",
-   "sources": [
-    {
-     "outlet": "Sporting News",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWHd2RjRBTEJFaWFUQXQ3VGZocElyVl94a3c5Y09VX2tJSU5EOFhOM3Axd3QxOUdQbEtHMDNId1QtLWRUMWJsM1dSZDFOdHVaS3JiU1lUdFZzVGNDYXVuYkMxVE5WVXZYb1o5QlNqZml4MGJrMzZJTFhKUWtnYkVSV2FYZGZoQkp4OVRlUFRsM1FqRHNPQ2c1VG04czhRZWN0d2JLTUpqZDRPOU9yb09NbDVDREMxQmhTYkJ1emdTUkZXZGJUbnN4Tk9xRmc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcEVNN1FTeE1KODdSeF9yZGttaE1jUXozVlJDRlBLY2NaOXM3RVQzV0ZNMlh1ZTN6eGVwVnNZOHdiYlhHOWNPTnRfYVpDY1RXT1RtVkpSUG9NdTJnUlBWZHF6OTVXUUg3WmkyNFNnUHhjRnRLUjd4NzJBdTVpNFJMdFJ6bTk3RkZYRGs2UUllaTJxakdW?oc=5",
-     "source": "Google News"
     }
    ]
   }
