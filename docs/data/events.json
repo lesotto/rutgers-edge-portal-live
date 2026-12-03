@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "8b415bc3ad27b7b5",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "UTC Coach Rusty Wright Eases Transfer Portal Rule",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUkZJMG9KU0VTdElpeVRvcXBOVHJvRnlwTUhRbkNzZXhYN2FremlMdS1BdnllVmQ5TkdKOGthY21kd2dDdXZiQmhzVUxxX0l4YjczZldrZ2t0RWxVaHpoZ3psOFpvTHh2c211NEVWQ3ZBU3lpZzhCU21DaGpQWXdfU2h5QVdSZ2k3djFBcTBaY0EzX3RGcFhCMExJTExCcGxJSGZfcQ?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T23:45:18.000Z",
+   "first_seen_at": "2026-12-03T23:59:37.258Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUkZJMG9KU0VTdElpeVRvcXBOVHJvRnlwTUhRbkNzZXhYN2FremlMdS1BdnllVmQ5TkdKOGthY21kd2dDdXZiQmhzVUxxX0l4YjczZldrZ2t0RWxVaHpoZ3psOFpvTHh2c211NEVWQ3ZBU3lpZzhCU21DaGpQWXdfU2h5QVdSZ2k3djFBcTBaY0EzX3RGcFhCMExJTExCcGxJSGZfcQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "959937671a993516",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alabama recruit under fire after hat-throwing commitment goes viral",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSkR2ZmYwNzVrUm1rWjRJcFVlNVA2cmdtQmxMTldyQ3QzbGxnaWZ0TWViU21hS3dpakRSNThwMUZ4UnAwRW14VUxYeGNkZTd2WmtmM3BoSmc0S1h1eU0wUDc2VE51MS1Cd3ZhT2lyYUJ1VmdzU1B1QmFxQTZ3SXZpUF9MNXR6TFRkdTh4T0g2bmhzSFJTQWlUbTZHeVNKaVNIeVEzMVdUdFpsVXZiSWJuUlRrbHVCbWgzenRKYUNETDVrTzAt?oc=5",
+   "outlet": "New York Post",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T15:26:00.000Z",
+   "first_seen_at": "2026-12-03T23:59:37.258Z",
+   "sources": [
+    {
+     "outlet": "New York Post",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSkR2ZmYwNzVrUm1rWjRJcFVlNVA2cmdtQmxMTldyQ3QzbGxnaWZ0TWViU21hS3dpakRSNThwMUZ4UnAwRW14VUxYeGNkZTd2WmtmM3BoSmc0S1h1eU0wUDc2VE51MS1Cd3ZhT2lyYUJ1VmdzU1B1QmFxQTZ3SXZpUF9MNXR6TFRkdTh4T0g2bmhzSFJTQWlUbTZHeVNKaVNIeVEzMVdUdFpsVXZiSWJuUlRrbHVCbWgzenRKYUNETDVrTzAt?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "0f0845d8e9f32805",
    "type": "news",
    "player": "Isaac Trotter",
@@ -121,7 +167,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Syracuse Football: Orange Set to Lose Multiple Players to Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2dsUHYzaFZkQ1N4WEpiWlpId1JPYWhZRTZ3UXQ2cTFiNDVmcGZRbEFsMmJZNDctUFZJUWx4SjB4bjJ2Q3hSaE5RTFpLUXhNNVFXaVIwSzg3SlYtRV94bVUyTXFUUzg5OFBnRkMyd0JPUmlKdGl3Q3JvTEdzZFk4aXg4cTlDTUVwQmcxOHJsZHk3RFZ6ZHA1bWpwM2VHOHJud2NZYjBLQ0Nuc0dGR1ZBZURPV1Y0d0Y4LUdtdGEyT1dyQQ?oc=5",
    "outlet": "roundtable.io",
@@ -134,6 +180,11 @@
     {
      "outlet": "roundtable.io",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2dsUHYzaFZkQ1N4WEpiWlpId1JPYWhZRTZ3UXQ2cTFiNDVmcGZRbEFsMmJZNDctUFZJUWx4SjB4bjJ2Q3hSaE5RTFpLUXhNNVFXaVIwSzg3SlYtRV94bVUyTXFUUzg5OFBnRkMyd0JPUmlKdGl3Q3JvTEdzZFk4aXg4cTlDTUVwQmcxOHJsZHk3RFZ6ZHA1bWpwM2VHOHJud2NZYjBLQ0Nuc0dGR1ZBZURPV1Y0d0Y4LUdtdGEyT1dyQQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdmZqc0o1MDZUdWdqRTZ6M3paMThPVjExVFNKbmlRTHkxb05sZHVmTjFuS2NWUm5XSzEtdlhFSG01OXcxSWpaR1JTa3hCREFyVXFsNTg5Nkg1SUxqYnp3RkVRUzlBZXFnbFVnd3hTMzNQZENSMHFTcHdPcldVTnJGQktvcW5BMDN2Uk1HSXdSSE1na1pMbS1UbmZRRTVPTTdo?oc=5",
      "source": "Google News"
     }
    ]
@@ -4461,6 +4512,11 @@
      "outlet": "essentiallysports.com",
      "url": "https://www.essentiallysports.com/ncaa-college-football-news-four-quarterbacks-across-big-twelve-g-six-enter-transfer-portal-in-less-than-twenty-four-hours-david-mccomb-baylor-hayes-isaac-wilson-marcus-stokes/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "EssentiallySports",
+     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOLU5Ycjk4OFIzRXU1eFhveTh4UTlsVDNOUkNVb1NfVGpCWjU0d3Q5WHFpTXNjb2lOQmtPdWd0dkRnUWs1MnZVTjhTdjQzS1VzZUJUaEJudlJzbW81MzU0MkdDYnM0NWtxNkRTM1VNOGhMNldieUlZZDEzLXA2ZElSNDRMMGsta05SQTFUMTd4OS01MUxJRWdMUUNuazMzUnNrYnI2bGRmbmNZcTZ4c2VDVDdqSFI4OVlpRkdId0E5T1A0NDdvSXZIczBUU2NKQWYxNVRFZDRaX0ZtY0N3N1pGVEREaUVieDJlOUNCM1lXamZrWF9nTmladU5QZ2R0cWNxVEhKSlBlS0NzV2x1anBJclpnSkhMdzBXRWhwVzBpX1VFT3hac21pbW1TLTlSX3k4Qklz?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -13092,6 +13148,11 @@
      "outlet": "ClutchPoints",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNlVyLWMtRDZNTU9PX2U2cVJ4SnpHQVdFOHZWUk50dVd4aFpKR1lTTS13NUtrbS1UOTVrWXdPa2ZxcldGSThMaHIwa1JkYmVOaWNCWlNQblhEemhlTGZNSXc4Z0FVS01zV0NuM05IZWQ2SzZzZWZSaTVUSkZjZDFPTHFFUTVWNGwzcUdQX21DUy13RG45VkNSTnMtczBNUV8zOWRlWUQ4cXNGTkRYV21JVWJnaWpHd3R3cmc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmNpOVYxQnNMYi1oOEpEN1FIdF9rNDhxakwwSVNmZVdiTzducjdncG41VGpUeTBwckI4WUZLdkVNRGlXMWpsN2hfSF9ZZnNMbzFiTHVqdDNxckM4QmxnS084ZmVDbDFFVFUzNXc4Z3NXR245NlRVZGFNdFlXNnZDQlFmZU5GUUdjSnlLdEdZOTdQelRPaEtrd0gtYlg?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18391,52 +18452,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZU94MlAtWkI0ckN3ZWRRSTA1WWIzdGpKWnlzdlgtVUJwa2hSVkVqWHBaN29NdWdPMTMxMVd1UHVoNkhSS1lFZ054U3Vna3NaUEVRZzUyTTJvNDA1NndIRk9GS2s5TEtZenlEN2hKSXdMNkFCdkJ2Y1MzcTV1WEJUOUhMdDF6Z2cyZnFlQlNqbzlIWS1nQkZGY0h3aDlHZlNhSjhqaC1YS1hlbHMydUNsbmc2WVdiX3ZGYWNaS1Z1TktGa1IzNzd6ejczdW1OVXQzRml1cTlqbDFFRW95aGtucXR4U0ZReGczLWQ3MFRJRTA5QQ?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a9e3df3d4dd3c681",
-   "type": "committed",
-   "player": "Justice Jones",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Miami lands commitment from late rising in-state DB Justice Jones",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSHl0ZkliaTJ2TG5WSDlRSDVYajhidzNaRXVsTkVuVFJtR0FVUGJJNzFScXZaTXQ4cUxjU0JCQ0JUNF9WOV9OYXhaRmRKZmlDeDI0bjhhMTNJdmVxOFQ4YVowTXE5dGhtanRQUHhxYnRyVmdTZjFGYWJYQ2J4MFdPUTYxT01McHBFNGtsaGMyR25rQ1FXU3AwbktpZzhYZWRmZ2ppQ21Cc05fellqRlE0Mk5XWi0?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:16:15.000Z",
-   "first_seen_at": "2026-12-01T06:11:16.314Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSHl0ZkliaTJ2TG5WSDlRSDVYajhidzNaRXVsTkVuVFJtR0FVUGJJNzFScXZaTXQ4cUxjU0JCQ0JUNF9WOV9OYXhaRmRKZmlDeDI0bjhhMTNJdmVxOFQ4YVowTXE5dGhtanRQUHhxYnRyVmdTZjFGYWJYQ2J4MFdPUTYxT01McHBFNGtsaGMyR25rQ1FXU3AwbktpZzhYZWRmZ2ppQ21Cc05fellqRlE0Mk5XWi0?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "021f6c193a8d6f5b",
-   "type": "entered",
-   "player": "CYBER MONDAY",
-   "position": "TE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "CYBER MONDAY: Get HawgSports for 75% off!!",
-   "url": "http://247sports.com/college/arkansas/article/cyber-weekend-sale-get-hawgsports-for-75-off-190976599/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T05:51:16.321Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/arkansas/article/cyber-weekend-sale-get-hawgsports-for-75-off-190976599/",
-     "source": "Perplexity Search"
     }
    ]
   }
