@@ -2434,7 +2434,7 @@
    "player": "Red River Rivalry",
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Texas lost Red River Rivalry, but they just stole an Oklahoma commit",
    "url": "https://sports.yahoo.com/college-football/articles/texas-lost-red-river-rivalry-190038347.html",
    "outlet": "sports.yahoo.com",
@@ -2447,6 +2447,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/texas-lost-red-river-rivalry-190038347.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "yahoo.com",
+     "url": "https://www.yahoo.com/college-football/articles/texas-lost-red-river-rivalry-190038347.html",
      "source": "Perplexity Search"
     }
    ]
