@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "57e05e729525b6cb",
+   "type": "news",
+   "player": "Legend Takes Brutal",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Legend Takes Brutal Dig at Urban Meyer Over Bryce Underwood Transfer Portal Stance",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUEpnTzF4cVdEMGJsRE5sU1RDMXliR3hJUWNvWGZqUnJYLXNoUVhvUS1rclhYMkowcDVRYUd2aTloVUpnNkhGOXhDRGN1V3R2SmpxcngzVnN1bDZlOGJPYjRvd1Q3ZVVqZHVWdkNFQi1uczZTU0ZYTkJ2ZUN1dlpYdGFB?oc=5",
+   "outlet": "AOL.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T17:00:26.000Z",
+   "first_seen_at": "2026-12-03T17:29:20.298Z",
+   "sources": [
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUEpnTzF4cVdEMGJsRE5sU1RDMXliR3hJUWNvWGZqUnJYLXNoUVhvUS1rclhYMkowcDVRYUd2aTloVUpnNkhGOXhDRGN1V3R2SmpxcngzVnN1bDZlOGJPYjRvd1Q3ZVVqZHVWdkNFQi1uczZTU0ZYTkJ2ZUN1dlpYdGFB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "bde2124a6fc533fd",
    "type": "news",
    "player": null,
@@ -18299,29 +18322,6 @@
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeUhCNGppSHZrRkoxWEx2THNOb0JKWjBhbnFueEE4X2s2cGRad0dIS1g4SjA4R2g1emtqMUtIbTB3QThGTG4tUzREbmNjTFQycXBuY1E2RDBrNFFaM2drSDV0WjVEc2UySHlTanFsNWRzQUZobTBxYTA2bU80ZW9JYlloVzhWaENaZGtDZUxhdFN6TVRXd29LMnV3WWRLTUU2QUJDOUVzWld3bnl3aVBaMnVibUVIblY3eUc4alN2S0NmR2N1Vnl6U1lERFhMRGR6aHU0NjFtb29IaE1FTmpV?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "dce8ab67ec506026",
-   "type": "entered",
-   "player": null,
-   "position": "CB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "In-State Native, WVU Football CB to Hit Transfer Portal",
-   "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3kuiwtpp22m",
-   "outlet": "@mountaineersfandom.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T23:17:40+00:00",
-   "first_seen_at": "2026-11-30T23:21:03.965Z",
-   "sources": [
-    {
-     "outlet": "@mountaineersfandom.bsky.social",
-     "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3kuiwtpp22m",
-     "source": "Bluesky"
     }
    ]
   }
