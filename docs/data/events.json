@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "488f5804910391da",
+   "type": "entered",
+   "player": null,
+   "position": "DL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Texas A&M defensive lineman announces transfer portal plans",
+   "url": "https://sports.yahoo.com/college-football/articles/texas-m-defensive-lineman-announces-195749994.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T20:19:19.751Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/texas-m-defensive-lineman-announces-195749994.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "f7e5b8498f06289f",
    "type": "committed",
    "player": null,
@@ -18252,29 +18275,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHVmdm5OTDRhZWVERDZvLVFtbGhQaXJqV2tPVUZTWWhORXgxZTNKYUo4TjJXeEgyeE1qdU9zYlZudXI1d1JqekwyX2VrY2ZvekZBUHplV1htN0JnY1N4QzUzWXRYdVB1ZjBjMFEwQUl6S0MxQzVSS3MybGdzcjIwb2l1bE93Y3cycmEwZkl3OWVIN0V1ZDMybW1BY1V2eEY1QmFNUVRB?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "fc0a29e4185a0d98",
-   "type": "news",
-   "player": null,
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former 4-Star Edge Rusher Set to Leave Michigan Football for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd1lGNHAwZ2tpQTZKN3R5UXdwT2lPR3lHNEZYUDhDTHh6OU9EMVVJSVplQ2x1YlNaRlE1ZTRLeHQyMnZUcGdmM0UzRTczNmN4NnN5Y2c3bjFwbklPUXZwWTh2RzM0QVc1aE1pZWUya0xxVFlQZlpHVnl1LXIwX3RWUWcyNUhQZHpuS0hnNzJhZTNPZWk1V3c?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T15:00:04.000Z",
-   "first_seen_at": "2026-12-01T01:51:03.506Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd1lGNHAwZ2tpQTZKN3R5UXdwT2lPR3lHNEZYUDhDTHh6OU9EMVVJSVplQ2x1YlNaRlE1ZTRLeHQyMnZUcGdmM0UzRTczNmN4NnN5Y2c3bjFwbklPUXZwWTh2RzM0QVc1aE1pZWUya0xxVFlQZlpHVnl1LXIwX3RWUWcyNUhQZHpuS0hnNzJhZTNPZWk1V3c?oc=5",
      "source": "Google News"
     }
    ]
