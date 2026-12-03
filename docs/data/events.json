@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "d8845e779e628573",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Rutgers football recruiting class might provide a hint about Greg Schiano's transfer portal approach",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOS2V5by1qTHhnMHF1Yk82aEtKVC1lRlNoeU9JU0hvdDY1bUt0VVlKQnJhaERwc1lSMlhNTzlyT05IbVRtdUdTSE1lZE96Y1drNkhOeGZtbmdTXzFZd09ZeWpuQVZQbkZFaFZSYy1aeTBET3hwMS1aT1o5MXZYUnJpQkRWVFZtb2FCUV9UV0ZKaFduQ1JqaVlnZXk3bWF3T3hyZkxXdXZEd2JfUzBHT0V1VnUtSW1zVzdYbU1KdVJmZTdQaE1QZV9nX1IydGhoX0x2bEtfaU9ZWG9laGl3TDV5VnF4ZmZfcVVKdFZCMHpB?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T06:17:14.000Z",
+   "first_seen_at": "2026-12-03T06:28:44.981Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOS2V5by1qTHhnMHF1Yk82aEtKVC1lRlNoeU9JU0hvdDY1bUt0VVlKQnJhaERwc1lSMlhNTzlyT05IbVRtdUdTSE1lZE96Y1drNkhOeGZtbmdTXzFZd09ZeWpuQVZQbkZFaFZSYy1aeTBET3hwMS1aT1o5MXZYUnJpQkRWVFZtb2FCUV9UV0ZKaFduQ1JqaVlnZXk3bWF3T3hyZkxXdXZEd2JfUzBHT0V1VnUtSW1zVzdYbU1KdVJmZTdQaE1QZV9nX1IydGhoX0x2bEtfaU9ZWG9laGl3TDV5VnF4ZmZfcVVKdFZCMHpB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "2f3ae79af77e42fc",
    "type": "committed",
    "player": "Elijajuan Houston",
@@ -555,7 +578,7 @@
    "player": "Dre Kirkpatrick Jr.",
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Alabama CB Dre Kirkpatrick Jr. to enter transfer portal after October dismissal",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRlMzcWJNaDlqb3ItSFpiNzF2elAyeGNHU283MW0wVXg2YjBaQkUzbXdNNWthQVJsYnpLQzE5VlU2YWx5RjNNRzcxYlh5ZlZqaTdtei04ckdpSnp5Zk9XeEVfNGZNU3F6RF9CZk5vVWJlbGpMSVc4ZlRxdFJIZUVTV1M0WFJmOFAzVEhmY0xzOVNKanBHZVFZLWpOcw?oc=5",
    "outlet": "Yahoo Sports",
@@ -569,6 +592,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRlMzcWJNaDlqb3ItSFpiNzF2elAyeGNHU283MW0wVXg2YjBaQkUzbXdNNWthQVJsYnpLQzE5VlU2YWx5RjNNRzcxYlh5ZlZqaTdtei04ckdpSnp5Zk9XeEVfNGZNU3F6RF9CZk5vVWJlbGpMSVc4ZlRxdFJIZUVTV1M0WFJmOFAzVEhmY0xzOVNKanBHZVFZLWpOcw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "zerolabskorea.com",
+     "url": "https://www.zerolabskorea.com/news/9301f72a-4fad-48f1-bb67-2653eec33725",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18372,29 +18400,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2lYUXRmRDRTM3RkNUZDc2FfRlg3YnQ4Qm9EOHNValloUzJFVC1UelVaYnNVNkJJdGdXLUYyWUJvd2tzYzhRbm81TnVsT2NjLUN4aVZ6aThRRG5jZGtlQW5iblVQdkpqeFViWGRaZjdLaWZpaEd6TkwxM3Raa0wtZ01SWWJ4TlFRS0RIbGRmeVlCdkJ3d0hSU0FvdFFIR3VM?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "cdfb0111ab005c99",
-   "type": "committed",
-   "player": "Langston Pridgeon",
-   "position": "CB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Priority CB target Langston Pridgeon reclassifies to 2027, commits to Georgia",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ1A5QVAwemRRcTdWNXpjLWR1UlJuVWxGRzFaNHJ0dUpyOEV3aXhGMVhTdEtWWjFEN0cxdkFSWnBfZ1hGWFdwYVFKeTJHN2tlXzd2bGVnVHpoNFh0SGwzU3BmQTJHZmxMcXVMdjVKN29nYkEycjkxTjJObzN3M1JJQVNYdFAtWlRGbFZZSC0xLV84bXN2am1sR21IRGhJNGRlNW1mTkx6ejlrLXVpNXUyVkpuY0xTUlRMdWNZQ2ZqRVBNUzZXTEVkV1RZUEQ0bUU1WG01TQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T19:44:15.000Z",
-   "first_seen_at": "2026-11-30T21:41:03.783Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ1A5QVAwemRRcTdWNXpjLWR1UlJuVWxGRzFaNHJ0dUpyOEV3aXhGMVhTdEtWWjFEN0cxdkFSWnBfZ1hGWFdwYVFKeTJHN2tlXzd2bGVnVHpoNFh0SGwzU3BmQTJHZmxMcXVMdjVKN29nYkEycjkxTjJObzN3M1JJQVNYdFAtWlRGbFZZSC0xLV84bXN2am1sR21IRGhJNGRlNW1mTkx6ejlrLXVpNXUyVkpuY0xTUlRMdWNZQ2ZqRVBNUzZXTEVkV1RZUEQ0bUU1WG01TQ?oc=5",
      "source": "Google News"
     }
    ]
