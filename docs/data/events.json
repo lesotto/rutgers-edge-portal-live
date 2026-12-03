@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "09829f713be21cb6",
+   "type": "committed",
+   "player": "Micah Fleming",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "West Virginia lands signing day commitment from CB Micah Fleming",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQakx5cjYyMlc2d3dudV9iWGlKanFwRlBmMnprZWpoNDNpc1E5d1k2bTlheEt5MUxRVkVTNnFXamkwOEltNWVpVVlmb05oSTBHNkdIQVNSUS1wUU9MZGo2MFBweDhFLWVmMG11YUd1akk4dW11R283NVdUeTk5R05UNlg0NllKcGxXVlUzN3Z3?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T19:27:40.000Z",
+   "first_seen_at": "2026-12-03T13:29:03.314Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQakx5cjYyMlc2d3dudV9iWGlKanFwRlBmMnprZWpoNDNpc1E5d1k2bTlheEt5MUxRVkVTNnFXamkwOEltNWVpVVlmb05oSTBHNkdIQVNSUS1wUU9MZGo2MFBweDhFLWVmMG11YUd1akk4dW11R283NVdUeTk5R05UNlg0NllKcGxXVlUzN3Z3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "4ee0dc3a238af18d",
    "type": "entered",
    "player": "Hayden Benoit",
@@ -487,6 +510,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNbGNfTDdERXlvZzh0ekNiRlBYV0tjYUE4M1dxSi1oY3BuN2UxRVdfMFRHQnk0LWJRLTdzYTVzenpOOWcweU1tOWZUQ0stMDFCY2VHT0JCSzlwUi1vdDBrWW9RRlh1dTVvdmZybkVZaTlXYWFrbndFSG1YSW9kMUlHdHNmQk9FLWxLZ3NxM0xBRVU0VkdIS3pDUDcxdXF6OVpuQldiZGw1VlBxbzRfV3FBR1VFQU1QN2ZtU2ZXV0lrWm94SHdpSXNVVW51cVY2UnBXYmZyUWlYZHF6NVRPa01wR0MwdG9MUmJBUVhDT2tFQTVfTEx2NkJBb25udHhhUDA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM0l4dWVrTnNYRVZ6bXlMV0planFndkdsVjNFWVUzYXJLOXR3TVN4UUpPeklDNnE1VWZuZVUzTWFlQXFWMFdqU1hIODZOeDlOS211UEQyOWRqamsxam9oUmhjc2hWRjVqSUtFeTN1b3FEbHZQZnRYSEdfWElLRzdONUlhVTBGZXN4NER3VVV0UTJSaTh0NzdLTnVzZHp3dkdkMlZJUFN3V1JvLVR0dkJHcUpuMF9KdDE0Um01eU5YMEJ1N2piOXJPYkw0R2pMWlVDUExfTEMybzY?oc=5",
      "source": "Google News"
     }
    ]
@@ -18317,34 +18345,6 @@
     {
      "outlet": "WNEP",
      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNQVVXc2N1bXJXQklqNXlZeFdfeW9MTUROZzctWExvVG9scHA0NGV3U1ctS3VPUDk2Z2ljeUNxR0RpN1QzRldpWUJ0X2RpbVJVOU9wOUhmdEVoeDRKbFZnSmNuU2RXdlNWVy10QlAzWVpfemlMUDFVSjUzTTBlSW1GTXN2X245UDMtMHU0UzVfWHBxcFJCYVhyOVFwb0tlemJoXzFmNWM4MWg1NWZsMEFGdHo4djdHSlAtalZaVDBYaHk5ZDJUMlNYb0xncDFUa3hhd3JpdTdMZVpDS0YzbURKQ1M0SDVkQy11QkxPSW9ocF94NGtlMnRUdFI0VTUtR2diMV9pMlk5a3o3R3M4U0ZYVWFlYjRadVI5LUtTYkFNNUt3Rm1sTTBJ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bf04a4a5582ffbd5",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "4,700-Yard Quarterback Set to Enter College Football Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWxKN1hVY29WQThDN25RS2YtcEhMZjJCVFl3OF9vTW84X0FTS3VGaEpuYlJ5VjBBcDVvd1FNbVM5Mkh0WmlEQ040aWU5WE5VdF9pRDlONUcybXZaNUVBLWIxWEk4Q1Q2cEpTNUp0UXFrQU4xSl9VMGF4YV9jNEJBUDlIS0RabWFfcllyU2FteEZiclhFNEJSRWg1X2o5aEo4WnRlVnZSZHZ2WThyeHF3enJ3?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T22:13:07.000Z",
-   "first_seen_at": "2026-11-30T22:31:03.471Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWxKN1hVY29WQThDN25RS2YtcEhMZjJCVFl3OF9vTW84X0FTS3VGaEpuYlJ5VjBBcDVvd1FNbVM5Mkh0WmlEQ040aWU5WE5VdF9pRDlONUcybXZaNUVBLWIxWEk4Q1Q2cEpTNUp0UXFrQU4xSl9VMGF4YV9jNEJBUDlIS0RabWFfcllyU2FteEZiclhFNEJSRWg1X2o5aEo4WnRlVnZSZHZ2WThyeHF3enJ3?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU3RmbkJhcWhyN1o0U2xjQTItR0lrRjRtd2RVWG5kMzJNMkl6MDl1c1c5RHlpQ25qZXItZnpEQ2lZc1ZEdDZsZlNhNFVHT3FjZ1hVeXNQZVFIMllIQzUwbURROWxyek0zV21fRHF5dTNuczdoNzZLUGVRZ3FaczdmaURhT1lCRjVVZkFVeXY3bEREVUExeWhN?oc=5",
      "source": "Google News"
     }
    ]
