@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "8ffb84957f8f8c51",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ole Miss Football Transfer Portal Tracker 2027: Incoming and Outgoing Players",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMkt6aGIzcE45eXZxdGptOEVNdFBBUC0zTDhvNFhnb0RHX0NoOGdlbktOQVVuenpPQWkybk96REQxREVNUFpHaEYzRGJqTjROY0R6cXh1bVNGRVZvU1pkNzJDdURJcGtBNXRBa1UzcjdPSmpVd1hYV2t3YndkYjE4a09UemRxZHh5akE1ZFdoTXdoZ0otN2lyV0U4dENEX3ptYWU3MjlZbUk0SHp1XzN3?oc=5",
+   "outlet": "The Rebel Walk",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T16:19:35.000Z",
+   "first_seen_at": "2026-12-03T16:39:19.914Z",
+   "sources": [
+    {
+     "outlet": "The Rebel Walk",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMkt6aGIzcE45eXZxdGptOEVNdFBBUC0zTDhvNFhnb0RHX0NoOGdlbktOQVVuenpPQWkybk96REQxREVNUFpHaEYzRGJqTjROY0R6cXh1bVNGRVZvU1pkNzJDdURJcGtBNXRBa1UzcjdPSmpVd1hYV2t3YndkYjE4a09UemRxZHh5akE1ZFdoTXdoZ0otN2lyV0U4dENEX3ptYWU3MjlZbUk0SHp1XzN3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "6ac8ab9236d4d6b9",
    "type": "entered",
    "player": "Connor Smith",
@@ -142,6 +165,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXB3RXpqUUlxczhUZ0QzV3owbWEwWnd3ZmFGS1RieERxeTF3Q2ZFc2oxN0ZSYWdSOTBQeVpfNlUxNHlyY1R0b3dNZ2FRVGZGS1RmRGRvWFFkSnQ0R0ZnbG5NYllXdW01eXhwUjNaRlE3S0dhRXBseERkOXhLeThOczlSa1RWV1RGckNQNnE2Snp3Y1huSENOaWJrWQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/kansas-state-qb-blake-barnett-154409959.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18268,29 +18296,6 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2cxVE9JdEpkZkRvUFNFZlp1QTJkMzg5V3FIZjJZT19id0RRWEFzbnFzekpDZ3haWkFHZWNkNmlSZ3N1Y3g4UzllYm1ZMmhSSThUUzUxM2NqUy1GdW5ELTNTX1h1bS1LVUFLbjdJWnRCNTVYbnhLclh2ZzU2MXhaWmk3LVpSMkJyNkZqaGNtUUpzWHJoV2ZmSWREM2FsbDg?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "7e5d91cd4950699e",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan Football Loses Former Elite Recruit to Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlZvNlVYLXdIcEJYeXZkQk1hZzFyakxIVllTWks4MFRwWXBKSHM3TU1ObHAzMG9rb0c5eVBZSWZpSTFnbmE1TDRBOTI2R1RoLW9vdXNMamdvdW41M2ZpY1pILUo3NFdJalZDM3ZGb21wWVFfQVRybDZEQmVKX2ZUQmlVaXU1c1g1WjZLOHlvbmdJSzVmbUY3aWdKSm1HX1JKRHczVQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T22:00:00.000Z",
-   "first_seen_at": "2026-11-30T23:01:04.025Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlZvNlVYLXdIcEJYeXZkQk1hZzFyakxIVllTWks4MFRwWXBKSHM3TU1ObHAzMG9rb0c5eVBZSWZpSTFnbmE1TDRBOTI2R1RoLW9vdXNMamdvdW41M2ZpY1pILUo3NFdJalZDM3ZGb21wWVFfQVRybDZEQmVKX2ZUQmlVaXU1c1g1WjZLOHlvbmdJSzVmbUY3aWdKSm1HX1JKRHczVQ?oc=5",
      "source": "Google News"
     }
    ]
