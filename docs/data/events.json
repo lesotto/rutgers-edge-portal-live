@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "83bc0610bd7d41db",
+   "type": "committed",
+   "player": "Derrick Coleman Jr.",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "COMMIT: Arizona lands elite 2028 defensive back Derrick Coleman Jr.",
+   "url": "https://www.247sports.com/college/arizona-state/article/derrick-coleman-jr-arizona-commit-wildcats-2028-db-293778937/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T00:28:24.721Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://www.247sports.com/college/arizona-state/article/derrick-coleman-jr-arizona-commit-wildcats-2028-db-293778937/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "613ee16af0dd6b46",
    "type": "committed",
    "player": null,
@@ -1817,6 +1840,11 @@
      "outlet": "dispatch.com",
      "url": "https://www.dispatch.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "desmoinesregister.com",
+     "url": "https://www.desmoinesregister.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1908,6 +1936,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/colorado/article/inside-juco-preston-torrence-colorado-commitment-recruiting-wide-receiver-293743276/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/colorado/Article/inside-juco-preston-torrence-colorado-commitment-recruiting-wide-receiver-293743276/",
      "source": "Perplexity Search"
     }
    ]
@@ -8875,6 +8908,11 @@
      "outlet": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNFdVeFZMbnVhc3RhOHRQVkFIZGh1ckRlYndITV9XQjdEOUhHd1VpQkZpdzBQZUt3THFNWmxfVDdPNFdfNC1GYncxUmxZMi1kZExTU2NLUUZDM0xiZl9xMENzRWdIM20yVHZkWkJabzZNcElBdlQyT0dpUkxJRkNJbl9icDVOb0FKTkVZWVM0d1VFVEpnUldralZtdEZTam8?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "@clubhotashadultbar.bsky.social",
+     "url": "https://bsky.app/profile/clubhotashadultbar.bsky.social/post/3n3pzdz43hg2z",
+     "source": "Bluesky"
     }
    ],
    "pinfo": {
@@ -18312,29 +18350,6 @@
     {
      "outlet": "buckeyerecruits.com",
      "url": "https://buckeyerecruits.com/rss.xml",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "4e757ef4b870ba7d",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Ohio State 2027 targets and flip risks to watch",
-   "url": "https://buckeyerecruits.com/beat/watch-list",
-   "outlet": "buckeyerecruits.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-11-30T21:34:13.946Z",
-   "sources": [
-    {
-     "outlet": "buckeyerecruits.com",
-     "url": "https://buckeyerecruits.com/beat/watch-list",
      "source": "Perplexity Search"
     }
    ]
