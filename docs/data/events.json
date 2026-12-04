@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "7579b074a5c42aac",
+   "type": "news",
+   "player": "ESPN Reporter Predicts",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "ESPN Reporter Predicts QB Crisis in January as Miami, Indiana Plan Aggressive Transfer Portal Moves",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaHJhbjJDVWh1RVF4QzB2ZEZnMEpLWlpXMHNQUzVQRm00dkJaSjFXWllPR0syaUI0YjZEdTJ6MFVOWnQ4a3BXM3RSZ2xhc256b3RsbENNWFA4djNJeDlTb2JSVTJmb2dHVmI1cnAxQk1SSjRwSkRDXzhQU2VFQk5oM3YyQkxkREwwN0JQSVNDR3NaemRmS3REY0g3b01ITTg?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T11:35:00.000Z",
+   "first_seen_at": "2026-12-04T13:10:13.994Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaHJhbjJDVWh1RVF4QzB2ZEZnMEpLWlpXMHNQUzVQRm00dkJaSjFXWllPR0syaUI0YjZEdTJ6MFVOWnQ4a3BXM3RSZ2xhc256b3RsbENNWFA4djNJeDlTb2JSVTJmb2dHVmI1cnAxQk1SSjRwSkRDXzhQU2VFQk5oM3YyQkxkREwwN0JQSVNDR3NaemRmS3REY0g3b01ITTg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ee08943153ef4283",
    "type": "rumor",
    "player": "Freshman Kendall Guervil",
@@ -18628,29 +18651,6 @@
     {
      "outlet": "rotowire.com",
      "url": "https://www.rotowire.com/cfootball/headlines/ben-black-news-solid-game-in-finale-loss-242389",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "074bb99787741730",
-   "type": "committed",
-   "player": "Breakfast Buffet",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "The Breakfast Buffet: Duke/Florida, Karter Knox, Trent Perry",
-   "url": "https://247sports.com/college/rutgers/article/the-breakfast-buffet-dukeflorida-karter-knox-trent-perry-293674438/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T16:23:42.937Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/rutgers/article/the-breakfast-buffet-dukeflorida-karter-knox-trent-perry-293674438/",
      "source": "Perplexity Search"
     }
    ]
