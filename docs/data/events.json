@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "eb0e612b54d345ed",
+   "type": "entered",
+   "player": "Michael Clayton",
+   "position": "CB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Football CB Michael Clayton set to enter the Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPazhKeEhKSnN2MmtvNXNZc1luZm91d1VDdlJneGRid2JuZmFPTlJnOGRqVTF0UG4wbXNtbFRwTkdrVnVxTFdHWmlUZ3p5WGtzaFVIQm4xUG52TWNDcWlISDdQZUhORmluRTNkMUhIaEg0Z01PajNvZEJnRTBVV3hZWGNqRjFvZjc5dUpqaF93RUk2cVRMUWpKZDFsaUgzR0NCWEpHbDFNSk02N2M1R285bw?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:37:26.000Z",
+   "first_seen_at": "2026-12-04T23:50:47.252Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPazhKeEhKSnN2MmtvNXNZc1luZm91d1VDdlJneGRid2JuZmFPTlJnOGRqVTF0UG4wbXNtbFRwTkdrVnVxTFdHWmlUZ3p5WGtzaFVIQm4xUG52TWNDcWlISDdQZUhORmluRTNkMUhIaEg0Z01PajNvZEJnRTBVV3hZWGNqRjFvZjc5dUpqaF93RUk2cVRMUWpKZDFsaUgzR0NCWEpHbDFNSk02N2M1R285bw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5214831",
+    "name": "Michael Clayton",
+    "team": "Rutgers Scarlet Knights",
+    "team_short": "Rutgers",
+    "abbr": "RUTG",
+    "color": "#ce0e2d",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+    "pos": "DB",
+    "jersey": "22",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5214831.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5214831/michael-clayton"
+   }
+  },
+  {
+   "key": "87fc52925241b589",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State QB headed to transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzBjS21VT3ZrZ2g2TTFXMkpXTENqeU0xMlcybE1vNWJlT3M5XzlhSERBRWNXMGUwUFl1TVNfdlJxdHdsd0hIQWdSak8wYUloUm1hNHhwbWN1Rk43cTdoZzE1bkpKNWJaZW05Z01JenV6TnhZX01TeHNybXJqQXA1c21OU09wZ2NrSHNTQ1BDOE9HMi1iS0lldWpVZlk?oc=5",
+   "outlet": "MLive.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:34:00.000Z",
+   "first_seen_at": "2026-12-04T23:50:47.252Z",
+   "sources": [
+    {
+     "outlet": "MLive.com",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzBjS21VT3ZrZ2g2TTFXMkpXTENqeU0xMlcybE1vNWJlT3M5XzlhSERBRWNXMGUwUFl1TVNfdlJxdHdsd0hIQWdSak8wYUloUm1hNHhwbWN1Rk43cTdoZzE1bkpKNWJaZW05Z01JenV6TnhZX01TeHNybXJqQXA1c21OU09wZ2NrSHNTQ1BDOE9HMi1iS0lldWpVZlk?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "fdcbc222a30d95ca",
    "type": "news",
    "player": "Fear Aidan",
@@ -18302,52 +18362,6 @@
     "headshot": null,
     "url": "https://www.espn.com/college-football/player/_/id/2229623/matt-campbell"
    }
-  },
-  {
-   "key": "505b2381252db472",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "'I don't think it's going to be like the last couple of years': Can this Texas offense finally solve Georgia?",
-   "url": "https://247sports.com/article/i-dont-think-its-going-to-be-like-the-last-couple-of-years-can-this-texas-offense-finally-solve-georgia-293667674/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T23:27:13.840Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/article/i-dont-think-its-going-to-be-like-the-last-couple-of-years-can-this-texas-offense-finally-solve-georgia-293667674/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "1edf7d6d704c784f",
-   "type": "news",
-   "player": "Power Four",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "College Football Playoff tiers: Where every Power Four team sits before committee's penultimate rankings",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONTN0YVV1UDZ5RkdBMkFDdHF3cXZKQjhUd1NtRmZkNURaYTZ0eEM0R0phNGItZUxvYU9rSHF5U28xcGxsa00zT3ZETjJEXzBKellRRm5mVnhoTnU1VmxCcFlrT01OSXRMRXFYQXhKN0dJdkUzZGVvaWRiaERGRUF3RHItQWhiVmhReDdIcHhqOVJhWVI4TjROU2VrQW8xNXFySkZzRHVpdzZGalVHZzgwU0tKcWN3NXFnZmZNOElPdndRbGNZVGx3c3YyajlvVVBablk1UndWTk1mZWdsTkR6MTUyaG1ZOU1rQzRGWGF4VUc?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T22:33:58.000Z",
-   "first_seen_at": "2026-12-01T23:17:13.478Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONTN0YVV1UDZ5RkdBMkFDdHF3cXZKQjhUd1NtRmZkNURaYTZ0eEM0R0phNGItZUxvYU9rSHF5U28xcGxsa00zT3ZETjJEXzBKellRRm5mVnhoTnU1VmxCcFlrT01OSXRMRXFYQXhKN0dJdkUzZGVvaWRiaERGRUF3RHItQWhiVmhReDdIcHhqOVJhWVI4TjROU2VrQW8xNXFySkZzRHVpdzZGalVHZzgwU0tKcWN3NXFnZmZNOElPdndRbGNZVGx3c3YyajlvVVBablk1UndWTk1mZWdsTkR6MTUyaG1ZOU1rQzRGWGF4VUc?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
