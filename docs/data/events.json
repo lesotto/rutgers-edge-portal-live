@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "1268d5d423141a59",
+   "type": "committed",
+   "player": "Recruiting Class Means",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "What Penn State's 2027 Recruiting Class Means for the Program's Future",
+   "url": "https://sports.yahoo.com/college-football/articles/penn-state-2027-recruiting-class-200021834.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T13:40:13.373Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/penn-state-2027-recruiting-class-200021834.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "e5b810713b0f0a5e",
    "type": "rumor",
    "player": null,
@@ -18628,34 +18651,6 @@
     {
      "outlet": "manilatimes.net",
      "url": "https://www.manilatimes.net/tag/Rutgers",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "5549877a48a3a4f1",
-   "type": "committed",
-   "player": "Trent Buttles",
-   "position": "S",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Three-star safety Trent Buttles flips from Rutgers to Northwestern",
-   "url": "https://www.on3.com/sites/wildcat-report/news/three-star-safety-trent-buttles-flips-from-rutgers-to-northwestern/",
-   "outlet": "on3.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T16:23:42.937Z",
-   "sources": [
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/sites/wildcat-report/news/three-star-safety-trent-buttles-flips-from-rutgers-to-northwestern/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/sites/the-knight-report/news/rutgers-football-loses-2027-safety-trent-buttles-to-northwestern/",
      "source": "Perplexity Search"
     }
    ]
