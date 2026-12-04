@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "d8489b358b8dd3e4",
+   "type": "entered",
+   "player": "Moore MS",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Coach Moore MS, CSCS on X",
+   "url": "https://x.com/Coach_Moore_BU/status/2128703200371065184",
+   "outlet": "x.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T14:20:14.233Z",
+   "sources": [
+    {
+     "outlet": "x.com",
+     "url": "https://x.com/Coach_Moore_BU/status/2128703200371065184",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "55e5aa4924664f59",
    "type": "entered",
    "player": null,
@@ -18589,29 +18612,6 @@
      "outlet": "ESPN",
      "url": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
      "source": "ESPN News"
-    }
-   ]
-  },
-  {
-   "key": "e8004bd44f5f1cd0",
-   "type": "visiting",
-   "player": "Drew Cabana",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Rising 2029 guard Drew Cabana details Purdue visit",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG03Y0dxVnVTVXREYldBN3hhSEpkNTlVU1RyZjhCSWllYklyeF9saEM4RUVHdG52MWpKd1dWYl9HaVJjWXhVODdfZld5SDYtdTJlZ0ltRExkZnotM1JFbGNIVFB2UFZZS0VsRlI5Nzc4WlQ4QVVrdEVfay03ZEhLaFE2WjR4RE45Qk44REJyTGVtd1NmVlRZclg4ZFNpZGx2S3l0QV8wZHkzTE0?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T13:03:35.000Z",
-   "first_seen_at": "2026-12-01T16:23:42.937Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG03Y0dxVnVTVXREYldBN3hhSEpkNTlVU1RyZjhCSWllYklyeF9saEM4RUVHdG52MWpKd1dWYl9HaVJjWXhVODdfZld5SDYtdTJlZ0ltRExkZnotM1JFbGNIVFB2UFZZS0VsRlI5Nzc4WlQ4QVVrdEVfay03ZEhLaFE2WjR4RE45Qk44REJyTGVtd1NmVlRZclg4ZFNpZGx2S3l0QV8wZHkzTE0?oc=5",
-     "source": "Google News"
     }
    ]
   }
