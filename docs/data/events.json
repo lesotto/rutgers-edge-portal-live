@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "ca251b1b5aba3e58",
+   "type": "entered",
+   "player": "Wardell Mack",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Wardell Mack Enters Portal as Texas Prepares for SEC Championship Against Georgia",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmxZZUJZSG5ER0U4UzZHUXU1UW5LQWRVTmRkdUlhVHpvTDBRR3dXelNiQUFyUUZMZXBpTi1GbTVHanplTnFMTTZpWlFHZW9oTGtadUNCeFNiZmQybHhUQkUtaUwwakg5N0pXRFZkT1hjSUZhYmpjd2VEellScDlVU3Rzbk1BazVKckJOSW9XU0I2bkJkc3E0N2FNNXJ1Z3M?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T03:20:00.000Z",
+   "first_seen_at": "2026-12-04T07:19:54.831Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmxZZUJZSG5ER0U4UzZHUXU1UW5LQWRVTmRkdUlhVHpvTDBRR3dXelNiQUFyUUZMZXBpTi1GbTVHanplTnFMTTZpWlFHZW9oTGtadUNCeFNiZmQybHhUQkUtaUwwakg5N0pXRFZkT1hjSUZhYmpjd2VEellScDlVU3Rzbk1BazVKckJOSW9XU0I2bkJkc3E0N2FNNXJ1Z3M?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5079567",
+    "name": "Wardell Mack",
+    "team": "Texas Longhorns",
+    "team_short": "Texas",
+    "abbr": "TEX",
+    "color": "#af5c37",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+    "pos": "DB",
+    "jersey": "27",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079567.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5079567/wardell-mack"
+   }
+  },
+  {
+   "key": "3a528d131325b07a",
+   "type": "committed",
+   "player": "Charles Butler",
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "The Butler did it: Charles Butler signs with Rutgers, cites a strong bond with OL coach Jim Turner",
+   "url": "https://247sports.com/college/rutgers/article/the-butler-did-it-charles-butler-signs-with-rutgers-football-cites-a-strong-bond-with-ol-coach-jim-turner-293643905/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T07:19:54.831Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/the-butler-did-it-charles-butler-signs-with-rutgers-football-cites-a-strong-bond-with-ol-coach-jim-turner-293643905/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "bb81e6438f9b5716",
    "type": "entered",
    "player": "DI Men Undergrad",
@@ -709,6 +769,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcTR0eTlvZlF1LWJaNjdOSTJYalRKeHJwUzk4MWZrZ1lHMlJWR3lneXpoSzlocnZOQ1VRYnlzbWlfNUozUUZ6TElaQUJJOHlTajBXYUttallUb3JYZkhNcDdEUEdYeUpQRF9rM0tyMzA0cEQ0LWF0TXFVUHZDeWRaS2lxRmlicmszV2ZXelJ0Q0k0am9jT0RKVlNoWUw4OHBT?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Myrtle Beach Sun News",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KaHg5Nk5DZGN6Nl81ZmZEd09JMTZYYUpmeUlGNUZzVnVlSGdjOFFxLVQyNnpPVWdTRDBISS1nVm9uclVPY1VDcmU2dHRPcXFjYnVBUUdyRm1jZ2ppNGwxRHhsSkRINFJFS0NzUlVxcw?oc=5",
      "source": "Google News"
     }
    ]
@@ -2065,6 +2130,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/colorado-football-te-corbin-laisure-185014986.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNckZlTmphV2Utd2NsX3FUX0otX2pfdDRjMS1BQnRqeHVucHkzS211Z3RQZFdFQk1EZFJYbTB0TTJxR3A4cEtHUU5velp4STJNeVJkWDZhQ0FTb0xsNTh5MFFzZUxSbUtSdnRBcmUtQTIxbExRRHBMT1lBV0xXbjZLTkNfR2xhQQ?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -3174,6 +3244,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/alabama/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
      "source": "Perplexity Search"
     }
    ]
@@ -18603,67 +18678,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNakVWVk9IUHNISzAwdkVPZ3c4Uy1ncTNJUXY0LUZCb0k3YXVrcU9qNU5fOW5QTk50NlB1NEx1dTZaVlFONTl1aXJmSFMxTGZabjhFR2JGR0dYMlBRakxkYi02dTZSelpNOEJYeDhHTWpITmVqWV9uRVBzX1E1RHU5VGZoRGJ2ajZVb0FjNEd2YlhXejMzM3FPaV9iZzBma1cyXzR1eg?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "cd6305b3fd453b66",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Most pressing transfer portal needs for SMU",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb1RtNXV4Wnhpbkk0UUJ0OUhvdF9xaU9IN3FBd29aOFRIUUdfbGU4NE5tS0ZEa3Zqdzl3MDNuQ2ZPdXBuMjhkUUpFdUhWWTRpMk1vbGNxYjh0VkFrdldtR0NLR0RldllGeEpfRkd4NFRtQWNIR3J3WXIxMlRVMjR6Y1hkeWRNak16WUNGOEtsLVN5UQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T15:02:30.000Z",
-   "first_seen_at": "2026-12-01T15:51:43.860Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb1RtNXV4Wnhpbkk0UUJ0OUhvdF9xaU9IN3FBd29aOFRIUUdfbGU4NE5tS0ZEa3Zqdzl3MDNuQ2ZPdXBuMjhkUUpFdUhWWTRpMk1vbGNxYjh0VkFrdldtR0NLR0RldllGeEpfRkd4NFRtQWNIR3J3WXIxMlRVMjR6Y1hkeWRNak16WUNGOEtsLVN5UQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a60bd2a7cff811fe",
-   "type": "entered",
-   "player": "Tae Harris",
-   "position": "S",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Georgia Tech safety Tae Harris plans to enter NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXFvbnlZX3ZNMTVqRkh6VXdQRUhQc21BbzdkazY0bUhYWXFRUHp0U3M4dzBWVWhZcjdTalBGVzk0MWVfRmFoVmZwcW9qazFTRTJwRnFFNDF2RlNsYktmcGdsMXFCTHBJYmxwbGcyaHhyaWpQSi14aU81di1YanNGeHNwZEV0OVoxMXBKNVRNdVItYmFRZGJMTWZDbnk?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T14:57:52.000Z",
-   "first_seen_at": "2026-12-01T15:51:43.860Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXFvbnlZX3ZNMTVqRkh6VXdQRUhQc21BbzdkazY0bUhYWXFRUHp0U3M4dzBWVWhZcjdTalBGVzk0MWVfRmFoVmZwcW9qazFTRTJwRnFFNDF2RlNsYktmcGdsMXFCTHBJYmxwbGcyaHhyaWpQSi14aU81di1YanNGeHNwZEV0OVoxMXBKNVRNdVItYmFRZGJMTWZDbnk?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSzFCNFg3eEluSTJaRVBBWVMwRUI0N1JOSkhLVUR5OWxNNGFwNG1DQ09kX3JySGdrNXlOQlR6TE9TMU44bjRJWmlmbHhlc1BoWEVKTEVlOU0wREVMWFFHVGR5dzlBM2NYQklQM3pTckNyVGZ2UERKSG83RUh1eE1EaDZoeUVxc2NOTC11ZzNsVlFPMmREZS1KSHBZU2VtNXpjNG5lOTM3OTFtNG1nUjlYMmNjNmZqanNyd2xaaUdEblQxOEVK?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNXVQVGZaLTR0S0h3cXBWQ1BBa1A5cXRjNXZleHhnS05JX1NVbmxOUDZYcjg5WUszejhkbGhkaWlhNE1jUDQ1QzlGVzgwWnpOWjBNMHd0LUYtN1V5eTIxb0VJWmpyWkJQUE9xOVJXYmY3U2wwdVBZTTdCdjM2RzdWYjBEREdiNkpkcm9HQnFaa2o2akNYcXlN?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "AJC.com",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81YnJfdXNGeF9OMnJJNEgwY0FXaVNUN0RZVVpEemwyRHJVN3RjNXJ1b25hV0V4ZWU4aTZWa3BKbklpYlZ6b1d2YndFdld3WFRBMWVhdFo0SGZMLVVmODZ4NUJhUkhzTTZMY21hOE95enF1Zl90S1dTRm1zbjNubGc?oc=5",
      "source": "Google News"
     }
    ]
