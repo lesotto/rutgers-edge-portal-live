@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "1c06107772a56e45",
+   "type": "news",
+   "player": null,
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers basketball standout big man sufferers broken nose",
+   "url": "https://www.app.com/story/sports/college/rutgers/2026/12/04/rutgers-basketball-center-christian-gurdak-sufferers-broken-nose/93084352007/",
+   "outlet": "app.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T20:10:30.768Z",
+   "sources": [
+    {
+     "outlet": "app.com",
+     "url": "https://www.app.com/story/sports/college/rutgers/2026/12/04/rutgers-basketball-center-christian-gurdak-sufferers-broken-nose/93084352007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "ccf71fa239b274e7",
    "type": "entered",
    "player": null,
@@ -1932,6 +1955,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/stetson/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/liu/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -3675,6 +3703,11 @@
     {
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETPA93066107007?channel=mwl322",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "centredaily.com",
+     "url": "https://www.centredaily.com/sports/article318386790.html",
      "source": "Perplexity Search"
     }
    ]
@@ -18485,59 +18518,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5245108.png",
     "url": "https://www.espn.com/college-football/player/_/id/5245108/darien-whitaker-jr"
    }
-  },
-  {
-   "key": "bb3bcef353ef8402",
-   "type": "entered",
-   "player": null,
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Oklahoma defensive tackle announces plans to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX3FzVmczdjlKaEk2YjdTajhVbHhaSFdBSVE2N1ExSm8wMXBLbUxWUEZaYlR6d3JXcno0dTdYNDVNNUt2c3oyYmVYSlhUSWJQVjNiZUx0dlEtcjdKUzNBa0dmclJVaXg0WVZ6dUNWZWdaNnpJZ3g4Q2U0TzRpMDV2RFA1a1Z4cHhLT1hCQ3lzSDdpWDZMeEFINXlsVFo3TjRfVFRyNlpqZkFnTl9KM0M4MVA0MW56SHhHNnVyWGRXS0t0VHQwMkJqOGwzcHZLcjM0SndQN2NBT1B6M2xpSWhsWXlTUkVNd3ZG?oc=5",
-   "outlet": "Sooners Wire",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:22:00.000Z",
-   "first_seen_at": "2026-12-01T19:46:54.932Z",
-   "sources": [
-    {
-     "outlet": "Sooners Wire",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX3FzVmczdjlKaEk2YjdTajhVbHhaSFdBSVE2N1ExSm8wMXBLbUxWUEZaYlR6d3JXcno0dTdYNDVNNUt2c3oyYmVYSlhUSWJQVjNiZUx0dlEtcjdKUzNBa0dmclJVaXg0WVZ6dUNWZWdaNnpJZ3g4Q2U0TzRpMDV2RFA1a1Z4cHhLT1hCQ3lzSDdpWDZMeEFINXlsVFo3TjRfVFRyNlpqZkFnTl9KM0M4MVA0MW56SHhHNnVyWGRXS0t0VHQwMkJqOGwzcHZLcjM0SndQN2NBT1B6M2xpSWhsWXlTUkVNd3ZG?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOK93036121007?channel=amh452",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "centredaily.com",
-     "url": "https://www.centredaily.com/sports/article318342541.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "bradenton.com",
-     "url": "https://www.bradenton.com/sports/article318342541.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUThsTmp5cmRHMzgzajliY2Z0bHFRX3E0LTNmUmNwNHlxWlAyU1Vwc2VEbXJ4MDhaZkdNcDJkTTVzRUVNenh3MWlvMU5KZE0xTDBiVHd3QXphU1ZQZDdZSHU0OFlGaGVpeHhrVXBVSUVTNkxnR3k5NWFfRXQ5RkgzYU9XZHdsRDQzQzhBYldibDFTUVl2cUp0clFOVm9zZERZSmFCU1F3Rjh0V2s?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "myrtlebeachonline.com",
-     "url": "https://www.myrtlebeachonline.com/sports/article318342541.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "kentucky.com",
-     "url": "https://www.kentucky.com/sports/article318342541.html",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
