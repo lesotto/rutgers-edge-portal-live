@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "638f2aa4cd1f34ee",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Wyoming’s Sack Leader Entering NCAA Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcGJKNWNQdEhydk9iRktCQkJRc3E0VUpIZHZqenVWWXlsZUdmM0NuQ1AtM1l1aWN2dnM0R0FLYTJJeVhEbGg2N3hTQkl5YlFIcy1QUFhWUGxzTk9jeGUyOUIxczVHU005LUQydHlNNHFUUkZlMHhr?oc=5",
+   "outlet": "7220 Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T04:42:28.000Z",
+   "first_seen_at": "2026-12-04T04:59:54.540Z",
+   "sources": [
+    {
+     "outlet": "7220 Sports",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcGJKNWNQdEhydk9iRktCQkJRc3E0VUpIZHZqenVWWXlsZUdmM0NuQ1AtM1l1aWN2dnM0R0FLYTJJeVhEbGg2N3hTQkl5YlFIcy1QUFhWUGxzTk9jeGUyOUIxczVHU005LUQydHlNNHFUUkZlMHhr?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "42fc0cb873e35f31",
+   "type": "entered",
+   "player": "Amare Gough",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Amare' Gough News: Entering transfer portal",
+   "url": "https://www.rotowire.com/cfootball/headlines/amare-gough-news-entering-transfer-portal-242636",
+   "outlet": "rotowire.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T04:59:54.540Z",
+   "sources": [
+    {
+     "outlet": "rotowire.com",
+     "url": "https://www.rotowire.com/cfootball/headlines/amare-gough-news-entering-transfer-portal-242636",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5276571",
+    "name": "Amare' Gough",
+    "team": "Syracuse Orange",
+    "team_short": "Syracuse",
+    "abbr": "SYR",
+    "color": "#000e54",
+    "alt": "#ff431b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+    "pos": "WR",
+    "jersey": "15",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5276571.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5276571/amare-gough"
+   }
+  },
+  {
    "key": "a1ad90a6c8733143",
    "type": "entered",
    "player": "Colin Simmons",
@@ -18584,67 +18644,6 @@
     {
      "outlet": "TaxGuru",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzh1ekdiN2NXWUZEMGJUcnZ6bjJzZXh5eXhTYnFQaVppeE5WeXhpMVFpVzFaMlJobHJxNVpuX2h3aVdpNDFsYktydlJ2WFRLWl9nMU1leXJEaGRlLXBJdDl3LWU1R2p5a0o2cmVrOWJGaDR4MWRaTm9ZQUpCNHVzdU94VXI0V19VLWN1ajBiTDBWSTA2TGhCdVFXWE5RYVh3VGxNd0lQVHRVeXNfYlAtYW1BRVI?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "3330242ce2e40e33",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Who will be Alabama football’s next commitment with early signing period under 24 hours away?",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdWd0MDRIX0wwZjhka0NyTUdHYWZ4R01ZeS01eVhqaDZDSzhkWG5uSHpzQjNGS1U1b0xOaUlzeE5NVWpqY3ZoTEw4Z19tYmo0Qi1QUTBOUHkxckowOWNSclNJYy1iY2xJWk9lc0UteElKb0RKVV9Gd2FBNzBmZldxcy03N3MxOHE0cVprclluS043MXJXN2tZQl9jM3Y3Y1VqeWFxTUhRNnVvOUMydmROM0RMTGxVekwyaHF4X05kNEhhUHEtazRsTlAxSHE5X1dzLWt0MVlSVU50NkFHWXF3akVn?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T14:12:25.000Z",
-   "first_seen_at": "2026-12-01T14:21:29.482Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdWd0MDRIX0wwZjhka0NyTUdHYWZ4R01ZeS01eVhqaDZDSzhkWG5uSHpzQjNGS1U1b0xOaUlzeE5NVWpqY3ZoTEw4Z19tYmo0Qi1QUTBOUHkxckowOWNSclNJYy1iY2xJWk9lc0UteElKb0RKVV9Gd2FBNzBmZldxcy03N3MxOHE0cVprclluS043MXJXN2tZQl9jM3Y3Y1VqeWFxTUhRNnVvOUMydmROM0RMTGxVekwyaHF4X05kNEhhUHEtazRsTlAxSHE5X1dzLWt0MVlSVU50NkFHWXF3akVn?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYk13dExYVkFNQ25zLW80Y1l5R3VoV0JTdHBQelpXSDduQ3g4M3VxSjZseGJDdG5Kb1VjNmQwcGRjTnNGNXFXcWJHdE9RRmFpR0lMazRZT1otZFo5eml0X0FjRGtkSmNiMjNmM1ZlUE5qcl9rS3FINW11R2c4R0xCQWJqS2FYdm1XOXUwMzJDTFhTM25mdDFaVGMxdzk0Ry1RV21qSkQtZ24zQ05hQnFySmgyd0Q1bEdVUVYzSnkybmV0c2VjUUc3UFowQlVPOVRveHFxdXNTVVVtX3k5NFBBQ3V3?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcjVCZThDOWV6RHR5S0pwbTliaVktb0RNU2UxSjBRck44Q0hIVzlsaDZ0YVM1WnBQZEZ3eExyaWFqdXptOEU5MVdBeVYxeUg2RjV0WkM5aGdoMWdrQlh1YV9wMlFwY0tjTy1seHcxcmVDVFpTMFVkZTdwT19PTXhXRmI2SGY5dmxRd002M0RnYVF4dmFKdTVNTVp5bUxDM3RpeWZwVElGRFJoNXE2SWtYRzNUWmw4Z3pBeGpXNDlpQlljX1Z5c2s4OGZnZVM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ1FPOUhoSEw1MThpOVoxTWM1cnVzWkVEMzlHb3BGeGRvX1ZyYlRISE9PanR1SEJoNVNCY3NzaWFURmF4V09iN3Bxd1dKaFZGaWJfM0J3WmdLR3QtRDY3a0FPcGhidngyeGlzVW5hWVM2dFdKdVk4SmNXdjA3VFNkaDVZODRUM2dKNXNTS0k5M09DcGlNa1pWQlphRGpZN2lUWEQxbVRXT293cW5ZYkozanRRVVZVRmQ4Tm1na1Bxd1g0UGd4bDFjUWtKbmFUNHhxZnRHbk9yd2pGUmcyZkVwN0hqVUVmbjhzbTBYWA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d298ec1d7b1a2f46",
-   "type": "committed",
-   "player": "Jeff Traylor Era",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "First 2 Commits of Jeff Traylor Era in Baylor Are Officially Flipping Commitment From UTSA",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb3ZNZ2FocEtPWkZCWjBhSkotLXEta3JFN0U4eC14U3BQWVg3VGVHdTJpNWZCRmJPZllZVWVHS1gxSEpSUWgwWWdvWWNESHdDUFhTajFEeVBzUWVSam04MzhOeld4RnA2WUQ1QURPelh4emZRYzVGdjNYWUxYeVdmTnBWb25SQ0lEdWVRT3VMSFhLRnNjTjBVYzBVMVdfcUg3UVZudWlza1VzSkcxbE8xdGNWWjVsQkk1QW10Q3EwVnVUUnFkcFYtemlGQzk3c3pE?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T12:13:04.000Z",
-   "first_seen_at": "2026-12-01T14:21:29.482Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb3ZNZ2FocEtPWkZCWjBhSkotLXEta3JFN0U4eC14U3BQWVg3VGVHdTJpNWZCRmJPZllZVWVHS1gxSEpSUWgwWWdvWWNESHdDUFhTajFEeVBzUWVSam04MzhOeld4RnA2WUQ1QURPelh4emZRYzVGdjNYWUxYeVdmTnBWb25SQ0lEdWVRT3VMSFhLRnNjTjBVYzBVMVdfcUg3UVZudWlza1VzSkcxbE8xdGNWWjVsQkk1QW10Q3EwVnVUUnFkcFYtemlGQzk3c3pE?oc=5",
      "source": "Google News"
     }
    ]
