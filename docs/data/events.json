@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "17cdfe90406e13d1",
+   "type": "entered",
+   "player": "Leo Hannan",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State quarterback Leo Hannan enters transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZkI5aTl4MzF2d28xeGhLeE85M2FveHBBZU9ISWFXVlBGbnBEM2FCVTBaQUVjQ0hnY2I4WldaZG9uWmZlYWQxM1l5R3hVWV9aemJ1TkxjZ0wxM3k1ZUw4NEJMNWhodFllVmhxWlBwZVVTUTFfVGFQSDZDa0dWaWNfUDlpU2N3NlA0QWtpU2YzQUJScUNCNFZNbjEzbE53NlBycmxYZkJVenpfY0czNEtKVXl6aXU?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:05:23.000Z",
+   "first_seen_at": "2026-12-04T00:09:36.826Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZkI5aTl4MzF2d28xeGhLeE85M2FveHBBZU9ISWFXVlBGbnBEM2FCVTBaQUVjQ0hnY2I4WldaZG9uWmZlYWQxM1l5R3hVWV9aemJ1TkxjZ0wxM3k1ZUw4NEJMNWhodFllVmhxWlBwZVVTUTFfVGFQSDZDa0dWaWNfUDlpU2N3NlA0QWtpU2YzQUJScUNCNFZNbjEzbE53NlBycmxYZkJVenpfY0czNEtKVXl6aXU?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5164308",
+    "name": "Leo Hannan",
+    "team": "Michigan State Spartans",
+    "team_short": "Michigan St",
+    "abbr": "MSU",
+    "color": "#173f35",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+    "pos": "QB",
+    "jersey": "15",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5164308.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5164308/leo-hannan"
+   }
+  },
+  {
+   "key": "a87a70d4e8566961",
+   "type": "entered",
+   "player": "Versatile Vanderbilt DB",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Versatile Vanderbilt DB to enter transfer portal, per report",
+   "url": "https://www.saturdaydownsouth.com/news/college-football/versatile-vanderbilt-db-to-enter-transfer-portal-per-report/",
+   "outlet": "saturdaydownsouth.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T00:09:36.826Z",
+   "sources": [
+    {
+     "outlet": "saturdaydownsouth.com",
+     "url": "https://www.saturdaydownsouth.com/news/college-football/versatile-vanderbilt-db-to-enter-transfer-portal-per-report/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "c57f58f1a89af541",
+   "type": "news",
+   "player": "Kirby Smart Reveals",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Georgia’s Kirby Smart Reveals Expected Major Roster Losses Before SEC Championship vs. Texas",
+   "url": "https://heavy.com/sports/college-football/georgia-bulldogs/georgia-football-news-rumors-kirby-smart-signing-day/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T00:09:36.826Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/georgia-bulldogs/georgia-football-news-rumors-kirby-smart-signing-day/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "8b415bc3ad27b7b5",
    "type": "news",
    "player": null,
@@ -495,7 +578,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Big Ten recruiting class rankings after signing day 2027",
    "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93064216007?channel=med415",
    "outlet": "rmb.reuters.com",
@@ -508,6 +591,11 @@
     {
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93064216007?channel=med415",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "newsobserver.com",
+     "url": "https://www.newsobserver.com/sports/article318383602.html",
      "source": "Perplexity Search"
     }
    ]
@@ -18382,75 +18470,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVhFT0hGR3V6RnpCTjhYWEFZTlZEVkk4WnhkUXlYclVqaFFrYmxzMmtsMEdCY2hKLUpSblRpWk1WTFhkZldPRm9fRTFFTUxwelk3RVJFcFpIYjFLR2RmX0U2dmxnQnpmTjdSOUY4Q2ZMMUJjUEhaWC1rQnJJaTNzZjhXbE1RdkwxTk1INF9LU21fUHJTSU1YNUVR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "346bf5228fb6f402",
-   "type": "committed",
-   "player": "Talking CFB",
-   "position": "LB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Talking CFB: Michigan Loses Athlete to Transfer Portal, Multiple Teams Make Coaching Changes, Oklahoma State Lands Former 310-Lb Rugby Player & More",
-   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQcTNpRGJmSWQzeHVtUEZWWFlPWjBBS0M4dmU1SGcyMmxfNzVrMjAyalBpMmVubWstbzZhY0EyX3ZlbVRHZTFIMzJ4VTFDT0FhZ3ZaNFJoaWJWVmtGdEttTXIwcjNydTFrOFh4Q1JJdVBVMERfbXFKZC1WWmZ0X1ZfRUdXVzdmeEcwMHNVMkltbmg5NFVud2ZyMnVMOVdLelhXbmFNNjFHN3V2UUxNelpUSUxlbGVuN0RXZVVqU09SRFhWVTV0Wm9oYUJreEtkYnVzZC12dC1oVGM2dEw1TGdNZTZfNXFra0FPWENBMmlsR1NRemUxQ0tLWHNvN3RoajZxdTZaOUVkOEZvaHk1NVRocHdlUnFydUdQMlZ6dk52VlFvdnBTWUNxX0tWM29KNmtpcnNjaU8waw?oc=5",
-   "outlet": "NewsBreak: Local News & Alerts",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T20:11:37.000Z",
-   "first_seen_at": "2026-12-01T07:21:16.850Z",
-   "sources": [
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQcTNpRGJmSWQzeHVtUEZWWFlPWjBBS0M4dmU1SGcyMmxfNzVrMjAyalBpMmVubWstbzZhY0EyX3ZlbVRHZTFIMzJ4VTFDT0FhZ3ZaNFJoaWJWVmtGdEttTXIwcjNydTFrOFh4Q1JJdVBVMERfbXFKZC1WWmZ0X1ZfRUdXVzdmeEcwMHNVMkltbmg5NFVud2ZyMnVMOVdLelhXbmFNNjFHN3V2UUxNelpUSUxlbGVuN0RXZVVqU09SRFhWVTV0Wm9oYUJreEtkYnVzZC12dC1oVGM2dEw1TGdNZTZfNXFra0FPWENBMmlsR1NRemUxQ0tLWHNvN3RoajZxdTZaOUVkOEZvaHk1NVRocHdlUnFydUdQMlZ6dk52VlFvdnBTWUNxX0tWM29KNmtpcnNjaU8waw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bc2604660a7fca18",
-   "type": "news",
-   "player": "FOX Sports",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "NCAA College Football News | FOX Sports",
-   "url": "http://www.foxsports.com/college-football/news",
-   "outlet": "foxsports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T06:41:17.267Z",
-   "sources": [
-    {
-     "outlet": "foxsports.com",
-     "url": "http://www.foxsports.com/college-football/news",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "8dd3f9e85a0c2710",
-   "type": "committed",
-   "player": "Robenson Duclona",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Commit: Iowa State flips DB Robenson Duclona",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZU94MlAtWkI0ckN3ZWRRSTA1WWIzdGpKWnlzdlgtVUJwa2hSVkVqWHBaN29NdWdPMTMxMVd1UHVoNkhSS1lFZ054U3Vna3NaUEVRZzUyTTJvNDA1NndIRk9GS2s5TEtZenlEN2hKSXdMNkFCdkJ2Y1MzcTV1WEJUOUhMdDF6Z2cyZnFlQlNqbzlIWS1nQkZGY0h3aDlHZlNhSjhqaC1YS1hlbHMydUNsbmc2WVdiX3ZGYWNaS1Z1TktGa1IzNzd6ejczdW1OVXQzRml1cTlqbDFFRW95aGtucXR4U0ZReGczLWQ3MFRJRTA5QQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:13:14.000Z",
-   "first_seen_at": "2026-12-01T06:31:17.296Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZU94MlAtWkI0ckN3ZWRRSTA1WWIzdGpKWnlzdlgtVUJwa2hSVkVqWHBaN29NdWdPMTMxMVd1UHVoNkhSS1lFZ054U3Vna3NaUEVRZzUyTTJvNDA1NndIRk9GS2s5TEtZenlEN2hKSXdMNkFCdkJ2Y1MzcTV1WEJUOUhMdDF6Z2cyZnFlQlNqbzlIWS1nQkZGY0h3aDlHZlNhSjhqaC1YS1hlbHMydUNsbmc2WVdiX3ZGYWNaS1Z1TktGa1IzNzd6ejczdW1OVXQzRml1cTlqbDFFRW95aGtucXR4U0ZReGczLWQ3MFRJRTA5QQ?oc=5",
      "source": "Google News"
     }
    ]
