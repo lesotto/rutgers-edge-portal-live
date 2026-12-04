@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "67d2be924edbe96a",
+   "type": "entered",
+   "player": "Jaire Rawlison",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "WVU Defensive Back Jaire Rawlison Announces Plans to Enter Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbl91UzhSd2pIbTFuRWRFdG5Pc2FJTEV3cVNTbzhlVVhLT05sRnM2bnlXMDJZYXhZV3hQbWducC0teWdPRWJhWDk4akVFNGpmLXFfZ1R6dkZuMThoakRTc3BfVGNmSnR4MlFrSW9rV0JMZGJuaDY1a3hQT0ZPM2IwWUFSVm96UWNReGJuaV9rU3Rjc2dwajJyN2haLWQtZDk4RnRMY1hZMkFYejN1QmJycUdDVV9CekdMQzZsS3ZFUzE?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T03:14:23.000Z",
+   "first_seen_at": "2026-12-04T03:29:54.744Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbl91UzhSd2pIbTFuRWRFdG5Pc2FJTEV3cVNTbzhlVVhLT05sRnM2bnlXMDJZYXhZV3hQbWducC0teWdPRWJhWDk4akVFNGpmLXFfZ1R6dkZuMThoakRTc3BfVGNmSnR4MlFrSW9rV0JMZGJuaDY1a3hQT0ZPM2IwWUFSVm96UWNReGJuaV9rU3Rjc2dwajJyN2haLWQtZDk4RnRMY1hZMkFYejN1QmJycUdDVV9CekdMQzZsS3ZFUzE?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5146977",
+    "name": "Jaire Rawlison",
+    "team": "West Virginia Mountaineers",
+    "team_short": "West Virginia",
+    "abbr": "WVU",
+    "color": "#eaaa00",
+    "alt": "#002855",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+    "pos": "CB",
+    "jersey": "22",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146977.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5146977/jaire-rawlison"
+   }
+  },
+  {
    "key": "ae4eb7a2948cd0a1",
    "type": "entered",
    "player": null,
@@ -4279,6 +4316,11 @@
      "outlet": "clutchpoints.com",
      "url": "https://clutchpoints.com/ncaa-football/alabama-football-news-dre-kirkpatrick-jr-to-enter-transfer-portal-after-october-dismissal",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2JJTGZqcU1ZeDduSmFZUWZVdU45aHQxSllMbHdGcDR1cENJc01NSVlUMklraXJwWTRBNk9SMkQ0ZnlRQVl3MGF0VFgtVmo2bEVPc2wyRng0YUhYeGxvejlibFZEU3k3OVBqS21TZ3B6Rmx6dFVpdnE2Q3lZcUtpS0hobWFrN0VrTllRd0dRWnd5VmRyOWZnd3U0Yw?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18553,29 +18595,6 @@
      "outlet": "ESPN",
      "url": "https://www.espn.com/college-football/story/_/id/50646948/football-recruiting-qbs-2027",
      "source": "ESPN News"
-    }
-   ]
-  },
-  {
-   "key": "6922525e77132b22",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "2026 Texas A&M football transfer portal tracker",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXRRLXFkNGZqT1E1anRveXNHamIzQnk3VDV5N0wxTGZWLXR5SWN2N3NLUnlrZHZ2TDl5V3NmdHRTR1drOFc2cFhPNjhEUEJPUnp2TXpCeVh5c3hTbEVuWlZaX2Y4LWZTNnZxWVgtSi1ycUtOLUhoMFFKbU1RR1pGQnc1VmUweVMzYzRMa1Y0YWdKdXdpVDgxS285eWU?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T11:07:37.000Z",
-   "first_seen_at": "2026-12-01T12:01:30.152Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXRRLXFkNGZqT1E1anRveXNHamIzQnk3VDV5N0wxTGZWLXR5SWN2N3NLUnlrZHZ2TDl5V3NmdHRTR1drOFc2cFhPNjhEUEJPUnp2TXpCeVh5c3hTbEVuWlZaX2Y4LWZTNnZxWVgtSi1ycUtOLUhoMFFKbU1RR1pGQnc1VmUweVMzYzRMa1Y0YWdKdXdpVDgxS285eWU?oc=5",
-     "source": "Google News"
     }
    ]
   }
