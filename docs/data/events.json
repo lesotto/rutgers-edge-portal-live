@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "39f8cf21ce6409cf",
+   "type": "committed",
+   "player": "Sydney Padilla",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Syracuse flipped Sydney Padilla from Rutgers. The hardest part was getting him in the car",
+   "url": "https://www.syracuse.com/orangefootball/2026/12/syracuse-flipped-sydney-padilla-from-rutgers-the-hardest-part-was-getting-him-in-the-car.html",
+   "outlet": "syracuse.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T11:40:13.630Z",
+   "sources": [
+    {
+     "outlet": "syracuse.com",
+     "url": "https://www.syracuse.com/orangefootball/2026/12/syracuse-flipped-sydney-padilla-from-rutgers-the-hardest-part-was-getting-him-in-the-car.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "0016418531f329ba",
    "type": "rumor",
    "player": null,
@@ -18694,29 +18717,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4912160.png",
     "url": "https://www.espn.com/college-football/player/_/id/4912160/jai-patel"
    }
-  },
-  {
-   "key": "eb331e56631400ad",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Rutgers vs Indiana Preview: How to watch, tv, radio, live thread",
-   "url": "https://247sports.com/college/rutgers/article/rutgers-vs-indiana-preview-how-to-watch-tv-radio-live-thread-293639990/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T16:23:42.937Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/rutgers/article/rutgers-vs-indiana-preview-how-to-watch-tv-radio-live-thread-293639990/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
