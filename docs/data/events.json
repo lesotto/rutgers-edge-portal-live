@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "cbe7f5abd50572b7",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Transfer Portal Preview: USC's Biggest Roster Needs",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaGhiZVBUd21PZGtSMTRCVVpJMkhBM3Z0UkFRTGozXzdRU2ZLQk1kUXl6eXBnVXBLNjZYU3ZKejVXcW5JY2tJc2JpQjZXal9QYjVYRVBTbU5WS1l5OE0wM2VVaDZxY1JaZjFoQXByV2dpN0tHLUZQZnZxLWJ0bnZNUVNQdUhCd2dQVXhXR0p2U0hSTDV5YWhsbFRncTBtYUxHOHNoMg?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T02:00:00.000Z",
+   "first_seen_at": "2026-12-04T07:29:54.688Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaGhiZVBUd21PZGtSMTRCVVpJMkhBM3Z0UkFRTGozXzdRU2ZLQk1kUXl6eXBnVXBLNjZYU3ZKejVXcW5JY2tJc2JpQjZXal9QYjVYRVBTbU5WS1l5OE0wM2VVaDZxY1JaZjFoQXByV2dpN0tHLUZQZnZxLWJ0bnZNUVNQdUhCd2dQVXhXR0p2U0hSTDV5YWhsbFRncTBtYUxHOHNoMg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ca251b1b5aba3e58",
    "type": "entered",
    "player": "Wardell Mack",
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Wardell Mack Enters Portal as Texas Prepares for SEC Championship Against Georgia",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmxZZUJZSG5ER0U4UzZHUXU1UW5LQWRVTmRkdUlhVHpvTDBRR3dXelNiQUFyUUZMZXBpTi1GbTVHanplTnFMTTZpWlFHZW9oTGtadUNCeFNiZmQybHhUQkUtaUwwakg5N0pXRFZkT1hjSUZhYmpjd2VEellScDlVU3Rzbk1BazVKckJOSW9XU0I2bkJkc3E0N2FNNXJ1Z3M?oc=5",
    "outlet": "Yahoo Sports",
@@ -20,6 +43,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmxZZUJZSG5ER0U4UzZHUXU1UW5LQWRVTmRkdUlhVHpvTDBRR3dXelNiQUFyUUZMZXBpTi1GbTVHanplTnFMTTZpWlFHZW9oTGtadUNCeFNiZmQybHhUQkUtaUwwakg5N0pXRFZkT1hjSUZhYmpjd2VEellScDlVU3Rzbk1BazVKckJOSW9XU0I2bkJkc3E0N2FNNXJ1Z3M?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/wardell-mack-enters-portal-texas-032003868.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18646,39 +18674,6 @@
      "outlet": "@mountaineersfandom.bsky.social",
      "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3mlkuelaa25",
      "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "6fd6ccf7b274d050",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former Clemson Commit Leaves Georgia Tech for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVBXSVktWHpzU0E0WXYtaWVNZERuS1NrTkExRFB4TVRqc2NvQmFfdW1icU1hRjBPT0ctQXl2Qi10M3F3a1VQMVo5djFrY2ZWVl9LbzNScm5QYkMxLUZ0RVBDb3kzenFJMkJrcTctRHNZRy1RTndScTdDc1ZYRjJCUXNCMmZmdXlGSGtIcTZ1cFBTVjQ?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T15:40:11.000Z",
-   "first_seen_at": "2026-12-01T15:51:43.860Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVBXSVktWHpzU0E0WXYtaWVNZERuS1NrTkExRFB4TVRqc2NvQmFfdW1icU1hRjBPT0ctQXl2Qi10M3F3a1VQMVo5djFrY2ZWVl9LbzNScm5QYkMxLUZ0RVBDb3kzenFJMkJrcTctRHNZRy1RTndScTdDc1ZYRjJCUXNCMmZmdXlGSGtIcTZ1cFBTVjQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/georgia-tech-tae-harris-transfer-portal-safety/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNakVWVk9IUHNISzAwdkVPZ3c4Uy1ncTNJUXY0LUZCb0k3YXVrcU9qNU5fOW5QTk50NlB1NEx1dTZaVlFONTl1aXJmSFMxTGZabjhFR2JGR0dYMlBRakxkYi02dTZSelpNOEJYeDhHTWpITmVqWV9uRVBzX1E1RHU5VGZoRGJ2ajZVb0FjNEd2YlhXejMzM3FPaV9iZzBma1cyXzR1eg?oc=5",
-     "source": "Google News"
     }
    ]
   }
