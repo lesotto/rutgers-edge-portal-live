@@ -204,7 +204,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State enters a critical retention window before the transfer portal opens",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR2gzcTVMNHBGUmpiMnBhbzc4VnY3UnprcXFmYnRQNTU0UXpSR0RIZzdORFZFd0JMcVViVUNZbWlpZzVPdlRYN29MTnVuV2x6QkpLeG96ZE9takRUX05vdFJnOE1vLUNMU2dORjVPakpxcUJ2Ynd2UnkzbHNxZWs2bHJGZzQ1NlQtMkEwUlYzRk1sd0l2X2tQdDdlYlNXN2RvbVhqRXNqZERUY2hTbmgzc1ZiU0F0dGNmakdPZGhnNHB6X0RETEVQY3MxRVc0bzRneUptQmx6WEdzRFkyMTlhcQ?oc=5",
    "outlet": "247Sports",
@@ -218,6 +218,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR2gzcTVMNHBGUmpiMnBhbzc4VnY3UnprcXFmYnRQNTU0UXpSR0RIZzdORFZFd0JMcVViVUNZbWlpZzVPdlRYN29MTnVuV2x6QkpLeG96ZE9takRUX05vdFJnOE1vLUNMU2dORjVPakpxcUJ2Ynd2UnkzbHNxZWs2bHJGZzQ1NlQtMkEwUlYzRk1sd0l2X2tQdDdlYlNXN2RvbVhqRXNqZERUY2hTbmgzc1ZiU0F0dGNmakdPZGhnNHB6X0RETEVQY3MxRVc0bzRneUptQmx6WEdzRFkyMTlhcQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-enters-a-critical-retention-window-before-the-transfer-portal-opens-293850311/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1064,6 +1069,11 @@
     {
      "outlet": "miamiherald.com",
      "url": "https://www.miamiherald.com/sports/article318382020.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "miamiherald.com",
+     "url": "https://www.miamiherald.com/news/nation-world/national/article318382020.html",
      "source": "Perplexity Search"
     }
    ]
