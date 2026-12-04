@@ -1,6 +1,135 @@
 {
  "events": [
   {
+   "key": "40a5ece7459df31c",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "How Transfers Out of the BYU Football Program Fared in 2026",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHhiWEhPbFF0bUJ1RGpGVTVLZXczMk5aUVl0M1pneTdjUVFLR2RxaXR3VktZa3pDTzJSakpjdnNDOURSLUVNTUJDR0N4V3M1U2ZZdFpzWDhRcDNSX05BcTlPQ2tIUjJ0MEZwQkUzbHpxXzN4ZXg0ZFdSZ3ZnQUZXLUhBazFOOW5aUnpQUWpMeUQteFpvcktlXzZRNlVydHFU?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T14:30:00.000Z",
+   "first_seen_at": "2026-12-04T19:40:31.127Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHhiWEhPbFF0bUJ1RGpGVTVLZXczMk5aUVl0M1pneTdjUVFLR2RxaXR3VktZa3pDTzJSakpjdnNDOURSLUVNTUJDR0N4V3M1U2ZZdFpzWDhRcDNSX05BcTlPQ2tIUjJ0MEZwQkUzbHpxXzN4ZXg0ZFdSZ3ZnQUZXLUhBazFOOW5aUnpQUWpMeUQteFpvcktlXzZRNlVydHFU?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "00eea6bc267a31c2",
+   "type": "committed",
+   "player": "Marcus Stokes",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Circling back to former top-rated commit Marcus Stokes isn't Penn State's QB answer",
+   "url": "https://victorybellrings.com/circling-back-to-former-top-rated-commit-marcus-stokes-isn-t-penn-state-s-qb-answer",
+   "outlet": "victorybellrings.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T19:40:31.127Z",
+   "sources": [
+    {
+     "outlet": "victorybellrings.com",
+     "url": "https://victorybellrings.com/circling-back-to-former-top-rated-commit-marcus-stokes-isn-t-penn-state-s-qb-answer",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5165807",
+    "name": "Marcus Stokes",
+    "team": "Memphis Tigers",
+    "team_short": "Memphis",
+    "abbr": "MEM",
+    "color": "#004991",
+    "alt": "#8e908f",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+    "pos": "QB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
+   }
+  },
+  {
+   "key": "13be708e76b9d649",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Harris to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpWGdrblVMVTItVkxoX0dJT3F1dmFWVks0cklsazIzcWN6RlY2ZGU4Y1A5R0VZQTR3RmhJX3F1NmFoMTlOc0k5SC1ld2YtbGFSdkRfdG82ZjdiQl9kcVZJcjBNZU1yUkV1c1BEM0lJQktYUGdRVnV5aQ?oc=5",
+   "outlet": "KentStater",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T21:29:40.000Z",
+   "first_seen_at": "2026-12-04T19:40:31.127Z",
+   "sources": [
+    {
+     "outlet": "KentStater",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpWGdrblVMVTItVkxoX0dJT3F1dmFWVks0cklsazIzcWN6RlY2ZGU4Y1A5R0VZQTR3RmhJX3F1NmFoMTlOc0k5SC1ld2YtbGFSdkRfdG82ZjdiQl9kcVZJcjBNZU1yUkV1c1BEM0lJQktYUGdRVnV5aQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a3c2527a8bf2ac2f",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "West Virginia QB Leaving for Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEhGZ3RpVlZYOU0yb3lTOTJ0WVp0UUlFZlJXTjlsWm9TdkhpU2hYVXJ4U1Z0aHZwQlNHaGZqS1hJenlGZUYxNnozWFp2RU5xZEU4MmltZzd2QlIxVnctRHV5Tno0S1kzSmNHRFVjeUVWN2xwSUVxbzRXOWRqUnA4QTJfcHM0Y1EwR2hlSnJKT2pNZUdlVXZNeGptb1Ezcm54?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T20:54:07.000Z",
+   "first_seen_at": "2026-12-04T19:40:31.127Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEhGZ3RpVlZYOU0yb3lTOTJ0WVp0UUlFZlJXTjlsWm9TdkhpU2hYVXJ4U1Z0aHZwQlNHaGZqS1hJenlGZUYxNnozWFp2RU5xZEU4MmltZzd2QlIxVnctRHV5Tno0S1kzSmNHRFVjeUVWN2xwSUVxbzRXOWRqUnA4QTJfcHM0Y1EwR2hlSnJKT2pNZUdlVXZNeGptb1Ezcm54?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "7bd6d71eb5f1f036",
+   "type": "committed",
+   "player": "Haloti Ngata",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Haloti Ngata’s son makes commitment to Oregon official: ‘I want to be just like you, Dad’ - The Athletic",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzd2eExyMnNNR2FBM1RCdEV3a0JlQl8yWkt6cml5cWFmdk5NejdyR1FLdkUzbmdkaHBIc1VETW1ycXJfeEc2UWVVck1xRzRDVUVQRjhNLVRjT0YyTWFlWVhFejFPN3A5V0ZZN3pUUHlwWm16UjNWWGNMSkFrQUp3d1pQSEtrNHVVR0JGS1JWRnZrdw?oc=5",
+   "outlet": "The New York Times",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T20:46:17.000Z",
+   "first_seen_at": "2026-12-04T19:40:31.127Z",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzd2eExyMnNNR2FBM1RCdEV3a0JlQl8yWkt6cml5cWFmdk5NejdyR1FLdkUzbmdkaHBIc1VETW1ycXJfeEc2UWVVck1xRzRDVUVQRjhNLVRjT0YyTWFlWVhFejFPN3A5V0ZZN3pUUHlwWm16UjNWWGNMSkFrQUp3d1pQSEtrNHVVR0JGS1JWRnZrdw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "c65f46639a2ecb9e",
    "type": "news",
    "player": null,
@@ -154,6 +283,11 @@
      "outlet": "ESPN",
      "url": "https://www.espn.com/college-football/story/_/id/50685858/source-michigan-wr-andrew-marsh-enter-transfer-portal",
      "source": "ESPN News"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUdkZ1hFMFAwbDQxbHFSVFJPdnpKaDROMkI2bVZINFVQQXRibjl5QzdRbFlYNk4wNzdLbzc3dF9lQXY4aWtnTnpkM1EzeHRyS3JwWldyMnlyWG8zQWQyYUVZUnNqZEg4SHBqZ29iclk1UlBVU29TclpTMnVQMnp0UUNVMGJNb05Dc0VvRW5iYlNwemFXd1ZWdWRHR3RfXzluUVowSThfN21wYVlDX2gwRw?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -578,6 +712,16 @@
     {
      "outlet": "roundtable.io",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWNwTkcyMkdYZkZjRWdGczQ5LUg0bDNtV3dMV2kydC02RHVWaGZoaURBRTdOd0MyYTRaVEZFQ280M3k1T2dKbjFxUEdLU1JRdlNERnBzbjVicjBsUVFBYTBXMVBtSmx2SVpyQ2xCRTVObno0RFYzX2gwb1N1TTI4MkhpdldMRUlzWVJWNE9PNXVIOHBmeGVHcndVRm1CT2o2c2JFbjNSVGZPYWJLSXR2VURybks1b2dDczFsUWlCbw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Merced Sun-Star",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XNXFSYWxqTGFwR2JGcjNnUzh6bFo3c21uNm1UOXFmdWNuTnU2clZKX3hvTWk3MnpTRFZXdkZGZDFIWk9UaWR3bkY3VjcyUkN3eG1ITnhScXZtS2cxMUVZVWhwQUFCYlFGYnc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPblhJbVF6QTVqQktaRmh1NTJweHVSak5GU0pManEteVpoaDV2c04zazEyS1JYRWU2NXB1eVBidUw0YV82NW1vVUFYcWVlTmFvSUx4Y3dMdEdFWWI4NEJ0TnhQdFFpOElnZWdIUUlaNXNNdlFRaFZQV3oxc0g0MUZidVZqMWh0blAtSlhXM2REVmEtOTlSYWVVOHpBWGJLaTVhOXNv?oc=5",
      "source": "Google News"
     }
    ],
@@ -1331,6 +1475,16 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmN2QUY2RnJ4cWpaWmNLTm9ZZWVHd2JXdWR2Q2VDZk1aNFYzaTZVS1h1YnN0ZERtekVqbnlMbVRmdFI0dmdya29FWGdpbmI5Qy1qZ2djTlF4YVRyVktBWGxBMlNSdXdDRDZVT0JQUVZNS0l0RkJ1QmdnVVRNT1BUUVlFQTBhU2tJNjZiUVNOaUttd3ZDTHRfcTZZSzBZY01IT2c?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Tacoma News Tribune",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9keWlVYXh4U29sd2U1SlFFbXh6QTF5MFc4ZEYzbUowMVZwd0VfSng0dXJWODAyY0hfN0I2M0JpQUg5WDFhMk4zVnV2WmVVQ19zT3BCdEFPNWpaSVhQcFp6VzN1NmlHalNRMzA0?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LR2RqZ1MyNzlGeHNkYnhYcXRHZWR4WUJTRll4TExzY2phYW50VFI5Zmhxd2FiUDRFeDMycVFTRmVIT19ZWE5DUlY2N2NVY1E?oc=5",
      "source": "Google News"
     }
    ],
@@ -18357,136 +18511,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lKNU9ERm5JZVJEMTNjbEllRkNRQ3U4VTdYYkZqZVY5TmF6c1lOT1hPTVpyOXhhUG01YWVxdEZabklNTWhfdWdHR09OOXpMSllOS0dYd0JoN3JQVWlKTEZhdlNxSzVscWFqd0R5cUlWQVdkR0F4anZ5UlZMdFhraldvNWJocll1RUgzUlk3XzNfS0k?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "5252e41dee12123b",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Alabama RSA shuts down retirement portal after suspected cyberattack",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Mjc1NGY1OENoYXd5Q3NRUGpKb3BMUFpfZ0dRbXZKVHhBc2U2WTFWRWd2ZS03cmd4dVZBMUI0VDlMdlAwOFp0VXVQdEtiM3VLS1liM1RjSy1aR0p5Uy1N?oc=5",
-   "outlet": "Beinsure",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:06:11.000Z",
-   "first_seen_at": "2026-12-01T19:16:54.540Z",
-   "sources": [
-    {
-     "outlet": "Beinsure",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Mjc1NGY1OENoYXd5Q3NRUGpKb3BMUFpfZ0dRbXZKVHhBc2U2WTFWRWd2ZS03cmd4dVZBMUI0VDlMdlAwOFp0VXVQdEtiM3VLS1liM1RjSy1aR0p5Uy1N?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c5d32fd748d535a1",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former Oklahoma 4-Star Commit Heading for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3dkY2NUQldKNTI1SGJ3QTV1YUQ0N3FDdWZnX18xbndGQlNrTnlsOUNpdHRzQ2NWRnp6SmdNaTRwMnpjaVotWmlPNkkwOU1jZm93RU1lemtYTXhUSURyYkJKN2xMY1doVWlEMlJxUE5pMUNjYVg1NW9fZVdKNEU1a3FWODVVeVQzM2dGYU52VExjdHFIZVVydDV6YkVpZnFxNjM0aHUtSTY?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T18:45:43.000Z",
-   "first_seen_at": "2026-12-01T19:06:54.830Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3dkY2NUQldKNTI1SGJ3QTV1YUQ0N3FDdWZnX18xbndGQlNrTnlsOUNpdHRzQ2NWRnp6SmdNaTRwMnpjaVotWmlPNkkwOU1jZm93RU1lemtYTXhUSURyYkJKN2xMY1doVWlEMlJxUE5pMUNjYVg1NW9fZVdKNEU1a3FWODVVeVQzM2dGYU52VExjdHFIZVVydDV6YkVpZnFxNjM0aHUtSTY?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/oklahoma-sooners/former-oklahoma-4-star-commit-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/former-oklahoma-4-star-commit-214543272.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM1lDa1kycXNWam1sNFhWVHZELVl2U0gyR3pHNVZOM3JuQzR5R3NsN0ZYOTFEbUl1WTdMOFdEdC12djdiUGVuN092YUc4eWlDaDd5WVVobnBNei1aRnR4Sk05NDVKLTdPMjA5SnpBZVR5cTlLc1h6b05ZQlRUcUFoeVVtMXk5eHJSTXlaRUtiTGRhQWhXXzZHVFpsNA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bb6f255ea8ce2e78",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "2027 Mississippi State Football Transfer Portal Tracker",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd19SS2J6bGI2ek1YcHp2Yi1XNVBOVGRXY3Y2T0ptZV9MYmEwWmlJT09sc2pnak9iamN3Z0NzS05ET05YV20yUk9XeUF1UTJMaXFKMlYtMDVEVHhSLVdiU2E3bnB5dW9JOGE0c3B0N1lWNnpFU0tnUWpiREZMZ1JaT3JtWVUxRGhNdllOWlVQVUNCVTRoUC13dlVfSkJTU1ZKV002T3JraVhpU1RvYlY2VlY4ZkU?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T18:32:16.000Z",
-   "first_seen_at": "2026-12-01T19:06:54.830Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd19SS2J6bGI2ek1YcHp2Yi1XNVBOVGRXY3Y2T0ptZV9MYmEwWmlJT09sc2pnak9iamN3Z0NzS05ET05YV20yUk9XeUF1UTJMaXFKMlYtMDVEVHhSLVdiU2E3bnB5dW9JOGE0c3B0N1lWNnpFU0tnUWpiREZMZ1JaT3JtWVUxRGhNdllOWlVQVUNCVTRoUC13dlVfSkJTU1ZKV002T3JraVhpU1RvYlY2VlY4ZkU?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "3b9d26d85825ef67",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Georgia football flips longtime 4-star Auburn commit",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWU1WjVLSlFqNUo3Rk1vdnJQZUc4OEd2WTJ2cUJ4LWtkc1R0VXJIMjFmSkJRWDZuclJSLWlsdTR5UXgwZ0dJMzdBeGp3SFFsTTBsc0Fyb2NaWkNmZ1pOWlB6Z090OEVCZnp3a2toNWZvcWxlYkgwZVNfUWhoUnkxWFJOZUtNblFOV0poZHlDOVR1WGQzZmc4a3I1OS1iWHU4?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T18:25:03.000Z",
-   "first_seen_at": "2026-12-01T19:06:54.830Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWU1WjVLSlFqNUo3Rk1vdnJQZUc4OEd2WTJ2cUJ4LWtkc1R0VXJIMjFmSkJRWDZuclJSLWlsdTR5UXgwZ0dJMzdBeGp3SFFsTTBsc0Fyb2NaWkNmZ1pOWlB6Z090OEVCZnp3a2toNWZvcWxlYkgwZVNfUWhoUnkxWFJOZUtNblFOV0poZHlDOVR1WGQzZmc4a3I1OS1iWHU4?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "68cf89f9d60f427e",
-   "type": "committed",
-   "player": "Jayshawn Mitchell",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "No. 1 RB Jayshawn Mitchell sets a commitment date and knows where he wants to play",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZXdIZ0F1WUdTLWt3cUlXUC1ITVJkT3kwNmVJUUhZek1fNWR4bE1QM1ByUGJueHB4Z2JPNkEyZE8wbnVEX3F4bnRDNUM0NER4dGFQR3JoUG1lSmRiSVVSSzZSQ1M4UnZxNWhidGtBMjRKdG00X1NmbWR5VkRteHpiTFZRMS1IdUd1VFhZR0pCNzFHX0twNmNHX3pMdklQenBWWVpkd09JNmwyVldJRllQdWRSaGdzYmZwbWhKSkVzRnNiS2lJQURtRg?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T18:12:13.000Z",
-   "first_seen_at": "2026-12-01T19:06:54.830Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZXdIZ0F1WUdTLWt3cUlXUC1ITVJkT3kwNmVJUUhZek1fNWR4bE1QM1ByUGJueHB4Z2JPNkEyZE8wbnVEX3F4bnRDNUM0NER4dGFQR3JoUG1lSmRiSVVSSzZSQ1M4UnZxNWhidGtBMjRKdG00X1NmbWR5VkRteHpiTFZRMS1IdUd1VFhZR0pCNzFHX0twNmNHX3pMdklQenBWWVpkd09JNmwyVldJRllQdWRSaGdzYmZwbWhKSkVzRnNiS2lJQURtRg?oc=5",
      "source": "Google News"
     }
    ]
