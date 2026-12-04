@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "0beb6c8dc0d02a98",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "FSU football QB to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXFXYmtsVnMyTlY5dy1QOTNXeVF4MFB3aUJmMzVzNVNURnRJUlh4b2VvaE1TRUtqVHFXaHBNdUJHRkJ0b0pCSElmUFdKRXE5bm9IcUpIOGNqWVFWRlRRN2kzbnFpT3dGRFpjZmtwRXBfdkpKX1lsaV9sNEZTU2RqNERCNzQ5WW1DTWQ1aE1rdVFQOXp3dTlzbHd2X3lCRHo2V1F0LWU5MllQZFNmcXpJdm41SmllTWlGZlVrS1BwR25FRzNVem1XQUdLZTg2LUU?oc=5",
+   "outlet": "FSU Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T16:14:00.000Z",
+   "first_seen_at": "2026-12-04T16:30:31.011Z",
+   "sources": [
+    {
+     "outlet": "FSU Wire",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXFXYmtsVnMyTlY5dy1QOTNXeVF4MFB3aUJmMzVzNVNURnRJUlh4b2VvaE1TRUtqVHFXaHBNdUJHRkJ0b0pCSElmUFdKRXE5bm9IcUpIOGNqWVFWRlRRN2kzbnFpT3dGRFpjZmtwRXBfdkpKX1lsaV9sNEZTU2RqNERCNzQ5WW1DTWQ1aE1rdVFQOXp3dTlzbHd2X3lCRHo2V1F0LWU5MllQZFNmcXpJdm41SmllTWlGZlVrS1BwR25FRzNVem1XQUdLZTg2LUU?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "f75b8258daa7d295",
+   "type": "news",
+   "player": "Jamar Browder",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Football WR Jamar Browder Makes Transfer Portal Decision",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUZhei1LQUgzMHB6QjJGYVNWbWpBMkRVQzNYbTl5eUoxS3ZXMXB3WURmNkFONkxNa0J3bUR5WjhlWllkZF8xV09hVmtoUDJieXNQZG9GTHRkSkxYeXpKYmMyS0V2OGROS21HMjdpU1dBVTB1a3JfX2VjS2ctWllPVy0xLWVaQXN5LWU5X05pTmtrMm5zcGptcWZzRTVRQnczZlAtY3dKbXJDeDBNM0pj?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T15:29:37.000Z",
+   "first_seen_at": "2026-12-04T16:30:31.011Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUZhei1LQUgzMHB6QjJGYVNWbWpBMkRVQzNYbTl5eUoxS3ZXMXB3WURmNkFONkxNa0J3bUR5WjhlWllkZF8xV09hVmtoUDJieXNQZG9GTHRkSkxYeXpKYmMyS0V2OGROS21HMjdpU1dBVTB1a3JfX2VjS2ctWllPVy0xLWVaQXN5LWU5X05pTmtrMm5zcGptcWZzRTVRQnczZlAtY3dKbXJDeDBNM0pj?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5215236",
+    "name": "Jamar Browder",
+    "team": "Michigan Wolverines",
+    "team_short": "Michigan",
+    "abbr": "MICH",
+    "color": "#00274c",
+    "alt": "#ffcb05",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "pos": "WR",
+    "jersey": "81",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5215236.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5215236/jamar-browder"
+   }
+  },
+  {
    "key": "92b11a18d7dec823",
    "type": "entered",
    "player": "Speedy WVU",
@@ -284,6 +344,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb3pwSzNxLUYzR3Nlb2pWRWgyVGxoUGdiWmdGSkFSaVB5YkFHbHIwbmtqa21NVXhsbm01SnJ2bXA4X2NoV3p3QnVjOVM4NWpacmtNV25sQ0lDaGtfaDBPY3hyUWVpYkFWcUJBQjNyTC1XaDNKZjJzQ3c5NGZlWGl3dzltei1qa09lZ0t1NVJ1SFhxUnNJT2dRWFU1YlNtWDRCY2tlRVYwRTc3SDVMRndiWjNwdV80M1Q4eDB5cGx1UTFiYzByd1BlSk1kTGRVNHEy?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-wolverines-football-wr-jamar-browder-intends-to-enter-ncaa-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -325,6 +390,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZlJNb096d25kd29lT2g3UU1rR1lXbXNGVGVzZ3FSODY1UXBiS2tLdFBxOFN3a0VaSlUzR2I3OFZ1R0gwenpSUE5HY2lWVHZtLXpFQmdnZTVEdGptNjJvTHAyRVlCcHJLb1pDSUZ3ZHJPX1dGQk1zc0xtSV9lQnVZYWNLSVZZNFloY041emltZ3A3ejZrZ1RSWFRITDJMZ2tVNUljS3BmV2JZdzZLSzZTTFIzTFdEU3BNNEVidw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHNuLVdncFFRMEx0dTJjY2dGdFdkcmotNEpnLXpGbGFnQUREenVUMkR1VXhrTHgxbkh0QVd2bmZ5cUtSWGlBbnRwU2hjSXpaNk0tV0xjS1Y3TmloMWc4ZGs0M2dFUHI3Vm5wV01FRndzWlg4bzFqendodU91aEdKQjVySmxEZHN1UlptTWprOXZvOTJTeXJqcC1DYTNBN0FxTl9QYUdiSnhPUll3ZnZnZ3Q0X1B5MUlvZl9r?oc=5",
      "source": "Google News"
     }
    ],
@@ -18513,101 +18583,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMVNKckF1ZnlWNFFITXF2TzV6UEp5Q0MtaEg3MFp2WG5yVzg5cndkSHBkaHJkRWVUZ2dxX2VWbHVqd19QLVBwREhHRW05bDA1SndtcDd6ZVFpajZDZ1ZCdTNJQnM2LVQxMS1BaEIxdVo4RmlsU0hRczZ3YnhmaDY0QXB4U3NaMlQ0ZEdDSmhyZXRyeERyV2ttdk5hclZYbk04cm1vbkgzSERFTWpXU25pN0diSGRvZko5M05r?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "9f14e476b0e3e6cc",
-   "type": "entered",
-   "player": "JaReylan McCoy",
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Florida DL JaReylan McCoy plans to enter NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeHpLdVJCM0s2ZWNTM21NN2xmZ1BUTlNZaXBZeWw1MERaQWZiX2IwME5raE9sb0dyQm9yQjlodTJRODBRdlowWjZYbkxDTTg0bGlHN25mM3JzN042dnV3TFJxcGM5b0ZMYjhKTEtSVGg2N2tiSjVRNnNweUNJQ0FlWGM1VkFqZXdtNzd6X0htMWo?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T16:36:27.000Z",
-   "first_seen_at": "2026-12-01T17:26:54.401Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeHpLdVJCM0s2ZWNTM21NN2xmZ1BUTlNZaXBZeWw1MERaQWZiX2IwME5raE9sb0dyQm9yQjlodTJRODBRdlowWjZYbkxDTTg0bGlHN25mM3JzN042dnV3TFJxcGM5b0ZMYjhKTEtSVGg2N2tiSjVRNnNweUNJQ0FlWGM1VkFqZXdtNzd6X0htMWo?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida/article/florida-football-gators-recruiting-jareylan-mccoy-plans-enter-transfer-portal-293697276/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ1BwSzZESEROcGYtbkdiSWR5dmF4aFBScGNqT0hpRlN6d2JCbDVxQ1pmWW9wVUdUQlZ6aWJhMUk2WGN1N0N1MkJzTVN3N2VUVHIydmptbVAwTlhLTEpkdDRCdlZxOHdYaDROQVVRckIxVVlsdGNzdTJ6cEM4YlF5OEk5R1gxV2lTVW5YUEV3akRNRnJhU05Zd1gwQXpBOGk2S0JUNg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeE13OEtIbWdSUUhiQnJLVUxtWld6a25wbzhWWndhaHpaempZS211QVhwQXlwWm5WNHhyb3VBbkZVUzNHLXZCWTk5cWF5enppX3lCMkxOSkJucFNjdUZsc3dWTVRyYzJla0c0cHZSM2Fjbm9vLUN1UWlIc2Z5blVMbjlWbmY4YTRLR3FSUmg0aUliWmFsYnF3eW9RaXNFX1ZRT29FcTVSbFhOMDA2aVNlMXRWbmZ3WGI4aXhsOFBUSE0walJmRllTVGM5d2d5cVk?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjJtZUhzUi03Tk5lUG5lUmhwRmtMWF9uYmxKQmltSTktYjRSNTdhUzNTSWd1WjZLVl84Mk1RU1pLc2hqUXBBaVN1N2VQY0FHTjdLWnRpcVJVNndqc09vQ01icDhZV2RRbXNTdTF4c00tczZMTUJ5TlAwQ2dWMlFpMHp6TjBIMEZ0cExNVkhjVkxwdU1aMFN4a3Vmd2hQOVl1cVpySDJRbzdKbDNXQjIwVmE3Vjhzc0cyUEE?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5159067",
-    "name": "JaReylan McCoy",
-    "team": "Florida Gators",
-    "team_short": "Florida",
-    "abbr": "FLA",
-    "color": "#0021a5",
-    "alt": "#fa4616",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-    "pos": "DL",
-    "jersey": "96",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5159067.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5159067/jareylan-mccoy"
-   }
-  },
-  {
-   "key": "979eb73f5992ead7",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "2 Former Alabama 4-Star Recruits in Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM2dWU2oxUjU1WUV3cHU2ZHRPSW1yZmZHWTN6XzJqVGswVW9KeTBQYjNNdFZsUDlyMUFoMjlTYVR5dXhtd2dLZVJWbFhaMmFqNFZGRFlIRGdZUloyNTM3R3M2VGRJZkEtRGowNi1OYVk5TDhKSWtZSXZwYXJmTjJLdkg5ZVZJNzI0VnFJN011N1Z4ZWJ1ZTNodVd0OXl6bUJXVnNCaW5rek0?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T16:25:07.000Z",
-   "first_seen_at": "2026-12-01T17:26:54.401Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM2dWU2oxUjU1WUV3cHU2ZHRPSW1yZmZHWTN6XzJqVGswVW9KeTBQYjNNdFZsUDlyMUFoMjlTYVR5dXhtd2dLZVJWbFhaMmFqNFZGRFlIRGdZUloyNTM3R3M2VGRJZkEtRGowNi1OYVk5TDhKSWtZSXZwYXJmTjJLdkg5ZVZJNzI0VnFJN011N1Z4ZWJ1ZTNodVd0OXl6bUJXVnNCaW5rek0?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/2-former-alabama-recruits-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM3VOOGJVaGNJX2l4RElsYWlyNmlDUmY3V0doT3BLY1E5aWhETHQtbVNJdWVSRzFTUzVPNGk2UkQ4TW1ZUGVkUmF3eTQwLUdwUzZzdlItNzRNYzNOVkxHZGNPbEFqa2ZPYVcxSnI5c0NmQ3JiSGRyQWdsQ2tsUlhhNTdRdG1jSDRvUjZ3WXZzakFoTXc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/2-former-alabama-4-star-192507471.html",
-     "source": "Perplexity Search"
     }
    ]
   }
