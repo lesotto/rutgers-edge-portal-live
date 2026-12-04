@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "971a53fc5477a4e6",
+   "type": "entered",
+   "player": "Andrew Marsh",
+   "position": "WR",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "BREAKING: Michigan Football WR Andrew Marsh is set to enter the transfer portal: www.maizenbrew.com/football/130...",
+   "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3udtllogr2v",
+   "outlet": "@maizenbrewsbn.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T17:46:00.692321Z",
+   "first_seen_at": "2026-12-04T17:50:30.619Z",
+   "sources": [
+    {
+     "outlet": "@maizenbrewsbn.bsky.social",
+     "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3udtllogr2v",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141572",
+    "name": "Andrew Marsh",
+    "team": "Michigan Wolverines",
+    "team_short": "Michigan",
+    "abbr": "MICH",
+    "color": "#00274c",
+    "alt": "#ffcb05",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "pos": "WR",
+    "jersey": "3",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141572.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141572/andrew-marsh"
+   }
+  },
+  {
+   "key": "f02860b3b5df10c3",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "2 Ohio State starters lead short list of players that could soon be leaning toward the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZ055Y19WNmdyYm1Nd0VnVEdvdnI1bHk3ZnFDNThfcGtxOXNBR3FDMm9OSFZCZ1J5Nk0yUGZWUlFiUUV5RnBabG5KVmlDaGNSdUZuUzZBaGd3X3IxVDJTcWxzS1c0bFlGVWk5MGhGTXRDSGU1enUtd1JBZUNyUzRjWFJvelVOektPQ1ZuY2NGeFBqQmdvT1V1WDJfWkJnbC1LNnhsYThzUFItYjZfdTNjcnVLSV9zNWt4VThRTDlMOTNURDI4Y1YxOUoxZ3EwSHl0ZHdXOVpuZlRzRG81ek9iM2t2MVBYN2FuSmNOZklLaXRUV2kydWlrY2xQWTc?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T17:38:55.000Z",
+   "first_seen_at": "2026-12-04T17:50:30.619Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZ055Y19WNmdyYm1Nd0VnVEdvdnI1bHk3ZnFDNThfcGtxOXNBR3FDMm9OSFZCZ1J5Nk0yUGZWUlFiUUV5RnBabG5KVmlDaGNSdUZuUzZBaGd3X3IxVDJTcWxzS1c0bFlGVWk5MGhGTXRDSGU1enUtd1JBZUNyUzRjWFJvelVOektPQ1ZuY2NGeFBqQmdvT1V1WDJfWkJnbC1LNnhsYThzUFItYjZfdTNjcnVLSV9zNWt4VThRTDlMOTNURDI4Y1YxOUoxZ3EwSHl0ZHdXOVpuZlRzRG81ek9iM2t2MVBYN2FuSmNOZklLaXRUV2kydWlrY2xQWTc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d38d22c40c5b8c43",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State needs to parlay its strong recruiting class into an impactful transfer portal class",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR1dFaDU0Tm9CQ0pGQWZMTGxuSTFCS3ExNV9wMkVvZWVuMms2OUdMX0lMUS1IV29IQWp6dXJTQndvTVBjUldzTUR1WnVLeFdqaEwwRlB0TUhUbVYxVWltbHdGUFQ3SThBSWk4QjQ0OVNwN05lRmJDUXl0VDU5SEJaUjkxTnJ4WFlRX1ZIUzJfaHhsWEFvQVVaLW5SZzQyZ0hxWWVBZ2V3S0NDS3dyTDRYTEdKZXM5X09QY2xxQXlmSDg5dVl3VkYtZHJaYktvMFlYX0M3TUdHdG4tSml4Unc0dnpNZ092Y2t1eTZ6SGF3?oc=5",
+   "outlet": "Land-Grant Holy Land",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T14:31:00.000Z",
+   "first_seen_at": "2026-12-04T17:50:30.619Z",
+   "sources": [
+    {
+     "outlet": "Land-Grant Holy Land",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR1dFaDU0Tm9CQ0pGQWZMTGxuSTFCS3ExNV9wMkVvZWVuMms2OUdMX0lMUS1IV29IQWp6dXJTQndvTVBjUldzTUR1WnVLeFdqaEwwRlB0TUhUbVYxVWltbHdGUFQ3SThBSWk4QjQ0OVNwN05lRmJDUXl0VDU5SEJaUjkxTnJ4WFlRX1ZIUzJfaHhsWEFvQVVaLW5SZzQyZ0hxWWVBZ2V3S0NDS3dyTDRYTEdKZXM5X09QY2xxQXlmSDg5dVl3VkYtZHJaYktvMFlYX0M3TUdHdG4tSml4Unc0dnpNZ092Y2t1eTZ6SGF3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "bf224d3362a4e22c",
    "type": "entered",
    "player": null,
@@ -873,6 +956,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/wright-state/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
      "source": "Perplexity Search"
     }
    ]
@@ -18404,109 +18492,6 @@
     {
      "outlet": "Centre Daily Times",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sZWYzQW52N1UxbzZhbFVzT3JUWUJhRTA2a24zTDJKaW4weXZCb0d1V3A0WHY5TWpYVzJ6YXNMOXFidE5MTGtFbFpEdlcxM2JMVTZJOFg3eWpoV2F6VVBKYl9SVDc1bzQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "03853763bd806975",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida Gators Lose First Player to Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTWo1b2dUTUhhaUlOaEVZSUt2aDFOSGt2RjFmQmFPS09BNDM0V24yNGFIYnd4VHpEVWJseVduM1d0V0FYLXZiUnV4Qml5TWVkRzZ5bXBRQzU4RlRnX3Z5TXRnUEhnWm5sS1J2OE1SSjhzVksyVzNZUnVyblZ3MWxMVjJWT1ptRVA3ZnJlZFlIejFCdVZTSmQzZE1aSQ?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T16:17:40.000Z",
-   "first_seen_at": "2026-12-01T18:16:54.335Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTWo1b2dUTUhhaUlOaEVZSUt2aDFOSGt2RjFmQmFPS09BNDM0V24yNGFIYnd4VHpEVWJseVduM1d0V0FYLXZiUnV4Qml5TWVkRzZ5bXBRQzU4RlRnX3Z5TXRnUEhnWm5sS1J2OE1SSjhzVksyVzNZUnVyblZ3MWxMVjJWT1ptRVA3ZnJlZFlIejFCdVZTSmQzZE1aSQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "6047f43f0a41ebdb",
-   "type": "entered",
-   "player": "Javarii Luckas",
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Florida freshman OT Javarii Luckas plans to enter NCAA Transfer Portal",
-   "url": "https://247sports.com/college/florida/article/florida-football-gators-javarii-luckas-plans-enter-transfer-portal-293698947/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T18:06:54.356Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida/article/florida-football-gators-javarii-luckas-plans-enter-transfer-portal-293698947/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd0gxNjVBWVVoMi1nZlo1YkZQZkpTOUJJa0JhWHpKRDU0TWo4QTREZnlENDJBN1hLbW5rZzdKVXZpbmcwa0VLWDFvWnFkTEZWN2FLT2drSTlPMlNUbmJYaV8ySUZQS2I3S2FKR3pYdVRmaDByVW16RjlOclRLTG1WUy1nUVNWeUVwX0lNOS1FTzJwTWFtSUlYNkE4ajkzYzRtb0hxSExNZUJhZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaGZTeDg2aWhQRVRLYXFpeWNmc1MwZ1hsNV9ra2d0emEwY0xkZmpnSFM0OTMzSEVkbGYyVHlHQXlUeDdVY2tjSTdCZjBVeG5aNm1DU0NRZlE2Q0JZTWNmMEVXTWFxWjF6M0VyV2RyaUJKek5fYWZGRjc0a3JHX29zdGREV3NjOXc0cXRsWE1XdW1RMmc1N3pKd01UT18tdlJjbE41MXE1ODVmSjZJSXd1RmZvU0pzemQ4TWJfRkZNZDg?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5272606",
-    "name": "Javarii Luckas",
-    "team": "Florida Gators",
-    "team_short": "Florida",
-    "abbr": "FLA",
-    "color": "#0021a5",
-    "alt": "#fa4616",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-    "pos": "OL",
-    "jersey": "54",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5272606.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5272606/javarii-luckas"
-   }
-  },
-  {
-   "key": "380dc6d56814b55b",
-   "type": "committed",
-   "player": "Setting Up",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Georgia Football Flips Major Commit from Auburn Tigers Setting Up Signing Day Surge",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb1FpQUR1RE96OVlpR3VrcWlJWnUzNWlGb3lDaGRUNHpwRVA1OXNocVNtbi1wRlI4SF8zdWp2UEY1ZHZrYktXQXYxck1RcERxLTlZNTRqZGtPVnBCSDhmYmt6dnczcGxCQ3pHdUpNN2E1dU43QloxVnR3VkVJVFBQSVBiako5UnJyLTF6THF1VGlTRXpWQnNXUWE4aE1tMWpGZHh3Sk9HczloNF9BZmk2WDNfT0RFX25TWjQ0bDNtdnBkUXEwYVU0R3VhYw?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T17:53:00.000Z",
-   "first_seen_at": "2026-12-01T17:56:54.586Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb1FpQUR1RE96OVlpR3VrcWlJWnUzNWlGb3lDaGRUNHpwRVA1OXNocVNtbi1wRlI4SF8zdWp2UEY1ZHZrYktXQXYxck1RcERxLTlZNTRqZGtPVnBCSDhmYmt6dnczcGxCQ3pHdUpNN2E1dU43QloxVnR3VkVJVFBQSVBiako5UnJyLTF6THF1VGlTRXpWQnNXUWE4aE1tMWpGZHh3Sk9HczloNF9BZmk2WDNfT0RFX25TWjQ0bDNtdnBkUXEwYVU0R3VhYw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/georgia/georgia-football-flips-major-commit-from-auburn-tigers-setting-up-signing-day-surge-01m8sbjntn42",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdVdRZXkyMHBPY0x4d2c3V3FsdWxtV3htT05FUTZwdmtvOWt4MlhaSGN0Uk1ld2d3Z1h1cTNXNmxDRmppb1diWjBIU0xJUHlLeWZUcjBmY1VjcGMxZElpNlFvSHRKVjVXZnRTYWZKakdENm9sNnozY3JZT0dpMXFrYWNlbFVkRUVXT190R2hab3dwN3lZYXc3RHNwTE9ZdHgtY3pr?oc=5",
      "source": "Google News"
     }
    ]
