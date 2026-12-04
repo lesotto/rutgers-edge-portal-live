@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "7117290baeea62c8",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State Won't Play in a Bowl Game: Buckeyes Withdraw After 8-4 Season",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Cc1RTV3NuTkkzRUpfc0pUemhxUVVLcm1ybDNNYTV5MHdCOEs3RjMxYUtSR2ZzMFJBQ2tv?oc=5",
+   "outlet": "Howl.Link",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T20:53:47.000Z",
+   "first_seen_at": "2026-12-04T21:50:47.011Z",
+   "sources": [
+    {
+     "outlet": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Cc1RTV3NuTkkzRUpfc0pUemhxUVVLcm1ybDNNYTV5MHdCOEs3RjMxYUtSR2ZzMFJBQ2tv?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "714e604ca1d67df6",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State University withdrawing from bowl games this year, citing students’ wellbeing",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd0hLNVBEb3NRd2NiY1hoRkltRG54Zkx6bFRaVnRSTFUtNGtKalc5YzdQcFh0VWhuNHVrNW1NdVdCNnc0NzNmNGV3eVM2MG9Qbm9DNTd1S0g5dUNzX2xEeW9TbndIT2hrR2JRNDZFSTJqS0RMSkxtRDhKVEZHVjU4T3dVRmFsRnk3UWZBWFhxOEl2ckw2TXFBVzNZVWR4bUF0aGZ5ZlgwQnV3N3FX0gGyAUFVX3lxTE5sNDA3b0JxTXAtVnBFTjR4Q0NmSmJIbGJUUXVyUDVQRlNtMW01WU5KbmlKTTdZdWIzc1FGaURVTGs0X0JpNUl6SFg4RmVYSnEzMkJtUXVjV2ppellyTFpxVHJYRHJvdlBHa2tsRnNmNkJGd0lvMVZESDlBY2NUVmZuaFJyZ01iZDIxNXdLWXZVTm5CQ2R0Q2lJVEdZZmZNNDZ3dHpIcFM1YktNc2NUd09SVmc?oc=5",
+   "outlet": "FOX 8 News",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T20:46:58.000Z",
+   "first_seen_at": "2026-12-04T21:50:47.011Z",
+   "sources": [
+    {
+     "outlet": "FOX 8 News",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd0hLNVBEb3NRd2NiY1hoRkltRG54Zkx6bFRaVnRSTFUtNGtKalc5YzdQcFh0VWhuNHVrNW1NdVdCNnc0NzNmNGV3eVM2MG9Qbm9DNTd1S0g5dUNzX2xEeW9TbndIT2hrR2JRNDZFSTJqS0RMSkxtRDhKVEZHVjU4T3dVRmFsRnk3UWZBWFhxOEl2ckw2TXFBVzNZVWR4bUF0aGZ5ZlgwQnV3N3FX0gGyAUFVX3lxTE5sNDA3b0JxTXAtVnBFTjR4Q0NmSmJIbGJUUXVyUDVQRlNtMW01WU5KbmlKTTdZdWIzc1FGaURVTGs0X0JpNUl6SFg4RmVYSnEzMkJtUXVjV2ppellyTFpxVHJYRHJvdlBHa2tsRnNmNkJGd0lvMVZESDlBY2NUVmZuaFJyZ01iZDIxNXdLWXZVTm5CQ2R0Q2lJVEdZZmZNNDZ3dHpIcFM1YktNc2NUd09SVmc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "8ec7e9bd9e18bf6a",
+   "type": "entered",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida sees experienced offensive lineman opt for transfer portal after 4 seasons with Gators",
+   "url": "https://www.saturdaydownsouth.com/news/college-football/florida-sees-experienced-offensive-lineman-opt-for-transfer-portal-after-4-seasons-with-gators/",
+   "outlet": "saturdaydownsouth.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T21:50:47.011Z",
+   "sources": [
+    {
+     "outlet": "saturdaydownsouth.com",
+     "url": "https://www.saturdaydownsouth.com/news/college-football/florida-sees-experienced-offensive-lineman-opt-for-transfer-portal-after-4-seasons-with-gators/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "69b410ccdaefdd66",
    "type": "entered",
    "player": null,
@@ -485,7 +554,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State withdraws from bowl game consideration",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSDFhUXVnRlVlZG9NMkxfUzZ3VWtYNHIySzhwLUgxZnFHZW42czBOcXdOTXVlMkxrZkRmVld5bWtQdy1XNHdnalZacFM4QWFJOHIzWTVqcHB1SXlmX3dObUJEX0VQVG1kUEtTc0MxU2dtVFZvUHlUWk5Ib2VycnpQazlhN3QtTXU5bmVVZF9lX1VVQmpaWEd6SE1LU1NyUi1VeWtldE1PLWY?oc=5",
    "outlet": "Spectrum News",
@@ -498,6 +567,11 @@
     {
      "outlet": "Spectrum News",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSDFhUXVnRlVlZG9NMkxfUzZ3VWtYNHIySzhwLUgxZnFHZW42czBOcXdOTXVlMkxrZkRmVld5bWtQdy1XNHdnalZacFM4QWFJOHIzWTVqcHB1SXlmX3dObUJEX0VQVG1kUEtTc0MxU2dtVFZvUHlUWk5Ib2VycnpQazlhN3QtTXU5bmVVZF9lX1VVQmpaWEd6SE1LU1NyUi1VeWtldE1PLWY?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "NBC4 WCMH-TV",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQk9oeVo4RkpHS004aWNSeDQySi1OVkRoZ3hTQVdzUWFXaEh5UXdEdk10MW9PZjJwNld6NnJCalZpNGJDeXlXM3dhc1F4STRwWHgtRENIVVpFTHc4UEV1cHh0MkhJRnE3WlJIVl9scU5pTVFJelFNZUUwR2p4VUtoUFFLSGg2dzlOdU1jWEFWTGt5dzZCWG9BUmtR0gGaAUFVX3lxTE9CT2h5WjhGSkdLTThpY1J4NDJKLU5WRGhneFNBV3NRYVdoSHlRd0R2TXQxb09mMnA2V3o2ckJqVmk0YkN5eVczd2FzUXhJNHBYeC1EQ0hVWkVMdzhQRXVweHQySElGcTdaUkhWX2xxTmlNUUl6UU1lRTBHanhVS2hQUUtIaDZ3OU51TWNYQVZMa3l3NkJYb0FSa1E?oc=5",
      "source": "Google News"
     }
    ]
@@ -1754,6 +1828,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0VROE9IMDBDNXU2UVRzZ2Zkd1d0UW5OZWZwVWF5RTMzS1U4RDNWaVpmOF9qYmh3TExEZ1ZCZmVfaG9faHFNY3VTOHlMRXY1YTF0U1dmYk96Y1NQTGlHZGxVTFN0SWM2ZGN3VVNSMTlOd1FpUXFDdGdZdGZZWG5JTGZOZDhXR1Exb1NUdGxFSWIwRGRzWFU4VnZxRm10REFhMjdxOQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sacbee.com",
+     "url": "https://www.sacbee.com/sports/college/article318397746.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -3306,6 +3385,11 @@
     {
      "outlet": "laramielive.com",
      "url": "https://laramielive.com/ixp/1004/p/esaia-bogar-wyoming-football-transfer-portal/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "y95country.com",
+     "url": "https://y95country.com/ixp/1004/p/esaia-bogar-wyoming-football-transfer-portal/",
      "source": "Perplexity Search"
     }
    ]
@@ -18358,75 +18442,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNM2Z4Ym43dDZNVWhEcFRRdHZIV0ZJODRNTElCT0dPRG9NU3pseWhDUk85OWp5RmpzQmlDMHU1bDEtSEtDQmtIUTRUcUQ5NzU4S05wQW5DQkc5ZVE2N1o0MW1sT1owOXFrT3cyOHdscTRNUGJHdFpyUFczOGZKQmFpWUdLc1BlZXpZUXRhOHFTbW5VT1NYcl9CLWhqeHBzdEFiaG5fN2tTeElFOEZMQXFOcTI4V3ZzZllab2lMYXlSSGNQNXRDY0lGaHFqVkw2Q0JrdGZLWU1MWnpEcVFSVHNiRXVLUQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c930a9ca7dbea587",
-   "type": "news",
-   "player": "Mercer County Community",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Rutgers Transfer Information Session at Mercer County Community College",
-   "url": "https://statewide.rutgers.edu/event/rutgers-transfer-information-session-mercer-county-community-college-120126",
-   "outlet": "statewide.rutgers.edu",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T21:06:54.743Z",
-   "sources": [
-    {
-     "outlet": "statewide.rutgers.edu",
-     "url": "https://statewide.rutgers.edu/event/rutgers-transfer-information-session-mercer-county-community-college-120126",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "c69f943e842a905a",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Rutgers Transfer Portal Tracker 2026",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTU1TRDdzdFFfWld2QkNsVWo2aHhLZW9YeGM0WnR0aTFVMmtmX252UlVrdUhsc1k4YkFIcDVOWlpmdmQwZzV0dmEzelFBdnZ1SHFycjFpQy1wLUhGcDhuUzZPWGNtS3V5UEVRbXlMT0FSV3VEbmFXMDRmY3o?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:49:27.000Z",
-   "first_seen_at": "2026-12-01T20:56:54.871Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTU1TRDdzdFFfWld2QkNsVWo2aHhLZW9YeGM0WnR0aTFVMmtmX252UlVrdUhsc1k4YkFIcDVOWlpmdmQwZzV0dmEzelFBdnZ1SHFycjFpQy1wLUhGcDhuUzZPWGNtS3V5UEVRbXlMT0FSV3VEbmFXMDRmY3o?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "69edef41a955a18a",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Gophers football: Two backups plan to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeTBmTW9MZV94U0p3cEI4dmtMWWl1RFBlTWpieldtRklsUlZSNDFYclo1bE5GZlhMSzNzYThlUWZRNFp2aHEtUi1sNkYwYjdHYnptOTNaZEIyUGkwcXYtLTJ0cXRLMXdDZlk1VEJGZVZxNkFmUGVkbnA5ZThPaXQweE0yMV9nSVlMVlc2SzN4cjlVVExEclF0akxLWDlxQQ?oc=5",
-   "outlet": "Pioneer Press",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:31:48.000Z",
-   "first_seen_at": "2026-12-01T20:56:54.871Z",
-   "sources": [
-    {
-     "outlet": "Pioneer Press",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeTBmTW9MZV94U0p3cEI4dmtMWWl1RFBlTWpieldtRklsUlZSNDFYclo1bE5GZlhMSzNzYThlUWZRNFp2aHEtUi1sNkYwYjdHYnptOTNaZEIyUGkwcXYtLTJ0cXRLMXdDZlk1VEJGZVZxNkFmUGVkbnA5ZThPaXQweE0yMV9nSVlMVlc2SzN4cjlVVExEclF0akxLWDlxQQ?oc=5",
      "source": "Google News"
     }
    ]
