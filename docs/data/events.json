@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "656b8c4707f2b23c",
+   "type": "committed",
+   "player": "Recruiting Cycle",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Huskies' First Commit From The 2028 Recruiting Cycle, AJ Tuivaiave, Talks About His Decision",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOUJiUF9xWWd2TjNqUFBtUmI5dzA5VmdHNHljVTYwMWZDcmNibDRPUmZ5X2xEN2U3YUpHN1E2dVZuU0ZWVFBpWFdNckFzWi16WGtTb3V2M0FBSkR2cEpMOFRrNzdrSXZ3RzhZclBIWFVsN2VRcFJ1RnJCdzlGZ2Q3NlNzem40U2lfVDdFcENnOHBiTmlZYVNGNFUwc0Nla2piWFV1NUJvUG5wN0JwTW5HQXBCRW5JdzZ3bTl1OElTNmVqUU1YWHNpcXA3cVlyRmpvcEhyZU1jTW4tbEFnSUdMNUZvRWpuc0xwRG5rbEV3UWsycTZVcDRHT1JUbzdveWIxZkhULUVIYmc3cjJlMHd6V0pGQ0ZKMkE?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T03:41:40.000Z",
+   "first_seen_at": "2026-12-04T18:10:30.301Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOUJiUF9xWWd2TjNqUFBtUmI5dzA5VmdHNHljVTYwMWZDcmNibDRPUmZ5X2xEN2U3YUpHN1E2dVZuU0ZWVFBpWFdNckFzWi16WGtTb3V2M0FBSkR2cEpMOFRrNzdrSXZ3RzhZclBIWFVsN2VRcFJ1RnJCdzlGZ2Q3NlNzem40U2lfVDdFcENnOHBiTmlZYVNGNFUwc0Nla2piWFV1NUJvUG5wN0JwTW5HQXBCRW5JdzZ3bTl1OElTNmVqUU1YWHNpcXA3cVlyRmpvcEhyZU1jTW4tbEFnSUdMNUZvRWpuc0xwRG5rbEV3UWsycTZVcDRHT1JUbzdveWIxZkhULUVIYmc3cjJlMHd6V0pGQ0ZKMkE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "832ca7cb2e9e5d1c",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Oklahoma State Champion QB, 4-Star Recruit in Transfer Portal After Sooners Miss",
+   "url": "https://heavy.com/sports/college-football/oklahoma-sooners/oklahoma-state-champion-qb-4-star-recruit-transfer-portal-sooners-miss/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T18:10:30.301Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/oklahoma-sooners/oklahoma-state-champion-qb-4-star-recruit-transfer-portal-sooners-miss/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "971a53fc5477a4e6",
    "type": "entered",
    "player": "Andrew Marsh",
@@ -20,6 +66,11 @@
      "outlet": "@maizenbrewsbn.bsky.social",
      "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3udtllogr2v",
      "source": "Bluesky"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVgxd0l6cDNyaHVHUXRhOFJ1RXlNbjZmRnVKTUpZMldnakJWQ0F0cVBUcHZvQWxtWS1MVkVaNDctbE5zQV94akpZZzhmb1doVzhHSG9wbWtua0tMbndiLTRUXy1Vb2Q2Q0RZS1d4amo0dzIyN2ZxZFZub1RIREhfUHd2YmEzMC1vX3NlVm1OLXRueDFkRGtlV0t0d1U?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -962,6 +1013,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/rutgers/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/stetson/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1136,6 +1192,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPekpXb2NTQnp3eGhpLWhaYzUtZFJTOXRMMnFzS2NBRmtWLS1GanowZWk3M2NKYkpzMXJtTHhXa09jbks3LW1EQTF6X3NkZUZCaS1Dby1zVkpmTXV3U21NUnhrRFRpeHAwWlFycGl4My0tTGRoNU5XZFp0U1BzXzB1eEFBNFhPV2hGVXFKMC0wNW13ckN4ajBPVFFvbmd6XzN6ekE2OFpQY0Y4bGNmU2xBOWZHLTJZbm1JdExZWkpIMzc4U09hbXN6U1RZNVZxamRMYUV4enhZOVQ2OVZfVVViRkhQTXYyLVloMzdEZzVIV0xPZDBScUlEVTBtRmFHTnpU?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQN09NRUFWTXZUYnc1dzZWcGRhcXp0UzZyeXZsWUl0TDBEQmZyeUFSbDEtV3FMaW40cG5RWkk0RlA4Tmg0QUJOaXhWWXdnaU5mY2I4Z3NlM3o5cTN5eVh0U0NWeUZFUEpfRDktWGx3bHBYNmN3STAza0dEVW4tSkRRY1Viel9ydDdDZUNLZDlHYTNKMTZDQ25KYkhwMGhQZ1E1SnBsVkJhSlBuNjM1a0p6bEFMdXVPT1ZCa181bFFKWk44OVNPa3d2bFExNGNpbmM0SUFfSzVQOFl4cXItOUM3NjZ4SmJMNk04RV9PcUFtOTRjQ1d0M050cmxFeDZOa1B0LW1Z?oc=5",
      "source": "Google News"
     }
    ]
@@ -15956,6 +16017,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmNpOVYxQnNMYi1oOEpEN1FIdF9rNDhxakwwSVNmZVdiTzducjdncG41VGpUeTBwckI4WUZLdkVNRGlXMWpsN2hfSF9ZZnNMbzFiTHVqdDNxckM4QmxnS084ZmVDbDFFVFUzNXc4Z3NXR245NlRVZGFNdFlXNnZDQlFmZU5GUUdjSnlLdEdZOTdQelRPaEtrd0gtYlg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/3-best-destinations-memphis-qb-233005289.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18412,91 +18478,6 @@
     {
      "outlet": "roundtable.io",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXpid3hSVVc5d1RDSXJRXzMzTF94SHRrVi0zTWhPTG04SDR2WVpSWmkwWUhaZklQdGgwUllBNVhyQnBrUXp4VjBmYnFuYjRmQjh1eDlCN0hBN09reHVCRzFTYnAxUnRsd0YwX3J5YVNjR3I3QVpnY3YwQTlZOUVNT1FJLTN3Sy04bnJYRkNIOGtET2p0aWFzNFQ1dUhsM1V3c1dFSmRR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c384ebc441dd588d",
-   "type": "entered",
-   "player": "Rayshawn Reynolds",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WVU CB Rayshawn Reynolds Set to Enter the Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUkdUQTZlcmQxbFVpeEU3YUlFNkVaUlFaTHI0czBDV1Y4XzhTRi0zcTh3RHlYNUhUUWQtcXhscFRadERfRHFHd2ppVWNYNEx5MndjSnRMcWhoSGJleFFHdnd4UUhndkY4VUphZHhTVzNzWXZaU3ZWSGZqZEVISTRlWkMxVVRaRXZ4UzdXWk45aUQxSTNHZ3B4TS0yU2RfQy1PVzNVeWt4VVBoZw?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T17:19:39.000Z",
-   "first_seen_at": "2026-12-01T18:16:54.335Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUkdUQTZlcmQxbFVpeEU3YUlFNkVaUlFaTHI0czBDV1Y4XzhTRi0zcTh3RHlYNUhUUWQtcXhscFRadERfRHFHd2ppVWNYNEx5MndjSnRMcWhoSGJleFFHdnd4UUhndkY4VUphZHhTVzNzWXZaU3ZWSGZqZEVISTRlWkMxVVRaRXZ4UzdXWk45aUQxSTNHZ3B4TS0yU2RfQy1PVzNVeWt4VVBoZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUEVuTEVhQkpkNkFNZkxPRWR2b3U0UWNnQmF6M1VLbVFRbFp0ZE9XV0lSTE0xQ0Z5Z2RfRng2SGl2VVBpbng2RTExUFdWQWJydUZOSlozcEd2bE9BWHk5dl9XTENhckl5M1dUOF9tSUFxTjJIUWpGRm8tSDM3cW51bE1lMVVFSFNoOUNRNG5iRTFiSzZUa3ZYOGVB?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5384822",
-    "name": "Rayshawn Reynolds Jr.",
-    "team": "West Virginia Mountaineers",
-    "team_short": "West Virginia",
-    "abbr": "WVU",
-    "color": "#eaaa00",
-    "alt": "#002855",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-    "pos": "CB",
-    "jersey": "24",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5384822.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5384822/rayshawn-reynolds-jr"
-   }
-  },
-  {
-   "key": "9eefd618863fe32a",
-   "type": "entered",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Michigan State football running back to reportedly enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVjgtYlJod0xKU0JvSjJwZ1Y1T3ZpVWFhdlZsV0JoWmY0WlFJY1NoRk04ZDJTbFYzTUF4SzB2TWtjOGRQX0paUHV2SFpGdXY5TWstR2owanJtZHd0UUUwdnMxWWsyQ2dYdWduS3Njd0ZvZzI2V0FrampFaHM5QTczMHNFQW5GOVFoanpmaWRkWDdBdk9FR3RuYTNjNnQ3RGJfLXYyaA?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T17:05:42.000Z",
-   "first_seen_at": "2026-12-01T18:16:54.335Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVjgtYlJod0xKU0JvSjJwZ1Y1T3ZpVWFhdlZsV0JoWmY0WlFJY1NoRk04ZDJTbFYzTUF4SzB2TWtjOGRQX0paUHV2SFpGdXY5TWstR2owanJtZHd0UUUwdnMxWWsyQ2dYdWduS3Njd0ZvZzI2V0FrampFaHM5QTczMHNFQW5GOVFoanpmaWRkWDdBdk9FR3RuYTNjNnQ3RGJfLXYyaA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Sacramento Bee",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yejFHVUJZZlFBNzQ2OGpDSWZ3aFRJd1pfeUlUZVJZSUtkNXpTaXhvQ1BSRDBZZFVWbkhFWGxfdHpmMWFXZm5pU3dYZnQ5QUFPWFdsZ0V3c1JNcS1nbXRzZg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Lexington Herald Leader",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1cndCLVJaYVk4QVVJa0wycTF4RjM1aFNOWnBvT1dsaVVNNHltODJmRDBnVjdVYnhweko3X3JqbGt4SHdyYnBYYmgxSDRZZlAtOVFRT3Y0RVNRRnBLeHh4VzlpMA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Spartans Wire",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYnRSVXVmQkhWblgzV1J2cU9vYkxMMUdDcDUwU0ZMdGRXeTBEdTh5WXdsQUNldDh4UWllRDgyUnlDZ01lYVQ1SzhwVUs2dElFUVl1dF9YTFRRSllPN1phZ0Fwc3F2VjU1cVFLX2JHc0lDYUdjMzJEMDQ2ZGlWdnN2VmdScGdadTE0WjVuTUFGOXQ4M19ON2dpY0xkZkFodnpVWEJ6VmVOeTYyeHhSYzM3RHY5NWJhaUswNWNlWVZtMkVGLUEzZ2RxVVBqYTFGVGRu?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Centre Daily Times",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sZWYzQW52N1UxbzZhbFVzT3JUWUJhRTA2a24zTDJKaW4weXZCb0d1V3A0WHY5TWpYVzJ6YXNMOXFidE5MTGtFbFpEdlcxM2JMVTZJOFg3eWpoV2F6VVBKYl9SVDc1bzQ?oc=5",
      "source": "Google News"
     }
    ]
