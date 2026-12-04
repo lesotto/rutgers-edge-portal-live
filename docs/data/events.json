@@ -1,6 +1,103 @@
 {
  "events": [
   {
+   "key": "90bdd013ec3ff03f",
+   "type": "entered",
+   "player": "Another Michigan",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Another Michigan Football player is set to enter the transfer portal: www.maizenbrew.com/football/130...",
+   "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3u36gxd3l2o",
+   "outlet": "@maizenbrewsbn.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T15:11:00.769777Z",
+   "first_seen_at": "2026-12-04T15:20:30.898Z",
+   "sources": [
+    {
+     "outlet": "@maizenbrewsbn.bsky.social",
+     "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3u36gxd3l2o",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "5dfc211842f743a0",
+   "type": "entered",
+   "player": "Jamar Browder",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Football WR Jamar Browder entering the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam9Zc0s4c3c2TU9CNGUyYW16QW5GR2YwZzltMVV4RHZnYzI5dVVCM2I0a2dCYXVpSzBrZGh2SFFaV3ZqQ1o3UmQ2YVJraTVZM3VrTEV5SHBOVklGUk1HNU9YN2t0OE5HNnU5MW5WdlBJR1lWNnlTcWoweHB3ekJVT0VGT2Y1Q3haWWRsN3NUQ2I5czVMeE9IYmpXbEZIei1MazhTSEd5SmthLUdNMlI2NVdfUlVtY28?oc=5",
+   "outlet": "Maize n Brew",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T15:10:00.000Z",
+   "first_seen_at": "2026-12-04T15:20:30.898Z",
+   "sources": [
+    {
+     "outlet": "Maize n Brew",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam9Zc0s4c3c2TU9CNGUyYW16QW5GR2YwZzltMVV4RHZnYzI5dVVCM2I0a2dCYXVpSzBrZGh2SFFaV3ZqQ1o3UmQ2YVJraTVZM3VrTEV5SHBOVklGUk1HNU9YN2t0OE5HNnU5MW5WdlBJR1lWNnlTcWoweHB3ekJVT0VGT2Y1Q3haWWRsN3NUQ2I5czVMeE9IYmpXbEZIei1MazhTSEd5SmthLUdNMlI2NVdfUlVtY28?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5215236",
+    "name": "Jamar Browder",
+    "team": "Michigan Wolverines",
+    "team_short": "Michigan",
+    "abbr": "MICH",
+    "color": "#00274c",
+    "alt": "#ffcb05",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "pos": "WR",
+    "jersey": "81",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5215236.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5215236/jamar-browder"
+   }
+  },
+  {
+   "key": "018d3c02523d4006",
+   "type": "entered",
+   "player": "Keelan Smith",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nebraska receiver Keelan Smith enters transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE1nUm9IZDUyV05wUldYemk1Q1pEWDU4eTBOcjdER19DSTFtaGlHVllZRUg5TVZrWGhqSXJ5Zi1uRTFuaHNnNy1HV3B3ZGRNeXU0ODgtVmp4ZGxTNnlLeUc5ZUJYVHlDY3B6Nm9RVFpMMGNyREFqY2xmMGl4Z1hBejM1by12aFhtdFFySnBEbGZnUTdKdVE?oc=5",
+   "outlet": "Omaha World-Herald",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T15:00:00.000Z",
+   "first_seen_at": "2026-12-04T15:20:30.898Z",
+   "sources": [
+    {
+     "outlet": "Omaha World-Herald",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE1nUm9IZDUyV05wUldYemk1Q1pEWDU4eTBOcjdER19DSTFtaGlHVllZRUg5TVZrWGhqSXJ5Zi1uRTFuaHNnNy1HV3B3ZGRNeXU0ODgtVmp4ZGxTNnlLeUc5ZUJYVHlDY3B6Nm9RVFpMMGNyREFqY2xmMGl4Z1hBejM1by12aFhtdFFySnBEbGZnUTdKdVE?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5144160",
+    "name": "Keelan Smith",
+    "team": "Nebraska Cornhuskers",
+    "team_short": "Nebraska",
+    "abbr": "NEB",
+    "color": "#e31937",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+    "pos": "WR",
+    "jersey": "15",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144160.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5144160/keelan-smith"
+   }
+  },
+  {
    "key": "339ff278334d2f4d",
    "type": "entered",
    "player": "Now No",
@@ -134,6 +231,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/michigan-state/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/washington/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
      "source": "Perplexity Search"
     }
    ]
@@ -2837,6 +2939,11 @@
     {
      "outlet": "AOL.com",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNckZlTmphV2Utd2NsX3FUX0otX2pfdDRjMS1BQnRqeHVucHkzS211Z3RQZFdFQk1EZFJYbTB0TTJxR3A4cEtHUU5velp4STJNeVJkWDZhQ0FTb0xsNTh5MFFzZUxSbUtSdnRBcmUtQTIxbExRRHBMT1lBV0xXbjZLTkNfR2xhQQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lZUtEb0pPOXF6SENWNTgxeUNqSXBIQXhKQUNMVFZYNjc2eVlsTm05WktGTGJFVGdfVEZNZktwWWZ4VEp4bS13ZU04aGVKbTQ?oc=5",
      "source": "Google News"
     }
    ],
@@ -5670,6 +5777,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2JJTGZqcU1ZeDduSmFZUWZVdU45aHQxSllMbHdGcDR1cENJc01NSVlUMklraXJwWTRBNk9SMkQ0ZnlRQVl3MGF0VFgtVmo2bEVPc2wyRng0YUhYeGxvejlibFZEU3k3OVBqS21TZ3B6Rmx6dFVpdnE2Q3lZcUtpS0hobWFrN0VrTllRd0dRWnd5VmRyOWZnd3U0Yw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Bby1YMVZoT2V5dk1VVnN4ekVPMTdCS2xUU0hDdDk2RWtMOXdZZWhwZmVxQXhnWXVNcUVsT2twMFJiREp6R0oyM21ocjY0Vjg?oc=5",
      "source": "Google News"
     }
    ],
@@ -18522,85 +18634,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5274303.png",
     "url": "https://www.espn.com/college-football/player/_/id/5274303/hayward-howard-jr"
    }
-  },
-  {
-   "key": "57a88c2957ae0fe0",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Florida 4-Star In-State Product Leaving for Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/florida-gators/florida-4-star-state-leaving-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T17:06:54.917Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/florida-gators/florida-4-star-state-leaving-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0E2N3U1LXhKcjBEMXNLalJkRmpPRXBqTWZKbGF0bWlHVEE1NngwUXJ5YTFOb1ZYYlFGUVZlN2FoN3EzZ1RxSVZxYVdxaU1vUXpYQmx5RmlVaEVCSVYyWWdkSTBjQlFQR0tPN3ByRTd4c243QXRpTnZ3ejZ0UzBCMm00Zmw2TFZaRkozbmtpcWRVcUt0QVljdWpR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c9538e5346a816a0",
-   "type": "committed",
-   "player": "Ryan Rakowski",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Morning Download: Nevada QB commit Ryan Rakowski opens option after Boston College offer",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjFyY3BkenZ1LV8xV3J0V19lb1NNcVc5aWpvbGlNY0pwakg5ZzM2T1UyVGVCUFIyaTVUX0dTTVUyX01TZHhYLWpMQ3JzRGxPaWhqZTRLZ1M0Tlk4dnRvNmgyQVVzeUhLSTNMMEMwWW83ZDdZbnpicUZFZWFZM2Vxa2tUaWs5Zk5pNmlzeXlic0R4VUZvZUVTNDIyMG5hWHJzLWRmZkFZQ1RkRnF2S1E2Nmd5d3U0bVJEQk1fLXVPUldicF9hSmRKOHUwMXZ2YVBCT3JzZFdHbGc?oc=5",
-   "outlet": "Nevada Sports Net",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T16:22:12.000Z",
-   "first_seen_at": "2026-12-01T16:46:54.834Z",
-   "sources": [
-    {
-     "outlet": "Nevada Sports Net",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjFyY3BkenZ1LV8xV3J0V19lb1NNcVc5aWpvbGlNY0pwakg5ZzM2T1UyVGVCUFIyaTVUX0dTTVUyX01TZHhYLWpMQ3JzRGxPaWhqZTRLZ1M0Tlk4dnRvNmgyQVVzeUhLSTNMMEMwWW83ZDdZbnpicUZFZWFZM2Vxa2tUaWs5Zk5pNmlzeXlic0R4VUZvZUVTNDIyMG5hWHJzLWRmZkFZQ1RkRnF2S1E2Nmd5d3U0bVJEQk1fLXVPUldicF9hSmRKOHUwMXZ2YVBCT3JzZFdHbGc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Nevada Sports Net",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdDg4ZFA4VFdFWW1obk1iSjFmaEk5NjVwWUhuV09fMWVMbXFueVYwdWtaMHYycElnMzBoeV9BR0s4ak5NX2tkSUY2dzVjUUhvRUsyek1vV2lJZjlmb1dUcXlRbGpKMmd3VWYxZGk3MVYtMHNCRDdBU21lcmlySGI0dGNsRjNxNVBSbEhNT2tyRXBYTTlUMDBhNFA5QjNLZkpmZ3RQMGJxSnlXT1A4UTZ4d2d6YkV3a0tpclNoNGktUTNfejhUOGd5OXJB?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "99cfe939db12c48d",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ohio State pre-transfer-portal offensive roster breakdown for 2027",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGNzVE05Y1hhMWZLYzBvd2R2VUttbWVRd3luQ3BYNXhPeVZwUFVvZlNuaURCUDRvb2c5SjNMVW1DMkZMcmtRSk1fcUM3N3Z4bzB6a25qWGdlU2tEOHVjT1pjQ19aRlVTbHFhYW9Mbl9MNlFQbWE0LWtlYWhnMEJIS0FCb0Q1YlFSTW1SaGRUY2ZfSnl3dXl0WUphSzVadENHU2lvWFhHUG9nVXlyeE96c3ZHWnlTcFZRTGc?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T16:07:45.000Z",
-   "first_seen_at": "2026-12-01T16:46:54.834Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGNzVE05Y1hhMWZLYzBvd2R2VUttbWVRd3luQ3BYNXhPeVZwUFVvZlNuaURCUDRvb2c5SjNMVW1DMkZMcmtRSk1fcUM3N3Z4bzB6a25qWGdlU2tEOHVjT1pjQ19aRlVTbHFhYW9Mbl9MNlFQbWE0LWtlYWhnMEJIS0FCb0Q1YlFSTW1SaGRUY2ZfSnl3dXl0WUphSzVadENHU2lvWFhHUG9nVXlyeE96c3ZHWnlTcFZRTGc?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
