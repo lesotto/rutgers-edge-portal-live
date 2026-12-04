@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "1ebc6b3ae74fee9c",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Who's next for Maryland basketball in the transfer portal, how many spots remain and who's the wildcard?",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR3ZwWll2WWxnNFVhaUxtaUZlWktmM3AtMTNZWU10SVN0aHI1Vy15eXNxbGltU1QzQmVmTFVDNUFrNzVGZ0dGLWZneVNOZWQ4MG1HdTgxVU1lbm13STJ4bnRhNlQzWnFBYmtOMVM3N2syRHltZS1jd0VZakZnUUNpX3Rxa1ZxZjRacnY3VXdVemdwa1JKRHYtU24wVlNZeTlnWG91UldlMUpvZzVqYnNHWXZ6X0wtSmx3Tkxhd2l1cF9LOTBIMEVBMGdnT1VVRkdDQlhNQ2NKTWo1cW9naVpuc0xYRkhtd2p3SzBVTnNXZ0dTUQ?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T02:30:05.000Z",
+   "first_seen_at": "2026-12-04T03:39:55.118Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR3ZwWll2WWxnNFVhaUxtaUZlWktmM3AtMTNZWU10SVN0aHI1Vy15eXNxbGltU1QzQmVmTFVDNUFrNzVGZ0dGLWZneVNOZWQ4MG1HdTgxVU1lbm13STJ4bnRhNlQzWnFBYmtOMVM3N2syRHltZS1jd0VZakZnUUNpX3Rxa1ZxZjRacnY3VXdVemdwa1JKRHYtU24wVlNZeTlnWG91UldlMUpvZzVqYnNHWXZ6X0wtSmx3Tkxhd2l1cF9LOTBIMEVBMGdnT1VVRkdDQlhNQ2NKTWo1cW9naVpuc0xYRkhtd2p3SzBVTnNXZ0dTUQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d30526d82d9023e2",
+   "type": "news",
+   "player": "Colin Simmons",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Texas DE Colin Simmons Has Strong Message After Transfer Portal Decision",
+   "url": "https://trending.thespun.com/college-football/texas-de-colin-simmons-has-strong-message-after-transfer-portal-decision",
+   "outlet": "trending.thespun.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T03:39:55.118Z",
+   "sources": [
+    {
+     "outlet": "trending.thespun.com",
+     "url": "https://trending.thespun.com/college-football/texas-de-colin-simmons-has-strong-message-after-transfer-portal-decision",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5079689",
+    "name": "Colin Simmons",
+    "team": "Texas Longhorns",
+    "team_short": "Texas",
+    "abbr": "TEX",
+    "color": "#af5c37",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+    "pos": "EDGE",
+    "jersey": "1",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079689.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5079689/colin-simmons"
+   }
+  },
+  {
    "key": "67d2be924edbe96a",
    "type": "entered",
    "player": "Jaire Rawlison",
@@ -18549,52 +18609,6 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObUVEM3lqeWM2b2QxUjQzNUFlYmtZTXJEVmM5OFg1ZktFZVlmbFJQVmxfcm5ldTdIa0V3V1Q3TUxUdVd0Z3JtMEJvRXN5LThqS0s2ajJiSXAxRngyNm1tMi15SVdEMV9KWDhWT29tNTh2cGlpTndfdVZXQnUzZmEwekV0WjFnRFhlZmZpeDhFd0hLNmpxWmpsOUNqN096eE14Nk1Id01FMnVYTzA?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d69ae05be0d9217f",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Miami and Notre Dame are No. 1 and No. 2 in college football recruiting. The gap is closer than it looks",
-   "url": "https://www.nytimes.com/athletic/7825593/2026/12/01/college-football-recruiting-signing-day-updates-news-rumors/",
-   "outlet": "nytimes.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T12:21:29.622Z",
-   "sources": [
-    {
-     "outlet": "nytimes.com",
-     "url": "https://www.nytimes.com/athletic/7825593/2026/12/01/college-football-recruiting-signing-day-updates-news-rumors/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "522a4d2c20eeea67",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "What's changed for QB recruits: Money, expectations and the teams pursuing them?",
-   "url": "https://www.espn.com/college-football/story/_/id/50646948/football-recruiting-qbs-2027",
-   "outlet": "ESPN",
-   "source": "ESPN News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T11:52:03.000Z",
-   "first_seen_at": "2026-12-01T12:11:30.093Z",
-   "sources": [
-    {
-     "outlet": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50646948/football-recruiting-qbs-2027",
-     "source": "ESPN News"
     }
    ]
   }
