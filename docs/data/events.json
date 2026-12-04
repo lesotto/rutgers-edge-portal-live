@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "695786192120bd46",
+   "type": "entered",
+   "player": null,
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Auburn RB, former 1,000-yard rusher in Big 12, announces plans to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNekw5ckJydVRvbDdGSG4wODJ2QktvMzNBSGkybV8zTTVzRm9kazhVTXBWc3Y2Mk1YaDhHbk9md2dsN2NLWkM5QzBZRUwtTlVJdEtNQ0FTLXgtcnloWk5jRWZoamU1NHZSNnJOTVA4S2o3Um5yX0tkckZaSGVab2lWTWtqWVdqZERfNkVUVUVZRklYcWxRVXhqM19QeXlscUZRVmk0UGY1bEJYaEFqRDNhR3RDdmhHeTdTR2cyc2ZHSjg3WEp0eWhRSzgyLUJDbXEwa3R2amd6XzQ?oc=5",
+   "outlet": "Saturday Down South",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:46:00.000Z",
+   "first_seen_at": "2026-12-04T06:59:54.597Z",
+   "sources": [
+    {
+     "outlet": "Saturday Down South",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNekw5ckJydVRvbDdGSG4wODJ2QktvMzNBSGkybV8zTTVzRm9kazhVTXBWc3Y2Mk1YaDhHbk9md2dsN2NLWkM5QzBZRUwtTlVJdEtNQ0FTLXgtcnloWk5jRWZoamU1NHZSNnJOTVA4S2o3Um5yX0tkckZaSGVab2lWTWtqWVdqZERfNkVUVUVZRklYcWxRVXhqM19QeXlscUZRVmk0UGY1bEJYaEFqRDNhR3RDdmhHeTdTR2cyc2ZHSjg3WEp0eWhRSzgyLUJDbXEwa3R2amd6XzQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "14f0878408f334b7",
    "type": "entered",
    "player": null,
@@ -168,7 +191,7 @@
    "player": "Nolan Chambers",
    "position": "WR",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Veteran Alcorn State WR Nolan Chambers entering transfer portal",
    "url": "https://247sports.com/college/florida-state/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
    "outlet": "247sports.com",
@@ -187,6 +210,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/nfl/chicago-bears/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUy1XbEUwRXY5aU9sTENSWTQ0c2JDZnhERjBGWE9TVlAwb2h5TXZ2YWNHZzdsM2Z5QzIwTlNKUkJQcENLOEVZUEsxWGx4QTMtNklFdlRaVkhEUkdZUVJCdnRHYUFKcHZTQ0ZreTFqZlYtLXMtcW5kSi1Dc3R0LXdRRkkxVHRmMXlKU0REckc0YmM?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -648,6 +676,11 @@
     {
      "outlet": "AOL.com",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZXpna21CTC1SRXp2dm90RGJVNGM3c3FodVZoZ1ctT0JGeGhNanFhYUJBTkZsX1ZGMTQwMkhjOENtdXpuZU1IYXZDUTB5MUZiYlN6ZW1iY1FWckthNFkxMThya3p5SmFkNkJqUXdwSE1xV3FVdEpfdmdDYUJYbHZ5UFpKUQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcTR0eTlvZlF1LWJaNjdOSTJYalRKeHJwUzk4MWZrZ1lHMlJWR3lneXpoSzlocnZOQ1VRYnlzbWlfNUozUUZ6TElaQUJJOHlTajBXYUttallUb3JYZkhNcDdEUEdYeUpQRF9rM0tyMzA0cEQ0LWF0TXFVUHZDeWRaS2lxRmlicmszV2ZXelJ0Q0k0am9jT0RKVlNoWUw4OHBT?oc=5",
      "source": "Google News"
     }
    ]
@@ -18629,78 +18662,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "ca251b1b5aba3e58",
-   "type": "entered",
-   "player": "Wardell Mack",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Texas football corner Wardell Mack to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRnZhVGF5emdoUmgxS1N0NS10M3ltNFQ0VzJOaUlBd2JaZnJZVWZVaFR1bUJfOHJfUEZOaHNTbGR4anZsNmI3NjFHV2dkby1LbFVzSlgtdUlLRl9OTTdRWjlBZVdnVGR5dExrOVVLYjhiOHBCNnUxOVAzaGRuWEFBbzBsRzdkemJGSmNlUHNwLVhHY1ZGTmtfaUNrRjVIbzNwQUhQQkZkR2QwRmdjWEhDLUMwTG5Idw?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T15:10:44.000Z",
-   "first_seen_at": "2026-12-01T15:31:43.564Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRnZhVGF5emdoUmgxS1N0NS10M3ltNFQ0VzJOaUlBd2JaZnJZVWZVaFR1bUJfOHJfUEZOaHNTbGR4anZsNmI3NjFHV2dkby1LbFVzSlgtdUlLRl9OTTdRWjlBZVdnVGR5dExrOVVLYjhiOHBCNnUxOVAzaGRuWEFBbzBsRzdkemJGSmNlUHNwLVhHY1ZGTmtfaUNrRjVIbzNwQUhQQkZkR2QwRmdjWEhDLUMwTG5Idw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRDR2V0x6TVdZWFFaYzNHWENyUWNEX2ZHcTM2cGJhNktTU2pGcDJMc2lQWWZjdFlNSUltRm9XWmIyZjVWQ25jQ2duWTNkSXZMMk0xWW5vSmdMRHIwQ1N0RDR1V3Flb2RIOU80OGZoTkJ0MWZTX01oWjdIUEFNMkpfbUFib1F1emQzeEVYa084WGhuVFJxbTBRMkZBblRuUGE1UVRVU2V2d1lURGFfR29NN1hpMGhjemtzQmNvUFpfd2JqWmM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLUNjOUM4Q3lWVDdCYlkzQkJucW02bV81elhyYTJ4enFFSGR6WGlCVEFOT2wyaEY5dUpKV2NSNUw2TnEtVU9TY1Y4M2JMVlE3Y0szSjZqVFo4VTZibGU1OGlFRVpWS05BSVk1Q3VKRjRFOGU1NjZIQVRra0RwbEJSajdyeUoxaU1rZHY5SWF2cHpoZEJfRjA2SA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYWlZVEZRZXJ4emoza0FfSG9GMUoxVVIyT2kwLVVXSl9xQlZ3WVNoZk8yR0ZwbTB0aTZtMFN0SlJWNFpuSVR4X095M2FsSzU0SzhacVNOd3RxVkFmR0kxc0hCYmFndkFLeUZCSXRGdWpEM0stWGRhOGtfYXN3VnBKNFNaSG1IcDdsaTl6OWVSQVZ3OU1MNlNDbDFPTlhaTDFQczVjQzd1UQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Burnt Orange Nation",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkFoalRwM1JIRUw1N1owWmlOZXVkcnoxaG40cmRobTFib2NQSGs1dmxDMjVBbnZrUTRaQU02ZDBkYjQzYzlKZEt6dzNNRGFGMEFBWi02ZjlTR1dFN0JjTjhncTExRzB6dVBjVGpETUYtM1J5eXM5X2FGOG1yUGloV2JXMDdFLXU3Y2RVSmZHU2ZqQTNqVUx4X3NSa1RNQ182dWNVU29UMjRMc2ZMbWhRc2Q4T2JBOXJlcVR4RVNR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/article/texas-football-corner-wardell-mack-to-enter-transfer-portal--293692009/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWExacDJ5blBSVHFPV2NJX3NqM1VtSzFvdjdScTlzNmpIbVpienRGeFkwUkl6aGZCTWZGdmlXVEtpT0FZWmhJQVljeWtsUk10SVU1R25wdTRieUdOREtpLWFISTlDTU1wRnlYdGtXQTdsbEZGZG0zLVh6N2toMURuVEtURENkanJYd2IyamZWb2l0Y3pMTE5MTWUyR1BNc0hzR3Zr?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "KVUE",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOYWE3TkRpWlgwcGdkbmJIMTJweXRkdXZNSUwwaHdiTmhIbWo3SlE3Vnd2ZHhJd1lraV82eEl5UU9IajVjOGlnNjh5R2NLTmYycWUzcEVHQmhvcTdxbGFQUDV2WDcwUVNQYVBScXZVdThFX09KT0ltZlB4XzlNblJZN3pFaS1LcVBzSXNjNHpGZFgxZWtLVTR0RFZfUFJ3cUtPMXVoQk9hZ0Q2Y3o1T2o1N1NyMmEzLTNGZVYtTXlhYUt1YWtubVhyVm5wNHZiN0lGVVhSNVp1UGNBVmRxTmhEUVR6ZGpyZjUzaGJHLWtJNHc2QVBFWkVOT0dBWG1maVNsMTNhUVQzV0k0Wlpkcm1XckdXT3FaWG8?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5079567",
-    "name": "Wardell Mack",
-    "team": "Texas Longhorns",
-    "team_short": "Texas",
-    "abbr": "TEX",
-    "color": "#af5c37",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-    "pos": "DB",
-    "jersey": "27",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079567.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5079567/wardell-mack"
-   }
   }
  ]
 }
