@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "bb81e6438f9b5716",
+   "type": "entered",
+   "player": "DI Men Undergrad",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "DI Men's Undergrad Transfer Portal Tracker for 2027",
+   "url": "https://www.insidelacrosse.com/article/di-mens-undergrad-transfer-portal-tracker-for-2027/6ef980df-836c-46df-ba6a-e24f189302fd",
+   "outlet": "insidelacrosse.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T07:09:54.351Z",
+   "sources": [
+    {
+     "outlet": "insidelacrosse.com",
+     "url": "https://www.insidelacrosse.com/article/di-mens-undergrad-transfer-portal-tracker-for-2027/6ef980df-836c-46df-ba6a-e24f189302fd",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "695786192120bd46",
    "type": "entered",
    "player": null,
@@ -215,6 +238,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUy1XbEUwRXY5aU9sTENSWTQ0c2JDZnhERjBGWE9TVlAwb2h5TXZ2YWNHZzdsM2Z5QzIwTlNKUkJQcENLOEVZUEsxWGx4QTMtNklFdlRaVkhEUkdZUVJCdnRHYUFKcHZTQ0ZreTFqZlYtLXMtcW5kSi1Dc3R0LXdRRkkxVHRmMXlKU0REckc0YmM?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/wichita-state/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18636,29 +18664,6 @@
     {
      "outlet": "AJC.com",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81YnJfdXNGeF9OMnJJNEgwY0FXaVNUN0RZVVpEemwyRHJVN3RjNXJ1b25hV0V4ZWU4aTZWa3BKbklpYlZ6b1d2YndFdld3WFRBMWVhdFo0SGZMLVVmODZ4NUJhUkhzTTZMY21hOE95enF1Zl90S1dTRm1zbjNubGc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c651782d8e2428f0",
-   "type": "news",
-   "player": "Rate-Limiting Mechanism",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "What Is a Rate-Limiting Mechanism in DeFi? How Protocols Restrict Large Withdrawals",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GVEtlVTN5VWFDcUNkenV4Y3l4WG93ZnlBM3plV1dmNExsQzZJdlFsZWFNT3FFajMxY3JFOU1Dc01zQm94LW9LNG04MDBRaF82Y1lwUm5yaTI2MlQtd3NTa3RkRFpSbWg0ZTloWnNFR3libE0?oc=5",
-   "outlet": "FinanceFeeds",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T15:04:12.000Z",
-   "first_seen_at": "2026-12-01T15:41:43.936Z",
-   "sources": [
-    {
-     "outlet": "FinanceFeeds",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GVEtlVTN5VWFDcUNkenV4Y3l4WG93ZnlBM3plV1dmNExsQzZJdlFsZWFNT3FFajMxY3JFOU1Dc01zQm94LW9LNG04MDBRaF82Y1lwUm5yaTI2MlQtd3NTa3RkRFpSbWg0ZTloWnNFR3libE0?oc=5",
      "source": "Google News"
     }
    ]
