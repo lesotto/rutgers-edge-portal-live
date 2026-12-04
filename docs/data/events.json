@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "0016418531f329ba",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "How many starters could arrive via the transfer portal in 2027?",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16SExGZXBnU1dqdmx5REllN3NfaHQ0dkpCUjlrRVNUdDZxbGhOS1VaejlGZ3BhVlhqbjRuQ2hjYjhQY3kzd05ETUdfR2FSeGQ4QmVNRjZiVk42N3NYMWlYSkhfRFE5bEdDWWlfLXJ3cERramxEVVh6TnFLR04?oc=5",
+   "outlet": "Inside The Lions",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T11:02:10.000Z",
+   "first_seen_at": "2026-12-04T11:10:13.807Z",
+   "sources": [
+    {
+     "outlet": "Inside The Lions",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16SExGZXBnU1dqdmx5REllN3NfaHQ0dkpCUjlrRVNUdDZxbGhOS1VaejlGZ3BhVlhqbjRuQ2hjYjhQY3kzd05ETUdfR2FSeGQ4QmVNRjZiVk42N3NYMWlYSkhfRFE5bEdDWWlfLXJ3cERramxEVVh6TnFLR04?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "92c8ac4ccd917497",
    "type": "news",
    "player": "Dawn Plitzuweit",
@@ -112,7 +135,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Transfer Portal Preview: USC's Biggest Roster Needs",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaGhiZVBUd21PZGtSMTRCVVpJMkhBM3Z0UkFRTGozXzdRU2ZLQk1kUXl6eXBnVXBLNjZYU3ZKejVXcW5JY2tJc2JpQjZXal9QYjVYRVBTbU5WS1l5OE0wM2VVaDZxY1JaZjFoQXByV2dpN0tHLUZQZnZxLWJ0bnZNUVNQdUhCd2dQVXhXR0p2U0hSTDV5YWhsbFRncTBtYUxHOHNoMg?oc=5",
    "outlet": "Yahoo Sports",
@@ -125,6 +148,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaGhiZVBUd21PZGtSMTRCVVpJMkhBM3Z0UkFRTGozXzdRU2ZLQk1kUXl6eXBnVXBLNjZYU3ZKejVXcW5JY2tJc2JpQjZXal9QYjVYRVBTbU5WS1l5OE0wM2VVaDZxY1JaZjFoQXByV2dpN0tHLUZQZnZxLWJ0bnZNUVNQdUhCd2dQVXhXR0p2U0hSTDV5YWhsbFRncTBtYUxHOHNoMg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQlBUVHNVT1NqSk1VM2xMXzZINk9mVERqb1hGWU5NWG5jRFBYYWRPUGNvQWljODA2ZEtXLV94OTdad1VHM1lnd2JnMEh0SUZha2tjY041ZUh0NjdEQXYwSWNPeEpDWFlWWFV0czk1UTVrM2JwcWdGWTFWdWw1dTlVS0hFaDFEY2kwSHJVUTc0OG1OVDV3NkVwVWY4ZWw?oc=5",
      "source": "Google News"
     }
    ]
@@ -2166,6 +2194,11 @@
      "outlet": "sunherald.com",
      "url": "https://www.sunherald.com/sports/article318382020.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Montgomery Advertiser",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMWptWkl1QjZjdjhWR3RMUHZHXzMwZkJYMC15aU0ycTBTb1FSZDBZV29kM3BWejNhdVh5bkZPSS1GRmdHeFNpLW5KUUhFYmwwSVNGdEVTc3RNVUMyeFM5YU5NcWdMUEhOVWNjR2htWXRRb0J2NWoyQ2hSdmNOc2cwamV4UEUtemVzcDdGbEFJSGZVcHd4MHZkRmJFWHBnMWZJUzNLdUtuUVo1TWxHakluM2ZkZFUtX2NfWDFSM3pKOHNmb1hNd2ln?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18662,29 +18695,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/rutgers/article/rutgers-vs-indiana-preview-how-to-watch-tv-radio-live-thread-293639990/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "f7c6c3257e5a0bb5",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ohio State’s Tavien St. Clair Transfer Decision Revealed",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWUE2d1B6RWh3TVpXTEg2ZWxIVFZLbXEwS2F3d29uOE5WUi1DdkhvREROOHl6clFHYWxSUjl4UEhacHp5anVnWHVlUjRtbTB2OGFiZXV5QU96QzQ3N1o0bG95Y2R0Tk1mRGE4QWZvekVWNmFPUXFIQ2I2d3VuM2NhcTVmQTlmRTJKMDVWSDYtTzRrbEp2MXA0?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T23:48:20.000Z",
-   "first_seen_at": "2026-12-01T16:23:42.937Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWUE2d1B6RWh3TVpXTEg2ZWxIVFZLbXEwS2F3d29uOE5WUi1DdkhvREROOHl6clFHYWxSUjl4UEhacHp5anVnWHVlUjRtbTB2OGFiZXV5QU96QzQ3N1o0bG95Y2R0Tk1mRGE4QWZvekVWNmFPUXFIQ2I2d3VuM2NhcTVmQTlmRTJKMDVWSDYtTzRrbEp2MXA0?oc=5",
-     "source": "Google News"
     }
    ]
   }
