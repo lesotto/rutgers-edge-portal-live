@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "641d0b58fc15ad2d",
+   "type": "entered",
+   "player": "Kamryn Jones",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Boise State WR Kamryn Jones plans to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeGZlaGpUQTd5V3dSdER2TUlocjJqM204d2Q5TnJjTWpYWVpiRmhoUUVWTkRrbEFia0s0ZmNHTjBnU2h5Z2V5eDRqTHdLd1RlQi1WVXZNYktxbXB0U2VpM1V1eXA2YkthZTdBMVBhSUJjcDJFNUFBRTUzd1Z4dEdZejNQSlA5TGN6NUJIMS1oUk4?oc=5",
+   "outlet": "SuperWest Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T19:56:47.000Z",
+   "first_seen_at": "2026-12-04T20:30:46.515Z",
+   "sources": [
+    {
+     "outlet": "SuperWest Sports",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeGZlaGpUQTd5V3dSdER2TUlocjJqM204d2Q5TnJjTWpYWVpiRmhoUUVWTkRrbEFia0s0ZmNHTjBnU2h5Z2V5eDRqTHdLd1RlQi1WVXZNYktxbXB0U2VpM1V1eXA2YkthZTdBMVBhSUJjcDJFNUFBRTUzd1Z4dEdZejNQSlA5TGN6NUJIMS1oUk4?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141497",
+    "name": "Kamryn Jones",
+    "team": "Boise State Broncos",
+    "team_short": "Boise St",
+    "abbr": "BOIS",
+    "color": "#0033a0",
+    "alt": "#d64309",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+    "pos": "WR",
+    "jersey": "81",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141497.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141497/kamryn-jones"
+   }
+  },
+  {
+   "key": "b0f5b2495c4ad123",
+   "type": "news",
+   "player": "DI Men Grad",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "DI Men's Grad Transfer Portal Tracker for 2028",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWlaWXpRanlFdS10cDA1TTdlSEhsb2tidl9ZZWVzUFFCXzVzc2oteTRyb0M3MHBOejJURmF5WDBYNDYyYXJrVjFqSU16aW51RUlmeG9UOWZKaWY2eVZCWFJvRVc5NmZxT1VDc3NBaU5tYnBOZ3RSczQ5dnE3QXpMOTFpSG5jREE3UEx3a1QyMDBCRUpWcEhVWncxa2FyNXB5ZUl3SzlUM2dtTmZ4bU1BSGg5YVJTVHhjekVXMFJn?oc=5",
+   "outlet": "Inside Lacrosse",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T13:30:00.000Z",
+   "first_seen_at": "2026-12-04T20:30:46.515Z",
+   "sources": [
+    {
+     "outlet": "Inside Lacrosse",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWlaWXpRanlFdS10cDA1TTdlSEhsb2tidl9ZZWVzUFFCXzVzc2oteTRyb0M3MHBOejJURmF5WDBYNDYyYXJrVjFqSU16aW51RUlmeG9UOWZKaWY2eVZCWFJvRVc5NmZxT1VDc3NBaU5tYnBOZ3RSczQ5dnE3QXpMOTFpSG5jREE3UEx3a1QyMDBCRUpWcEhVWncxa2FyNXB5ZUl3SzlUM2dtTmZ4bU1BSGg5YVJTVHhjekVXMFJn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "06fd7fadbf8b654a",
    "type": "visiting",
    "player": "Derek Swartz",
@@ -18440,52 +18500,6 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/article/how-will-georgia-tech-make-use-of-the-portal-offense-293436443/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "8869a7f31380e787",
-   "type": "rumor",
-   "player": "Ron Rivera",
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "College football coaching carousel: Latest intel on Michigan and Kyle Whittingham, Cal and Ron Rivera and more",
-   "url": "https://247sports.com/college/florida-international/article/college-football-coaching-carousel-kyle-whittingham-michigan-293662375/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T20:06:54.465Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida-international/article/college-football-coaching-carousel-kyle-whittingham-michigan-293662375/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "3cafa8b5989386b6",
-   "type": "committed",
-   "player": null,
-   "position": "S",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Grandson of former Rutgers coach commits to Scarlet Knights on eve of signing day",
-   "url": "https://www.nj.com/rutgersfootball/2026/12/grandson-of-former-rutgers-coach-commits-to-scarlet-knights-on-eve-of-signing-day.html",
-   "outlet": "nj.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T19:56:54.388Z",
-   "sources": [
-    {
-     "outlet": "nj.com",
-     "url": "https://www.nj.com/rutgersfootball/2026/12/grandson-of-former-rutgers-coach-commits-to-scarlet-knights-on-eve-of-signing-day.html",
      "source": "Perplexity Search"
     }
    ]
