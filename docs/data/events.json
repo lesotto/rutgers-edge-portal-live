@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "bf57c03de6569f4f",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Illinois State football offseason updates: Corona returns, Dubose and Lord enter portal",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcEo5ZkZGNlo5ZkdIQ05oUS05cWJNN2V2aDZnQVV5QUpPZGxROElzNUlWRHRybllUQ0R3c0ZXbkNaMWNLWThueENGeGVRazVld0diOWo2enBkSy1DSFcyRmJTSV9EZWZaaXIwQ0xxbzFwc05TcFZrNERqSk5uUFZmaFpxYkp0ZmtHaHY0TEs2a3VmbFNfdmx3QVhFRGMtVXdMOU1aUkZrcW9tMjUwWG9XOGF0VVlBbFhjc1UxNG1zRTY5TThIR0VqRGUwSWdpRzJTb0duWGU4NjlCUEdaelBkeXVvT01ocmNSZ2txdWFFT3NFTjZsZmlDc25yWW9RY192TFE?oc=5",
+   "outlet": "The Vidette",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T04:19:12.000Z",
+   "first_seen_at": "2026-12-04T09:10:14.268Z",
+   "sources": [
+    {
+     "outlet": "The Vidette",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcEo5ZkZGNlo5ZkdIQ05oUS05cWJNN2V2aDZnQVV5QUpPZGxROElzNUlWRHRybllUQ0R3c0ZXbkNaMWNLWThueENGeGVRazVld0diOWo2enBkSy1DSFcyRmJTSV9EZWZaaXIwQ0xxbzFwc05TcFZrNERqSk5uUFZmaFpxYkp0ZmtHaHY0TEs2a3VmbFNfdmx3QVhFRGMtVXdMOU1aUkZrcW9tMjUwWG9XOGF0VVlBbFhjc1UxNG1zRTY5TThIR0VqRGUwSWdpRzJTb0duWGU4NjlCUEdaelBkeXVvT01ocmNSZ2txdWFFT3NFTjZsZmlDc25yWW9RY192TFE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "3ae726499cc82521",
    "type": "entered",
    "player": "Tried Jump",
@@ -18698,34 +18721,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4899671.png",
     "url": "https://www.espn.com/college-football/player/_/id/4899671/dijon-johnson"
    }
-  },
-  {
-   "key": "a2c6111f3e750423",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Gophers football transfer portal tracker: Arrivals, departures and latest rumors",
-   "url": "https://bringmethenews.com/minnesota-sports/gophers-football-transfer-portal-tracker-arrivals-departures-and-latest-rumors",
-   "outlet": "bringmethenews.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T16:11:43.481Z",
-   "sources": [
-    {
-     "outlet": "bringmethenews.com",
-     "url": "https://bringmethenews.com/minnesota-sports/gophers-football-transfer-portal-tracker-arrivals-departures-and-latest-rumors",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Bring Me The News",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNEhka2VHZ3pHZHN6Z3otZy1EaG1TdkpPM3F6cmtqeFlacFpvaWxiNVdpX193RW50dWJYNUNFNXJnSkpDeWR3dnpmaWhoRUdISkM1YndXbTRwQzVvX011THZWOXBMUFFiU2Fnd0NZTWxRX3FKbzRLTmNfTEY3RlQzdmpSTC1hRTV3ZXJRVzVnVS1PczRKb3VWaGw3SElodW96Wnd0RHdtcmYzSmhBSFktVVN3cGI4RXBwWWlLQWQwMA?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
