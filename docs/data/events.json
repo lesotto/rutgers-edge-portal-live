@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "fb29ee5b34c34d1c",
+   "type": "news",
+   "player": "Key Member",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse Football: Orange Set to Lose Key Member of Defense to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRk5OZC1pOHRxZ3pzb210R2l4VTQzbWlucTFtUFkzMkY2dnhJWHBhazlQLXpwYzVzOGJUSGRwLVc0M2xMWHhZRzRmZ2ViYWFUOVRKbHphYWViZDVEX3FlUVdibTY4dFNDVlBwT3JKNjhDRWJGSjEzSFRFSElfazhPOVlmaUp4S1RjQmJKeXhIOGk0MDVTVjRfaHY3NVcyclZT?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T22:35:08.000Z",
+   "first_seen_at": "2026-12-04T23:30:47.011Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRk5OZC1pOHRxZ3pzb210R2l4VTQzbWlucTFtUFkzMkY2dnhJWHBhazlQLXpwYzVzOGJUSGRwLVc0M2xMWHhZRzRmZ2ViYWFUOVRKbHphYWViZDVEX3FlUVdibTY4dFNDVlBwT3JKNjhDRWJGSjEzSFRFSElfazhPOVlmaUp4S1RjQmJKeXhIOGk0MDVTVjRfaHY3NVcyclZT?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "0fcefc8636429692",
+   "type": "entered",
+   "player": "Marcus Stokes",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "3 best destinations for Memphis QB Marcus Stokes after entering transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmNpOVYxQnNMYi1oOEpEN1FIdF9rNDhxakwwSVNmZVdiTzducjdncG41VGpUeTBwckI4WUZLdkVNRGlXMWpsN2hfSF9ZZnNMbzFiTHVqdDNxckM4QmxnS084ZmVDbDFFVFUzNXc4Z3NXR245NlRVZGFNdFlXNnZDQlFmZU5GUUdjSnlLdEdZOTdQelRPaEtrd0gtYlg?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T23:30:05.000Z",
+   "first_seen_at": "2026-12-04T23:30:47.011Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmNpOVYxQnNMYi1oOEpEN1FIdF9rNDhxakwwSVNmZVdiTzducjdncG41VGpUeTBwckI4WUZLdkVNRGlXMWpsN2hfSF9ZZnNMbzFiTHVqdDNxckM4QmxnS084ZmVDbDFFVFUzNXc4Z3NXR245NlRVZGFNdFlXNnZDQlFmZU5GUUdjSnlLdEdZOTdQelRPaEtrd0gtYlg?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5165807",
+    "name": "Marcus Stokes",
+    "team": "Memphis Tigers",
+    "team_short": "Memphis",
+    "abbr": "MEM",
+    "color": "#004991",
+    "alt": "#8e908f",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+    "pos": "QB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
+   }
+  },
+  {
    "key": "62a7e6b1563d08da",
    "type": "news",
    "player": "Dane Weber",
@@ -1338,7 +1398,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "NCAA's new transfer dashboard shows the FBS portal got safer, but moving up rarely means more playing time",
    "url": "https://www.cbssports.com/college-football/news/ncaa-transfer-dashboard-portal-playing-time/",
    "outlet": "cbssports.com",
@@ -1352,6 +1412,11 @@
      "outlet": "cbssports.com",
      "url": "https://www.cbssports.com/college-football/news/ncaa-transfer-dashboard-portal-playing-time/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "CBS Sports",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1Yyb3paMmQ4WndMb1pJX2JReXRILXlnVkNCM0R3RTdjeVRoVVRBZExWTW5lY2Fqa0NqTVd0eGR4OXo2MlJiMVRidGFTUXlxUmJ0RTFjZFRZN29CV3A0LUkxNmMzR0hvcFhUcnN2NGZBUlBNQUpqdUNCMnpvd1pFWHlMaGFIcmc4dFhyNXVldE5kUUIyQWtR?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -2738,6 +2803,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/rutgers/article/rutgers-starting-center-chirstian-gurdak-suffers-injury-in-practice-to-be-evaluated-on-game-by-game-basis-293871050/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/Article/rutgers-starting-center-chirstian-gurdak-suffers-injury-in-practice-to-be-evaluated-on-game-by-game-basis-293871050/",
      "source": "Perplexity Search"
     }
    ]
@@ -18283,66 +18353,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "5a9f0b00b5b076dc",
-   "type": "withdrew",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Johnson Withdraws Stock Trading Bill After Republican Revolt",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wUFBpTWVXZ19hVFduSFZNZU5idHNpNHIxSVNOTzcxMjJpcjNGb0hnUm1lbGNiMWhrWmJlTmFfWnRrQWY1ekVsRmFiTFliS1VsZWpzNGMxNlJOVk9zVksyVGxna1FRTzhWQTl5bFk3ZXBvdw?oc=5",
-   "outlet": "Demokratis.co.id",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T22:46:00.000Z",
-   "first_seen_at": "2026-12-01T23:07:13.949Z",
-   "sources": [
-    {
-     "outlet": "Demokratis.co.id",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wUFBpTWVXZ19hVFduSFZNZU5idHNpNHIxSVNOTzcxMjJpcjNGb0hnUm1lbGNiMWhrWmJlTmFfWnRrQWY1ekVsRmFiTFliS1VsZWpzNGMxNlJOVk9zVksyVGxna1FRTzhWQTl5bFk3ZXBvdw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "16f4cdaf62d85820",
-   "type": "news",
-   "player": "Marcus Stokes",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Memphis Quarterback Marcus Stokes Plans Transfer Portal Move",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XSEk5UDF1VGtmbzE5MXFFZF80X3dqOXctdDdOWUUtTjIwcGNVY2xwZGVLVkVpX3YyNWRBUWw3TnBYR1hyUERDV2ZPMWlfdTl2Tktkd2NRTVNaYzJtdnlXby1vcnZ3U2c1UFAw?oc=5",
-   "outlet": "bsinews.id",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T22:42:00.000Z",
-   "first_seen_at": "2026-12-01T23:07:13.949Z",
-   "sources": [
-    {
-     "outlet": "bsinews.id",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XSEk5UDF1VGtmbzE5MXFFZF80X3dqOXctdDdOWUUtTjIwcGNVY2xwZGVLVkVpX3YyNWRBUWw3TnBYR1hyUERDV2ZPMWlfdTl2Tktkd2NRTVNaYzJtdnlXby1vcnZ3U2c1UFAw?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5165807",
-    "name": "Marcus Stokes",
-    "team": "Memphis Tigers",
-    "team_short": "Memphis",
-    "abbr": "MEM",
-    "color": "#004991",
-    "alt": "#8e908f",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-    "pos": "QB",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
-   }
   }
  ]
 }
