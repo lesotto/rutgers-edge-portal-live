@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "fcc6d33b098d2263",
+   "type": "committed",
+   "player": "Jermaine Cobbins",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "4-star CB Jermaine Cobbins reclassifies to 2027, commits to Vanderbilt",
+   "url": "https://www.espn.com/college-football/story/_/id/50685213/4-star-cb-cobbins-reclassifies-2027-commits-vanderbilt",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T16:40:24.000Z",
+   "first_seen_at": "2026-12-04T16:50:30.597Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50685213/4-star-cb-cobbins-reclassifies-2027-commits-vanderbilt",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
    "key": "33eaf8dd13cbd32d",
    "type": "news",
    "player": "Chirstian Gurdak",
@@ -18534,29 +18557,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN2tsdTlST0piUXA3cXVWMnN1OGtIdjlfVU1jMWttZU9WNTBYTWhnVHVtTVE3dF9MWk9DR3A5X0R4QW1tYktXZVlic29KZlBnV0lUSDdNTHFUb0JyR0xJaEN5eEZrVm5zQkNxOVhSbTVPOGZ3VGZJdFNrRGJfZTVKbzFjZldza00xcjc4Rnc4VmU5TXFSY0cySkxHRmZmZ3FKOEtkRDNUTFZ0SkVOa2tkTkExTFJxaTNmd29ZalhFREQxVzQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "395a7fd62f43e36b",
-   "type": "entered",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Louisville RB and Kentucky native enters Transfer Portal for second straight year",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVXZ3bXlwSkFxYWh2VXRWWFZrS1BHRDdpWFJVRnhZM28wOHpndHA0TDV4OWdjUXJJR3c4UDNiamFmNmc3Mmk1cXBPaW5mV0Y2RDdtMjlnMzdHaDFUOTJ6NDNnMW94NUJGOVh6c0t4SmVtc1hqOXYybFN5X3Zmb2lXbDhPTjVGZk5rcFI0TjQ0OHhFb3o0MkhrOFZhXzIxdWlWeWFRYlhpakpsVEhReExUcW9CZw?oc=5",
-   "outlet": "Big Red Louie",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T17:05:18.000Z",
-   "first_seen_at": "2026-12-01T17:26:54.401Z",
-   "sources": [
-    {
-     "outlet": "Big Red Louie",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVXZ3bXlwSkFxYWh2VXRWWFZrS1BHRDdpWFJVRnhZM28wOHpndHA0TDV4OWdjUXJJR3c4UDNiamFmNmc3Mmk1cXBPaW5mV0Y2RDdtMjlnMzdHaDFUOTJ6NDNnMW94NUJGOVh6c0t4SmVtc1hqOXYybFN5X3Zmb2lXbDhPTjVGZk5rcFI0TjQ0OHhFb3o0MkhrOFZhXzIxdWlWeWFRYlhpakpsVEhReExUcW9CZw?oc=5",
      "source": "Google News"
     }
    ]
