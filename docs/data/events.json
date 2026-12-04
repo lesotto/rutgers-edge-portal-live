@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "cc1c238957d2ade5",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Reacts: Transfer Portal Help",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXh4dm5IN2VjYjNhUHNLeDRyUzhXOHhKa0g5ZG1vX2xXNFJLc29tcGdRdjVtbnRNTDNJWTBta1RYN0dJOWZzdkpzQlJTY05fUUx4QlpMV3BoeHplWi00QnkzUHpydWktWmJFRG9FdXlvSjNtUUhOekpHaUliQ1ZTM1E1bGJ4WUh1TDVLRXZ2SE52ZHA5RVpWVA?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:00:00.000Z",
+   "first_seen_at": "2026-12-04T21:20:46.350Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXh4dm5IN2VjYjNhUHNLeDRyUzhXOHhKa0g5ZG1vX2xXNFJLc29tcGdRdjVtbnRNTDNJWTBta1RYN0dJOWZzdkpzQlJTY05fUUx4QlpMV3BoeHplWi00QnkzUHpydWktWmJFRG9FdXlvSjNtUUhOekpHaUliQ1ZTM1E1bGJ4WUh1TDVLRXZ2SE52ZHA5RVpWVA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "a692f6648cbebbe7",
    "type": "entered",
    "player": "Eli Lee",
@@ -18461,43 +18484,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "67fb8566bcddf240",
-   "type": "rumor",
-   "player": "Darien Whitaker",
-   "position": "LB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Kansas State Transfer Tracker 2027: Darien Whitaker expected to transfer",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUFR1S3FTcXZQeGp3SnU2WFJ6R0Y2QVg3ekdzTWsxZ0MycmZJT3kwNVpIeklVa09OMjNxSkxacTYtVVdkYkxGeVdYUE9Zd3A5bGY5WVlGeXhDMU5JRk5PYVpfM1N6ekYxMHU5U3NRUUpkUXNQakZ6T3huUUxOdk45M2huYjhDbjd0d0xBd19tWW15UERlaDh2Q2p4UUd2aTNLUjIxYVQtZGYwTHo1QXFpVkJpbF9pLU1vUDUwWkxzcmJRMDg?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:49:35.000Z",
-   "first_seen_at": "2026-12-01T20:36:55.300Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUFR1S3FTcXZQeGp3SnU2WFJ6R0Y2QVg3ekdzTWsxZ0MycmZJT3kwNVpIeklVa09OMjNxSkxacTYtVVdkYkxGeVdYUE9Zd3A5bGY5WVlGeXhDMU5JRk5PYVpfM1N6ekYxMHU5U3NRUUpkUXNQakZ6T3huUUxOdk45M2huYjhDbjd0d0xBd19tWW15UERlaDh2Q2p4UUd2aTNLUjIxYVQtZGYwTHo1QXFpVkJpbF9pLU1vUDUwWkxzcmJRMDg?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5245108",
-    "name": "Darien Whitaker Jr.",
-    "team": "Kansas State Wildcats",
-    "team_short": "Kansas St",
-    "abbr": "KSU",
-    "color": "#330a57",
-    "alt": "#e2e3e4",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
-    "pos": "LB",
-    "jersey": "6",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5245108.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5245108/darien-whitaker-jr"
-   }
   }
  ]
 }
