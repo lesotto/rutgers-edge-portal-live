@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "e5b810713b0f0a5e",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Buckeyes News: Ohio State Targets Elite Transfer Portal Prospects",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXlXQXZEV3VpNmlHcnp6ejNVNmxIeHpqbEc1MkhwanpWZ1BRNW9IS3JrR2w3a29oV0d3SDVjTEl4RzI2Q2FraEw1Z24xdWg2VDZRMlpCN0dhbXE0OFAzVEpON0RIUEhFeHg2SUthQlRmM0d0RlhTMUp0dHh4NkQxRUdLMXdhU0VvVWh3V3lkNGVRbHhvTmRjNzhnTUphclBKa2RqSWctSUQ0Sm5NN0JLSnllM2dkbFc0eW00?oc=5",
+   "outlet": "Chat Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T13:05:03.000Z",
+   "first_seen_at": "2026-12-04T13:30:13.363Z",
+   "sources": [
+    {
+     "outlet": "Chat Sports",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXlXQXZEV3VpNmlHcnp6ejNVNmxIeHpqbEc1MkhwanpWZ1BRNW9IS3JrR2w3a29oV0d3SDVjTEl4RzI2Q2FraEw1Z24xdWg2VDZRMlpCN0dhbXE0OFAzVEpON0RIUEhFeHg2SUthQlRmM0d0RlhTMUp0dHh4NkQxRUdLMXdhU0VvVWh3V3lkNGVRbHhvTmRjNzhnTUphclBKa2RqSWctSUQ0Sm5NN0JLSnllM2dkbFc0eW00?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "bf82fcdfabd9df26",
+   "type": "committed",
+   "player": "Daniel Watkins",
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "BREAKING: Oregon adds commitment from No. 2 JuCo linebacker Daniel Watkins",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPekpXb2NTQnp3eGhpLWhaYzUtZFJTOXRMMnFzS2NBRmtWLS1GanowZWk3M2NKYkpzMXJtTHhXa09jbks3LW1EQTF6X3NkZUZCaS1Dby1zVkpmTXV3U21NUnhrRFRpeHAwWlFycGl4My0tTGRoNU5XZFp0U1BzXzB1eEFBNFhPV2hGVXFKMC0wNW13ckN4ajBPVFFvbmd6XzN6ekE2OFpQY0Y4bGNmU2xBOWZHLTJZbm1JdExZWkpIMzc4U09hbXN6U1RZNVZxamRMYUV4enhZOVQ2OVZfVVViRkhQTXYyLVloMzdEZzVIV0xPZDBScUlEVTBtRmFHTnpU?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:22:29.000Z",
+   "first_seen_at": "2026-12-04T13:30:13.363Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPekpXb2NTQnp3eGhpLWhaYzUtZFJTOXRMMnFzS2NBRmtWLS1GanowZWk3M2NKYkpzMXJtTHhXa09jbks3LW1EQTF6X3NkZUZCaS1Dby1zVkpmTXV3U21NUnhrRFRpeHAwWlFycGl4My0tTGRoNU5XZFp0U1BzXzB1eEFBNFhPV2hGVXFKMC0wNW13ckN4ajBPVFFvbmd6XzN6ekE2OFpQY0Y4bGNmU2xBOWZHLTJZbm1JdExZWkpIMzc4U09hbXN6U1RZNVZxamRMYUV4enhZOVQ2OVZfVVViRkhQTXYyLVloMzdEZzVIV0xPZDBScUlEVTBtRmFHTnpU?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "2527d68b5ad44efc",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "UNC football transfer portal tracker: Tracking every arrival and departure",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1RzRXVUQ21UelZqZUJYdDZIaTJuUWRCaTFNMkgwRnlGazZCb3VFOGVwWW5fSV92cDVXcVd0SW5feHFoQlcyTHNDbGt3bUJ1WlJ4VTBiX2RqdTBUcE5HaHRkb3pDTWZqdHc2emN1YjZjbDBvSHRSTVZjTU1fZlBwTlR3dHRyWGNqRWM1ZkFFenNJUVpIenFMSTFZaDZtRktN?oc=5",
+   "outlet": "Keeping It Heel",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:06:00.000Z",
+   "first_seen_at": "2026-12-04T13:30:13.363Z",
+   "sources": [
+    {
+     "outlet": "Keeping It Heel",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1RzRXVUQ21UelZqZUJYdDZIaTJuUWRCaTFNMkgwRnlGazZCb3VFOGVwWW5fSV92cDVXcVd0SW5feHFoQlcyTHNDbGt3bUJ1WlJ4VTBiX2RqdTBUcE5HaHRkb3pDTWZqdHc2emN1YjZjbDBvSHRSTVZjTU1fZlBwTlR3dHRyWGNqRWM1ZkFFenNJUVpIenFMSTFZaDZtRktN?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "7579b074a5c42aac",
    "type": "news",
    "player": "ESPN Reporter Predicts",
@@ -1853,6 +1922,11 @@
     {
      "outlet": "newsobserver.com",
      "url": "https://www.newsobserver.com/sports/article318383602.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "bradenton.com",
+     "url": "https://www.bradenton.com/sports/article318383602.html",
      "source": "Perplexity Search"
     }
    ]
@@ -18582,80 +18656,6 @@
     {
      "outlet": "on3.com",
      "url": "https://www.on3.com/sites/the-knight-report/news/rutgers-football-loses-2027-safety-trent-buttles-to-northwestern/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "8ab5610885ada1bf",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Ohio State football 2026 transfer portal tracker: Keep up with changes to Buckeyes' roster",
-   "url": "https://www.cleveland.com/osu/2026/12/ohio-state-football-2026-transfer-portal-tracker-keep-up-with-changes-to-buckeyes-roster.html",
-   "outlet": "cleveland.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T16:23:42.937Z",
-   "sources": [
-    {
-     "outlet": "cleveland.com",
-     "url": "https://www.cleveland.com/osu/2026/12/ohio-state-football-2026-transfer-portal-tracker-keep-up-with-changes-to-buckeyes-roster.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Cleveland.com",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR2thVndIbnFpTWRFbjFxNEd2QlpzTFlYZE5PclBZcHQyOW9OVkZtNjZoOE1Edm14MGd2cVNMR1hkMl9tTWtFRnlHbm1FSUJEZGRGWkRnSFNMbWNCRGpZa05OWUZCdlY4ZmJtTExvX0xPcmN3OVd3Wml0UTJOQ0VTdWFOXzVlaUd2SERXdzFtMUlsdTZkTzNUY0VEbDhQM21ZNnExeUVBMS1OdW5UZGxfWmxZSFM5M2FzdDZaTENjcTc3SUpVT2dEbFNhRQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "596651e37832b775",
-   "type": "visiting",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "No. 19 Indiana hosts Davis and Rutgers",
-   "url": "https://www.inquirer.com/wires/ap/no-19-indiana-hosts-davis-rutgers-20261201.html",
-   "outlet": "inquirer.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T16:23:42.937Z",
-   "sources": [
-    {
-     "outlet": "inquirer.com",
-     "url": "https://www.inquirer.com/wires/ap/no-19-indiana-hosts-davis-rutgers-20261201.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "dc8ac457103457e2",
-   "type": "news",
-   "player": "Ben Black",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ben Black News: Solid game in finale loss",
-   "url": "https://www.rotowire.com/cfootball/headlines/ben-black-news-solid-game-in-finale-loss-242389",
-   "outlet": "rotowire.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T16:23:42.937Z",
-   "sources": [
-    {
-     "outlet": "rotowire.com",
-     "url": "https://www.rotowire.com/cfootball/headlines/ben-black-news-solid-game-in-finale-loss-242389",
      "source": "Perplexity Search"
     }
    ]
