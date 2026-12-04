@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "3ae726499cc82521",
+   "type": "entered",
+   "player": "Tried Jump",
+   "position": "CB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "CB Who Tried Jump From JUCO to Depart WVU Football",
+   "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3mlkuelaa25",
+   "outlet": "@mountaineersfandom.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T15:43:01+00:00",
+   "first_seen_at": "2026-12-04T08:40:14.192Z",
+   "sources": [
+    {
+     "outlet": "@mountaineersfandom.bsky.social",
+     "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3mlkuelaa25",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
    "key": "14ae5cd228fbca37",
    "type": "entered",
    "player": "Byron Washington",
@@ -18693,48 +18716,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "085b6ca55de4ef02",
-   "type": "entered",
-   "player": "Hayward Howard",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Texas CB Hayward Howard plans to enter the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVTdDVFZ6eEJPRFN3bTlubHhhSi1CS3hsakxKWVVscFo0X1hHUXpFdWZKTm1WY1ZTWURXUGZSODQ2VkZNRDF0a1hXdm5yVDBuczFnUk9WeXdZM0ZTMTQ5cUNfYWoxeVZWZDRNbnZUWEtaMEF5NjN5bTVyMmN2eFdkeVIyUXU5SkU5S2g5bS00S0RkczNacWwxSnpNY1lqZ2h5czl3WURsWEtvQQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T15:45:00.000Z",
-   "first_seen_at": "2026-12-01T15:51:43.860Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVTdDVFZ6eEJPRFN3bTlubHhhSi1CS3hsakxKWVVscFo0X1hHUXpFdWZKTm1WY1ZTWURXUGZSODQ2VkZNRDF0a1hXdm5yVDBuczFnUk9WeXdZM0ZTMTQ5cUNfYWoxeVZWZDRNbnZUWEtaMEF5NjN5bTVyMmN2eFdkeVIyUXU5SkU5S2g5bS00S0RkczNacWwxSnpNY1lqZ2h5czl3WURsWEtvQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/teams/texas-longhorns/news/texas-cb-hayward-howard-plans-to-enter-the-transfer-portal/",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5274303",
-    "name": "Hayward Howard Jr.",
-    "team": "Texas Longhorns",
-    "team_short": "Texas",
-    "abbr": "TEX",
-    "color": "#af5c37",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-    "pos": "DB",
-    "jersey": "21",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5274303.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5274303/hayward-howard-jr"
-   }
   }
  ]
 }
