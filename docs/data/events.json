@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "03b1ed5ccef4ad09",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Chattanooga Adds Five Recruits as Wright Reopens Transfer Door",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03WkZHTlRQUjR0S29vTmtoeDl6ZVMyRUdwNENNQlVEb042eUZhQTJXZmkwTi0xYk9NVWVNM0RCZzNEUWR5dlFUZHBNbFFvSFhwY2NYTGsxMmp5YVcxcXFyMDd6bVNNS1ZiV1ZKV2xFOHIxT0FIRWpjLXJQMA?oc=5",
+   "outlet": "Demokratis.co.id",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T04:06:34.000Z",
+   "first_seen_at": "2026-12-04T04:39:54.837Z",
+   "sources": [
+    {
+     "outlet": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03WkZHTlRQUjR0S29vTmtoeDl6ZVMyRUdwNENNQlVEb042eUZhQTJXZmkwTi0xYk9NVWVNM0RCZzNEUWR5dlFUZHBNbFFvSFhwY2NYTGsxMmp5YVcxcXFyMDd6bVNNS1ZiV1ZKV2xFOHIxT0FIRWpjLXJQMA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "0f0cf091c6c9d06c",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former 4-star Syracuse football recruit plans to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaGZ3UFdNajYyNExoYWFOTXJ6NWp6YW9NUWlSOHBHd3BUVEdIb0VMTnYtY1lNQ2NYT011bDVQU3NHQVdZYTV1R2EzbzdsSVUzSTIxZnJaZlB2NjFia1M3LWV3WXdZRFpkZmZIZ1NiNGdPUkpLYklmRnJOYTBUUEdEclhMT0xPcDVNWWRXS3BMQzNoWU1KUFB3TENZbjZ4SGRSbmZpdWdUR05DSjV5YXNOX2FtMk9NVnVXdnlHenU3NFo?oc=5",
+   "outlet": "Syracuse.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T04:05:00.000Z",
+   "first_seen_at": "2026-12-04T04:39:54.837Z",
+   "sources": [
+    {
+     "outlet": "Syracuse.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaGZ3UFdNajYyNExoYWFOTXJ6NWp6YW9NUWlSOHBHd3BUVEdIb0VMTnYtY1lNQ2NYT011bDVQU3NHQVdZYTV1R2EzbzdsSVUzSTIxZnJaZlB2NjFia1M3LWV3WXdZRFpkZmZIZ1NiNGdPUkpLYklmRnJOYTBUUEdEclhMT0xPcDVNWWRXS3BMQzNoWU1KUFB3TENZbjZ4SGRSbmZpdWdUR05DSjV5YXNOX2FtMk9NVnVXdnlHenU3NFo?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "dd764576acdbe0d4",
    "type": "committed",
    "player": "Jordan Hicks",
@@ -434,6 +480,11 @@
     {
      "outlet": "WBRZ",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORW9ZYmF6UnFiNXZXeXhCWkZmX2ViSXY0dEJPTjRFQXBOUzlhZkFwQjkycGZpcHBOZ1o5QVRuX0dubU9OY2ZxYlJaSkFDUzdwSHkyMUNsXy1QMllUdTZwaXo1WlFzWEZQT1ZrbnIzRlZaTE5rVWVJdV9hQ2pCTllaQThfeW1RN0Vkd1BHNnBUS1hIYnMyQWd5WA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "WBRZ",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTQ1T2pUWkF6QklBNnRMNUpPTzZQLWQ4QTVJb1JhUHpUam1FVU01azdJZVNmUXRPTTZfdUJtV2V2MnNXVGJSUU1LTjNfeVp1OE1yUjRzM2swNFFYdVlJQUZiVC1TbkQ4MjdYbS1xNGJwSGFHMU9Bb1pid2ZlbktxSGFnenVpeFlHaG9mbHF6aE4?oc=5",
      "source": "Google News"
     }
    ]
@@ -18566,52 +18617,6 @@
     {
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSFZBY0NLcEd6NlhHOXJvNzhnYlJJUkk3MFlDSjJqdVN5VkMxZGFPcDlHLUcxeU5PME43M2Y1cWx6V1ZFVzRkWGp5OUIxVFdzeUxtWTdjZ3VnTG1UQjllRnRpbjlHVWZyRGZOYkFSckFObUh2WDRuOU5zVU5kSjZ4YzBOOGZoM0RPei1kSEIzbTlEODU1a2JhU3RfMVVKWEl5alRFUGZCMTVXUUNDZ1FHVGcwX3RvdzdTYWJnanU1ZThsMHB1SFVFVHFYOE5aeldCLXl5LVRuZ0pOWkdPX2NoaWF5WQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "7b20dfae444adcc3",
-   "type": "entered",
-   "player": null,
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "WVU Football Transfer and Roster Tracker - Pair of cornerbacks entering the portal",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZTJBLVRvNXNac2VXZE9kVHhwa1ZpeFoxd1AydkQ2MEdNTFRCZk96MjZtYVdrSWxHVkFMUDBnRVRIdGJJRVBkY0pKX0hJMHJjdlk5bnBwUjZDa1NpX2pNa1NjREV6Y2oyRWdkMW44S3Qwa0pYQWJaT24xODl2blFUTVpENTdwWnBoM2N1MmUzQ3VDb1NPbWFWOU1PN3Vfa1dIbHdlaU1OZWdycWpKM2VtbDBldTBvY1Y3UjYtZDhYWmw5WXVRMkNrRDV5WDR1SDVHRjNQY3VRRk9oemJVdFd3S0pydjhnZw?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T15:45:00.000Z",
-   "first_seen_at": "2026-12-01T13:31:30.186Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZTJBLVRvNXNac2VXZE9kVHhwa1ZpeFoxd1AydkQ2MEdNTFRCZk96MjZtYVdrSWxHVkFMUDBnRVRIdGJJRVBkY0pKX0hJMHJjdlk5bnBwUjZDa1NpX2pNa1NjREV6Y2oyRWdkMW44S3Qwa0pYQWJaT24xODl2blFUTVpENTdwWnBoM2N1MmUzQ3VDb1NPbWFWOU1PN3Vfa1dIbHdlaU1OZWdycWpKM2VtbDBldTBvY1Y3UjYtZDhYWmw5WXVRMkNrRDV5WDR1SDVHRjNQY3VRRk9oemJVdFd3S0pydjhnZw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "9310044d9bf86dad",
-   "type": "visiting",
-   "player": "Brady Pettigrew",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Five-star Brady Pettigrew discusses contenders, upcoming visits and possible reclassification",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcE1Vb2ZNSGRGeFRWUUoxSHlNMW9EV2Juc3VQUjJ0NThkOVk2MnR0UlRheFI3aW5pVnpOaHAyR2FQTlBtT2NZb0lJMEhIN1FhN1JPVzBydVpaeVJnTlVOZ2ZIeHg4b0RrZVd0R1Q1ZlEwaW9WVDlxbGtxdmJsTjQ2ZjVkSVBxWDR6R2tVaGdJQV82d1JsVEY3UmpZQ3RjQ1c5VDZVU3JDbkRfV0ZjcFlOR2Y4aWVudTQyN2sya2FrR2dVWnFyUVJFV1NNMVNEVEltWHEyaks4UU12dFNyOTM1RVB0NF8?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T13:00:07.000Z",
-   "first_seen_at": "2026-12-01T13:01:29.932Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcE1Vb2ZNSGRGeFRWUUoxSHlNMW9EV2Juc3VQUjJ0NThkOVk2MnR0UlRheFI3aW5pVnpOaHAyR2FQTlBtT2NZb0lJMEhIN1FhN1JPVzBydVpaeVJnTlVOZ2ZIeHg4b0RrZVd0R1Q1ZlEwaW9WVDlxbGtxdmJsTjQ2ZjVkSVBxWDR6R2tVaGdJQV82d1JsVEY3UmpZQ3RjQ1c5VDZVU3JDbkRfV0ZjcFlOR2Y4aWVudTQyN2sya2FrR2dVWnFyUVJFV1NNMVNEVEltWHEyaks4UU12dFNyOTM1RVB0NF8?oc=5",
      "source": "Google News"
     }
    ]
