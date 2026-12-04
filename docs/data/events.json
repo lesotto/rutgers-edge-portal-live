@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "cf74b45298f5c394",
+   "type": "visiting",
+   "player": "Kitchen Recipes",
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "From Kitchen Recipes to Grocery Shelves, Students Get a Taste of Food Innovation",
+   "url": "https://www.rutgers.edu/news/kitchen-recipes-grocery-shelves-students-get-taste-food-innovation",
+   "outlet": "rutgers.edu",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T21:30:47.224Z",
+   "sources": [
+    {
+     "outlet": "rutgers.edu",
+     "url": "https://www.rutgers.edu/news/kitchen-recipes-grocery-shelves-students-get-taste-food-innovation",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "cc1c238957d2ade5",
    "type": "news",
    "player": null,
@@ -1554,7 +1577,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "FSU Football Quarterback Plans to Enter Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVkdaRU8yVTlscWo0SE85eHFfWVp2SnBJeEhnOEg0Um1vWEZ4NnQ1bDhqUzNNSG1UMXp5Y2JNbDh3QlRsNzh0LTRfZGxQSGlrMFhlQlFwUkdqRXhaTU9pd3dwS3REZXVXb00zbkEtcERhNTBtSmF2X05SU2VLSDFBMzcydnVIZGxCazFXY2dSME1jZllIWUdtNlZNOVlLTTNiYV9iYjJsT25JVDZYREpGdDNkaGJ6VUJkaEVuNUZIRDYzTnRObHgtbGt3WEQ?oc=5",
    "outlet": "Sports Illustrated",
@@ -1568,6 +1591,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVkdaRU8yVTlscWo0SE85eHFfWVp2SnBJeEhnOEg0Um1vWEZ4NnQ1bDhqUzNNSG1UMXp5Y2JNbDh3QlRsNzh0LTRfZGxQSGlrMFhlQlFwUkdqRXhaTU9pd3dwS3REZXVXb00zbkEtcERhNTBtSmF2X05SU2VLSDFBMzcydnVIZGxCazFXY2dSME1jZllIWUdtNlZNOVlLTTNiYV9iYjJsT25JVDZYREpGdDNkaGJ6VUJkaEVuNUZIRDYzTnRObHgtbGt3WEQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "charlotteobserver.com",
+     "url": "https://www.charlotteobserver.com/sports/college/article318397746.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1577,7 +1605,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Auburn Tigers Transfer Portal Tracker: Who's Leaving, Who's Entering Program in 2027",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQTJWNUc1bzl6QzU3cGQ1cFlDT0xmWFJSN01IM3ZCYzFmQ3dBMklwWV9rM3NLTlppWHR2SkZ5cFB1d1gySHFuYzBsMnpHLTNXMmdzbnZTMTVydDJWWGRZWVNkUjVSUllyV3poT0cxWVVWU1Z2OWFDNEYzT2p2bnQ5dEc0RmtqUTJuZkQ1MlZB?oc=5",
    "outlet": "Sports Illustrated",
@@ -1591,6 +1619,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQTJWNUc1bzl6QzU3cGQ1cFlDT0xmWFJSN01IM3ZCYzFmQ3dBMklwWV9rM3NLTlppWHR2SkZ5cFB1d1gySHFuYzBsMnpHLTNXMmdzbnZTMTVydDJWWGRZWVNkUjVSUllyV3poT0cxWVVWU1Z2OWFDNEYzT2p2bnQ5dEc0RmtqUTJuZkQ1MlZB?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/auburn-tigers-transfer-portal-tracker-163001386.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18461,29 +18494,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079771.png",
     "url": "https://www.espn.com/college-football/player/_/id/5079771/isaac-wilson"
    }
-  },
-  {
-   "key": "608ed424152121f1",
-   "type": "news",
-   "player": "UNH Beau Riley",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "UNH's Beau Riley Plans Transfer After CAA Football Season",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb3VTWDFHZmJqYVY0VVpNSzJPQ0I1Zm4zdks2VmM3OHhMOG9KSWpNMGRNVzctenAzb0ctY2Z3bW1lWi12NUs3TV9oU25pdkdXSDd4MUFodDlIUjdldnpveEg5LWpLVlM3UUNOQnVBN1BjU2RDTUMtbGRya0dTa3JBak9XNGN5QzdsbkQxcW9pbmRHVVBkV2VuaDBrUlNoN2pxTlNVMw?oc=5",
-   "outlet": "FloFootball",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:50:00.000Z",
-   "first_seen_at": "2026-12-01T20:36:55.300Z",
-   "sources": [
-    {
-     "outlet": "FloFootball",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb3VTWDFHZmJqYVY0VVpNSzJPQ0I1Zm4zdks2VmM3OHhMOG9KSWpNMGRNVzctenAzb0ctY2Z3bW1lWi12NUs3TV9oU25pdkdXSDd4MUFodDlIUjdldnpveEg5LWpLVlM3UUNOQnVBN1BjU2RDTUMtbGRya0dTa3JBak9XNGN5QzdsbkQxcW9pbmRHVVBkV2VuaDBrUlNoN2pxTlNVMw?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
