@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "ae4eb7a2948cd0a1",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State enters critical retention window before transfer portal opens",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR2gzcTVMNHBGUmpiMnBhbzc4VnY3UnprcXFmYnRQNTU0UXpSR0RIZzdORFZFd0JMcVViVUNZbWlpZzVPdlRYN29MTnVuV2x6QkpLeG96ZE9takRUX05vdFJnOE1vLUNMU2dORjVPakpxcUJ2Ynd2UnkzbHNxZWs2bHJGZzQ1NlQtMkEwUlYzRk1sd0l2X2tQdDdlYlNXN2RvbVhqRXNqZERUY2hTbmgzc1ZiU0F0dGNmakdPZGhnNHB6X0RETEVQY3MxRVc0bzRneUptQmx6WEdzRFkyMTlhcQ?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T23:32:31.000Z",
+   "first_seen_at": "2026-12-04T03:09:54.820Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR2gzcTVMNHBGUmpiMnBhbzc4VnY3UnprcXFmYnRQNTU0UXpSR0RIZzdORFZFd0JMcVViVUNZbWlpZzVPdlRYN29MTnVuV2x6QkpLeG96ZE9takRUX05vdFJnOE1vLUNMU2dORjVPakpxcUJ2Ynd2UnkzbHNxZWs2bHJGZzQ1NlQtMkEwUlYzRk1sd0l2X2tQdDdlYlNXN2RvbVhqRXNqZERUY2hTbmgzc1ZiU0F0dGNmakdPZGhnNHB6X0RETEVQY3MxRVc0bzRneUptQmx6WEdzRFkyMTlhcQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "5cce9fc1d05212fe",
    "type": "entered",
    "player": null,
@@ -5706,7 +5729,7 @@
    "player": "Kendall Guervil",
    "position": "DL",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Florida DL Kendall Guervil plans to enter NCAA transfer portal",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM3JsLTdITGliZUNYYVZMVG9LcjRVR1JzSkhuN1RfektSRjFURVRRSFJpOVpYWHFmdmljU1hQdEVEZVE1Mk9sY2xENm5DQkR5SWpIaUJwS3ZDZmdUQzBldTFRbmZubkNramU4UFRwbm0yX3lSNjBKTG1UTnpQaEQzaDlqVWJqM3oyMXgwWTJKYnhMQQ?oc=5",
    "outlet": "On3",
@@ -5734,6 +5757,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORGZ0ejRzeGJDaFpsWGNwLXRaZm1FaWJpXzlZRDdaOTgxcUl4N0V4NzZqU3pQZHZVZlFiRGpvYVdZNDR2a3U5Mm9BMXNIYlkyQlRTbnVfUEtzclFYYjdyQ3dNWDhrdTFYbnpJSl85TG9WYmhMYVpEaDh4NWloT1UtMktrUElfSFZiNDUyMnZ4UHpNakJTbXludHN3T2o5OERXLUNrc0dKYUV0QmdndGVzeG9uWkZOU2ZT?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcmlFSDlHcWcxR1R3QlYzRTlxbUZsRm9KM29JNk9LVzRtLU5vc2tPZ2VPME5XcF9zd1hpNW9rMkhjUGdYZzY5X01ESDdsemthYU04MUcwb2hUZUJwaVVEaEh4dUVVcGhYc056U3ZQQTJYM3YwLV9QWEhrMll2M2F6UGZmSHZGeXN5WHpYcVZjNjNLaUJVNnJwYzgySmFaLU1pTGZkdVBDQVFRX3cySlJIZV9weXk5cllTS0xUOVNQS1prdw?oc=5",
      "source": "Google News"
     }
    ],
@@ -14188,6 +14216,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaU9LX1diUlBpV3dPaUk1elJ5cldMQkU4WlhBMklVVXU0UHpIdVFCcVdXVEFLV0Qyb2xiSnlCRDdQZzFrdmt1SHVHWGVlZ3hQWmJiSTVSaTFGZTRwSlNHazBmck9rLWNVREVqN0FsY0FIcHR6N1pRV3poR2RMWjVuUDFOUDMtMjlTMkFvZGNPVzdtUC1WTmdfRnFPT2Y1Zw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-sports/articles/di-mens-undergrad-transfer-portal-190000473.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18542,29 +18575,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXRRLXFkNGZqT1E1anRveXNHamIzQnk3VDV5N0wxTGZWLXR5SWN2N3NLUnlrZHZ2TDl5V3NmdHRTR1drOFc2cFhPNjhEUEJPUnp2TXpCeVh5c3hTbEVuWlZaX2Y4LWZTNnZxWVgtSi1ycUtOLUhoMFFKbU1RR1pGQnc1VmUweVMzYzRMa1Y0YWdKdXdpVDgxS285eWU?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "112f77656c352538",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Kamba ready to make commitment official: 'I love South Carolina'",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTjNnVUQxalZ1MnVDTkhSRXlPQ0tjc3d4aHBNX0ROV2R4blcxYTAwV3JzUmtrbjlCZVBGYUQ0NE5HaERkQVN6N0pQVXgwWnR0Ml9wTVFyZC1aZF9rT0VTWUhSZk1tTTAzMkZwZW5weHRFQkc1TDZZWGRfN3dRUjdvay1DSFBBU1QzLTM0bkVvcERCYXlnZEpPRzh2ZlRiV3FIZnNCYldoVURyR3NYWlFQcWlWOS0wcU9sTkpFZV92empQTGVtcjdkTE5hX1Y3ZmM3ODJWZXF4RVQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T11:02:45.000Z",
-   "first_seen_at": "2026-12-01T11:11:30.165Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTjNnVUQxalZ1MnVDTkhSRXlPQ0tjc3d4aHBNX0ROV2R4blcxYTAwV3JzUmtrbjlCZVBGYUQ0NE5HaERkQVN6N0pQVXgwWnR0Ml9wTVFyZC1aZF9rT0VTWUhSZk1tTTAzMkZwZW5weHRFQkc1TDZZWGRfN3dRUjdvay1DSFBBU1QzLTM0bkVvcERCYXlnZEpPRzh2ZlRiV3FIZnNCYldoVURyR3NYWlFQcWlWOS0wcU9sTkpFZV92empQTGVtcjdkTE5hX1Y3ZmM3ODJWZXF4RVQ?oc=5",
      "source": "Google News"
     }
    ]
