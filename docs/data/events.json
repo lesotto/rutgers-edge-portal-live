@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "dd764576acdbe0d4",
+   "type": "committed",
+   "player": "Jordan Hicks",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Blue-chip CB Jordan Hicks names top five schools, plans early commitment",
+   "url": "https://247sports.com/mlb/twins/Article/cb-jordan-hicks-top-five-schools-early-commitment-293811607/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T04:29:54.843Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/mlb/twins/Article/cb-jordan-hicks-top-five-schools-early-commitment-293811607/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5446890",
+    "name": "Jordan Hicks",
+    "team": "Virginia State Trojans",
+    "team_short": "Virginia St",
+    "abbr": "VSU",
+    "color": "#000000",
+    "alt": null,
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/330.png",
+    "pos": "LB",
+    "jersey": "19",
+    "headshot": null,
+    "url": "https://www.espn.com/college-football/player/_/id/5446890/jordan-hicks"
+   }
+  },
+  {
+   "key": "e062383c71f5e725",
+   "type": "committed",
+   "player": "Early Signing Period",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "The 2027 Early Signing Period: The Dates, What a Signature Means Now and Where the Classes Stand | Yardbarker",
+   "url": "https://www.yardbarker.com/nfl/articles/the_2027_early_signing_period_the_dates_what_a_signature_means_now_and_where_the_classes_stand/s1_17668_44660005",
+   "outlet": "yardbarker.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T04:29:54.843Z",
+   "sources": [
+    {
+     "outlet": "yardbarker.com",
+     "url": "https://www.yardbarker.com/nfl/articles/the_2027_early_signing_period_the_dates_what_a_signature_means_now_and_where_the_classes_stand/s1_17668_44660005",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "311d65e433e21214",
    "type": "entered",
    "player": null,
@@ -18553,52 +18613,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcE1Vb2ZNSGRGeFRWUUoxSHlNMW9EV2Juc3VQUjJ0NThkOVk2MnR0UlRheFI3aW5pVnpOaHAyR2FQTlBtT2NZb0lJMEhIN1FhN1JPVzBydVpaeVJnTlVOZ2ZIeHg4b0RrZVd0R1Q1ZlEwaW9WVDlxbGtxdmJsTjQ2ZjVkSVBxWDR6R2tVaGdJQV82d1JsVEY3UmpZQ3RjQ1c5VDZVU3JDbkRfV0ZjcFlOR2Y4aWVudTQyN2sya2FrR2dVWnFyUVJFV1NNMVNEVEltWHEyaks4UU12dFNyOTM1RVB0NF8?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "0bb91148f59290ec",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Penn State December FAQ: When can players enter the transfer portal? Signing Day details, bowl selection Sunday date, more",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYkRWbVhlVnJJc1NmYlpjWElkdVQ1anp6WXowMUUtREFrNURXU2o3eFc5OXJRdXZKS01hd2o4RlpSWU9NOGRjai1wYXJuaDBIVnJWa2toYlQ5T3lBTzVUX1UxRDZ6NmNIQ0pUYWI4a1hoZ09SZmRfZ2lWRGdIREFwYUtZLXBEcmc3MlVvTktaNWcxcDdZbGZCZU9xNmxUTjV5Y1hqOF9wa0pobHNkeVdIbEswV3NzMFdaSEJLNmhjQjd2SzJZSDZKbVlmQkNvZ3JoTVZPMTBlNjlOX3BXcHdvYVI5ZzVOZVhGb2VtWHNaeXBjV2VEdk9MLUtGOWVreDQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T12:00:40.000Z",
-   "first_seen_at": "2026-12-01T12:41:30.173Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYkRWbVhlVnJJc1NmYlpjWElkdVQ1anp6WXowMUUtREFrNURXU2o3eFc5OXJRdXZKS01hd2o4RlpSWU9NOGRjai1wYXJuaDBIVnJWa2toYlQ5T3lBTzVUX1UxRDZ6NmNIQ0pUYWI4a1hoZ09SZmRfZ2lWRGdIREFwYUtZLXBEcmc3MlVvTktaNWcxcDdZbGZCZU9xNmxUTjV5Y1hqOF9wa0pobHNkeVdIbEswV3NzMFdaSEJLNmhjQjd2SzJZSDZKbVlmQkNvZ3JoTVZPMTBlNjlOX3BXcHdvYVI5ZzVOZVhGb2VtWHNaeXBjV2VEdk9MLUtGOWVreDQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "6dcb31065e1e1179",
-   "type": "entered",
-   "player": null,
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "ChadSimmons",
-   "url": "https://x.com/ChadSimmons_/status/2127577667553603810",
-   "outlet": "x.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T12:41:30.173Z",
-   "sources": [
-    {
-     "outlet": "x.com",
-     "url": "https://x.com/ChadSimmons_/status/2127577667553603810",
-     "source": "Perplexity Search"
     }
    ]
   }
