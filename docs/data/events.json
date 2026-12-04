@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "a692f6648cbebbe7",
+   "type": "entered",
+   "player": "Eli Lee",
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State LB Eli Lee entering transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzUxUnpFTTlPcnRpOFRoYTY0YlF4VmFTLTdHbHAyT0ZyamNRMXJVZGJ4Y2M1NVhVdlBvNHhmM1ZMSGdnV2ZaVVZKRzNoVjAybXlBazV1dlotVUxXRldJUVl6RlVWRFplRXhrZFJLb0V6b2Q1bzRZSE1Mbk1vbmNEUnhtbC1GdTVGSnJYY21ubTRSems1OFRhSjhIbkVnaE0?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:04:26.000Z",
+   "first_seen_at": "2026-12-04T21:10:46.880Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzUxUnpFTTlPcnRpOFRoYTY0YlF4VmFTLTdHbHAyT0ZyamNRMXJVZGJ4Y2M1NVhVdlBvNHhmM1ZMSGdnV2ZaVVZKRzNoVjAybXlBazV1dlotVUxXRldJUVl6RlVWRFplRXhrZFJLb0V6b2Q1bzRZSE1Mbk1vbmNEUnhtbC1GdTVGSnJYY21ubTRSems1OFRhSjhIbkVnaE0?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5179362",
+    "name": "Eli Lee",
+    "team": "Ohio State Buckeyes",
+    "team_short": "Ohio State",
+    "abbr": "OSU",
+    "color": "#ba0c2f",
+    "alt": "#a8adb4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "pos": "LB",
+    "jersey": "33",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5179362.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5179362/eli-lee"
+   }
+  },
+  {
+   "key": "ee3ce397220a9607",
+   "type": "entered",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida football offensive lineman enters transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPREp5WWMtRWV4bWJ0V0MxV2JrY2hyS3FhRC1fNUduM3lCZHhkSGdlMUI2UW9jbkhyajU2TmZNeHdnaTFDcXNkTmozOGdqWE1DQXBteEphZVhLWDRPb0k2dUMxS0Z3OFV4dzdpN2tlUU9WTFVJSVQyWmo4ZDJjcUhqbkVBV3dYU04wbmtwMzdTV0RtSUxSOGZHUUg3N1dhTG9sbDg2OXZiWnpvcXFjY1I0ZkFCT052QWEyNXAyMnYtVmxSVXA3WE5NMGFvRHRWazZJTXJ4RzdtUk85WWxUV0V1b2liSFA?oc=5",
+   "outlet": "Gainesville Sun",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T20:57:00.000Z",
+   "first_seen_at": "2026-12-04T21:10:46.880Z",
+   "sources": [
+    {
+     "outlet": "Gainesville Sun",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPREp5WWMtRWV4bWJ0V0MxV2JrY2hyS3FhRC1fNUduM3lCZHhkSGdlMUI2UW9jbkhyajU2TmZNeHdnaTFDcXNkTmozOGdqWE1DQXBteEphZVhLWDRPb0k2dUMxS0Z3OFV4dzdpN2tlUU9WTFVJSVQyWmo4ZDJjcUhqbkVBV3dYU04wbmtwMzdTV0RtSUxSOGZHUUg3N1dhTG9sbDg2OXZiWnpvcXFjY1I0ZkFCT052QWEyNXAyMnYtVmxSVXA3WE5NMGFvRHRWazZJTXJ4RzdtUk85WWxUV0V1b2liSFA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "4818be6d69f80a3d",
    "type": "entered",
    "player": null,
@@ -1332,6 +1392,11 @@
      "outlet": "SuaraGarut.ID",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxNVFsNWZpSnJ0UTVIbU11WUtrbXVLRjV6TUtId3NZWWprNnU1bHdKbk9peGwtdmZPTGpvM2cxM3djbVhjc0h4Ty1UblF1bmhYU1Y2VDdzdm14Q2ZZV1V0VjJzWUhJV01TZy1ocjVpUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "gbmwolverine.com",
+     "url": "https://gbmwolverine.com/michigan-s-transfer-portal-exodus-starts-with-wide-receiver-andrew-marsh",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -3620,7 +3685,7 @@
    "player": null,
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Auburn Running Back Hits Transfer Portal, First Transfer of 2026 Season",
    "url": "https://www.si.com/college/auburn/football/auburn-running-back-hits-transfer-portal-first-transfer-of-2026-season-bryson-washington",
    "outlet": "si.com",
@@ -3634,6 +3699,11 @@
      "outlet": "si.com",
      "url": "https://www.si.com/college/auburn/football/auburn-running-back-hits-transfer-portal-first-transfer-of-2026-season-bryson-washington",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSnlLRUVndnpiZEZ0M2tRa0dMS3VzejdzdWVJb0sxSnRuVy1EeGt3R3JyYmFUeXZFWEpjQktiLXZobTdBSUVDZklTb1pMaFhfYnRLWURLNk8tXzlkb1NTcnF6STF3MVphTnBkWWpveldTWm1vc3hKTkU4a0I0aDEtNmVhUFgydnZ2VU5fZEMxVnpqTDg0aF9mMXZRNFl5clZtRm42S0dyaEJ5dVVDRTczUmMtZUtWU0pxOXU1ekdIREFuZnR5OUJuOTFFNA?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18428,52 +18498,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5245108.png",
     "url": "https://www.espn.com/college-football/player/_/id/5245108/darien-whitaker-jr"
    }
-  },
-  {
-   "key": "be6d2e18d15f66b0",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "6 players that Michigan football must keep from entering the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTWJLM2J4aV8tTXJlRVM4UFRwMUFyQU5NZ202d0dyaVZERUtobzJPQkdFNXlJSE13cXJ3dXZWUnBzdWQ1ZmFQU1U2YUJhLTdEbXRMVlVyX2YxeEluaDd3ckh1aEFIWC1xamIwVllaT3FEYjVFNWJQb3I1TmREVGJ1VHJnRG44SUdKOVpMc1BUSVB5bi03LVptYVlFMGlmZXRMeExJ?oc=5",
-   "outlet": "GBMWolverine",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:49:00.000Z",
-   "first_seen_at": "2026-12-01T20:36:55.300Z",
-   "sources": [
-    {
-     "outlet": "GBMWolverine",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTWJLM2J4aV8tTXJlRVM4UFRwMUFyQU5NZ202d0dyaVZERUtobzJPQkdFNXlJSE13cXJ3dXZWUnBzdWQ1ZmFQU1U2YUJhLTdEbXRMVlVyX2YxeEluaDd3ckh1aEFIWC1xamIwVllaT3FEYjVFNWJQb3I1TmREVGJ1VHJnRG44SUdKOVpMc1BUSVB5bi03LVptYVlFMGlmZXRMeExJ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "cc236c953e824feb",
-   "type": "news",
-   "player": "Face Saint Peter",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Women's Basketball Returns Home to Face Saint Peter's - Rutgers University Athletics",
-   "url": "https://scarletknights.com/news/2026/12/1/womens-basketball-returns-home-to-face-saint-peter-s",
-   "outlet": "scarletknights.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T20:36:55.300Z",
-   "sources": [
-    {
-     "outlet": "scarletknights.com",
-     "url": "https://scarletknights.com/news/2026/12/1/womens-basketball-returns-home-to-face-saint-peter-s",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
