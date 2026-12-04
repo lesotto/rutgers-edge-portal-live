@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "key": "bf224d3362a4e22c",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Nebraska Legacy Keelan Smith to Enter Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSmhvekZ1YkNuaEtZemMtRGJXOFJyanBuVURER1hRZjhnYkxXT0J2WExibG1INDREWkgyUzhtMG9HZHZwdnkwc213VUxMMXJNMk5jV1Q5WHd2amNKT0M3aDlrSFcxbXYyUEQ1OHJHOGVMR2JJcVZodzBkSWt0Y2dhZ1Y2OTBDZjB0WjIyclFsbS0teVR1RHB6Ri1SaGtDeW4xRGVzWThWZmwxRFZNNHhScEtvV1BCdWY1OFdOV2dkY0t4UQ?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T17:22:38.000Z",
+   "first_seen_at": "2026-12-04T17:40:30.761Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSmhvekZ1YkNuaEtZemMtRGJXOFJyanBuVURER1hRZjhnYkxXT0J2WExibG1INDREWkgyUzhtMG9HZHZwdnkwc213VUxMMXJNMk5jV1Q5WHd2amNKT0M3aDlrSFcxbXYyUEQ1OHJHOGVMR2JJcVZodzBkSWt0Y2dhZ1Y2OTBDZjB0WjIyclFsbS0teVR1RHB6Ri1SaGtDeW4xRGVzWThWZmwxRFZNNHhScEtvV1BCdWY1OFdOV2dkY0t4UQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/nebraska/football/huskers-legacy-wide-receiver-keelan-smith-to-enter-transfer-portal-01m90sc0nmht",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "658e59e546243580",
    "type": "entered",
    "player": "Noah Vaughn",
@@ -2066,7 +2094,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Purdue Football Transfer Portal Tracker: Who’s Leaving, Who’s Returning, Who’s Coming",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDJocEVTSzZjQWxzdHd6N0NKaDU4OEZDWlZHYndsaDVNOWw4X1AzTDUzY2QzRWZOX0JTTHMyYXNBSGV1TmlDd18xeDVpeHZLaXFtdkY5ci1kTGhqR0xIcTREa2NPOFNnTnlvSDlfbHFYZHZxbVRZN28wX181Z0szMzN5Yk9WVXU5UUd4YlZERDhyQXh2RXUtQldVaktmWDk0RGZZdkxOREM?oc=5",
    "outlet": "Yahoo Sports",
@@ -2079,6 +2107,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDJocEVTSzZjQWxzdHd6N0NKaDU4OEZDWlZHYndsaDVNOWw4X1AzTDUzY2QzRWZOX0JTTHMyYXNBSGV1TmlDd18xeDVpeHZLaXFtdkY5ci1kTGhqR0xIcTREa2NPOFNnTnlvSDlfbHFYZHZxbVRZN28wX181Z0szMzN5Yk9WVXU5UUd4YlZERDhyQXh2RXUtQldVaktmWDk0RGZZdkxOREM?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Hammer and Rails",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWkNlTFpwYmZJQ0hSZ2tzV0wwVUxNcWgwRF91YmZCZndVdkx1OEl2SXZhX21yQkpsRGZPRXBMZGJjWlBRT1dpNVhwTW9xWlpBM2w1dDdVeEMxcDN6Q1JXMmpabHZkWFZreHEtS0d2Z0Jodm1qYXRXcWZvMERERlFCTjZrYUlXT05kZ3ZXbVhMX0FLLURtZ0NQaFl1dXgwZW9fZ3JTZXBPNU9naUdEVElKdHJHUWhZN0JISmMzZG1DcndybHB5ay1BS2RvV2Q?oc=5",
      "source": "Google News"
     }
    ]
@@ -18474,34 +18507,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdVdRZXkyMHBPY0x4d2c3V3FsdWxtV3htT05FUTZwdmtvOWt4MlhaSGN0Uk1ld2d3Z1h1cTNXNmxDRmppb1diWjBIU0xJUHlLeWZUcjBmY1VjcGMxZElpNlFvSHRKVjVXZnRTYWZKakdENm9sNnozY3JZT0dpMXFrYWNlbFVkRUVXT190R2hab3dwN3lZYXc3RHNwTE9ZdHgtY3pr?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8e4cf436452413e3",
-   "type": "entered",
-   "player": "Promising Florida Gators",
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Promising Florida Gators DL Planning to Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFpGXzV3Um51ZlE4TUhhVnY5eEJrOThnUjc1Zi1tUVNSNU9ZWDY5MVRYNlNJbnZ5NHhCTG9XSThXRGhqR2FRSTUwOHJSbUUxVXFkZzVFMkZGOHY1ZGw4RF9CMGF2RnlfQjlfcFlrRFRBOTctMHBRX2lCajFKN2plaUNpQUV1bXFQLUVTb0Zsc0kxSUhQRElPcnFuZjVMTmU5TmZOUDdQdTJmUkNJdlFPWTBn?oc=5",
-   "outlet": "roundtable.io",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T17:44:40.000Z",
-   "first_seen_at": "2026-12-01T17:56:54.586Z",
-   "sources": [
-    {
-     "outlet": "roundtable.io",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFpGXzV3Um51ZlE4TUhhVnY5eEJrOThnUjc1Zi1tUVNSNU9ZWDY5MVRYNlNJbnZ5NHhCTG9XSThXRGhqR2FRSTUwOHJSbUUxVXFkZzVFMkZGOHY1ZGw4RF9CMGF2RnlfQjlfcFlrRFRBOTctMHBRX2lCajFKN2plaUNpQUV1bXFQLUVTb0Zsc0kxSUhQRElPcnFuZjVMTmU5TmZOUDdQdTJmUkNJdlFPWTBn?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMGRibVpUUUxGcXJoVks0UTFkeU9aUUFrVjNXajczZDN2TGR6dHFzZk5KVnNtODJ2bUNqZDFRNFVFZzlrY0NSMWg1RGdWZnhxbi1qVERDZzRqQ1NONWNNNFVxWXZocTNZRTFoVTRBUUVieHIxak9zSGlvTUNIUjR5MUZMMWRDXzhqNnJmVUV0WEhiM2pEYlZzZnEwTVlYZi0tZm83eg?oc=5",
      "source": "Google News"
     }
    ]
