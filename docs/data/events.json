@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "33eaf8dd13cbd32d",
+   "type": "news",
+   "player": "Chirstian Gurdak",
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers starting center Chirstian Gurdak suffers injury in practice, to be evaluated on game by game basis",
+   "url": "https://247sports.com/college/rutgers/article/rutgers-starting-center-chirstian-gurdak-suffers-injury-in-practice-to-be-evaluated-on-game-by-game-basis-293871050/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T16:40:31.023Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/rutgers-starting-center-chirstian-gurdak-suffers-injury-in-practice-to-be-evaluated-on-game-by-game-basis-293871050/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "0beb6c8dc0d02a98",
    "type": "entered",
    "player": null,
@@ -348,6 +371,11 @@
     {
      "outlet": "on3.com",
      "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-wolverines-football-wr-jamar-browder-intends-to-enter-ncaa-transfer-portal/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETMI93084926007?channel=vqx101",
      "source": "Perplexity Search"
     }
    ],
@@ -18529,59 +18557,6 @@
     {
      "outlet": "Big Red Louie",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVXZ3bXlwSkFxYWh2VXRWWFZrS1BHRDdpWFJVRnhZM28wOHpndHA0TDV4OWdjUXJJR3c4UDNiamFmNmc3Mmk1cXBPaW5mV0Y2RDdtMjlnMzdHaDFUOTJ6NDNnMW94NUJGOVh6c0t4SmVtc1hqOXYybFN5X3Zmb2lXbDhPTjVGZk5rcFI0TjQ0OHhFb3o0MkhrOFZhXzIxdWlWeWFRYlhpakpsVEhReExUcW9CZw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "4f375a5a9a3dc261",
-   "type": "visiting",
-   "player": "Benjamin Berrouet",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Top five Class of 2028 recruit Benjamin Berrouet recaps Kentucky and UCLA official visits",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc2ZLN1RaRVZJOHhSb1c1Y3g5WlRYVXJOeVJWd0oyNmM0LUgyS2tKLWM3dTJlbVptNmJDRkh4NzFnSmkyS01HNHNmQzRZcW1ka09LS084OWhsMTRlTEFENE9qbXZSQmNRa09RcnV2LVNFMEY5SEVxMGM4Tk5mMHI0TjNyVlEwX1NKSzVXZjY5LS1nSlNuTW1KbHB2eWVwTU1FLXFjR0R2bUotbUJEc1dzS2hxTVhlaHhYY3pHdw?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T16:55:12.000Z",
-   "first_seen_at": "2026-12-01T17:26:54.401Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc2ZLN1RaRVZJOHhSb1c1Y3g5WlRYVXJOeVJWd0oyNmM0LUgyS2tKLWM3dTJlbVptNmJDRkh4NzFnSmkyS01HNHNmQzRZcW1ka09LS084OWhsMTRlTEFENE9qbXZSQmNRa09RcnV2LVNFMEY5SEVxMGM4Tk5mMHI0TjNyVlEwX1NKSzVXZjY5LS1nSlNuTW1KbHB2eWVwTU1FLXFjR0R2bUotbUJEc1dzS2hxTVhlaHhYY3pHdw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTVMRlozYTRxYVRLeHpIRDBENTV4SThxVkJMVlcxbFRhRkJxclhReU85LU5VMXR4OEczeVhmWDk3b0VoVHJVcFV2M0N3V3FoeC0wQi0tRklLQ2pMbUk3SmhXNDl1YVEyS245WGN2RmsxMkJ6Ym5ZNWpzemI3VzVHblAwSzVjVHJjQlppd0t6TTBlQm5aTG1UNThvT05ZT1pNZ2FqMnVta3hUOVNqM3c0Q1JiNHFtdnZCLTY5TzB3?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGZxbGtEZ19DbXZKVDJTQjU0Q0tmYUFCY3ZhLWdRM1ZieG11S2ZMUUVvTi1qZGZCUFhvbVVRbXQ3d2F3cjRtLW02cGRjM2NDTm9jbzNZaWNRNm0tUmViZnFySlpkVElLVWJPc0NIeFVDWmZmSlpZOGU0RXh1QlQxR3ZCcHlYRkttUW9oRzlUZEtTN0Y5eTBIZ2NKNmZkWUVDLTJQemIzSkdmbXN2aEpvRFhkMFpNLUtFSXFyT3NB?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM3RYZm9IMGd3a21UdEJud3NwUFNQa2xSZkw2VTZSSnExczFqUkdlWEV1UGotaUtSRGxBakVCcUw3YjR3bUMxeUFONUdreE1rY04yWGQ0bExZc0NEQi1VbzczQUV6OVVkaTBWN2JzN2M0dmY0clB2RkxOd1pScl9JZW52YUpfcl9ORGZzM2FheDhMSExZUE1CYjlPVVFxYVVNaG9PREoyeUZTNnNsT3BBbHNvb0w2aXo1?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTh4RUMwbjdrOW1FdTd2RHhDU0JONHZCYjVJaXM1azBWbHdhVE5sUXp3aGxDS3p3aWVydHFqdlZWR2JOTm5yb1VnLUdXMENsQTRXb3YzTlBkU0xNbHNHMk04TzZsTExCQUpOQ3k1aHhwQkJzWnM1TlU4dFdoaXl3cFBfNVB4VkJHSXVmR2hyTW5GSmZxRWotM3pYWU1rY0NfdFlYSEJoQk1SS0pDUmpaNUs2NEduYVNaNUE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaW5obGI5RGJRTHpKenRGdUhSOEVVTmptQnMyMXU3RUo3YnllSm1IcXI5ajdMTGttRkhfaGMtVjdKVHlHcGl0MXV4RXZTTUcxMUR5b1l5dXYyT2lpNUl5RlBnUXpUWFFPdlBmU1NMdDRVNkNMMTIwMUZsNkN4bFFnMWNKYVBKSURZeHlrMW16a1Y5RldDeWgteTJTRFdlX2FibkpNdkc5STRJTGk4RThvNG5uUno0YzVNaG84eWowRXpIY05PLWRhREdhZzczeWc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMVNKckF1ZnlWNFFITXF2TzV6UEp5Q0MtaEg3MFp2WG5yVzg5cndkSHBkaHJkRWVUZ2dxX2VWbHVqd19QLVBwREhHRW05bDA1SndtcDd6ZVFpajZDZ1ZCdTNJQnM2LVQxMS1BaEIxdVo4RmlsU0hRczZ3YnhmaDY0QXB4U3NaMlQ0ZEdDSmhyZXRyeERyV2ttdk5hclZYbk04cm1vbkgzSERFTWpXU25pN0diSGRvZko5M05r?oc=5",
      "source": "Google News"
     }
    ]
