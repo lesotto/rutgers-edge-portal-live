@@ -1,6 +1,117 @@
 {
  "events": [
   {
+   "key": "125f72e9d9254891",
+   "type": "committed",
+   "player": "Troy Bowens",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Michigan Commit Impact: 4-star EDGE Troy Bowens",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmdxQk80U1p3TmxOb3RKd0MtYTl2YTJhRE5TMkx6QTUzdmstbHpsZ1ZWRnhNLVotdEZSZzhiZHA1dFRiS3c5YlFmSHJCTDN2d1Myd1A4NXhwODAtcFpMbzEwQXFzSWoyUUM0bGg3dUtrMUJFVXVoY0llSjZwRUxza1B1R0JRR056Q3ZRenNwVjlRWnlYLTlJWTdhajh1T1U?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T19:11:37.000Z",
+   "first_seen_at": "2026-12-04T19:20:31.201Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmdxQk80U1p3TmxOb3RKd0MtYTl2YTJhRE5TMkx6QTUzdmstbHpsZ1ZWRnhNLVotdEZSZzhiZHA1dFRiS3c5YlFmSHJCTDN2d1Myd1A4NXhwODAtcFpMbzEwQXFzSWoyUUM0bGg3dUtrMUJFVXVoY0llSjZwRUxza1B1R0JRR056Q3ZRenNwVjlRWnlYLTlJWTdhajh1T1U?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/michigan/recruiting/4-star-troy-bowens-commits-to-michigan-what-it-could-say-about-wolverines-2027-edge-room",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "1bbb8d9fef45caad",
+   "type": "news",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Set to Lose 6-Foot-4 WR to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1FHQTJ5ZkhQdk1tZ2s2bHVjNTI4QVUtZFBOWHc4NGZ4TkVLbHI2TWZubURCN0JYZEdURm9ZaExVTnAyMlZTZjRIYXBQM3pFZWdQUExxSnZVOC1XRUFIUUNVVlZrSlRpTURfUVFNRThBNm1zSjlBUHNlSk53RTloc01GZFNCNThCWVNYT0YwRm9qVWZK?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T18:32:56.000Z",
+   "first_seen_at": "2026-12-04T19:20:31.201Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1FHQTJ5ZkhQdk1tZ2s2bHVjNTI4QVUtZFBOWHc4NGZ4TkVLbHI2TWZubURCN0JYZEdURm9ZaExVTnAyMlZTZjRIYXBQM3pFZWdQUExxSnZVOC1XRUFIUUNVVlZrSlRpTURfUVFNRThBNm1zSjlBUHNlSk53RTloc01GZFNCNThCWVNYT0YwRm9qVWZK?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "5f7fe5abdc7957dd",
+   "type": "entered",
+   "player": "Derry Norris Jr.",
+   "position": "DL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Georgia Tech DT Derry Norris Jr. Intends To Enter The Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjVFdE5SSFYzYUxJUmRjT0JST2IzbVdPenRNWlNta0MtRHZWVHQ3NmY1cHhXdXdxMldrc0phSFdlSDRkYktyWEJZb1Npc0F1c1pVQl9wYURvanhWNFpYUXNGU1o3WHNwZGxSa1ptQTY3TkFsNFpQS2E5aTQtUnpyUXVWUEh0UTVwejZRX0JSNUVUREduTnRCTHk4a1lpRVZnS1dHeWVzcENRUmZHYVVWZzE4Y3hqY1lteE03M3haTThjU09i?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T18:30:00.000Z",
+   "first_seen_at": "2026-12-04T19:20:31.201Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjVFdE5SSFYzYUxJUmRjT0JST2IzbVdPenRNWlNta0MtRHZWVHQ3NmY1cHhXdXdxMldrc0phSFdlSDRkYktyWEJZb1Npc0F1c1pVQl9wYURvanhWNFpYUXNGU1o3WHNwZGxSa1ptQTY3TkFsNFpQS2E5aTQtUnpyUXVWUEh0UTVwejZRX0JSNUVUREduTnRCTHk4a1lpRVZnS1dHeWVzcENRUmZHYVVWZzE4Y3hqY1lteE03M3haTThjU09i?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5167754",
+    "name": "Derry Norris Jr.",
+    "team": "Georgia Tech Yellow Jackets",
+    "team_short": "Georgia Tech",
+    "abbr": "GT",
+    "color": "#b3a369",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+    "pos": "DT",
+    "jersey": "94",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5167754.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5167754/derry-norris-jr"
+   }
+  },
+  {
+   "key": "704725a2ced5ca2d",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Exit list of Bulldogs intending to transfer adds three names with portal window a month from opening",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcnVfa1lFbWJuVnQwVElOZzlFMVFMVzhrYVFEdGsyalQ3WTIwMVRNN3JZY0dyeDRJN01ib0N6eUYtZ2kxLWlDWl9LM1YyV284cTJqd0RWUmhTZTNIQWNnZ0c4dWZMME8tbll1cE93b25IY3BVYXZ4Zkg3R2VPRHpMVldXcjQ1OVhDdVlCakRYZnRCcFl1R2JhVGdLbWtIZERGai1wYTFna3dlTDE3UGRLRTVGamExemVkbnlzXzRPaXhOV2xQUVBpMVl4X2h1bUpaSl9qQVEwVEd0TWMyM1E?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T20:52:08.000Z",
+   "first_seen_at": "2026-12-04T19:20:31.201Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcnVfa1lFbWJuVnQwVElOZzlFMVFMVzhrYVFEdGsyalQ3WTIwMVRNN3JZY0dyeDRJN01ib0N6eUYtZ2kxLWlDWl9LM1YyV284cTJqd0RWUmhTZTNIQWNnZ0c4dWZMME8tbll1cE93b25IY3BVYXZ4Zkg3R2VPRHpMVldXcjQ1OVhDdVlCakRYZnRCcFl1R2JhVGdLbWtIZERGai1wYTFna3dlTDE3UGRLRTVGamExemVkbnlzXzRPaXhOV2xQUVBpMVl4X2h1bUpaSl9qQVEwVEd0TWMyM1E?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "32a73d2ca982df9e",
    "type": "entered",
    "player": null,
@@ -18444,171 +18555,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "9b1e775d7a5510d4",
-   "type": "rumor",
-   "player": "Pat Fitzgerald",
-   "position": "LB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Here's where Michigan State football coach Pat Fitzgerald must target portal additions to get the Spartans back into Big Ten title contention. See link below ⬇️\n\n📸 Vincent Carchietta, IMAGN IMAGES via Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVW9MaTc2a2MwT283cFJoSGlLZGVtZW5weE9HV28zb3ZNbEdYejBXS21BN1dTZUI3X2IySFo3eS1LY1lyWEpYZVF6cnRwdEFvMjlYYWtCVHpiM3VPdHE1UnZ6QmlkM3cyQTB5dURVVW1sbkZTZkk3UG5xelhPVlZqVEFWVXI4QUNjMFNDSVlTRmtZckczQjdhbjM3a1dYR3lRak1MaXA3VmI3aTlHM0ZIRnQtLWVsc0c4SC1wZ2RMVFhOY09ock9iWTN6a2RTaEo2OUkzLXp2X2VIRkV4d3NrVw?oc=5",
-   "outlet": "Facebook",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T18:42:57.000Z",
-   "first_seen_at": "2026-12-01T18:46:55.082Z",
-   "sources": [
-    {
-     "outlet": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVW9MaTc2a2MwT283cFJoSGlLZGVtZW5weE9HV28zb3ZNbEdYejBXS21BN1dTZUI3X2IySFo3eS1LY1lyWEpYZVF6cnRwdEFvMjlYYWtCVHpiM3VPdHE1UnZ6QmlkM3cyQTB5dURVVW1sbkZTZkk3UG5xelhPVlZqVEFWVXI4QUNjMFNDSVlTRmtZckczQjdhbjM3a1dYR3lRak1MaXA3VmI3aTlHM0ZIRnQtLWVsc0c4SC1wZ2RMVFhOY09ock9iWTN6a2RTaEo2OUkzLXp2X2VIRkV4d3NrVw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMXAtcTlKZFdUQkNON3ZQNnhPVlgzS1VtVnVMWnEtcWdjYUkyYjdRQWxLbWF6eXYySzRtTjM4dWcyckNqYkpCczZVMk1FNFlMMDdJWGI4WXFQV25lYTdKdkQ4OXFEYUxTLVN0SGxBeDBHTXlFY19jRG9kazgteHZ3ZHdYeERTUGR2LTRkeUpNbUZiSjNnYVhfQzZkN1hCYjZZSV9mZXNlRDlEVXpiUGxpZlpBcHdldUp5X08xeUxkVlhaRlRTNk5KNHZsQVZZcjJtYkNTZm1VamZHRTFGZUxZ?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "559976",
-    "name": "Pat Fitzgerald",
-    "team": "Northwestern Wildcats",
-    "team_short": "Northwestern",
-    "abbr": "NU",
-    "color": "#492f92",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
-    "pos": "LB",
-    "jersey": null,
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/559976.png",
-    "url": "https://www.espn.com/college-football/player/_/id/559976/pat-fitzgerald"
-   }
-  },
-  {
-   "key": "869dba540717e2e7",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "10 Oregon Football Players Who Could Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaTBLaHVEWjB3eUVtSlZyNEZzSHZrVUlBb0l0VXlSZ1VMcXhGeHNrY1loWXBNLXdGVHlmZDVYRElpZG9PTDdrRGtHV1RwWDNic3VGem9ReUdSTHE4NHEyYmEyMkVOU201RDQ0ZlRNNUxoeURvX2t5RlBQaHc5VnhqZUY4UXMxQnkyRjNMeTRZRkF4SllDa0YyRHYydGJhbTZ4TWIzMDdDczlwUQ?oc=5",
-   "outlet": "Chat Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T18:30:03.000Z",
-   "first_seen_at": "2026-12-01T18:46:55.082Z",
-   "sources": [
-    {
-     "outlet": "Chat Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaTBLaHVEWjB3eUVtSlZyNEZzSHZrVUlBb0l0VXlSZ1VMcXhGeHNrY1loWXBNLXdGVHlmZDVYRElpZG9PTDdrRGtHV1RwWDNic3VGem9ReUdSTHE4NHEyYmEyMkVOU201RDQ0ZlRNNUxoeURvX2t5RlBQaHc5VnhqZUY4UXMxQnkyRjNMeTRZRkF4SllDa0YyRHYydGJhbTZ4TWIzMDdDczlwUQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d0fcd5641c6c547c",
-   "type": "entered",
-   "player": "Freshmen Linemen",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Pair of Gators Freshmen Linemen Set to Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNanBLeS14ZzU2SVl0bVBnU0xwOFhBNjhXOExvY0xCeXY0R0FHa2c2OGN2aFQwWERVUWwyZ0duYWFKaVVXQ0psOV80WExjSk1INUdhQmJpYVoxWkE5ZlRGYkhvVXlNU2tBUzgzQXJTOHhqMTJWX0lIaXZBVmI1ZGRKOTJaeGw2UkVYc2RGZWRPX3NPTVFndmdNZE1GZE1NVEZUNHVfanBJcw?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T18:26:32.000Z",
-   "first_seen_at": "2026-12-01T18:36:54.705Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNanBLeS14ZzU2SVl0bVBnU0xwOFhBNjhXOExvY0xCeXY0R0FHa2c2OGN2aFQwWERVUWwyZ0duYWFKaVVXQ0psOV80WExjSk1INUdhQmJpYVoxWkE5ZlRGYkhvVXlNU2tBUzgzQXJTOHhqMTJWX0lIaXZBVmI1ZGRKOTJaeGw2UkVYc2RGZWRPX3NPTVFndmdNZE1GZE1NVEZUNHVfanBJcw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/florida/football/pair-of-gators-freshmen-linemen-set-to-enter-transfer-portal",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "kansascity.com",
-     "url": "https://www.kansascity.com/sports/college/article318340909.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "charlotteobserver.com",
-     "url": "https://www.charlotteobserver.com/sports/college/article318340909.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "3abcc2796c81da48",
-   "type": "entered",
-   "player": "Davian Groce",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Gators receiver Davian Groce plans to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYmVLcHJiSXFsR2EweG56TDB0OG5ydXZWb25vNjAzcFJDUTJ4Z2RlWG5ZSFp4TldxT0RONzZCaXR4VDFzejhkMlFsVFRhZ0wxWklPWGstSFpvS1FLaXJpUjNzWWdqWGpVREI1aERkOHFleFViSURnMzYyU2x2Q05JRTROcC1rMzY3b2d5VDB3eWdLQ3daWnRyeTB1N1ZDc1Z2WXRMY1ZwSExUZw?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T18:14:10.000Z",
-   "first_seen_at": "2026-12-01T18:36:54.705Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYmVLcHJiSXFsR2EweG56TDB0OG5ydXZWb25vNjAzcFJDUTJ4Z2RlWG5ZSFp4TldxT0RONzZCaXR4VDFzejhkMlFsVFRhZ0wxWklPWGstSFpvS1FLaXJpUjNzWWdqWGpVREI1aERkOHFleFViSURnMzYyU2x2Q05JRTROcC1rMzY3b2d5VDB3eWdLQ3daWnRyeTB1N1ZDc1Z2WXRMY1ZwSExUZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeDJkTjRPR2t4MlZCWkFJTzRHclM3aURHaldWbGk2OUVMc3JrZHdfZFhwNXNDQUwtVXJzV0hocHRnUlliMk9sNnk5SDFRTHBKMDdnUVVDejQ1SzE5WWRDdWJqdzZoUi1NZVdSVDJGd2ZMY0l3U29NTDBGb05XZXBybWVaV2dIN05YUTQyQ2pn?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Gators Wire",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVEN3MzhKaGJuMFVUbGROWE02aW5PZjZzM05VX0Zpa2FwRHhWejBCemJUYkdiaEx4eUpFYngzVVhLYVpXUnAxb0JWcTJiVHZJWXNiczhrV3BXN3NDQnhnVFMwdHdwOHFoSm1Td0FZY3BYMHBBTG9KNjlIV3preHpqczVJSzNZeC0wNzhXUk1jdGxGRzdzdWozQ2JiZEtSUXl6NUVURXp1NUM2SnJVTE1aT2VFZmJsd1NLN0RwcTcxVkRiSEQ5Qm1TQnN0OFJJVnlBazZxZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONF9ySTlIeFFLSUFSLXRCMUYxX0tVdjF2bXFCbzdZbXVESW5UY3ZGSGhFb1NQLVFERkhEYnNSV2xJd2xZdnlscFVseHYzdWplU1JXdTlGUnlzWkFKanlHa0d0NkQ3NXFoZ0dHelJ4azB0RnNPQjRYNkVmWEQ1LTJlUGFvOVFQSWhYTEI0MzZPQzRwQkdNUkNiem9uSEV5YkJ1M0djZXZmNzJDVlFkZXcyNlhlVDR4STVTT1VhcEhXMU9rWnJQNUYwWUY2Rzg2ZXJp?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida/article/florida-football-gators-freshman-davian-groce-plans-enter-ncaa-transfer-portal-293702755/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSnBjcjRKYUt6cHR0d19HZXBLQS1ObmtRUWhoYU1HQUszWVlmX2E5RHk5U012cnhfOGlOSG5lZXRDRENXazl0YkNsYTBtbkExelduZkhzRHZrX3UxSTRNV1BtazZ0N3FocW01N3ZrQmUxU0x1LVNOcHpocVVwR2lBT1hsb2xkNzFPYk5PQVZhaEtmU0VUT0xoMEpFN19aUzQ?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5182334",
-    "name": "Davian Groce",
-    "team": "Florida Gators",
-    "team_short": "Florida",
-    "abbr": "FLA",
-    "color": "#0021a5",
-    "alt": "#fa4616",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-    "pos": "WR",
-    "jersey": "18",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5182334.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5182334/davian-groce"
-   }
   }
  ]
 }
