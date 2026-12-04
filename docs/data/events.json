@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "32a73d2ca982df9e",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Source: Michigan's Marsh set to enter portal as WR's court case plays out",
+   "url": "https://www.espn.com/college-football/story/_/id/50685858/source-michigan-wr-andrew-marsh-enter-transfer-portal",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T18:48:46.000Z",
+   "first_seen_at": "2026-12-04T19:00:31.185Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50685858/source-michigan-wr-andrew-marsh-enter-transfer-portal",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
    "key": "9deffe8fb3b0784c",
    "type": "entered",
    "player": "Caden Jones",
@@ -406,6 +429,11 @@
     {
      "outlet": "cwibc.co.id",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55YU1EX2FsX29wLWgyZWRwUGMwZkRRNVdlT2l6WmR4MmR5MjNrWkxtdGlPaWFRSF84bzNId0ZkYmtyVVk3UEVoZmkzemxnUGdtbEoxS09sdGc3aE9EdG1RVA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "roundtable.io",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWNwTkcyMkdYZkZjRWdGczQ5LUg0bDNtV3dMV2kydC02RHVWaGZoaURBRTdOd0MyYTRaVEZFQ280M3k1T2dKbjFxUEdLU1JRdlNERnBzbjVicjBsUVFBYTBXMVBtSmx2SVpyQ2xCRTVObno0RFYzX2gwb1N1TTI4MkhpdldMRUlzWVJWNE9PNXVIOHBmeGVHcndVRm1CT2o2c2JFbjNSVGZPYWJLSXR2VURybks1b2dDczFsUWlCbw?oc=5",
      "source": "Google News"
     }
    ],
@@ -3317,6 +3345,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVHFyMW9ITHpvQmdXX2pxNGc0ajllMUtyT1o5NEFKSFVtQUQ1QmFGc0hrMG8wcnZtdzFIbDhway10UElkMTBBUG53MVpRdnAwd3BHZXZoUHlKemdUUXpMTWVKekVnQ215VEo2VkthMG83dnBkX3JMQWdtN1NsN0dyRDNmOWlKWVdDNWxUOFlITGtrUkZ0a0RLTExn?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "salina.com",
+     "url": "https://www.salina.com/story/sports/college/cat-zone/2026/12/03/larry-porter-kansas-state-football-wide-receiver-transfer-portal/93074721007/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18565,43 +18598,6 @@
     "jersey": "18",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5182334.png",
     "url": "https://www.espn.com/college-football/player/_/id/5182334/davian-groce"
-   }
-  },
-  {
-   "key": "bbd2f804e4b520c8",
-   "type": "entered",
-   "player": "Tex Vaughn",
-   "position": "TE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "The First Domino Falls: NC State TE Tex Vaughn Plans to Enter the Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0VtRTJaV3M2Qnp2TEVFcVJNYi1ZUlNELVp2SlViOU0wX3F3bjVXclcyN1FhQk1jNk9oSHhCLVdlQThVM2N1Q0xtTHdUeVd1dDFTV3JPSmNvRVptSEhXOURvYlpPdFFvcW5oMkl3bEUzeS14N1RHcHFUTXJ3Q0ZSSHIwQzBmbi1kV0lLZWpn?oc=5",
-   "outlet": "PackInsider",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T13:25:48.000Z",
-   "first_seen_at": "2026-12-01T18:36:54.705Z",
-   "sources": [
-    {
-     "outlet": "PackInsider",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0VtRTJaV3M2Qnp2TEVFcVJNYi1ZUlNELVp2SlViOU0wX3F3bjVXclcyN1FhQk1jNk9oSHhCLVdlQThVM2N1Q0xtTHdUeVd1dDFTV3JPSmNvRVptSEhXOURvYlpPdFFvcW5oMkl3bEUzeS14N1RHcHFUTXJ3Q0ZSSHIwQzBmbi1kV0lLZWpn?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5378098",
-    "name": "Tex Vaughn",
-    "team": "NC State Wolfpack",
-    "team_short": "NC State",
-    "abbr": "NCSU",
-    "color": "#cc0000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
-    "pos": "TE",
-    "jersey": "45",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5378098.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5378098/tex-vaughn"
    }
   }
  ]
