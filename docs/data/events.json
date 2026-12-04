@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "fad1b127ca2eaf78",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Purdue Football Transfer Portal Tracker: Who’s Leaving, Who’s Returning, Who’s Coming",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDJocEVTSzZjQWxzdHd6N0NKaDU4OEZDWlZHYndsaDVNOWw4X1AzTDUzY2QzRWZOX0JTTHMyYXNBSGV1TmlDd18xeDVpeHZLaXFtdkY5ci1kTGhqR0xIcTREa2NPOFNnTnlvSDlfbHFYZHZxbVRZN28wX181Z0szMzN5Yk9WVXU5UUd4YlZERDhyQXh2RXUtQldVaktmWDk0RGZZdkxOREM?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T01:29:00.000Z",
+   "first_seen_at": "2026-12-04T01:59:37.113Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDJocEVTSzZjQWxzdHd6N0NKaDU4OEZDWlZHYndsaDVNOWw4X1AzTDUzY2QzRWZOX0JTTHMyYXNBSGV1TmlDd18xeDVpeHZLaXFtdkY5ci1kTGhqR0xIcTREa2NPOFNnTnlvSDlfbHFYZHZxbVRZN28wX181Z0szMzN5Yk9WVXU5UUd4YlZERDhyQXh2RXUtQldVaktmWDk0RGZZdkxOREM?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "a450dfc248d15374",
    "type": "entered",
    "player": null,
@@ -172,7 +195,7 @@
    "player": "Leo Hannan",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan State quarterback Leo Hannan enters transfer portal",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZkI5aTl4MzF2d28xeGhLeE85M2FveHBBZU9ISWFXVlBGbnBEM2FCVTBaQUVjQ0hnY2I4WldaZG9uWmZlYWQxM1l5R3hVWV9aemJ1TkxjZ0wxM3k1ZUw4NEJMNWhodFllVmhxWlBwZVVTUTFfVGFQSDZDa0dWaWNfUDlpU2N3NlA0QWtpU2YzQUJScUNCNFZNbjEzbE53NlBycmxYZkJVenpfY0czNEtKVXl6aXU?oc=5",
    "outlet": "247Sports",
@@ -185,6 +208,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZkI5aTl4MzF2d28xeGhLeE85M2FveHBBZU9ISWFXVlBGbnBEM2FCVTBaQUVjQ0hnY2I4WldaZG9uWmZlYWQxM1l5R3hVWV9aemJ1TkxjZ0wxM3k1ZUw4NEJMNWhodFllVmhxWlBwZVVTUTFfVGFQSDZDa0dWaWNfUDlpU2N3NlA0QWtpU2YzQUJScUNCNFZNbjEzbE53NlBycmxYZkJVenpfY0czNEtKVXl6aXU?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "roundtable.io",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdVFNOGdTSUJJRllnQ0hLaVNWdzBCblJBV0lDOXEzNzlSZnBaZ2NUR0Q1VUc4d3BuQWliSUpIMlVVLU9UUE5kSE51Y3ZlVGVSM0hCQmxkMEJRQ1ZkRlgyMkxIWkxuS1h1YnlZUDlzU2tVVUg3YXZXaUtBZ1VIYl92ZEpvekk5RmJxclZCS3RocW9SSXBUX3ZCTjJROWRJc2lkd3NaYXNFQWZOQkpnZ3pidWtNNnVEcGZxWEd1Rg?oc=5",
      "source": "Google News"
     }
    ],
@@ -18477,29 +18505,6 @@
     {
      "outlet": "懂球帝",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qMkNDcGtzLTNkVkZyeHdKOWkxUFFicTBvZ212dWxsN1NwNXd0VmJiUURWNDgtaHd0Y3E1WUd6OVNTVmtjblBNWVVvM3FjMFE?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c3b50841cce6332b",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Clemson Player Plans to Re-Enter Portal",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjgyYXJlMzYzTGtmcDdWYjI4blVvQkxrNml4MjUzR0hXUHozUXBrZmxUMkxXbGIwalBGbzUxQk5NS2kzcERSTkY3Q3lhNi1yM1lPeGRfb1hHOHJ6cmI5eGdlTmtNb2VhZlpPNnJRWEhSWXhrZVFQamFtTExlRkhOQ2ZIYjhGOFB2SUZOWWRnNzMyaXdKNTg2RDZaeXBoOHFoaVJZNW5wZ3E1YzlLU2VWRDc1S0M?oc=5",
-   "outlet": "NewsBreak: Local News & Alerts",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T01:41:02.000Z",
-   "first_seen_at": "2026-12-01T09:41:29.619Z",
-   "sources": [
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjgyYXJlMzYzTGtmcDdWYjI4blVvQkxrNml4MjUzR0hXUHozUXBrZmxUMkxXbGIwalBGbzUxQk5NS2kzcERSTkY3Q3lhNi1yM1lPeGRfb1hHOHJ6cmI5eGdlTmtNb2VhZlpPNnJRWEhSWXhrZVFQamFtTExlRkhOQ2ZIYjhGOFB2SUZOWWRnNzMyaXdKNTg2RDZaeXBoOHFoaVJZNW5wZ3E1YzlLU2VWRDc1S0M?oc=5",
      "source": "Google News"
     }
    ]
