@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "62a7e6b1563d08da",
+   "type": "news",
+   "player": "Dane Weber",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "UCLA adds four-star QB Dane Weber to 2027 recruiting class",
+   "url": "https://www.espn.com/college-football/story/_/id/50687481/ucla-adds-four-star-qb-dane-weber-2027-recruiting-class",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:17:51.000Z",
+   "first_seen_at": "2026-12-04T23:20:46.418Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50687481/ucla-adds-four-star-qb-dane-weber-2027-recruiting-class",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
+   "key": "2a36235b42dbc828",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State Withdraws From 2026 Bowl Game",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fbnp5Y29vRk56OU9UX3RVQjdFM2NGMFBjWFZoS3BGdWdBWnBlSG4wZkJ3dWVqbENZcUlfQVpTVE5PT01BUms2ZGdZYUxWQnFpaExEaWl4VXlRUGdaZF8wTWNyWFREUQ?oc=5",
+   "outlet": "Peradaban.id",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T22:57:00.000Z",
+   "first_seen_at": "2026-12-04T23:20:46.418Z",
+   "sources": [
+    {
+     "outlet": "Peradaban.id",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fbnp5Y29vRk56OU9UX3RVQjdFM2NGMFBjWFZoS3BGdWdBWnBlSG4wZkJ3dWVqbENZcUlfQVpTVE5PT01BUms2ZGdZYUxWQnFpaExEaWl4VXlRUGdaZF8wTWNyWFREUQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "cb22034ec87c3d4d",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Penn State Transfer Portal Plan: Position-by-position intel as Lions prepare to pursue players",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTczc0RkMXROR1NBMjd4QnozWEdXcWVKX2s5Q0FGZHR6YU8yZ21JVWc3a0xXcXFJZXAxbWtlcG44MnZXZGJFTHBWTWlFUTVVTW9hOHgyOXZGNWlLNkRLMHUtYnVWY29ISHh5YWZ2MHZqMU1Edlg0SFpvZDUzRFRkY2ZiZmJyMUxTZEE3TjVoMUxacHNhaU5lSG4yNDh2cTVyNXkzeHRLcnRzcHlqWlo1OW55c1U1aWRJd2hRSFdvN19PR0pTd3hSWkJKdw?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:24:24.000Z",
+   "first_seen_at": "2026-12-04T23:20:46.418Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTczc0RkMXROR1NBMjd4QnozWEdXcWVKX2s5Q0FGZHR6YU8yZ21JVWc3a0xXcXFJZXAxbWtlcG44MnZXZGJFTHBWTWlFUTVVTW9hOHgyOXZGNWlLNkRLMHUtYnVWY29ISHh5YWZ2MHZqMU1Edlg0SFpvZDUzRFRkY2ZiZmJyMUxTZEE3TjVoMUxacHNhaU5lSG4yNDh2cTVyNXkzeHRLcnRzcHlqWlo1OW55c1U1aWRJd2hRSFdvN19PR0pTd3hSWkJKdw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "639136c9b7d22510",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State Buckeyes withdraws from bowl consideration",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXE1TnEzcnpidGxjOFFNX0J5MkgwUWE1LUNoSDBzX3htS0xkVUZmOGt2TFExVkp1OURMSnFGdGhnSVJJRldURUxIdU9icVdadjNzZWJPM293VEJfM0FOaUtTXzNCcDhBeDZaUG5zYW9pWnZWNTlpa21HeUpfd09LY3c5NGV5clpxWVZRVGFmZmFwOGUtNVFvQTBqbHJiVmRWS3c?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:10:02.000Z",
+   "first_seen_at": "2026-12-04T23:20:46.418Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXE1TnEzcnpidGxjOFFNX0J5MkgwUWE1LUNoSDBzX3htS0xkVUZmOGt2TFExVkp1OURMSnFGdGhnSVJJRldURUxIdU9icVdadjNzZWJPM293VEJfM0FOaUtTXzNCcDhBeDZaUG5zYW9pWnZWNTlpa21HeUpfd09LY3c5NGV5clpxWVZRVGFmZmFwOGUtNVFvQTBqbHJiVmRWS3c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "1dcfae7e7ca6e2e1",
    "type": "entered",
    "player": null,
@@ -2353,6 +2445,11 @@
     {
      "outlet": "si.com",
      "url": "https://www.si.com/college/nebraska/football/huskers-legacy-wide-receiver-keelan-smith-to-enter-transfer-portal-01m90sc0nmht",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/nebraska-legacy-keelan-smith-enter-172239959.html",
      "source": "Perplexity Search"
     }
    ]
@@ -18246,181 +18343,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
     "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
    }
-  },
-  {
-   "key": "e4a4bbf0b33451ec",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Northwestern Transfer Portal Tracker 2026",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLWotd18tX08zd2hvSEw4bDYzOW11RUYtbjlmWnFTaC1XTzJuQmFDY1BEWTFfbXRQTlZqbm5KNGluUWZ3dzhhaG1SaEUwSm5fT3J2STdKTklQcFA4MFRUWTdkY09zajR0WFY3NjYyTk1rSXdCXzhHbHNxMHhQRWk1c0c3aw?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:55:47.000Z",
-   "first_seen_at": "2026-12-01T23:07:13.949Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLWotd18tX08zd2hvSEw4bDYzOW11RUYtbjlmWnFTaC1XTzJuQmFDY1BEWTFfbXRQTlZqbm5KNGluUWZ3dzhhaG1SaEUwSm5fT3J2STdKTklQcFA4MFRUWTdkY09zajR0WFY3NjYyTk1rSXdCXzhHbHNxMHhQRWk1c0c3aw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8768f520fd60752e",
-   "type": "entered",
-   "player": "Brady Kluse",
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Memphis wide receiver Brady Kluse plans to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYUxyQ3g3ZUEyVmRtVUF5SHFPU1lzWUFTQ0lVUzYwVkVCdGxlTlkzYnBzZ0lGU2RLdjZwQW56UTRkNmI5eC1jOGtleG9aYlhydUpENWVaZWVsbzRmeTh3aFhPX2VfODhLMFRBVnNvRXdacjNyOVZqXzhYcW9uNHE4U3Ruajl5SnNndDgwbkxOM21RNVFQcDJaaFBPTkpiR29GZHZfTkZvcFlTRl93M1BxOURCV1NSdFk?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T22:37:29.000Z",
-   "first_seen_at": "2026-12-01T22:57:13.511Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYUxyQ3g3ZUEyVmRtVUF5SHFPU1lzWUFTQ0lVUzYwVkVCdGxlTlkzYnBzZ0lGU2RLdjZwQW56UTRkNmI5eC1jOGtleG9aYlhydUpENWVaZWVsbzRmeTh3aFhPX2VfODhLMFRBVnNvRXdacjNyOVZqXzhYcW9uNHE4U3Ruajl5SnNndDgwbkxOM21RNVFQcDJaaFBPTkpiR29GZHZfTkZvcFlTRl93M1BxOURCV1NSdFk?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5148995",
-    "name": "Brady Kluse",
-    "team": "Memphis Tigers",
-    "team_short": "Memphis",
-    "abbr": "MEM",
-    "color": "#004991",
-    "alt": "#8e908f",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-    "pos": "WR",
-    "jersey": "12",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5148995.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5148995/brady-kluse"
-   }
-  },
-  {
-   "key": "0fcefc8636429692",
-   "type": "entered",
-   "player": "Marcus Stokes",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Memphis football QB Marcus Stokes plans to enter transfer portal, per report",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVVo2RnZNV3Z1QW1yVUFONXNTdXljM2Nhel9FT0xDc0ROZDduVWRITmlTNHlSVWU5aDd5YUtocm9Oc1BDd1dFN0psLTMxMkNZSXlpRHJvdTh6am9PT0ZPX1RWNWhZTzNCdDZQOG04dTZaTVQzV1EtUUJBT3YyeXRhZy1tdUlHdDdaX090NzVlOHNfOFo3eldyYTRFVFV2aG9XV3ZKak1Lai1SajlVbndtQzl5QWgtem1xS3l1NlJTZTExX1JjMG82UTl4QjlXYV96YjhFUWNmeWN5dHgyRmM0?oc=5",
-   "outlet": "The Commercial Appeal",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T22:31:00.000Z",
-   "first_seen_at": "2026-12-01T22:57:13.511Z",
-   "sources": [
-    {
-     "outlet": "The Commercial Appeal",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVVo2RnZNV3Z1QW1yVUFONXNTdXljM2Nhel9FT0xDc0ROZDduVWRITmlTNHlSVWU5aDd5YUtocm9Oc1BDd1dFN0psLTMxMkNZSXlpRHJvdTh6am9PT0ZPX1RWNWhZTzNCdDZQOG04dTZaTVQzV1EtUUJBT3YyeXRhZy1tdUlHdDdaX090NzVlOHNfOFo3eldyYTRFVFV2aG9XV3ZKak1Lai1SajlVbndtQzl5QWgtem1xS3l1NlJTZTExX1JjMG82UTl4QjlXYV96YjhFUWNmeWN5dHgyRmM0?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTXlxaGZtQnVBN21vQ3VyQm9YTks4ekhMUnYzUW9VZWNrSG5uY3oxMHpiVXdGcV9QSXVER19MbUJYcjBtZFF2SEFCbXpqSEUxZ1V6SzlqeWdiN3BaRGF4WF9VSVJHb1ZFUlNRczNrdGtJWWZYRzVwazZGU1NiN1NHcERYNVQxWVRzX3hB?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Daily Memphian",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10dWhXNU9TdUhOY3Jscm1TN2QtTHREMXVzTWk2SC14bUNCQ1VrMGRUbE5lWlhZRnloQmhBektWaGc3NFBySEJ3TzhaN3ZRNEMz?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzI2X2hmZnpPN2NPSWp6N29SNlZXTUVldWJKWWY2YTVyMGNVRndwVzhTaWxMemZlVUVRV21lMmVIVFVzSGtBZy1lOW8zaHRQZ1hONGdkdUZrWWZmRUtqWU1rVEZ2MVV1UGtqLU04UTlyZU5MZWlBMG9xU2Y4X3VHX19PckpvRjlGcjFCNFk4UkhabFlScUJaOVJZRVZKd0xE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Demokratis.co.id",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZUmh3V19tUGoyeGNTSkNfS01pRVFMVllNLXlsbFpYcWlnZ1FSVEFhT1huMWFxd19LelppMlZZOWJUbTdYOUJoX3NXN2d2enhleEotRVFXSjN3Qk9lN0NNRkdKOHZ1dENsMTF3WE1ZTXdFMEU?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "@clubhotashadultbar.bsky.social",
-     "url": "https://bsky.app/profile/clubhotashadultbar.bsky.social/post/3n3nitc3dle2s",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "Daily Memphian",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcVJneVdxSE9QaXNwX3dfRlRNbE40eGxGM1FkYkpUZ2pSMGRlMTBZVTlSOVFUVDNHMXYzX2FqSXV0SENMUmFFMGxXYUtrUXFZallwZFQ5R2xlRWpLWm1fVXk2X0paV3JBdXhxMmdJc3RKNFN3TlREcWRyc1M2dXp2YWNONXltd0N4NzZIcA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Nacionale",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNFdVeFZMbnVhc3RhOHRQVkFIZGh1ckRlYndITV9XQjdEOUhHd1VpQkZpdzBQZUt3THFNWmxfVDdPNFdfNC1GYncxUmxZMi1kZExTU2NLUUZDM0xiZl9xMENzRWdIM20yVHZkWkJabzZNcElBdlQyT0dpUkxJRkNJbl9icDVOb0FKTkVZWVM0d1VFVEpnUldralZtdEZTam8?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "@clubhotashadultbar.bsky.social",
-     "url": "https://bsky.app/profile/clubhotashadultbar.bsky.social/post/3n3pzdz43hg2z",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "ClutchPoints",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNlVyLWMtRDZNTU9PX2U2cVJ4SnpHQVdFOHZWUk50dVd4aFpKR1lTTS13NUtrbS1UOTVrWXdPa2ZxcldGSThMaHIwa1JkYmVOaWNCWlNQblhEemhlTGZNSXc4Z0FVS01zV0NuM05IZWQ2SzZzZWZSaTVUSkZjZDFPTHFFUTVWNGwzcUdQX21DUy13RG45VkNSTnMtczBNUV8zOWRlWUQ4cXNGTkRYV21JVWJnaWpHd3R3cmc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmNpOVYxQnNMYi1oOEpEN1FIdF9rNDhxakwwSVNmZVdiTzducjdncG41VGpUeTBwckI4WUZLdkVNRGlXMWpsN2hfSF9ZZnNMbzFiTHVqdDNxckM4QmxnS084ZmVDbDFFVFUzNXc4Z3NXR245NlRVZGFNdFlXNnZDQlFmZU5GUUdjSnlLdEdZOTdQelRPaEtrd0gtYlg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/3-best-destinations-memphis-qb-233005289.html",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5165807",
-    "name": "Marcus Stokes",
-    "team": "Memphis Tigers",
-    "team_short": "Memphis",
-    "abbr": "MEM",
-    "color": "#004991",
-    "alt": "#8e908f",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-    "pos": "QB",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
-   }
-  },
-  {
-   "key": "0c7ed4fcc8c22bad",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "12 Colgate lacrosse players enter transfer portal amid investigation into program",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFNXdzVIY3hBbDY1TTNwNXZzVUFuTkthaFQ2OWlmbzZPQ05IVjZoNUZyZHcyMmdfY2ItSHA1enZzTmREbFMxT2dzNHpHQy1zaVlIYXdHLWl4RjJiaDY5eFBlN3VhaE4zVW1OTTNBY0pJYkEwX05IMmRqdURpQWY1UFlubkNHU09FNHNOdUlnR05PZUVFUG8td2lzakJmLVlOejFadTRhTV93V0daZ1VMN1ZERzRMMVFKVXpjdVlVRTU5Q1pl?oc=5",
-   "outlet": "Syracuse.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T22:14:00.000Z",
-   "first_seen_at": "2026-12-01T22:57:13.511Z",
-   "sources": [
-    {
-     "outlet": "Syracuse.com",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFNXdzVIY3hBbDY1TTNwNXZzVUFuTkthaFQ2OWlmbzZPQ05IVjZoNUZyZHcyMmdfY2ItSHA1enZzTmREbFMxT2dzNHpHQy1zaVlIYXdHLWl4RjJiaDY5eFBlN3VhaE4zVW1OTTNBY0pJYkEwX05IMmRqdURpQWY1UFlubkNHU09FNHNOdUlnR05PZUVFUG8td2lzakJmLVlOejFadTRhTV93V0daZ1VMN1ZERzRMMVFKVXpjdVlVRTU5Q1pl?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
