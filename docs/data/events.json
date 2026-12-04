@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "3b21aa56e8b2b590",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Get your first month of 247Sports VIP access for just $1",
+   "url": "https://247sports.com/college/michigan-state/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T14:40:31.021Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/michigan-state/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "d8489b358b8dd3e4",
    "type": "entered",
    "player": "Moore MS",
@@ -7529,7 +7552,7 @@
    "player": "Gabe Jenkins",
    "position": "S",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Colorado football safety commit Gabe Jenkins flips to ACC school",
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOEN6STUtN2s0aVgxa2dwMUowU2ZBNExnMUF5QW5JcHF6bTBYaEpXNy1RQmh4X2VGNmNVcXFYYldsalB4anZoWlVvWndMZjJBWGtIQ0UzUldJM1hRaVZOT29hdEdraVFZMTM1b1pNenJaTHZkU2tyNWM2aUtVamxxRHlZVzdQOXluMGlWb0dOSFlBM2V2SE5tSXlmS2s5QkwtbjE5Y3c2R2FhVDdDbkJINzJmR2d0aloyWi05Y0tmQ3ZFTDY0UHowSnk1ZnRJNVVRVkhkUDQxRWpaUXZORzNlNXQ3UzNpU2YwRjM0UTlzTzZ6cHk0ckdOSWpyNTZGNWhHTkRjNUw1ejY5dw?oc=5",
    "outlet": "Buffaloes Wire",
@@ -7542,6 +7565,11 @@
     {
      "outlet": "Buffaloes Wire",
      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOEN6STUtN2s0aVgxa2dwMUowU2ZBNExnMUF5QW5JcHF6bTBYaEpXNy1RQmh4X2VGNmNVcXFYYldsalB4anZoWlVvWndMZjJBWGtIQ0UzUldJM1hRaVZOT29hdEdraVFZMTM1b1pNenJaTHZkU2tyNWM2aUtVamxxRHlZVzdQOXluMGlWb0dOSFlBM2V2SE5tSXlmS2s5QkwtbjE5Y3c2R2FhVDdDbkJINzJmR2d0aloyWi05Y0tmQ3ZFTDY0UHowSnk1ZnRJNVVRVkhkUDQxRWpaUXZORzNlNXQ3UzNpU2YwRjM0UTlzTzZ6cHk0ckdOSWpyNTZGNWhHTkRjNUw1ejY5dw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "SuperWest Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSzlEclZEc25IVTgyMU96cGFUazVWVl9wTFRkZHVpNV8yVTU4b25WdVk3ZXNvNzl0SlFqT0Y0MUxZamw3anlpWGd0WVMxNXh2VTFidTgzU0J3ZlEwZEJfY2kwbXR2N1RmNThUdzNtUWpYWXNDMk1pLWRZUE9BSWwzSWJaU0ZYZFdueGpCRnJPdlE4M1ZENkhSVw?oc=5",
      "source": "Google News"
     }
    ]
@@ -13340,6 +13368,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2phMDlZdWVaOVhLdEFZYzFJRUdNRjQyLUR0NGgyeTNXN25NSzc5Y21WcmozNlVPbjA3djJiNjQzZUlLQVNkekNZemRBSFJER01rcVdrYWZzZzJxNXJhZ1g1REVyQmRzQ18wTktndVR4ZllYaE85d0ZMN0JhV1ZMVkNKVDI2eEZra2c3X19DV2t6ODk1Ni1tWTdR?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "roundtable.io",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXZ0bnlxb1gyWkF4RkhmMzI3WHdDQS1OZ2NzTENpNGxLOUVYN0lvWnlaTHBoajRfbEc0TVJLRVVURUpKVkxLQmlTdEtuUUtrSThGTHlISHM4Rml6VDB1SmRpbDljRmw4YnllZEVjck9Sai1aWGZYNEllc2lROWV5c0phaHRFTnQ1dU5ZV182MkRGUUlMZDJPd1pYdlZDRGR5elZzVkY1SlVzQ3NmSFZHRVhKYlg3bnM?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18591,29 +18624,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5214523.png",
     "url": "https://www.espn.com/college-football/player/_/id/5214523/jordyn-woods"
    }
-  },
-  {
-   "key": "c1a4709d4453a339",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Who's on the College Football Playoff bubble ahead of committee's fifth ranking?",
-   "url": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
-   "outlet": "ESPN",
-   "source": "ESPN News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T16:16:33.000Z",
-   "first_seen_at": "2026-12-01T16:23:42.937Z",
-   "sources": [
-    {
-     "outlet": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
-     "source": "ESPN News"
-    }
-   ]
   }
  ]
 }
