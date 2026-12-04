@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "92b11a18d7dec823",
+   "type": "entered",
+   "player": "Speedy WVU",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Speedy WVU WR to Hit the Transfer Portal After One Year in Morgantown",
+   "url": "https://www.si.com/college/westvirginia/football/speedy-wvu-wr-to-hit-the-transfer-portal-after-one-year-in-morgantown",
+   "outlet": "si.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T16:20:31.244Z",
+   "sources": [
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/westvirginia/football/speedy-wvu-wr-to-hit-the-transfer-portal-after-one-year-in-morgantown",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "938997783ca6beaf",
    "type": "entered",
    "player": "Kevin Sperry",
@@ -994,6 +1017,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/rutgers/article/the-butler-did-it-charles-butler-signs-with-rutgers-football-cites-a-strong-bond-with-ol-coach-jim-turner-293643905/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/the-butler-did-it-charles-butler-signs-with-rutgers-football-cites-a-strong-bond-with-ol-coach-jim-turner-293643905/",
      "source": "Perplexity Search"
     }
    ]
@@ -18580,29 +18608,6 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/2-former-alabama-4-star-192507471.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "e5b4d7b254827cd3",
-   "type": "entered",
-   "player": "AJ Calio",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "AJ Calio, Vanderbilt baseball freshman pitcher, enters transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3JSbnFpTDlHWkNLeWpxWUFaZVBUV3RNRzNEbkVXRUdFX3NXSzNvR3kwMFBsVy1hZlRYVDg4WmIwR3VwSS1SN29sVE9DekNmUEhuSnFOR0c4NGd3c2t4dnJmRl90TVJnb1l2YVdTM1VLMm55OTRsN3FpaTFGSnlnakU5bURrSzMwUjMwUWdNd2hkR0xqSThHdWpsTnVpcVRtb2ZB?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T16:08:07.000Z",
-   "first_seen_at": "2026-12-01T17:26:54.401Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3JSbnFpTDlHWkNLeWpxWUFaZVBUV3RNRzNEbkVXRUdFX3NXSzNvR3kwMFBsVy1hZlRYVDg4WmIwR3VwSS1SN29sVE9DekNmUEhuSnFOR0c4NGd3c2t4dnJmRl90TVJnb1l2YVdTM1VLMm55OTRsN3FpaTFGSnlnakU5bURrSzMwUjMwUWdNd2hkR0xqSThHdWpsTnVpcVRtb2ZB?oc=5",
-     "source": "Google News"
     }
    ]
   }
