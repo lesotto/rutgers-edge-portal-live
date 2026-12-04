@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "11c864cdfde90302",
+   "type": "committed",
+   "player": "Johnny Hamilton III",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Boston College lands late commitment from '27 Texas QB Johnny Hamilton III",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNEpVWGlYR3hMcDZyeDNXVm81eExpcnJMMk1UZ2VKMjVLZm5Jd1UxRjZpMm9jd3k3by1vakR5ZGNmLTkzcVNucHo1amowbTJfR0RndXZzNnAyWmhuSUcyUmd5LVAyWFduaGNmcWlQbUdoOWdSTW5sa0NaSFFxb3JiNkJEbV9ROVZfQnFZeEVJY3U5b1gtZHRwdU9YbHRTWG1nR2lBZ2R2ekxvNEYxUml4dlU2YUU2NU9Xdk55TkVvUDh3dlFBZlZoZDdNeHR0MWloQVNn?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T08:19:40.000Z",
+   "first_seen_at": "2026-12-04T17:00:30.372Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNEpVWGlYR3hMcDZyeDNXVm81eExpcnJMMk1UZ2VKMjVLZm5Jd1UxRjZpMm9jd3k3by1vakR5ZGNmLTkzcVNucHo1amowbTJfR0RndXZzNnAyWmhuSUcyUmd5LVAyWFduaGNmcWlQbUdoOWdSTW5sa0NaSFFxb3JiNkJEbV9ROVZfQnFZeEVJY3U5b1gtZHRwdU9YbHRTWG1nR2lBZ2R2ekxvNEYxUml4dlU2YUU2NU9Xdk55TkVvUDh3dlFBZlZoZDdNeHR0MWloQVNn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "fcc6d33b098d2263",
    "type": "committed",
    "player": "Jermaine Cobbins",
@@ -52,7 +75,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "FSU football QB to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXFXYmtsVnMyTlY5dy1QOTNXeVF4MFB3aUJmMzVzNVNURnRJUlh4b2VvaE1TRUtqVHFXaHBNdUJHRkJ0b0pCSElmUFdKRXE5bm9IcUpIOGNqWVFWRlRRN2kzbnFpT3dGRFpjZmtwRXBfdkpKX1lsaV9sNEZTU2RqNERCNzQ5WW1DTWQ1aE1rdVFQOXp3dTlzbHd2X3lCRHo2V1F0LWU5MllQZFNmcXpJdm41SmllTWlGZlVrS1BwR25FRzNVem1XQUdLZTg2LUU?oc=5",
    "outlet": "FSU Wire",
@@ -65,6 +88,11 @@
     {
      "outlet": "FSU Wire",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXFXYmtsVnMyTlY5dy1QOTNXeVF4MFB3aUJmMzVzNVNURnRJUlh4b2VvaE1TRUtqVHFXaHBNdUJHRkJ0b0pCSElmUFdKRXE5bm9IcUpIOGNqWVFWRlRRN2kzbnFpT3dGRFpjZmtwRXBfdkpKX1lsaV9sNEZTU2RqNERCNzQ5WW1DTWQ1aE1rdVFQOXp3dTlzbHd2X3lCRHo2V1F0LWU5MllQZFNmcXpJdm41SmllTWlGZlVrS1BwR25FRzNVem1XQUdLZTg2LUU?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jSTQzRi1nSlhrUXR1Qk44X1Qwcno3MHk4TUh5bkg3dHNMY2I3NGdBaWJRbjRTdldsbTkzU1lBdlJrLUpsUkNOQUVrOGtJaW9BOXJ0LVAyRFdiSjdvNHZrYU5rQkpGdEpGOUhUU3pJZUxWbkMxTDk1LXBpYmdNMVU?oc=5",
      "source": "Google News"
     }
    ]
@@ -1434,6 +1462,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/kansas/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/usc/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
      "source": "Perplexity Search"
     }
    ],
@@ -15008,6 +15041,11 @@
      "outlet": "clarionledger.com",
      "url": "https://www.clarionledger.com/story/sports/college/southern-miss/football/2026/12/01/southern-miss-football-transfer-portal-tracker--live/93039194007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ2s0UEdFVmVVTkxWMHFBMHdENU9rQ3ZqUUg0V0dwVzRrZWhKc1lvZVIwbTI4LThDcjhJVnRaYUl6WjRSeDJHYm0xYVRqajE4QThKV1pvTFB3N2s2RWg4Y2NSRU5VOE5uMXBMQ09jMlNUUmFqY1FabFlqME1lQjl0YTg4MjYzZDdkdlF5T05MakNsZ3lKTEVLWE0yZGQ5ZXNoRlFiMGlHVlgzbEIzVlBYTUthbXFMMk1SQnR2dWpBSTNGN08wZXc?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18465,99 +18503,6 @@
      "outlet": "x.com",
      "url": "https://x.com/RutgersOn3/status/2127579173661130809",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "025dcd2c9602f054",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "College football transfer portal 2027: Top 10 available players set to enter when January window opens",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOci00QVJMSHFUVlo5c2dqYzJYXzVFRTU2NHNqVTJMNEc2a1BJLU5oQ20yTGJDNDJTUG82Mzdqb2RHWW1mZHRUOFRMRXRjUTFud1VMZzZfY2d2aU52SXB4bkFGV1djV0MxZlRGa1A2dUJ2T2REZ0dVRnF2OUViRzZOVy1leGFXeV9IbVE5d0Q4Nm9lMXFobnd4cmJzcW84ZkxmWkpOU0lEaU5KTTMyQS11ZA?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T17:09:15.000Z",
-   "first_seen_at": "2026-12-01T17:26:54.401Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOci00QVJMSHFUVlo5c2dqYzJYXzVFRTU2NHNqVTJMNEc2a1BJLU5oQ20yTGJDNDJTUG82Mzdqb2RHWW1mZHRUOFRMRXRjUTFud1VMZzZfY2d2aU52SXB4bkFGV1djV0MxZlRGa1A2dUJ2T2REZ0dVRnF2OUViRzZOVy1leGFXeV9IbVE5d0Q4Nm9lMXFobnd4cmJzcW84ZkxmWkpOU0lEaU5KTTMyQS11ZA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/rutgers/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/nccu/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/bethune-cookman/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeFBjVmpCZmZaOU92Xy1pS0t5Vms3MW05R0t4UWhwcl8yNTU0Uk9JM0d0ZVMyMHhybGE5UnlKX0x2Uzl6SG0yN3Y2QTJsbHN2enpNWTFpQWF4UlIxeFgwWUp4MWhqWG9KTWhaUi1Dc182bXF2RnBrZmZPMUcyLXhKOFRHR2lNMmJMaDk5N0xpYTRlYTczR3hITGFlUmZIY0JWcTdLMXUza3ZOV1pZbmlvTFNmd1FBOEF2V01FQkppTnNSd1ZwNklqamhn?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/central-michigan/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/ohio-state/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/missouri/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://www.247sports.com/college/cincinnati/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/transfer-portal/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/etsu/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/north-carolina/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN2tsdTlST0piUXA3cXVWMnN1OGtIdjlfVU1jMWttZU9WNTBYTWhnVHVtTVE3dF9MWk9DR3A5X0R4QW1tYktXZVlic29KZlBnV0lUSDdNTHFUb0JyR0xJaEN5eEZrVm5zQkNxOVhSbTVPOGZ3VGZJdFNrRGJfZTVKbzFjZldza00xcjc4Rnc4VmU5TXFSY0cySkxHRmZmZ3FKOEtkRDNUTFZ0SkVOa2tkTkExTFJxaTNmd29ZalhFREQxVzQ?oc=5",
-     "source": "Google News"
     }
    ]
   }
