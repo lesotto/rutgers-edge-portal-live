@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "3c0f2116b5d878b8",
+   "type": "news",
+   "player": "Speedy WVU",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Speedy WVU WR to Hit the Transfer Portal After One Year in Morgantown",
+   "url": "https://www.si.com/college/westvirginia/football/speedy-wvu-wr-to-hit-the-transfer-portal-after-one-year-in-morgantown",
+   "outlet": "si.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T15:30:31.022Z",
+   "sources": [
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/westvirginia/football/speedy-wvu-wr-to-hit-the-transfer-portal-after-one-year-in-morgantown",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "90bdd013ec3ff03f",
    "type": "entered",
    "player": "Another Michigan",
@@ -18597,43 +18620,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "aa843cc89339d45b",
-   "type": "entered",
-   "player": "Hayward Howard Jr.",
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Texas CB Hayward Howard Jr. to enter the NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRUdMVDVEVzJzSW82NGFVZ2Z5cnZHMXpnYkZRQUdxdktuRWxLTXJEUGlCcjlMTXVvX1ZidzN6dlJHSWhJTWYxTGUwUTd4Ql9NaWlLSjF3UUtveUYxb1RUaFgzRlVVdU9WQ1liN2xNWUM4R25PNkJPSEk2b1NzZW1Wam91am9xN0RIOElHR2dRcHlUaXd3QmtXdEt4THRtOENpWHg2aDQ2TkoxSTUwbmg5MmdYUU5MRzJQOWF4ZmJGYndlbWNV?oc=5",
-   "outlet": "Burnt Orange Nation",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T15:54:57.000Z",
-   "first_seen_at": "2026-12-01T17:06:54.917Z",
-   "sources": [
-    {
-     "outlet": "Burnt Orange Nation",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRUdMVDVEVzJzSW82NGFVZ2Z5cnZHMXpnYkZRQUdxdktuRWxLTXJEUGlCcjlMTXVvX1ZidzN6dlJHSWhJTWYxTGUwUTd4Ql9NaWlLSjF3UUtveUYxb1RUaFgzRlVVdU9WQ1liN2xNWUM4R25PNkJPSEk2b1NzZW1Wam91am9xN0RIOElHR2dRcHlUaXd3QmtXdEt4THRtOENpWHg2aDQ2TkoxSTUwbmg5MmdYUU5MRzJQOWF4ZmJGYndlbWNV?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5274303",
-    "name": "Hayward Howard Jr.",
-    "team": "Texas Longhorns",
-    "team_short": "Texas",
-    "abbr": "TEX",
-    "color": "#af5c37",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-    "pos": "DB",
-    "jersey": "21",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5274303.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5274303/hayward-howard-jr"
-   }
   }
  ]
 }
