@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "14f0878408f334b7",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Wright eases hard-line stance on UTC players who enter transfer portal, opens door for return",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHRpdms4V0Nnb1dSQmlNUEhCOUhHblBzRURhTFA0allxQ0I4Y1c1WWozdlI2SWNqMmUwVzY0SU1KRThxOVh5S1FVN2RpMkxiRHJNeThERUVFQ0xJMnVNR1Bzd2FSQVJKNGRiTC02M3ZrTDZSVTlTY0txTnpOeFl3NHhIUUpQXy1yc2ZZWDEyZE9MeUJaZUZRQV9oQ2xKV3h0U0RBTG5ST3hvRllVS3FuSzhIaHExcDQ2WmxrTHlGRjE5QlZoX2VNWUJZTnRnZ2xaSEoyVktDYmo?oc=5",
+   "outlet": "Chattanooga Times Free Press",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T23:00:00.000Z",
+   "first_seen_at": "2026-12-04T05:49:54.391Z",
+   "sources": [
+    {
+     "outlet": "Chattanooga Times Free Press",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHRpdms4V0Nnb1dSQmlNUEhCOUhHblBzRURhTFA0allxQ0I4Y1c1WWozdlI2SWNqMmUwVzY0SU1KRThxOVh5S1FVN2RpMkxiRHJNeThERUVFQ0xJMnVNR1Bzd2FSQVJKNGRiTC02M3ZrTDZSVTlTY0txTnpOeFl3NHhIUUpQXy1yc2ZZWDEyZE9MeUJaZUZRQV9oQ2xKV3h0U0RBTG5ST3hvRllVS3FuSzhIaHExcDQ2WmxrTHlGRjE5QlZoX2VNWUJZTnRnZ2xaSEoyVktDYmo?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "1c49b4bc03b6108f",
+   "type": "entered",
+   "player": "Esaia Bogar",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Wyoming DE Esaia Bogar plans to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNckJXMFREVDhvUElXWE9YY2tQSDlKNWstWmV4b0pSMEFKaUtJQm9sbGw0d2p1OGh5ZzBIZHZlbU5iSF9Hb0t5Y1E3MFdWMTRsczlKSlhmVmJ5U2VFal9lT0xRWXp0SE9jNGIxSkRPM1VJS0xKTGM1a0tFTWVsa1paa3hWcUlYdjFEVTkwNjhpTHdYSGJTcXF0ajVHeGxxb1NXcjJ4ODFrTXVXNS1yc25oQVRoRFBsa1dJWVBkRHpuXy1hYkk1ckM0eUpwVDdsNTlrWGpBcC0tamlDRWFCLU9SQjhnOWVYQ29Xa1d3elBJSVNyUnNpQmc?oc=5",
+   "outlet": "WyomingNews.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T22:58:00.000Z",
+   "first_seen_at": "2026-12-04T05:49:54.391Z",
+   "sources": [
+    {
+     "outlet": "WyomingNews.com",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNckJXMFREVDhvUElXWE9YY2tQSDlKNWstWmV4b0pSMEFKaUtJQm9sbGw0d2p1OGh5ZzBIZHZlbU5iSF9Hb0t5Y1E3MFdWMTRsczlKSlhmVmJ5U2VFal9lT0xRWXp0SE9jNGIxSkRPM1VJS0xKTGM1a0tFTWVsa1paa3hWcUlYdjFEVTkwNjhpTHdYSGJTcXF0ajVHeGxxb1NXcjJ4ODFrTXVXNS1yc25oQVRoRFBsa1dJWVBkRHpuXy1hYkk1ckM0eUpwVDdsNTlrWGpBcC0tamlDRWFCLU9SQjhnOWVYQ29Xa1d3elBJSVNyUnNpQmc?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5296624",
+    "name": "Esaia Bogar",
+    "team": "Wyoming Cowboys",
+    "team_short": "Wyoming",
+    "abbr": "WYO",
+    "color": "#492f24",
+    "alt": "#ffc425",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+    "pos": "DE",
+    "jersey": "11",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296624.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5296624/esaia-bogar"
+   }
+  },
+  {
    "key": "638f2aa4cd1f34ee",
    "type": "entered",
    "player": null,
@@ -18611,67 +18671,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079567.png",
     "url": "https://www.espn.com/college-football/player/_/id/5079567/wardell-mack"
    }
-  },
-  {
-   "key": "2431662ab5d23827",
-   "type": "committed",
-   "player": "Isaac McNeil",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Four-star Auburn commit Isaac McNeil has emerged as a late flip candidate",
-   "url": "https://247sports.com/college/idaho/Article/isaac-mcneil-flip-pick-auburn-commitment-293685706/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T15:21:43.982Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/idaho/Article/isaac-mcneil-flip-pick-auburn-commitment-293685706/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOEtTcnA5UGJjcDdUcVZCQlZRUVEwZjBlN0RGblVrOUZRbE1XTDdLRE9NcTVScGJaV2NwM2hnbFJ2LVlyc3N6RlRTdEN2RGtCYXhiQ2JnemtyMEJHMV9WamVOb2ZrRWRtdzNkVXh2Vk5xa3pQSEFabGF1M1k2cXMyRTFJbU95akhsa0VFd3pLVDd3YzM2SEoyLWRoMHk?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/idaho/article/isaac-mcneil-flip-pick-auburn-commitment-293685706/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/texas/article/isaac-mcneil-flip-pick-auburn-commitment-293685706/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "07617668513bbd31",
-   "type": "withdrew",
-   "player": "GST Refund Due",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "GST Refund Due to Transitional ITC Portal Failure: Revenue Withdraws SLP Before Supreme Court",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzh1ekdiN2NXWUZEMGJUcnZ6bjJzZXh5eXhTYnFQaVppeE5WeXhpMVFpVzFaMlJobHJxNVpuX2h3aVdpNDFsYktydlJ2WFRLWl9nMU1leXJEaGRlLXBJdDl3LWU1R2p5a0o2cmVrOWJGaDR4MWRaTm9ZQUpCNHVzdU94VXI0V19VLWN1ajBiTDBWSTA2TGhCdVFXWE5RYVh3VGxNd0lQVHRVeXNfYlAtYW1BRVI?oc=5",
-   "outlet": "TaxGuru",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T02:52:03.000Z",
-   "first_seen_at": "2026-12-01T15:11:44.206Z",
-   "sources": [
-    {
-     "outlet": "TaxGuru",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzh1ekdiN2NXWUZEMGJUcnZ6bjJzZXh5eXhTYnFQaVppeE5WeXhpMVFpVzFaMlJobHJxNVpuX2h3aVdpNDFsYktydlJ2WFRLWl9nMU1leXJEaGRlLXBJdDl3LWU1R2p5a0o2cmVrOWJGaDR4MWRaTm9ZQUpCNHVzdU94VXI0V19VLWN1ajBiTDBWSTA2TGhCdVFXWE5RYVh3VGxNd0lQVHRVeXNfYlAtYW1BRVI?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
