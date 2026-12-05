@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "e61dfdf2715672b9",
+   "type": "news",
+   "player": null,
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Buckeyes lose in-state linebacker to transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcDVHSWdNODlYN2s1SDNNd09rZzRaRHFJLV80UFJ3YndpeFk0VHhFbnNMWkpaZTF0MUJGY21oWFVURzBidEp6UHpDRC02dFcxSTRRbnVIcDc4Rk40amx5cm52ZFBQZUlYeXR0QXNxMnNxLTlIVGs0V3RYVDBaRTItN19fbDUxQlRKb3hoTXphSWU4cHFuTlhOMWZxR3U4R29yTlpIUWNSc0s?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T22:23:03.000Z",
+   "first_seen_at": "2026-12-05T13:11:10.482Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcDVHSWdNODlYN2s1SDNNd09rZzRaRHFJLV80UFJ3YndpeFk0VHhFbnNMWkpaZTF0MUJGY21oWFVURzBidEp6UHpDRC02dFcxSTRRbnVIcDc4Rk40amx5cm52ZFBQZUlYeXR0QXNxMnNxLTlIVGs0V3RYVDBaRTItN19fbDUxQlRKb3hoTXphSWU4cHFuTlhOMWZxR3U4R29yTlpIUWNSc0s?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "d03e9e356e5c426e",
    "type": "entered",
    "player": null,
@@ -5015,7 +5038,7 @@
    "player": "Marcus Stokes",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "3 best destinations for Memphis QB Marcus Stokes after entering transfer portal",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmNpOVYxQnNMYi1oOEpEN1FIdF9rNDhxakwwSVNmZVdiTzducjdncG41VGpUeTBwckI4WUZLdkVNRGlXMWpsN2hfSF9ZZnNMbzFiTHVqdDNxckM4QmxnS084ZmVDbDFFVFUzNXc4Z3NXR245NlRVZGFNdFlXNnZDQlFmZU5GUUdjSnlLdEdZOTdQelRPaEtrd0gtYlg?oc=5",
    "outlet": "Yahoo Sports",
@@ -5028,6 +5051,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmNpOVYxQnNMYi1oOEpEN1FIdF9rNDhxakwwSVNmZVdiTzducjdncG41VGpUeTBwckI4WUZLdkVNRGlXMWpsN2hfSF9ZZnNMbzFiTHVqdDNxckM4QmxnS084ZmVDbDFFVFUzNXc4Z3NXR245NlRVZGFNdFlXNnZDQlFmZU5GUUdjSnlLdEdZOTdQelRPaEtrd0gtYlg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nMUtyZHdPbnZXVHNzb19MaGNUZWVkT3JaZ2FTWXluOGtQTlAzX0xfQW53Z2FndVZkU0RqRDlMb1VrbGRrWFVmbnVIU2QzSTQ?oc=5",
      "source": "Google News"
     }
    ],
@@ -7534,6 +7562,11 @@
      "outlet": "懂球帝",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByS2xsYjltaVRadWxRQldnUE42bW9Tdm5wZ1c5bERpUlRWWlBpTlNTX29YMUs1UEE0c3hKQS15M0t1SnVRRl9zTlVTWHdFOXM?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Fort Worth Star-Telegram",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FTWI1SXhXaHN6LS1ScEdPS3NNVjkzcFQ1NmxILWFINkc3WUgtUG13c0JyS3NUNjBZV3UwVU1lb3QwVjI2bnZuV0ZvbkRmWWFtM2pYdlU3dEdHVm5lclVLQmk4cWJoZS05UVE?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -8095,6 +8128,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVV2UEV5dHNrR0h4UXRYTG5BMF9mUjVudkpQYnFONG1aN1BuOHJ2QUNIcXlIdEVldU51VGxybjg5VVoyem9nTFlsLXlvVEdmWVI5aXJBeFdMZHdROEpUNVk1dVdMVmVhLTZhN1FxOW95RV90NDN0cjFKd241MDFWaVMySS13U1FMRVY1V3ZuX1NvbjNSMU9ncTVn?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "The News-Press",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON21lcW51WXFDZlFmLU82VXhkUTdkV3NxYUdCaG56dnlFaUd1UG4tQXdCaUZYUER5aGZvWUJzWFJSdFdWTlpfM3M4TDBkY3pwTWVQWV92YzFXM29CbUpPY0cwbGhDY3JJcEloWG5QdXlQUm9CRHh3UENwZEJOYy12QTVwNW52YlREREE2aExGV2NQaTIxZjh2Qkx6TVVjNzZ5T3piT1lFU0QyNkNXR2M3X1JxOEY5UDdCUHdMVVEwMWl3bmlDOUs3Znk1ZFdDTE1YN3p2WUZ1ZU9Kd29vTG1Z?oc=5",
      "source": "Google News"
     }
    ],
@@ -18472,43 +18510,6 @@
     "jersey": "74",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141353.png",
     "url": "https://www.espn.com/college-football/player/_/id/5141353/darius-afalava"
-   }
-  },
-  {
-   "key": "4cd6726fd68b4f77",
-   "type": "entered",
-   "player": "David McComb",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "QB David McComb (Miami (OH)) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Miami (OH)",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:07:34.699Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141549",
-    "name": "David McComb",
-    "team": "Miami (OH) RedHawks",
-    "team_short": "Miami OH",
-    "abbr": "M-OH",
-    "color": "#c41230",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
-    "pos": "QB",
-    "jersey": "16",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141549.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141549/david-mccomb"
    }
   }
  ]
