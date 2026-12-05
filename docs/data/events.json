@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "0cc7bef25be880c3",
+   "type": "news",
+   "player": "Acely Brown",
+   "position": "RB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "2028 Top247 RB Acely Brown accepts 2027 adidas Polynesian Bowl invitation, feels strongly about five schools",
+   "url": "https://247sports.com/college/rutgers/article/rb-acely-brown-2027-adidas-polynesian-bowl-293875694/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T09:51:11.226Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/rb-acely-brown-2027-adidas-polynesian-bowl-293875694/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "6fb80147fd5925bc",
    "type": "committed",
    "player": null,
@@ -18480,29 +18503,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5148650.png",
     "url": "https://www.espn.com/college-football/player/_/id/5148650/jerome-myles"
    }
-  },
-  {
-   "key": "411f7dc1b5af2dc1",
-   "type": "entered",
-   "player": "Isaiah Padello",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Isaiah Padello (Missouri Southern State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Missouri Southern State",
-   "to": null,
-   "published_at": "2026-11-17T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:07:34.699Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
   }
  ]
 }
