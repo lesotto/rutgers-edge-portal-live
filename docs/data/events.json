@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "912c4d35156fce02",
+   "type": "committed",
+   "player": "Marcus Jones",
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Top247 safety Marcus Jones does not sign with Tennessee during signing period but remains committed to Vols",
+   "url": "http://247sports.com/college/syracuse/article/marcus-jones-not-sign-tennessee-signing-period-remains-committed-vols-293921799/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T20:41:38.072Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "http://247sports.com/college/syracuse/article/marcus-jones-not-sign-tennessee-signing-period-remains-committed-vols-293921799/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "8b9a4c0ced8c8701",
+   "type": "committed",
+   "player": "Dane Weber",
+   "position": "QB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "UCLA plays long game, lands commitment from top QB target Dane Weber",
+   "url": "http://247sports.com/college/syracuse/article/ucla-commitment-top-qb-target-dane-weber-293890000/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T20:41:38.072Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "http://247sports.com/college/syracuse/article/ucla-commitment-top-qb-target-dane-weber-293890000/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "d4b87209536aa051",
    "type": "news",
    "player": null,
@@ -29,7 +75,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Louisville loses two sophomore defenders as Transfer Portal departures continue",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUxheG5rckEtcEx3X2F0WlRrM1VYaUNJUFNrbjhLektKeWNMMmc3X2RSQ2pDREZDaThFTC1WRVlFYTAwekJYZGdJY0t6QW5naERkenV0Tk9TRUp5b3hKSTA1Q1VMS0ZoMnRGMWZDaXI5SEU3TVZJUU4zR0FrdElkUXBqX1dBUDhDckNROVdRVnFUWTNxa2dRazFPVk1EZDZnTllNaHVaOA?oc=5",
    "outlet": "Big Red Louie",
@@ -43,6 +89,11 @@
      "outlet": "Big Red Louie",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUxheG5rckEtcEx3X2F0WlRrM1VYaUNJUFNrbjhLektKeWNMMmc3X2RSQ2pDREZDaThFTC1WRVlFYTAwekJYZGdJY0t6QW5naERkenV0Tk9TRUp5b3hKSTA1Q1VMS0ZoMnRGMWZDaXI5SEU3TVZJUU4zR0FrdElkUXBqX1dBUDhDckNROVdRVnFUWTNxa2dRazFPVk1EZDZnTllNaHVaOA?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "bigredlouie.com",
+     "url": "https://bigredlouie.com/louisville-loses-two-sophomore-defenders-as-transfer-portal-departures-continue-",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18584,111 +18635,6 @@
      "source": "Perplexity Search"
     }
    ]
-  },
-  {
-   "key": "cf558189dbdf97c6",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "2026 Florida Gators Football Transfer Portal Tracker",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU9DdlplcXdwYlFsRzFFakV5TTltXzVYNWxwQWY2RUxfaU9vbGpER21SZVlEVDZEVV9pMmtNeFhfTGQtcHBJWG95TDlubVBVd21lSGxScUZiVjlmclhLSk91VWtJUkYtbWtRVzY0MkdLTzktLWZQVWxCVkN4czFZZnhVd0M1SnRIT2xPMkVpUGhaVmxmSHdHSzdqRQ?oc=5",
-   "outlet": "WRUF 98.1 FM",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T16:25:29.000Z",
-   "first_seen_at": "2026-12-02T19:08:06.662Z",
-   "sources": [
-    {
-     "outlet": "WRUF 98.1 FM",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU9DdlplcXdwYlFsRzFFakV5TTltXzVYNWxwQWY2RUxfaU9vbGpER21SZVlEVDZEVV9pMmtNeFhfTGQtcHBJWG95TDlubVBVd21lSGxScUZiVjlmclhLSk91VWtJUkYtbWtRVzY0MkdLTzktLWZQVWxCVkN4czFZZnhVd0M1SnRIT2xPMkVpUGhaVmxmSHdHSzdqRQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "wruf.com",
-     "url": "https://www.wruf.com/headlines/2026/12/02/2026-florida-gators-football-transfer-portal-tracker/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "b4ab94160d05ebb0",
-   "type": "entered",
-   "player": "Blaze Berlowitz",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Blaze Berlowitz, Vanderbilt football backup quarterback, to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNakh5c19LeUhGSzRBSjZuRnk0QkNLbkdKVlIxUzJYZW5xYnZsRDlrdjRFdXRWN2wxTGNTX0ttRVZGbFlDTlZ2cEcyTjJPTXh0TGJZcnQ5cFhUdTZ0OUlUWHJWb29nYmlpRU9iU0IyU05sbllFS09NdUxhNmdTOGJ4dEdyTXlEZ19oUjQ0UEF4cHBXdk1HMkhyU1JuYTMwYVQ0eFhKQ2xWbms3c2ZiT2UtLWx0RGFfMk5MaWVTSmYtRGlCWkVPenVfdWtxcTQ4X1FwQldlOGs4a2M0dU0?oc=5",
-   "outlet": "The Tennessean",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T18:25:00.000Z",
-   "first_seen_at": "2026-12-02T18:48:07.376Z",
-   "sources": [
-    {
-     "outlet": "The Tennessean",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNakh5c19LeUhGSzRBSjZuRnk0QkNLbkdKVlIxUzJYZW5xYnZsRDlrdjRFdXRWN2wxTGNTX0ttRVZGbFlDTlZ2cEcyTjJPTXh0TGJZcnQ5cFhUdTZ0OUlUWHJWb29nYmlpRU9iU0IyU05sbllFS09NdUxhNmdTOGJ4dEdyTXlEZ19oUjQ0UEF4cHBXdk1HMkhyU1JuYTMwYVQ0eFhKQ2xWbms3c2ZiT2UtLWx0RGFfMk5MaWVTSmYtRGlCWkVPenVfdWtxcTQ4X1FwQldlOGs4a2M0dU0?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSlVZdjdqdlRQODlMc01pN2cxLXZsNWx3VXlGbTdXdGw1RWtSWHNtRG14Z2VWeUhRT1hpNFFlWk04RTE3NmZDZXY3akJhbm8xZ2Y5NDN4YURVdXFiVHNkcFkwc0lQUms0dE8wdkR1Z3BNZ1NFdGh1NVRiRndrWXFQbUhsdHZfcl9JUzE2UWZqYTZuUjNyY3F0TGllcXZtUGdSeGd6TGRPQkJVNlF2?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlhqS0g2cXR4NmRUSWQwcUF5MkVaaXhiUW1IVGZFY1VVbnVzSGQwUUl1VUdfZVp2ZV9rN0UwUXBMaXpOR1ZNVUF4VGxDZ3NFZUc4ak9pdXFmdm1lVHlIZzE1aE1pSmF1aS1nR1Z0bHpDRGxEUld4dUt0VWNhTFpTUGFjYTQ3MG80NVBXRGZLVzhpbHNmaVo5ZVdFR3VySDZsUnQ0?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTm85NzdkRElhd2VoaFFfRUo3QWpVN1ZpUFRfb0s0aFZUTXpNTGR6OFpodm9BN1J2dU9PZlVhS1ZaaUNKdFJFRkFOT2c1enBmZEtQaWVKa1didzVjdEk4MGNSU0F3NEN2SVhldWRXNkcxTVVUNXdpbkFrYm1Pbl9wQ2JfSDAxZkRQb19EUEZBc1ZTdGI1LWg4NklkMXRVbzNuYnZEMExNU08wRERh?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3ZPZnd1ZTJ0TmJDOEI5eHNKb256Z3l6T0NpVXpETldNN1phc2ZzdVJSUW8tY2FCaUtvWXI1ZTE2aTVTdjdkZWhHTGpWc0RwX0pGLU9uNE5VNlNqeGtUenBtbmdUTUhPVDc4eTNzeFNuWVR4eWZmTHNkaENPNEtYaG50Y2x2UnF3bzVrNlIxSi1PeUNHT25YZC1Mei1DX3cyWWZ5VkV3cWZSMjQz?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSHcyN0paTS11UHBFUUp5a0xCM29qWnRMVGdiaVhqYnFTOThuSTdMY0N4cjN0emN4WTl4RlM2ZVl1bHNWa09OeUhqSFNzdXpxaFE5a2pGMkFoU0w5NDU1SWhBVktBZm85MjRNTFZFZWFBbjR6X0xYVFNSN3J0YlhFYnJlODVzOWtZcTlLbUcxVGw1Qkh3LWN3YzRuQUFVTVpkYXVnbEJnSWdVN1ZxQmZ3aWJjUQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/vanderbilt/football/vanderbilt-quarterback-blaze-berlowitz-enters-transfer-portal",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2hMV2FsVjl2RkM5ZjFWR0ludE1BZTZFa3ZnUVZ4cVk0cTE3dmtvWFhfdUg1UDlFMm1FbE5JVzF2MTg2YkwtSXBQVGRoYUxwbk5fYVA3azQ0VHh3QnlxVjhfY25VRUgzaVFzTk90eXlaNXlvLVd1d3p3Q1JnXzI4Y29HM01PZDRIcUcxMlo5VDFhNXRCRkE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMTR5ZzFEakc4eWFHb3YzY254UGhVUEtUUHRjbU8zWmtmT0o0aEFqZmFyNjUzT3hHTW1kUDBCWkNKaF9hM2pCaThPYnlleVlxVFVPbGtCMEg2VkpsWUF2WFJpcU42RTI4Mm41bW9VVmZPNFlmVTh3V09RMXNUSk91NE9PQTR6NW9neDduaER0aGxybDF2?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5121691",
-    "name": "Blaze Berlowitz",
-    "team": "Vanderbilt Commodores",
-    "team_short": "Vanderbilt",
-    "abbr": "VAN",
-    "color": "#000000",
-    "alt": "#cfae70",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-    "pos": "QB",
-    "jersey": "1",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5121691.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5121691/blaze-berlowitz"
-   }
   }
  ]
 }
