@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "bf56bcd70292299e",
+   "type": "committed",
+   "player": "Jason Eck",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "TCU, Jason Eck win huge recruiting battle over Baylor as Kobe Haynes signs with the Frogs",
+   "url": "https://247sports.com/college/tcu/article/tcu-horned-frogs-kobe-haynes-baylor-bears-signs-293866955/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T15:21:23.374Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/tcu/article/tcu-horned-frogs-kobe-haynes-baylor-bears-signs-293866955/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "d1932dfd6e9b7f16",
+   "type": "committed",
+   "player": "Acely Brown",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "2028 Top247 RB Acely Brown accepts 2027 adidas Polynesian Bowl invitation, feels strongly about five schools",
+   "url": "https://247sports.com/college/transfer-portal/article/rb-acely-brown-2027-adidas-polynesian-bowl-293875694/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T15:21:23.374Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/transfer-portal/article/rb-acely-brown-2027-adidas-polynesian-bowl-293875694/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "66e12454356cf07f",
    "type": "news",
    "player": null,
@@ -7291,6 +7337,11 @@
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETFL93085562007?channel=htt810",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "tcpalm.com",
+     "url": "https://www.tcpalm.com/story/sports/college/basketball/2026/12/04/florida-football-loses-veteran-offensive-tackle-to-transfer-portal/93085562007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -8313,6 +8364,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/florida/article/florida-gators-football-caden-jones-plans-to-enter-ncaa-transfer-portal-293880712/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/florida/Article/florida-gators-football-caden-jones-plans-to-enter-ncaa-transfer-portal-293880712/",
      "source": "Perplexity Search"
     }
    ],
@@ -9362,6 +9418,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/florida-state/article/fsu-qb-kevin-sperry-transfer-portal-293872443/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/stanford/article/fsu-qb-kevin-sperry-transfer-portal-293872443/",
      "source": "Perplexity Search"
     }
    ],
@@ -18597,57 +18658,6 @@
      "outlet": "fsuwire.usatoday.com",
      "url": "https://fsuwire.usatoday.com/story/sports/college/fsu/football/2026/12/02/fsu-football-transfer-portal-qb-option-marcus-stoles-enter/93046988007/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "404bce735b2fc082",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Rutgers football signing day tracker: Meet the 2027 recruiting class",
-   "url": "https://www.app.com/story/sports/college/rutgers/2026/12/02/rutgers-football-signing-day-tracker-meet-the-2027-recruiting-class/93019605007/",
-   "outlet": "app.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T11:27:49.916Z",
-   "sources": [
-    {
-     "outlet": "app.com",
-     "url": "https://www.app.com/story/sports/college/rutgers/2026/12/02/rutgers-football-signing-day-tracker-meet-the-2027-recruiting-class/93019605007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "burlingtoncountytimes.com",
-     "url": "https://www.burlingtoncountytimes.com/story/sports/college/rutgers/2026/12/02/rutgers-football-signing-day-tracker-meet-the-2027-recruiting-class/93019605007/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "c9dcdff7e4d8a877",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "rumor",
-   "title": "Rutgers football offseason wishlist: 3 most important positions to target in transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRmJES2pRWEQzMlpQeU1XVW1DUldZUHVyTXAwUjRDUzhOWjJ1ZkIzczRhZUFyLVR3ck8xeDNHYldkWWREZXJOTTFOckl0ekxOaEZSREZtTm9TR2ZQVm8tM2JZT3U1Tm1vWVBfYmpNMllvSE1tQV9Pbl9jNjFFVVJmR01fRTNEZURTbXVlV1NFeEJTcDBicGNxekpJYXMwVkZsaXg4R3k1WE1waVg4UGYxVUViaHZYV0dQQThDSlpn?oc=5",
-   "outlet": "The Daily Targum",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T11:00:52.000Z",
-   "first_seen_at": "2026-12-02T11:07:50.110Z",
-   "sources": [
-    {
-     "outlet": "The Daily Targum",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRmJES2pRWEQzMlpQeU1XVW1DUldZUHVyTXAwUjRDUzhOWjJ1ZkIzczRhZUFyLVR3ck8xeDNHYldkWWREZXJOTTFOckl0ekxOaEZSREZtTm9TR2ZQVm8tM2JZT3U1Tm1vWVBfYmpNMllvSE1tQV9Pbl9jNjFFVVJmR01fRTNEZURTbXVlV1NFeEJTcDBicGNxekpJYXMwVkZsaXg4R3k1WE1waVg4UGYxVUViaHZYV0dQQThDSlpn?oc=5",
-     "source": "Google News"
     }
    ]
   }
