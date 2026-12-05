@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "6605cb274a7e0e25",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Football at a Crossroads: What Must Change?/Rutgers Scarlet Knights LIVE 132 | Rutgers at The Voice of College Football",
+   "url": "https://podcasts.apple.com/us/podcast/rutgers-football-at-a-crossroads-what-must-change/id1776545082?i=1000805839643",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T12:21:10.533Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/us/podcast/rutgers-football-at-a-crossroads-what-must-change/id1776545082?i=1000805839643",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "7d9b4b36e8ddc6c7",
    "type": "withdrew",
    "player": "Without Postseason",
@@ -29,7 +52,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Kent State football transfer portal tracker",
    "url": "https://www.beaconjournal.com/story/sports/college/kent-state/2026/12/05/kent-state-football-transfer-portal-news/93093772007/",
    "outlet": "beaconjournal.com",
@@ -42,6 +65,11 @@
     {
      "outlet": "beaconjournal.com",
      "url": "https://www.beaconjournal.com/story/sports/college/kent-state/2026/12/05/kent-state-football-transfer-portal-news/93093772007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93093772007?channel=med415",
      "source": "Perplexity Search"
     }
    ]
@@ -3871,7 +3899,7 @@
    "player": "Keiundre Johnson",
    "position": "EDGE",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Arkansas sophomore EDGE Keiundre Johnson to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPci1iTVRDcGtXS1FGb0JrNGg3UFNONHlfVlM5QVI3Q1F1WV9uVUU0elFwUWxma2VfalJtN0J5eU83Q2JxWTJPamlpX3BwTDR3anAwZElDSnlMMTRsT0o2LURyMXRJem1qM0t3T1V4S2FNR0RWcGpDcGE0ajVtVk9FWXc2ZGhVV1M5LWFidjZ0ZUZ2SXR5Q1pYTFFkTWJOT1loYm9DQzVWd1JHT1Z1a21ueFBNTzM5dUhPelV0a0xqNUlNNmtoZUZEdDRfbHN3N3NiOGc?oc=5",
    "outlet": "247Sports",
@@ -3885,6 +3913,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPci1iTVRDcGtXS1FGb0JrNGg3UFNONHlfVlM5QVI3Q1F1WV9uVUU0elFwUWxma2VfalJtN0J5eU83Q2JxWTJPamlpX3BwTDR3anAwZElDSnlMMTRsT0o2LURyMXRJem1qM0t3T1V4S2FNR0RWcGpDcGE0ajVtVk9FWXc2ZGhVV1M5LWFidjZ0ZUZ2SXR5Q1pYTFFkTWJOT1loYm9DQzVWd1JHT1Z1a21ueFBNTzM5dUhPelV0a0xqNUlNNmtoZUZEdDRfbHN3N3NiOGc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/arkansas/Article/keiundre-johnson-arkansas-football-enter-transfer-portal-sophomore-edge-rusher-293893697/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -5416,6 +5449,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/new-hampshire/Article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/florida-international/Article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
      "source": "Perplexity Search"
     }
    ]
@@ -18489,43 +18527,6 @@
     "jersey": "45",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5378098.png",
     "url": "https://www.espn.com/college-football/player/_/id/5378098/tex-vaughn"
-   }
-  },
-  {
-   "key": "bcf3c1b93aaa5de3",
-   "type": "entered",
-   "player": "Carter Jackson",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "RB Carter Jackson (Nevada) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Nevada",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:07:34.699Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5148658",
-    "name": "Carter Jackson",
-    "team": "Nevada Wolf Pack",
-    "team_short": "Nevada",
-    "abbr": "NEV",
-    "color": "#041e42",
-    "alt": "#8a8d8f",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
-    "pos": "RB",
-    "jersey": "4",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5148658.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5148658/carter-jackson"
    }
   }
  ]
