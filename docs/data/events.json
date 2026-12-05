@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "8ab5610885ada1bf",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State football 2026 transfer portal tracker: Keep up with changes to Buckeyes’ roster",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR2thVndIbnFpTWRFbjFxNEd2QlpzTFlYZE5PclBZcHQyOW9OVkZtNjZoOE1Edm14MGd2cVNMR1hkMl9tTWtFRnlHbm1FSUJEZGRGWkRnSFNMbWNCRGpZa05OWUZCdlY4ZmJtTExvX0xPcmN3OVd3Wml0UTJOQ0VTdWFOXzVlaUd2SERXdzFtMUlsdTZkTzNUY0VEbDhQM21ZNnExeUVBMS1OdW5UZGxfWmxZSFM5M2FzdDZaTENjcTc3SUpVT2dEbFNhRQ?oc=5",
+   "outlet": "Cleveland.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:58:00.000Z",
+   "first_seen_at": "2026-12-05T08:31:10.665Z",
+   "sources": [
+    {
+     "outlet": "Cleveland.com",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR2thVndIbnFpTWRFbjFxNEd2QlpzTFlYZE5PclBZcHQyOW9OVkZtNjZoOE1Edm14MGd2cVNMR1hkMl9tTWtFRnlHbm1FSUJEZGRGWkRnSFNMbWNCRGpZa05OWUZCdlY4ZmJtTExvX0xPcmN3OVd3Wml0UTJOQ0VTdWFOXzVlaUd2SERXdzFtMUlsdTZkTzNUY0VEbDhQM21ZNnExeUVBMS1OdW5UZGxfWmxZSFM5M2FzdDZaTENjcTc3SUpVT2dEbFNhRQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "cc0a4451e1a93f0f",
    "type": "withdrew",
    "player": "Justin Thomas",
@@ -18431,43 +18454,6 @@
     "jersey": "21",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5109274.png",
     "url": "https://www.espn.com/college-football/player/_/id/5109274/dre-kirkpatrick-jr"
-   }
-  },
-  {
-   "key": "af754e309e0e71a8",
-   "type": "entered",
-   "player": "Xavier Atkins",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "LB Xavier Atkins (Auburn) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Auburn",
-   "to": null,
-   "published_at": "2026-10-20T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:07:34.699Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5079309",
-    "name": "Xavier Atkins",
-    "team": "Auburn Tigers",
-    "team_short": "Auburn",
-    "abbr": "AUB",
-    "color": "#002b5c",
-    "alt": "#f26522",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-    "pos": "LB",
-    "jersey": "17",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079309.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5079309/xavier-atkins"
    }
   }
  ]
