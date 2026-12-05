@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "df037e76f8608831",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Georgia football commitment entering the transfer portal",
+   "url": "https://ugawire.usatoday.com/story/sports/college/bulldogs/football/2026/12/05/georgia-football-tae-harris-transfer-portal/93069916007/",
+   "outlet": "ugawire.usatoday.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T13:51:23.704Z",
+   "sources": [
+    {
+     "outlet": "ugawire.usatoday.com",
+     "url": "https://ugawire.usatoday.com/story/sports/college/bulldogs/football/2026/12/05/georgia-football-tae-harris-transfer-portal/93069916007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "72268da496b0247c",
    "type": "rumor",
    "player": "Pass On",
@@ -47,6 +70,11 @@
     {
      "outlet": "nj.com",
      "url": "https://www.nj.com/rutgersfootball/2026/12/rutgers-football-sees-1st-transfer-portal-departure-of-offseason.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/rutgers-football-sees-1st-transfer-235917487.html",
      "source": "Perplexity Search"
     }
    ]
@@ -6632,7 +6660,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Where do transfer portal players end up? 7 takeaways from new NCAA data",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGhMX3JsVVRaaTdqa1dmeXZKRHVFREdMVlE0QU05RGxJX1NFeUh2dE81UVh0bHo2a0t0ZzV4aGlTa2U0MUg4cUVicWNEb1B0bFFXWkNfSlhROG13b2lrTTEyUktqcEJLeUwyaGhKVmdoSFV5Y0VKWGtmdmZLaktDaGdaUHFuVWNvT3ZHSTh0N1pGeTBoSF9qYnUtUmtRbHNodHg3TVdGbE4?oc=5",
    "outlet": "The New York Times",
@@ -6646,6 +6674,11 @@
      "outlet": "The New York Times",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGhMX3JsVVRaaTdqa1dmeXZKRHVFREdMVlE0QU05RGxJX1NFeUh2dE81UVh0bHo2a0t0ZzV4aGlTa2U0MUg4cUVicWNEb1B0bFFXWkNfSlhROG13b2lrTTEyUktqcEJLeUwyaGhKVmdoSFV5Y0VKWGtmdmZLaktDaGdaUHFuVWNvT3ZHSTh0N1pGeTBoSF9qYnUtUmtRbHNodHg3TVdGbE4?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/athletic/7837040/2026/12/04/ncaa-transfer-portal-data-dashboard-fbs-fcs-outcomes/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18465,43 +18498,6 @@
     "jersey": "96",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5159067.png",
     "url": "https://www.espn.com/college-football/player/_/id/5159067/jareylan-mccoy"
-   }
-  },
-  {
-   "key": "2bd8407290ab7709",
-   "type": "entered",
-   "player": "Kenzy West",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Kenzy West (Houston) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Houston",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:07:34.699Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5248205",
-    "name": "Kenzy West",
-    "team": "Houston Cougars",
-    "team_short": "Houston",
-    "abbr": "HOU",
-    "color": "#c8102e",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-    "pos": "DB",
-    "jersey": "28",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5248205.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5248205/kenzy-west"
    }
   }
  ]
