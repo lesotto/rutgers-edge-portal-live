@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "701c61f67382156f",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Mississippi State Retains Lebby as Smith Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15bFZzSHoxUnAxVnJpa05HdVUzbUcxMUdrdFhacGtjLXFqVmRLZU1zNzBoRFl0U1c1VWR6Y3hrQmdOX1hsSlpCQnZ0alFkLUZzd25jMVlkTURReVl6am9NUVZjZGVvQVFLVkhQUFJjLVFRdVk?oc=5",
+   "outlet": "cwibc.co.id",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T17:09:00.000Z",
+   "first_seen_at": "2026-12-05T17:31:23.974Z",
+   "sources": [
+    {
+     "outlet": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15bFZzSHoxUnAxVnJpa05HdVUzbUcxMUdrdFhacGtjLXFqVmRLZU1zNzBoRFl0U1c1VWR6Y3hrQmdOX1hsSlpCQnZ0alFkLUZzd25jMVlkTURReVl6am9NUVZjZGVvQVFLVkhQUFJjLVFRdVk?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "ec5da0d95dd428af",
+   "type": "committed",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida State QB commit leads his team to state championship game",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa0lpVmxudkFISTVYQVNxNGF5Sm9zbVBDMFVWNUNoLUtJVzd3c3FxbmVYSVJrbzNKd3ZwNlZENERMV1VOT3lIQTYwbVQycHl5VGxBYlAtSnhBclA5ajhNT2NjRUI1ZjZlbFFXN1ZHbFJGcWRLZ011N042RUo0bXdyRGVJbkZFYUMxWnNBN3cyZG5vMWw4MHo2aVJhMDZrdw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T16:25:04.000Z",
+   "first_seen_at": "2026-12-05T17:31:23.974Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa0lpVmxudkFISTVYQVNxNGF5Sm9zbVBDMFVWNUNoLUtJVzd3c3FxbmVYSVJrbzNKd3ZwNlZENERMV1VOT3lIQTYwbVQycHl5VGxBYlAtSnhBclA5ajhNT2NjRUI1ZjZlbFFXN1ZHbFJGcWRLZ011N042RUo0bXdyRGVJbkZFYUMxWnNBN3cyZG5vMWw4MHo2aVJhMDZrdw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "e31c601e775b9f7e",
    "type": "entered",
    "player": null,
@@ -8814,6 +8860,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjJiREpNQnppNkloNmlxUkwzeDZjdlZ4dDF4WHdkZV81UTl0VkRnVU5Wa18yekdiSTAxRUY4RU5CcFE4U2lnZWEyYWFBX1VXTXNlZm41ZmVwaHFrSmxGcl81cHBFUGlIWnlkZTNjRFdMMlloWF9xUmZ3NFotU3c2SlpIWGVKM1diY3oxTVV5OEZPVEZvQW9F?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "MLive.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWmFraldTTzlfdmtIaVlGTFJ3aDUzODRPSXdUNFZ6NmdvZG4wQ25NazVraVdOa2hITExTSV9HT1VQVUN3WDJLcG9DaEFFU0tkblJrcHNMWEVCSDJxekJkeTBMQTZ5aUUyR2xvLXF0aVpfNWNXa3htMmZPeWI4RUdUNDJ2THd2Rm5obDVmdzZyR1lHV3JfdXk3ekE4anhkelVVa01vbUl4ZEFpRG1CbTVN0gHDAUFVX3lxTE43RDNRdGNRU2c0UzlqXy1GRWxoMzNRSVhBdVhDcFhYX0lic3BvbGttQk41am9oQUxnVUV4TUdFaHhyRkhSRmR4V3BseUhBZjdZb2hDd1ZTb2xCcWNJcGpUdVExOGRqaDl1SGo3STdUNW53dlluYk1LRW1zalRuWnVpaVRzemZtMEdrX210bmUtS2RZbGdKY3hTLWsyXzRjcFhrOV9sdmdTUWJpeFh1TkhBYS1YVExRYUpzcEdNMUZ3STBzMA?oc=5",
      "source": "Google News"
     }
    ]
@@ -18661,77 +18712,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/colorado/Article/inside-juco-preston-torrence-colorado-commitment-recruiting-wide-receiver-293743276/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "5650d51cb50c650b",
-   "type": "committed",
-   "player": "National Signing",
-   "position": "OL",
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "National Signing Day 2026: Live 247Sports coverage",
-   "url": "https://247sports.com/college/rutgers/article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T16:38:07.292Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/rutgers/article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/idaho/Article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/idaho/article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/transfer-portal/Article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLTEzWG5QYThzSU5mS08wQmNpWV9WajR2RHN2T1N6YWM5ZDEwbDRYdUVjZ2t0U3VkWHZDOTJFLXZnal8yenRhSXE0a0wtcXYwelRiblpnRWFHaXdVTUVVMVBqNG43MnoyVWt4TVpDaDNjYld1LWdRYzZMQjFwWGpoQzQyd3cyR3c?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/transfer-portal/article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "6495ed469f3a8fdf",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Big Ten starting QB, SEC legacy, announces plans to transfer",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlE1NDByVmNkNk9rellOOEJvRkU3cjhsMTBBZDliYkVCS1RfWTVFUnNURUhnei0xa19SRWNWbTM4VzBjNGlyclh0VUdJOVJGNkJZU1RURXZ4Q1FxSkNqRGFWY3FWOU4zY04zSmIySjdfT1dVM3UtM3hqT1pGcl9uaTFfTTd2NTRNd0RWTjBObVdEOVQwWFFwOG1ZMjROWmlvd09TOFlHNEVBUFJUSi1vRw?oc=5",
-   "outlet": "Saturday Tradition",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T19:29:00.000Z",
-   "first_seen_at": "2026-12-02T16:38:07.292Z",
-   "sources": [
-    {
-     "outlet": "Saturday Tradition",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlE1NDByVmNkNk9rellOOEJvRkU3cjhsMTBBZDliYkVCS1RfWTVFUnNURUhnei0xa19SRWNWbTM4VzBjNGlyclh0VUdJOVJGNkJZU1RURXZ4Q1FxSkNqRGFWY3FWOU4zY04zSmIySjdfT1dVM3UtM3hqT1pGcl9uaTFfTTd2NTRNd0RWTjBObVdEOVQwWFFwOG1ZMjROWmlvd09TOFlHNEVBUFJUSi1vRw?oc=5",
-     "source": "Google News"
     }
    ]
   }
