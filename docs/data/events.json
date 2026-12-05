@@ -1,12 +1,95 @@
 {
  "events": [
   {
+   "key": "7c488dd28a92c962",
+   "type": "entered",
+   "player": "De’Myrion Johnson",
+   "position": "OL",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Southern football defensive tackle De’Myrion Johnson plans to enter the transfer portal after playing for coach Marshall Faulk in 2026. The redshirt sophomore was a three-star recruit and started his ",
+   "url": "https://bsky.app/profile/theadvocatebr.bsky.social/post/3n3uyrptjl52m",
+   "outlet": "@theadvocatebr.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:48Z",
+   "first_seen_at": "2026-12-05T00:00:46.651Z",
+   "sources": [
+    {
+     "outlet": "@theadvocatebr.bsky.social",
+     "url": "https://bsky.app/profile/theadvocatebr.bsky.social/post/3n3uyrptjl52m",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5079534",
+    "name": "De'Myrion Johnson",
+    "team": "Southern Jaguars",
+    "team_short": "Southern",
+    "abbr": "SOU",
+    "color": "#004B97",
+    "alt": "#ffc82d",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
+    "pos": "DT",
+    "jersey": "97",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079534.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5079534/demyrion-johnson"
+   }
+  },
+  {
+   "key": "0357b5199ee4067c",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "2027 Rutgers Football Transfer Portal Tracker",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTkliSXNqZnVUXzRoakYzRjlDbWFmYU5mNlZEWWN6LUNoQ2M3Tk14NWM1OTV0TFQtQlpPTXZVOUhhVVZZUDVvZFlhMENZVTZ5V016QlphLThuTjlmdUZnZzQ5Q0hrOFFHckY0dllDQU5RMWItaGpRd2FCN3VXd3NUVDU0VENBdjd3Q0puQ2ZlS2NqcVhyeGlpemNFSQ?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:56:11.000Z",
+   "first_seen_at": "2026-12-05T00:00:46.651Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTkliSXNqZnVUXzRoakYzRjlDbWFmYU5mNlZEWWN6LUNoQ2M3Tk14NWM1OTV0TFQtQlpPTXZVOUhhVVZZUDVvZFlhMENZVTZ5V016QlphLThuTjlmdUZnZzQ5Q0hrOFFHckY0dllDQU5RMWItaGpRd2FCN3VXd3NUVDU0VENBdjd3Q0puQ2ZlS2NqcVhyeGlpemNFSQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d05bccc660462d03",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers football sees 1st transfer portal departure of offseason",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2c0T0lrWUIzRGFUUExYQXQ4ZkdHVk5tR1EyblBzWTdYUk1Pa0lJV09UeUVDMFRfa2dDQ1B1dzJVSGQ2akQ2bEU5UTlfS2lmVVZSSThMQ2tzZXNnMGJObFVHZ3lLRVctcTdDWi1JY1ppNG90Q0lTNktUU0t4OThBd29PRGhidW5sMnB6c2UtRGx0RVdSRmhxZUpKS3hiQkl4aU5lRUgtVFZ2VE9VMjMyNWRn?oc=5",
+   "outlet": "NJ.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:47:00.000Z",
+   "first_seen_at": "2026-12-05T00:00:46.651Z",
+   "sources": [
+    {
+     "outlet": "NJ.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2c0T0lrWUIzRGFUUExYQXQ4ZkdHVk5tR1EyblBzWTdYUk1Pa0lJV09UeUVDMFRfa2dDQ1B1dzJVSGQ2akQ2bEU5UTlfS2lmVVZSSThMQ2tzZXNnMGJObFVHZ3lLRVctcTdDWi1JY1ppNG90Q0lTNktUU0t4OThBd29PRGhidW5sMnB6c2UtRGx0RVdSRmhxZUpKS3hiQkl4aU5lRUgtVFZ2VE9VMjMyNWRn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "eb0e612b54d345ed",
    "type": "entered",
    "player": "Michael Clayton",
    "position": "CB",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Rutgers Football CB Michael Clayton set to enter the Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPazhKeEhKSnN2MmtvNXNZc1luZm91d1VDdlJneGRid2JuZmFPTlJnOGRqVTF0UG4wbXNtbFRwTkdrVnVxTFdHWmlUZ3p5WGtzaFVIQm4xUG52TWNDcWlISDdQZUhORmluRTNkMUhIaEg0Z01PajNvZEJnRTBVV3hZWGNqRjFvZjc5dUpqaF93RUk2cVRMUWpKZDFsaUgzR0NCWEpHbDFNSk02N2M1R285bw?oc=5",
    "outlet": "On3",
@@ -20,6 +103,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPazhKeEhKSnN2MmtvNXNZc1luZm91d1VDdlJneGRid2JuZmFPTlJnOGRqVTF0UG4wbXNtbFRwTkdrVnVxTFdHWmlUZ3p5WGtzaFVIQm4xUG52TWNDcWlISDdQZUhORmluRTNkMUhIaEg0Z01PajNvZEJnRTBVV3hZWGNqRjFvZjc5dUpqaF93RUk2cVRMUWpKZDFsaUgzR0NCWEpHbDFNSk02N2M1R285bw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/sites/the-knight-report/news/rutgers-football-michael-clayton-set-to-enter-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -1281,6 +1369,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/florida-international/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/indiana/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
      "source": "Perplexity Search"
     }
    ]
@@ -4863,6 +4956,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSnlLRUVndnpiZEZ0M2tRa0dMS3VzejdzdWVJb0sxSnRuVy1EeGt3R3JyYmFUeXZFWEpjQktiLXZobTdBSUVDZklTb1pMaFhfYnRLWURLNk8tXzlkb1NTcnF6STF3MVphTnBkWWpveldTWm1vc3hKTkU4a0I0aDEtNmVhUFgydnZ2VU5fZEMxVnpqTDg0aF9mMXZRNFl5clZtRm42S0dyaEJ5dVVDRTczUmMtZUtWU0pxOXU1ekdIREFuZnR5OUJuOTFFNA?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/auburn-running-back-hits-transfer-010120758.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -9311,6 +9409,11 @@
     {
      "outlet": "aol.com",
      "url": "https://www.aol.com/articles/florida-dismissal-echoed-kiyomi-mcmiller-101152000.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "app.com",
+     "url": "https://www.app.com/story/sports/college/rutgers/2026/12/04/nj-kiyomi-mcmiller-rutgers-florida-locker-room-parking-lot-teammate-altercations-college-basketball/93074043007/",
      "source": "Perplexity Search"
     }
    ]
@@ -18273,94 +18376,6 @@
     "jersey": "35",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5290501.png",
     "url": "https://www.espn.com/college-football/player/_/id/5290501/eliyjah-caldwell"
-   }
-  },
-  {
-   "key": "e5ca1d808ae4b8f4",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Simpson, Rainer set to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFFhdXl5QUJ4aXpFZUVxaEI1NXYxS2Z0TnMxa3dBeGRlRzgwMlJyNEstSmMwajNpNUt1d25fb1NVaXZMdkdjVlF6ZEtPOTA5MG8tOW4wRjF3NHpCbldrVzBtQnBWbWhxbmh4WmxYMDcya3lhLTl3ck5nS1I1ZzNyeUtzanI1clRqeUtGdUpyZw?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T21:08:02.000Z",
-   "first_seen_at": "2026-12-01T23:27:13.840Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFFhdXl5QUJ4aXpFZUVxaEI1NXYxS2Z0TnMxa3dBeGRlRzgwMlJyNEstSmMwajNpNUt1d25fb1NVaXZMdkdjVlF6ZEtPOTA5MG8tOW4wRjF3NHpCbldrVzBtQnBWbWhxbmh4WmxYMDcya3lhLTl3ck5nS1I1ZzNyeUtzanI1clRqeUtGdUpyZw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d89604fbef09bdf8",
-   "type": "committed",
-   "player": "Blake Roskopf",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former Washington commit Top247 QB Blake Roskopf commits to UNC on eve of Signing Day",
-   "url": "https://247sports.com/article/quarterback-blake-roskopf-commit-unc-signing-day-292605408/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T23:27:13.840Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/article/quarterback-blake-roskopf-commit-unc-signing-day-292605408/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmFqLTB0Q1psNGk3Z0hPSjdOMnVfZDJzQWV6UmcySTg2OTZWRjBqS2NOejFSb0JOUFdvd0JZb09HbU1rak5oNmhHQzIyVVl6ckYtdy05Z3dYQlQ3VXRfOEFzRWFTMHNLV0otSFNfQlhSMzJWa2c1OTI5VTVURGpDQVNFVnV6MUZSYXpxUHVQcHBVRGlOSkZiekdDSWFwUHpJSThxVXFNOA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "259f0a2aab78ff77",
-   "type": "news",
-   "player": "Matt Campbell",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "5 Penn State players on transfer watch after Year 1 of the Matt Campbell experience",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVMzdC1pMExjNXdBemNoUTVpcGN4R2tIUFRfV3Jaa1JCZHFMTXdNVXFOa29mQUpYanRnanE3UUUtczFMVDIxbWE4TjFIRDd4NE03Rk5jNzFuUzVUSFliSndMa2pBX0dKd001VHdPRHVyX3RfbUZsRkpDTU5rQ1BnSE9ySk1IOUpkQUE5RGxmWUVjZXBSb2E2YVQ0bUxfdDlIZ3l5WTJfX2I1c1dCVmI0R0J3?oc=5",
-   "outlet": "Victory Bell Rings",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T22:35:56.000Z",
-   "first_seen_at": "2026-12-01T23:27:13.840Z",
-   "sources": [
-    {
-     "outlet": "Victory Bell Rings",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVMzdC1pMExjNXdBemNoUTVpcGN4R2tIUFRfV3Jaa1JCZHFMTXdNVXFOa29mQUpYanRnanE3UUUtczFMVDIxbWE4TjFIRDd4NE03Rk5jNzFuUzVUSFliSndMa2pBX0dKd001VHdPRHVyX3RfbUZsRkpDTU5rQ1BnSE9ySk1IOUpkQUE5RGxmWUVjZXBSb2E2YVQ0bUxfdDlIZ3l5WTJfX2I1c1dCVmI0R0J3?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "2229623",
-    "name": "Matt Campbell",
-    "team": "Ursinus Bears",
-    "team_short": "Ursinus",
-    "abbr": "URSN",
-    "color": "#98012e",
-    "alt": "#fcb034",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2667.png",
-    "pos": "RB",
-    "jersey": "38",
-    "headshot": null,
-    "url": "https://www.espn.com/college-football/player/_/id/2229623/matt-campbell"
    }
   }
  ]
