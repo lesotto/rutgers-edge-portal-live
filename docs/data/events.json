@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "7d04194b266e87a5",
+   "type": "news",
+   "player": "Great Person",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Arizona State Losing ‘Great Person and Player’ to Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-losing-great-person-player-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:50:46.699Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-losing-great-person-player-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "1d467d0ad410f1fd",
    "type": "rumor",
    "player": null,
@@ -5677,6 +5700,11 @@
      "outlet": "@grimaldi.tv",
      "url": "https://bsky.app/profile/grimaldi.tv/post/3n3v4xgltub2d",
      "source": "Bluesky"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdENSSXJDNHBtTzBhT1JiR0g4T2M4V3RUcUhISkRyVThKNlYtUmpZUUNJOVljdU1CZGhFVVJBZjA4a191V2l2TU9OOVJGQWxRemg0anRxc0F5NGF1Q1UwVkcxa2k3eUhUcHdOUkFzZTd0SkxfMEJEcm16a1hSS2JFNXFDanRRc1JTTjlWVm5KakF4UnRkeXZrTUNmd0JoQ2k2TjRQN182Uk5JY0U1WFdRcHlBZUhpZGJObHc?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18411,34 +18439,6 @@
      "outlet": "ESPN",
      "url": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
      "source": "ESPN News"
-    }
-   ]
-  },
-  {
-   "key": "3136c5b93f13757e",
-   "type": "committed",
-   "player": null,
-   "position": "S",
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Rutgers football lands commitment from grandson of program's former head coach",
-   "url": "https://www.app.com/story/sports/college/rutgers/2026/12/01/rutgers-football-lands-commitment-from-recruit-with-family-tie-to-program/93035483007/",
-   "outlet": "app.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T00:37:14.023Z",
-   "sources": [
-    {
-     "outlet": "app.com",
-     "url": "https://www.app.com/story/sports/college/rutgers/2026/12/01/rutgers-football-lands-commitment-from-recruit-with-family-tie-to-program/93035483007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "mycentraljersey.com",
-     "url": "https://www.mycentraljersey.com/story/sports/college/rutgers/2026/12/01/rutgers-football-lands-commitment-from-recruit-with-family-tie-to-program/93035483007/",
-     "source": "Perplexity Search"
     }
    ]
   }
