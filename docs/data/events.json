@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "662bec360730c5b0",
+   "type": "entered",
+   "player": "Nick Oliveira",
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Football OL Nick Oliveira set to enter the Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObkFGNWh5TS1sOXFQTldxelhtbmI4WENoOGtYOUJyOGFhSWZ1alVLRXlvRlJHMHZmQkE1VUdnVUVVSzUwa3F0ZmdwR3FCQzAwWTMtbnVBdGNKVUo4VThoZ2dXUXAtWE5SV3FMQnVGTkE4NkZwZDBscE9nWWE0TmJjQy0zdG5yOXpKeGN4T0lsdkY0RnFQdUp5Z0dsSXNzTW9YVUVvdmU5Y3hHUlhKRzZUTzVyaWFYVjQ?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:34:49.000Z",
+   "first_seen_at": "2026-12-05T00:40:46.320Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObkFGNWh5TS1sOXFQTldxelhtbmI4WENoOGtYOUJyOGFhSWZ1alVLRXlvRlJHMHZmQkE1VUdnVUVVSzUwa3F0ZmdwR3FCQzAwWTMtbnVBdGNKVUo4VThoZ2dXUXAtWE5SV3FMQnVGTkE4NkZwZDBscE9nWWE0TmJjQy0zdG5yOXpKeGN4T0lsdkY0RnFQdUp5Z0dsSXNzTW9YVUVvdmU5Y3hHUlhKRzZUTzVyaWFYVjQ?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5075539",
+    "name": "Nick Oliveira",
+    "team": "Rutgers Scarlet Knights",
+    "team_short": "Rutgers",
+    "abbr": "RUTG",
+    "color": "#ce0e2d",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+    "pos": "OL",
+    "jersey": "55",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5075539.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5075539/nick-oliveira"
+   }
+  },
+  {
    "key": "6370eef834c9863b",
    "type": "news",
    "player": null,
@@ -228,6 +265,11 @@
     {
      "outlet": "on3.com",
      "url": "https://www.on3.com/sites/the-knight-report/news/rutgers-football-michael-clayton-set-to-enter-transfer-portal/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "wisevoter.com",
+     "url": "https://wisevoter.com/world/us/2026/12/05/michael-clayton-enters-ncaa-transfer-portal",
      "source": "Perplexity Search"
     }
    ],
@@ -1114,6 +1156,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdnlFWV90ajl4WnhoWmIxVGxlZHdGRjZfSkhWdmVPd09vTU5yZDNrWVpza3N2amFsSDNRb3UyaE1SaUx4ZHM4R3UwRlBId0ZrVmhhVzIwc3dzZElFa2JaUVFkOUJqQkZveU1LSVhHZWx0c0hhQ3d0ZWxPR3pVZ3pVRERXSl94V2c5WmxlVl9HUzEtdkd0WFpBeHlRZnNkcGR6Mmt4SGxNUE9xTlQ2YmdmVXFvc0RJRlNVaTlTYnVMQWthbHY2ekp5Yko2OHByemlTMWxSX3VHbDV6TUZzU3FFUFJwdVQ2R1FpVURheDR5ZzBLdE81?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTXhVY2lRZm9sbVg0cVExRmdYNnBhZ3ZzSFJkMGlrTGc0VmpWcERiSG5ZWERMY2k1YXVCdC1KREZrbEtaY2VVNHhMMmlrUVpobkM0cWJCNUZhajBuUTJ4WkpFbllYRkFXM09WR1pfZWRLVHhmeGJfX3RrUkktOXg5YTJtTGtxd2ZxUkd5T2I2dXgxNVByWGlDQjh5RU1Qam5veGRCQWhZVXFyOXhuNmZ6UjlUdWphTFZiel85dUl2TmI5TGZKOUZfd0NDZWY4VVE?oc=5",
      "source": "Google News"
     }
    ]
@@ -2719,6 +2766,11 @@
     {
      "outlet": "gadget.qoo10.co.id",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbG1ROFJxcWxpUTRTellqaFF0TWdncTNXbWxKZ0xaa3huVm5Ya3RJRlU3UkRTeXgzRVNnbHJLZmxUNnFLNlNVNHo5OC0wUUNmQkluR2RiejZnTzJ2VWpUdDJrRFZqWHl1cnV2SEhWam00TFRRT0J4dkxOZi1HV18zS3pRX0lkRVU?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc3FNSzFvTDFBSkRQTmpsSnBUa29mWDl0NlJ6RGFvNVlsU2RLX1hsZXV4aVJFdlVkLTZyT3BadVQtX2g4NFhUa21adE9EelpwSk5YWWhEWU51OFd6Q2pjeWE5ZFB4QjBxaE9JZTN3WGlFekl5dURMeHg3eHBlc05MUFA1Z3B3VmoxN01OWWtLY1Z2TXBoQ1FmNlVKcFVielhXblYwMjQwT2lzSi1zdzk1S3ZBUjRsdDBsWEJBM2lYSjkxc3AwbGdoNmFEVjhpSkNxOXl6Rg?oc=5",
      "source": "Google News"
     }
    ],
@@ -6622,6 +6674,11 @@
      "outlet": "al.com",
      "url": "https://www.al.com/auburnfootball/2026/12/auburn-running-back-enters-the-transfer-portal-after-one-season-on-the-plains.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEtnajcxbWZFSmd4ODFZVHRhaHFpa3FwMS1ORzltNG9uQkVRUXRpekE3Rk82WEhvZndXWURBX0trdHllRzg0a2ttODl5YU8yZ05TVTRtcnZObWZUTHdKOEk1VFpXLWZMbHJpNVRGS1FLZ29pRTI3akF3d0RsTHZmOW1aT1UzYS16NnQ1bzRZcTFIdjJwc0NzeUt4bXFwejhTeDRZ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18372,29 +18429,6 @@
      "outlet": "columbiatribune.com",
      "url": "https://www.columbiatribune.com/story/sports/college/clemson/football/2026/12/01/clemson-football-tae-harris-transfer-portal-georgia-tech/93037629007/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "883037e0b73f5eb6",
-   "type": "news",
-   "player": "Sends Thoughtful Message",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ohio State’s Jordyn Woods Sends Thoughtful Message on Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMDFrYU1pTG0yY3YybEVjVXF0RFR1RFFkRWtRT3ZXcXd1MTh0N2tsSWxPUUxWN1d5anhMNGtXLU1JWEZ4ZDVnWUFVMzhETmplOGN1R044Rmh1bG5rdDUyTmlxVlNCaVMxdXRTaXA1WDM1OGVYWkctQ3dzRDI1TWVYQjlwanhiU0t3TlpnNnM2c1M3cWg5Vmd5eEhRSQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T22:18:22.000Z",
-   "first_seen_at": "2026-12-01T23:47:13.546Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMDFrYU1pTG0yY3YybEVjVXF0RFR1RFFkRWtRT3ZXcXd1MTh0N2tsSWxPUUxWN1d5anhMNGtXLU1JWEZ4ZDVnWUFVMzhETmplOGN1R044Rmh1bG5rdDUyTmlxVlNCaVMxdXRTaXA1WDM1OGVYWkctQ3dzRDI1TWVYQjlwanhiU0t3TlpnNnM2c1M3cWg5Vmd5eEhRSQ?oc=5",
-     "source": "Google News"
     }
    ]
   }
