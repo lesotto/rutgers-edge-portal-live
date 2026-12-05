@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "a4bddb8ee01ed2ab",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida Gators Football Transfer Portal Tracker",
+   "url": "https://www.wruf.com/headlines/2026/12/05/2026-florida-gators-football-transfer-portal-tracker/",
+   "outlet": "wruf.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T23:51:38.094Z",
+   "sources": [
+    {
+     "outlet": "wruf.com",
+     "url": "https://www.wruf.com/headlines/2026/12/05/2026-florida-gators-football-transfer-portal-tracker/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "5c6d23266842919f",
+   "type": "entered",
+   "player": "Sneaker Shop Talk",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "December 4, 2026 - Sneaker Shop Talk",
+   "url": "https://sneakershoptalk.com/2026/12/04/",
+   "outlet": "sneakershoptalk.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T23:51:38.094Z",
+   "sources": [
+    {
+     "outlet": "sneakershoptalk.com",
+     "url": "https://sneakershoptalk.com/2026/12/04/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "703bf5104aab790f",
    "type": "entered",
    "player": "Antione Jackson",
@@ -18594,57 +18640,6 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/florida-gators/florida-losing-4-star-wr-transfer-portal-1-year/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "95db7e0d0767d2c6",
-   "type": "news",
-   "player": "North Carolina FCS",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "North Carolina FCS Football Transfer Portal Tracker (2027)",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMzREQnpMa0x5aHVtNlgxbWdoVlNHenhkWF82dDJTcHc5Z0JoSExIYzEwUFVpN3drNGk0ZkVXMkRZcU94Y3Q0TWNHT3dFMG1KZjN3SVo5SWlxSGZtOGRmZXctbmlmNXA3cmxhU0NfdFExTmVfVXZlM3VBN1dQRXh2MjVR?oc=5",
-   "outlet": "NC Football News",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T20:32:20.000Z",
-   "first_seen_at": "2026-12-02T20:48:07.184Z",
-   "sources": [
-    {
-     "outlet": "NC Football News",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMzREQnpMa0x5aHVtNlgxbWdoVlNHenhkWF82dDJTcHc5Z0JoSExIYzEwUFVpN3drNGk0ZkVXMkRZcU94Y3Q0TWNHT3dFMG1KZjN3SVo5SWlxSGZtOGRmZXctbmlmNXA3cmxhU0NfdFExTmVfVXZlM3VBN1dQRXh2MjVR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "ncfootballnews.com",
-     "url": "https://ncfootballnews.com/north-carolina-fcs-football-transfer-portal-2027-kamerin-mcdowell-moore-tre-yanez/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "3677b7c80fdb54cc",
-   "type": "committed",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Texas Flips Oklahoma Football Commit Sparking Transfer Rumors On Starting Running Back",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3UzZy1OYWxCWGE0Z3NXYjNWNEJxOVFkaUUwbFdwTHJOT0hldkdhejR0cVVIZ2hNXzFpMzUxaEVaek1FUi1jRlJBZjkwUlE4UnNSdWZLbjV2b0N4UmFzWUw0OVpMVXBENGM3a2J2Um5xc2xjSGxTLUFGN0FnejVyOWZCVHZUdzhFMW9GSVgydjNSTk1oV3Nr?oc=5",
-   "outlet": "BroBible",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T19:55:59.000Z",
-   "first_seen_at": "2026-12-02T20:48:07.184Z",
-   "sources": [
-    {
-     "outlet": "BroBible",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3UzZy1OYWxCWGE0Z3NXYjNWNEJxOVFkaUUwbFdwTHJOT0hldkdhejR0cVVIZ2hNXzFpMzUxaEVaek1FUi1jRlJBZjkwUlE4UnNSdWZLbjV2b0N4UmFzWUw0OVpMVXBENGM3a2J2Um5xc2xjSGxTLUFGN0FnejVyOWZCVHZUdzhFMW9GSVgydjNSTk1oV3Nr?oc=5",
-     "source": "Google News"
     }
    ]
   }
