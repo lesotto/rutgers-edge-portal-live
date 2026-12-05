@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "6dce97197dbe59a7",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State Withdraws From Bowl Consideration, Ending 8-4 Season",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONHBxTnpsVm1uMzh3OHhQcFUtMzItUnhLTEFZM0VjMTBpdmE0WXFCdEVVUHBwdFZiVlEzWXlxMkZhTWZ3NGpTRWFQNlBCTmdfdXlZZVJNRG50NkJuOFBPdk00QnN5UFV4emJwUmRrcmNqY0F5Sm1Ma3VKbmRWRWZCZXVJdzhyZV9hd2JDQXB1Yw?oc=5",
+   "outlet": "The Eastern Herald",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T10:37:33.000Z",
+   "first_seen_at": "2026-12-05T10:41:10.629Z",
+   "sources": [
+    {
+     "outlet": "The Eastern Herald",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONHBxTnpsVm1uMzh3OHhQcFUtMzItUnhLTEFZM0VjMTBpdmE0WXFCdEVVUHBwdFZiVlEzWXlxMkZhTWZ3NGpTRWFQNlBCTmdfdXlZZVJNRG50NkJuOFBPdk00QnN5UFV4emJwUmRrcmNqY0F5Sm1Ma3VKbmRWRWZCZXVJdzhyZV9hd2JDQXB1Yw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "a497477f507a6f7a",
    "type": "entered",
    "player": "Michael Clayton",
@@ -2534,7 +2557,7 @@
    "player": "Bad Mark",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "“This is a Mistake and a Bad Mark on College Football”: Ohio State Fans are Furious as Buckeyes Withdraw from Bowl Games",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVk1JQk1OX01INVM5VElqWjZfNW1JVmJGOWE4cUI3aW1sYXdoNEFPdV9Tc2ZYeDRPX0tiZ1FkX3JVd3I0OWlIM0xSLW5zQ3M2NURFQ0ptRVRFZ1NITFVSQTh0QzEzNFI4a3JsYkl6MTNmQy1ybjA1WlNqOHNUUWZpODNUeUxTc3JZbE1OSVV2V3NUZmNWM2tKcFJoQUI5U0xUZjgtbGU3MWNWbHR6YXc?oc=5",
    "outlet": "College Sports Network",
@@ -2547,6 +2570,11 @@
     {
      "outlet": "College Sports Network",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVk1JQk1OX01INVM5VElqWjZfNW1JVmJGOWE4cUI3aW1sYXdoNEFPdV9Tc2ZYeDRPX0tiZ1FkX3JVd3I0OWlIM0xSLW5zQ3M2NURFQ0ptRVRFZ1NITFVSQTh0QzEzNFI4a3JsYkl6MTNmQy1ybjA1WlNqOHNUUWZpODNUeUxTc3JZbE1OSVV2V3NUZmNWM2tKcFJoQUI5U0xUZjgtbGU3MWNWbHR6YXc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVzZNZHJMNFFiel9nUDZhWWJRSGtPM1A0QUp4VThZR2lHTlBBYlhEZVl1M1dTNXktYkVnQ0lFQTg1elNJM3hWcV84ZXZpOFYwS01RQlRiOXNROG5zbXdvUmRGWk5SUFgwLXptbnI5MHdZTHppd3Znb2FWeWNHemVKVEFPV3dsMXdxSWtUQzI2WFJZb0g1d0czTW1JZ2NLZk1D?oc=5",
      "source": "Google News"
     }
    ]
@@ -18560,29 +18588,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5150125.png",
     "url": "https://www.espn.com/college-football/player/_/id/5150125/brandon-tullis"
    }
-  },
-  {
-   "key": "1645281276606d69",
-   "type": "entered",
-   "player": "Bryton Niu",
-   "position": "TE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "TE Bryton Niu (Utah Tech) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Utah Tech",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:07:34.699Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
   }
  ]
 }
