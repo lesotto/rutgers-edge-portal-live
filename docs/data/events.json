@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "72268da496b0247c",
+   "type": "rumor",
+   "player": "Pass On",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Wisconsin Football Transfer Portal Targets: Who to Chase, Who to Pass On",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0VxM1l2dXpTeXlKUWJEa2hMVFNIVGRVU2R6S29aTktwQnEyZEhNVWc0QmotWFNzcHBGWVdWMVdkMFN0cUtoa25pUExjUnFtVnRKem1ONFYtM0Zsc3QtTWluSDdMMzNDeExKU193VGVOTXZXd0RZb3pacmNodFJXb2tGMW8xamdqeVl2dlZ1YXhYTWhlV3NHd0pWaDJQRmNra0dUT0ZocUhjdlVSMGZzd1NfNTFNVzg?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T12:00:03.000Z",
+   "first_seen_at": "2026-12-05T13:41:10.783Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0VxM1l2dXpTeXlKUWJEa2hMVFNIVGRVU2R6S29aTktwQnEyZEhNVWc0QmotWFNzcHBGWVdWMVdkMFN0cUtoa25pUExjUnFtVnRKem1ONFYtM0Zsc3QtTWluSDdMMzNDeExKU193VGVOTXZXd0RZb3pacmNodFJXb2tGMW8xamdqeVl2dlZ1YXhYTWhlV3NHd0pWaDJQRmNra0dUT0ZocUhjdlVSMGZzd1NfNTFNVzg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "d4ab85dac277890e",
    "type": "news",
    "player": null,
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Rutgers football sees 1st pair of transfer portal departures of offseason",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2c0T0lrWUIzRGFUUExYQXQ4ZkdHVk5tR1EyblBzWTdYUk1Pa0lJV09UeUVDMFRfa2dDQ1B1dzJVSGQ2akQ2bEU5UTlfS2lmVVZSSThMQ2tzZXNnMGJObFVHZ3lLRVctcTdDWi1JY1ppNG90Q0lTNktUU0t4OThBd29PRGhidW5sMnB6c2UtRGx0RVdSRmhxZUpKS3hiQkl4aU5lRUgtVFZ2VE9VMjMyNWRn?oc=5",
    "outlet": "NJ.com",
@@ -20,6 +43,11 @@
      "outlet": "NJ.com",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2c0T0lrWUIzRGFUUExYQXQ4ZkdHVk5tR1EyblBzWTdYUk1Pa0lJV09UeUVDMFRfa2dDQ1B1dzJVSGQ2akQ2bEU5UTlfS2lmVVZSSThMQ2tzZXNnMGJObFVHZ3lLRVctcTdDWi1JY1ppNG90Q0lTNktUU0t4OThBd29PRGhidW5sMnB6c2UtRGx0RVdSRmhxZUpKS3hiQkl4aU5lRUgtVFZ2VE9VMjMyNWRn?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "nj.com",
+     "url": "https://www.nj.com/rutgersfootball/2026/12/rutgers-football-sees-1st-transfer-portal-departure-of-offseason.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -12730,6 +12758,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOE85bkFkeDZzTnhJSWZYS2U2c0RSU25zdzRXQjkwREJSLVZuLTJWdUpCdnIwcjhqcHdNbVZEeXRGaERSV1ZvM2twa256S2NJcHBDREhma3lzZFRFQ29oTUlxSmt0eXFOVUVWanJ3WERHcjhGWmlLdnUxanFOcUZwRUN1RTBzTnp5T0ctOG9QYjRvem9PZGlNY1ZDRFh2ckwyNml1S1BScDlqZTQ2TXB6UDhXM3VUX2d5Y2NYV0VkMTNodWMyRlRNQ1dOWE1aZVBPUTI2ZTN5V004aWhmRGZiZ1V0TGU?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/boston-college/LongFormArticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18469,43 +18502,6 @@
     "jersey": "28",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5248205.png",
     "url": "https://www.espn.com/college-football/player/_/id/5248205/kenzy-west"
-   }
-  },
-  {
-   "key": "251ffc2b49f76a7e",
-   "type": "entered",
-   "player": "Amontrae Bradford",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "EDGE Amontrae Bradford (Georgia Tech) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Georgia Tech",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:07:34.699Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5146880",
-    "name": "Amontrae Bradford",
-    "team": "Georgia Tech Yellow Jackets",
-    "team_short": "Georgia Tech",
-    "abbr": "GT",
-    "color": "#b3a369",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
-    "pos": "DE",
-    "jersey": "9",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146880.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5146880/amontrae-bradford"
    }
   }
  ]
