@@ -1,12 +1,58 @@
 {
  "events": [
   {
+   "key": "a57ba000c95a88a0",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Hawaii football turns attention to upcoming transfer portal after early signing period",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDB1bURRTmI4NTVXRXB5VzhGM0Z2dWNYVmh5SWJMc3BPZWJiR3F6djhRb2dsb1I1bEl4UU9aY19MbzZyaHZzQjQ0Ql9fN1pfMVVoajhTM3ZBVnFYZm40cHFMTnptcll2WFVEb0dSaFVVXzVWRFNvSlA4ekU2cGdZZGZYVlNXc3RuMHBSYm1xQVZSU3M?oc=5",
+   "outlet": "Yahoo",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T04:49:00.000Z",
+   "first_seen_at": "2026-12-05T17:51:23.441Z",
+   "sources": [
+    {
+     "outlet": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDB1bURRTmI4NTVXRXB5VzhGM0Z2dWNYVmh5SWJMc3BPZWJiR3F6djhRb2dsb1I1bEl4UU9aY19MbzZyaHZzQjQ0Ql9fN1pfMVVoajhTM3ZBVnFYZm40cHFMTnptcll2WFVEb0dSaFVVXzVWRFNvSlA4ekU2cGdZZGZYVlNXc3RuMHBSYm1xQVZSU3M?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "65b77b64b97894ba",
+   "type": "committed",
+   "player": "Don Spillers III",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "'The sky is the absolute limit': Pat Fitzgerald praises Michigan State commit Don Spillers III",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYURHWGpHcE1aZlpwd3A4RkRWSHNsd1BVNXh5M3ZCSFlmUWZROXUzY1FwLXRaV21DTE1tVHJTbk1iRC1ERGwxV3l4bldhR0FsNDR1WUIydlFFT3hmZ3AyVmYtMGptblVWbFNSaDliVlBWbFlHemxMNURPOWNQT0c1TE1TLVhXMmQ2X1RwT080aktDYl82c0NGS1V1a3hYbm5LcElpTGJGdG5CTW1SWUxaZnN5SFZrMDc2OXFmWk00YkF4M2hzTW1SeGN3?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T22:08:41.000Z",
+   "first_seen_at": "2026-12-05T17:51:23.441Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYURHWGpHcE1aZlpwd3A4RkRWSHNsd1BVNXh5M3ZCSFlmUWZROXUzY1FwLXRaV21DTE1tVHJTbk1iRC1ERGwxV3l4bldhR0FsNDR1WUIydlFFT3hmZ3AyVmYtMGptblVWbFNSaDliVlBWbFlHemxMNURPOWNQT0c1TE1TLVhXMmQ2X1RwT080aktDYl82c0NGS1V1a3hYbm5LcElpTGJGdG5CTW1SWUxaZnN5SFZrMDc2OXFmWk00YkF4M2hzTW1SeGN3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "701c61f67382156f",
    "type": "entered",
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Mississippi State Retains Lebby as Smith Enters Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15bFZzSHoxUnAxVnJpa05HdVUzbUcxMUdrdFhacGtjLXFqVmRLZU1zNzBoRFl0U1c1VWR6Y3hrQmdOX1hsSlpCQnZ0alFkLUZzd25jMVlkTURReVl6am9NUVZjZGVvQVFLVkhQUFJjLVFRdVk?oc=5",
    "outlet": "cwibc.co.id",
@@ -19,6 +65,11 @@
     {
      "outlet": "cwibc.co.id",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15bFZzSHoxUnAxVnJpa05HdVUzbUcxMUdrdFhacGtjLXFqVmRLZU1zNzBoRFl0U1c1VWR6Y3hrQmdOX1hsSlpCQnZ0alFkLUZzd25jMVlkTURReVl6am9NUVZjZGVvQVFLVkhQUFJjLVFRdVk?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Peradaban.id",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FaHAzMG1sWHljOUpGZUc1SzNkMjBLRW5PNHd0c0tTZHRoOXhEUHVXR0VlY19yZlF6eTdRbDRtLWVjaHd4d1ZWa2o5b2pSdzBwNWFaY0ZmMmtLTkx3WklwaDdOd285a0lEN3RjYzlkSQ?oc=5",
      "source": "Google News"
     }
    ]
@@ -9497,6 +9548,11 @@
      "outlet": "Fort Worth Star-Telegram",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FTWI1SXhXaHN6LS1ScEdPS3NNVjkzcFQ1NmxILWFINkc3WUgtUG13c0JyS3NUNjBZV3UwVU1lb3QwVjI2bnZuV0ZvbkRmWWFtM2pYdlU3dEdHVm5lclVLQmk4cWJoZS05UVE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Columbus Ledger-Enquirer",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VVnVMVnRXVXBKOGZ2OGZlU3k1aHdfeF8tUlVTOXZqbU14UmpXU0FTRXhXTlhXOXM5TnJrV01NMmc3N3RfcDd4eW1RNTM0aTZSTTFpemtSOEIyNkpmVklQbXYtX04wanYtY0E1bw?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18666,57 +18722,6 @@
      "outlet": "The Daily Gopher",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnd0V2VwSUNiLVA2U3B0eHZybTU2a2NXdm9TRHhXb3FNclByeG5kSllrWjFTcmZaXzhiQzlWZEg0VUtFaW0tNmRYNFpZZUdZY1hkS2ZvUXhhTzFlUVladnc1QWRUQXEwcXZSRFZYOXV1RGFIQkNaTXJlS2htXzdxN01vNzJmUWpCb0tCWXhVWkhkUnl6SXc4aWNZSE1IU0d0M2pDZXppRnRUYVJ6MldDa0ZXUE84UF9FQVE?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "546a81d13571011b",
-   "type": "committed",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "One local standout leaving Lafayette College football as another commits",
-   "url": "https://www.lehighvalleylive.com/sports/2026/12/one-local-standout-leaving-lafayette-college-football-as-another-commits.html",
-   "outlet": "lehighvalleylive.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T16:38:07.292Z",
-   "sources": [
-    {
-     "outlet": "lehighvalleylive.com",
-     "url": "https://www.lehighvalleylive.com/sports/2026/12/one-local-standout-leaving-lafayette-college-football-as-another-commits.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "90574ce8d2bf63f0",
-   "type": "committed",
-   "player": "Preston Torrence Colorado",
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Inside former JUCO WR Preston Torrence's Colorado commitment",
-   "url": "https://247sports.com/college/colorado/article/inside-juco-preston-torrence-colorado-commitment-recruiting-wide-receiver-293743276/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T16:38:07.292Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/colorado/article/inside-juco-preston-torrence-colorado-commitment-recruiting-wide-receiver-293743276/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/colorado/Article/inside-juco-preston-torrence-colorado-commitment-recruiting-wide-receiver-293743276/",
-     "source": "Perplexity Search"
     }
    ]
   }
