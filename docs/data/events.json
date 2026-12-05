@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "6fb80147fd5925bc",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Dan Lanning Lands Commitment From Son of Former NFL Star",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUEVTUlVwYmg4Tm1Yd0pSVG80M0pQVXp0ZG5aZ0k3SU84VDJtMXBEU2NkeWFPZEVnZkNuUXdqZjBjSUdpVGpwaXRmazNTUnpXSkJMZ1ZBNWJqVUxib1RaRm9xcFJTTkdhNll5SmdMdDFKMmpwNENCWjBfNmRscFpxZjQwN0hodGFTUVRkQnRVeWdUUFd3eVJVR2tnaGc5c2s?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T19:30:09.000Z",
+   "first_seen_at": "2026-12-05T09:21:11.171Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUEVTUlVwYmg4Tm1Yd0pSVG80M0pQVXp0ZG5aZ0k3SU84VDJtMXBEU2NkeWFPZEVnZkNuUXdqZjBjSUdpVGpwaXRmazNTUnpXSkJMZ1ZBNWJqVUxib1RaRm9xcFJTTkdhNll5SmdMdDFKMmpwNENCWjBfNmRscFpxZjQwN0hodGFTUVRkQnRVeWdUUFd3eVJVR2tnaGc5c2s?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "7623c72f7e8be8d6",
    "type": "entered",
    "player": "Dre Kirkpatrick Jr.",
@@ -18467,29 +18490,6 @@
    "from": "Missouri Southern State",
    "to": null,
    "published_at": "2026-11-17T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:07:34.699Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "0fec079f4671a219",
-   "type": "entered",
-   "player": "James Koslosky",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB James Koslosky (Henderson State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Henderson State",
-   "to": null,
-   "published_at": "2026-11-16T00:00:00.000Z",
    "first_seen_at": "2026-12-02T05:07:34.699Z",
    "sources": [
     {
