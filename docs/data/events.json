@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "5e5b6b9d46c7fbea",
+   "type": "entered",
+   "player": "Joshua Wood",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Idaho quarterback Joshua Wood to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaUIxdDZLVDg3QUZrdlgzQ1BVZVIyWTMxYjYyUTNCUDBUVUdDcUQ2Q2ZsYUh4WG9SanZVM0lXMkhMN0pJMEZTel93a1YxdHFNNW5BaGgzNk81VG5hVm95NjFqVjI1SWpGbzU3SzBBR1UyV0VxY3dXN0p5aUJqYTU1OVp4aVdqOUgtQTdGaG5DclZlTXVkd1MwdWtQbWVLZw?oc=5",
+   "outlet": "The Spokesman-Review",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:04:00.000Z",
+   "first_seen_at": "2026-12-05T00:20:46.730Z",
+   "sources": [
+    {
+     "outlet": "The Spokesman-Review",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaUIxdDZLVDg3QUZrdlgzQ1BVZVIyWTMxYjYyUTNCUDBUVUdDcUQ2Q2ZsYUh4WG9SanZVM0lXMkhMN0pJMEZTel93a1YxdHFNNW5BaGgzNk81VG5hVm95NjFqVjI1SWpGbzU3SzBBR1UyV0VxY3dXN0p5aUJqYTU1OVp4aVdqOUgtQTdGaG5DclZlTXVkd1MwdWtQbWVLZw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4832830",
+    "name": "Joshua Wood",
+    "team": "Idaho Vandals",
+    "team_short": "Idaho",
+    "abbr": "IDHO",
+    "color": "#000000",
+    "alt": "#8c6e4a",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
+    "pos": "QB",
+    "jersey": "3",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4832830.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4832830/joshua-wood"
+   }
+  },
+  {
+   "key": "29eb0aa6926ee26e",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "College Football Transfer Portal, Bowl Opt-Outs Tracker: Ohio State Opts Out",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmNfSWowYjRkRjRuQzFiRExwVDhYQVNXalBDOXdReWk5aGw0c1FaZVlaajBHcW5uSUt6SkNfQ3BMa1cyX3lRWERweGdOc3pCUTN4d1E3R093bzBQa2hMVjg1TEM2dGFwXzV0RmlHZExCSU1Nd0xETjFMSERYaFppd0Zka2Y2dVZQNzh5Q0FEdGZ4TWZLbmQ1R3EtVUsxcEVWR3pYc0JvblRVd9IBqgFBVV95cUxNY0RkNU84ZC1rNjdPYnNYenUwZUlyaXhad1B2VFVOMFh6ZDdseHBBUEw5R1dJTGxudVNkaUctb0R6ZG1PMjN4bW51R3h3NjVuaVVjRHBiZFE2bnRWbzBWOGwxVy12VUZQX05PbHhrU1EtNmNFNDZIV2JQWVN1UDdQRC1sdzRtWGlZSVl5MXdSeVZmU3I1QlhaT0ZUUXF1V1RWQzhtUnlaMG1jZw?oc=5",
+   "outlet": "FOX Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:01:00.000Z",
+   "first_seen_at": "2026-12-05T00:20:46.730Z",
+   "sources": [
+    {
+     "outlet": "FOX Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmNfSWowYjRkRjRuQzFiRExwVDhYQVNXalBDOXdReWk5aGw0c1FaZVlaajBHcW5uSUt6SkNfQ3BMa1cyX3lRWERweGdOc3pCUTN4d1E3R093bzBQa2hMVjg1TEM2dGFwXzV0RmlHZExCSU1Nd0xETjFMSERYaFppd0Zka2Y2dVZQNzh5Q0FEdGZ4TWZLbmQ1R3EtVUsxcEVWR3pYc0JvblRVd9IBqgFBVV95cUxNY0RkNU84ZC1rNjdPYnNYenUwZUlyaXhad1B2VFVOMFh6ZDdseHBBUEw5R1dJTGxudVNkaUctb0R6ZG1PMjN4bW51R3h3NjVuaVVjRHBiZFE2bnRWbzBWOGwxVy12VUZQX05PbHhrU1EtNmNFNDZIV2JQWVN1UDdQRC1sdzRtWGlZSVl5MXdSeVZmU3I1QlhaT0ZUUXF1V1RWQzhtUnlaMG1jZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "7c488dd28a92c962",
    "type": "entered",
    "player": "De’Myrion Johnson",
@@ -18327,66 +18387,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "1db16122d37b9aa3",
-   "type": "visiting",
-   "player": "Hosts Rutgers",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "No. 19 Indiana Hosts Rutgers on Tuesday",
-   "url": "https://ballexclusives.com/no-19-indiana-hosts-rutgers-on-tuesday/",
-   "outlet": "ballexclusives.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T23:47:13.546Z",
-   "sources": [
-    {
-     "outlet": "ballexclusives.com",
-     "url": "https://ballexclusives.com/no-19-indiana-hosts-rutgers-on-tuesday/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "eb82d9990f11a505",
-   "type": "entered",
-   "player": "Eliyjah Caldwell",
-   "position": "S",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan State S Eliyjah Caldwell to enter transfer portal; What it means & what's next",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0RjOWs0R1ZTcDY1RVR5a3hickMzRk1UX1ROa3RlQ0tYQ0UybnFCTkRNU3c2Zk9aUGtmRENBOHlHRzdtV2pKRlk4WVVJUXIzUzN5ald0a2J6Q3VkaVZpSFEtNFZoSXFiNjBrU2hhVmdVMU9oVU91UXBFbC1fY2x1TXB5SXV0RUVISEVLNjl6b3NOUEhhTVJiQUdMT29zNl8xLUd5d2g0U3BCZW1MRm5KQ2RzN01rTGN3cExJ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T23:17:32.000Z",
-   "first_seen_at": "2026-12-01T23:27:13.840Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0RjOWs0R1ZTcDY1RVR5a3hickMzRk1UX1ROa3RlQ0tYQ0UybnFCTkRNU3c2Zk9aUGtmRENBOHlHRzdtV2pKRlk4WVVJUXIzUzN5ald0a2J6Q3VkaVZpSFEtNFZoSXFiNjBrU2hhVmdVMU9oVU91UXBFbC1fY2x1TXB5SXV0RUVISEVLNjl6b3NOUEhhTVJiQUdMT29zNl8xLUd5d2g0U3BCZW1MRm5KQ2RzN01rTGN3cExJ?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5290501",
-    "name": "Eliyjah Caldwell",
-    "team": "Michigan State Spartans",
-    "team_short": "Michigan St",
-    "abbr": "MSU",
-    "color": "#173f35",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-    "pos": "S",
-    "jersey": "35",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5290501.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5290501/eliyjah-caldwell"
-   }
   }
  ]
 }
