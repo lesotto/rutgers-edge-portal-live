@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "6b27d4b921d95002",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "DefiTuna shutdown: withdraw your funds by December 31",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVpqaVQxaG1XUmNKckdQdVo4ZVViX0RsUC1uTGMwOTMwc0xRN1dHVEs0VHU4RjJqRFdxcmp3ekxERFJBVjdWSk5ZamlQWlpPUXF3Uzg0YUpTNmVTbGI5Rm5rOURnOS0zUC1rTVJsb0htQktObXBpNlJROG5YeHZ0MHo5Ql9tVnNNSEpmU0FRSHI?oc=5",
+   "outlet": "CryptoTicker.io",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T05:34:38.000Z",
+   "first_seen_at": "2026-12-05T06:00:59.068Z",
+   "sources": [
+    {
+     "outlet": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVpqaVQxaG1XUmNKckdQdVo4ZVViX0RsUC1uTGMwOTMwc0xRN1dHVEs0VHU4RjJqRFdxcmp3ekxERFJBVjdWSk5ZamlQWlpPUXF3Uzg0YUpTNmVTbGI5Rm5rOURnOS0zUC1rTVJsb0htQktObXBpNlJROG5YeHZ0MHo5Ql9tVnNNSEpmU0FRSHI?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "4a6a272e58e59c42",
    "type": "news",
    "player": null,
@@ -2862,6 +2885,11 @@
      "outlet": "CBS Sports",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1Yyb3paMmQ4WndMb1pJX2JReXRILXlnVkNCM0R3RTdjeVRoVVRBZExWTW5lY2Fqa0NqTVd0eGR4OXo2MlJiMVRidGFTUXlxUmJ0RTFjZFRZN29CV3A0LUkxNmMzR0hvcFhUcnN2NGZBUlBNQUpqdUNCMnpvd1pFWHlMaGFIcmc4dFhyNXVldE5kUUIyQWtR?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "scoutfly.cbsistatic.com",
+     "url": "https://scoutfly.cbsistatic.com/college-football/news/ncaa-transfer-dashboard-portal-playing-time/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18481,73 +18509,6 @@
     "jersey": "26",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5282571.png",
     "url": "https://www.espn.com/college-football/player/_/id/5282571/makhi-boone"
-   }
-  },
-  {
-   "key": "610f1d213e0890c1",
-   "type": "news",
-   "player": "Jon Sumrall",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Jon Sumrall's first recruiting class with Florida Gators takes major hits with the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY0ZzbThuVTJ1Zk45RzZEa2dmMGRGQ3BMcWRybUcwVXpGLWVXU0h2NXN0bmJjLURGNVMwZWlVeEUwV2VFQ3o1UnRkUmY4UzJUXy1LTzNwOWdQaDdjUklpRVM3U21fcFVKbkJDNEgxNFNWMkZ1OWpxbWNhcTRwbnoxbDlfTkNPWExlZllKSV9oMnUyWDF5QWNzMXhxN1FGYkVwc2Mw?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T17:46:57.000Z",
-   "first_seen_at": "2026-12-02T03:37:13.567Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY0ZzbThuVTJ1Zk45RzZEa2dmMGRGQ3BMcWRybUcwVXpGLWVXU0h2NXN0bmJjLURGNVMwZWlVeEUwV2VFQ3o1UnRkUmY4UzJUXy1LTzNwOWdQaDdjUklpRVM3U21fcFVKbkJDNEgxNFNWMkZ1OWpxbWNhcTRwbnoxbDlfTkNPWExlZllKSV9oMnUyWDF5QWNzMXhxN1FGYkVwc2Mw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Hail Florida Hail",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUWllVU9NLXJCM0JqdUJaM1N0aWxzTFBYaGRTME9PRVRsQmlwM2ZEZnZqZGd3ZWlGTmZsN0Mwb01qelZrQnRPMGNBbk81d0JBcmdSeDBCc3RrZjFZeE80TUVaWmE4cnVkeHppeFlzWlJLYnVFNmcxWUxsZnIzRTRrYTlnVnFlYlBtTXhWNGQ3SUcxN0hfelVaY3hhdXNEVlU1OWRtRW14TjN1YXJmVEd5bjJ6NUFTdGc4bENjYzMtblk5LXJFVUJPVXloNjY?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/florida-jon-sumrall-set-lose-220144283.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "atozsports.com",
-     "url": "https://atozsports.com/college-football/florida-gators-news/florida-gators-may-have-a-big-problem-jon-sumrall-commented-dallas-wilson-bailey-stockton-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2phMDlZdWVaOVhLdEFZYzFJRUdNRjQyLUR0NGgyeTNXN25NSzc5Y21WcmozNlVPbjA3djJiNjQzZUlLQVNkekNZemRBSFJER01rcVdrYWZzZzJxNXJhZ1g1REVyQmRzQ18wTktndVR4ZllYaE85d0ZMN0JhV1ZMVkNKVDI2eEZra2c3X19DV2t6ODk1Ni1tWTdR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "roundtable.io",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXZ0bnlxb1gyWkF4RkhmMzI3WHdDQS1OZ2NzTENpNGxLOUVYN0lvWnlaTHBoajRfbEc0TVJLRVVURUpKVkxLQmlTdEtuUUtrSThGTHlISHM4Rml6VDB1SmRpbDljRmw4YnllZEVjck9Sai1aWGZYNEllc2lROWV5c0phaHRFTnQ1dU5ZV182MkRGUUlMZDJPd1pYdlZDRGR5elZzVkY1SlVzQ3NmSFZHRVhKYlg3bnM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX1QwcWVPUHVJN0lHMzNwOGwyWGtPUnNWaDQ2WUNjNVpsbjNSMUdNQ2lGTUtrRE5xRzRJcXhOMTN0d1ludXhpV0dEZTFPNDBtR0VFbjVLME1aSVdwMFdpeTJLQjBSM3Jyb3VWOVZfSm5BbEwycGtScE1iRFhUYmJsblZoWjNvTS1Uc3hjSDRjRmFMT0RqT28xcHFIeUNBYXViRkE?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "129643",
-    "name": "Jon Sumrall",
-    "team": "Kentucky Wildcats",
-    "team_short": "Kentucky",
-    "abbr": "UK",
-    "color": "#0033a0",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-    "pos": "LB",
-    "jersey": "44 ",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/129643.png",
-    "url": "https://www.espn.com/college-football/player/_/id/129643/jon-sumrall"
    }
   }
  ]
