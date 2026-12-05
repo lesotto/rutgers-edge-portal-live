@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "1cc62ec96b11db29",
+   "type": "entered",
+   "player": "Serious Stinyard",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kansas State CB Serious Stinyard to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYy0zaTJZNTJWbDZWbEswMk5ka3FMOExLWHZnalJFZWNjUmVBRk52YTE4SkhVYzk0ZkVGREo4MnBCdjE3UURVSjRuVlR1T1Q5OXVwR1dpQ3VfVmQ3c0cwNmhKdThLSFFKY1pSeTFfRmpRaHBkZ1VzVDJWTzhnblN0SGlSMjhhS2VzVE8tZXVRTkhTT3JtUEIzaG1CczhXR3RkWVY1ZFdyVFN2UlVhd3kzcTg0TWxQNm1tTExtM1BjcU92R3Ji?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T20:45:01.000Z",
+   "first_seen_at": "2026-12-05T22:51:37.956Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYy0zaTJZNTJWbDZWbEswMk5ka3FMOExLWHZnalJFZWNjUmVBRk52YTE4SkhVYzk0ZkVGREo4MnBCdjE3UURVSjRuVlR1T1Q5OXVwR1dpQ3VfVmQ3c0cwNmhKdThLSFFKY1pSeTFfRmpRaHBkZ1VzVDJWTzhnblN0SGlSMjhhS2VzVE8tZXVRTkhTT3JtUEIzaG1CczhXR3RkWVY1ZFdyVFN2UlVhd3kzcTg0TWxQNm1tTExtM1BjcU92R3Ji?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5214516",
+    "name": "Serious Stinyard",
+    "team": "Kansas State Wildcats",
+    "team_short": "Kansas St",
+    "abbr": "KSU",
+    "color": "#330a57",
+    "alt": "#e2e3e4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
+    "pos": "CB",
+    "jersey": "12",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5214516.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5214516/serious-stinyard"
+   }
+  },
+  {
+   "key": "9eb62cd41137d4f1",
+   "type": "entered",
+   "player": "Great Person",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Arizona State Losing ‘Great Person and Player’ to Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-losing-great-person-player-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T22:51:37.956Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-losing-great-person-player-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "f30a4c1dba7a7ff0",
    "type": "entered",
    "player": null,
@@ -18453,6 +18513,11 @@
      "outlet": "wruf.com",
      "url": "https://www.wruf.com/headlines/2026/12/02/2026-florida-gators-football-transfer-portal-tracker/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "wruf.com",
+     "url": "https://www.wruf.com/headlines/2026/12/05/2026-florida-gators-football-transfer-portal-tracker/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18536,101 +18601,6 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWlNxV0Z5RWlWREI3S0gyZklWaEo1bG85UEpaV1JhSmRmZ3ptcGFVN2x2RTM1SHBBNk04b3ZkeXFUOFJWRTdZeVRqdDk1dUF2d1hUU1FDVTgzUHpFb2o5NzNKNkxES0tMYi1sWGpJWFpYZThQRlBiWHgyYlZKQmZmMFdvbHB2ZFdLaWRqelBQUTRzT1J5QldjQVdtai11QQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "58906baa60814d11",
-   "type": "entered",
-   "player": "Kendall Guervil",
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Florida DL Kendall Guervil plans to enter NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM3JsLTdITGliZUNYYVZMVG9LcjRVR1JzSkhuN1RfektSRjFURVRRSFJpOVpYWHFmdmljU1hQdEVEZVE1Mk9sY2xENm5DQkR5SWpIaUJwS3ZDZmdUQzBldTFRbmZubkNramU4UFRwbm0yX3lSNjBKTG1UTnpQaEQzaDlqVWJqM3oyMXgwWTJKYnhMQQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T19:24:52.000Z",
-   "first_seen_at": "2026-12-02T19:58:07.393Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM3JsLTdITGliZUNYYVZMVG9LcjRVR1JzSkhuN1RfektSRjFURVRRSFJpOVpYWHFmdmljU1hQdEVEZVE1Mk9sY2xENm5DQkR5SWpIaUJwS3ZDZmdUQzBldTFRbmZubkNramU4UFRwbm0yX3lSNjBKTG1UTnpQaEQzaDlqVWJqM3oyMXgwWTJKYnhMQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmJXeGZpOFFxMXdiZGNHZGRyVHhVYnJXR2w0aVJnX2FMS0JjOFl2TmxvS1BQTTM2Y3JtZzUzandtTVY1LUdRYWtCUEZMR0tLSC1admJHbHI5ZkxLbVA0VFhMLWI3Tk5fUDhoVWNkWTl6YTg0cWhLTHBkRmx3Q2hvbzZMNTQyVnNNN0E2cEc1d21OaTJETFVrQ2tlaHRMSVVQRld2SmZrZnplS2g4YmhFM1VsX1NpbFhOa2c?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbWcySDM1Z0NoQUo0Nzc4RTJ5NEdqOEVsWktlVWE0eTRFVkR2X0Z6X25zLUdMbVdyS2FKRW5FUTkzdXhBMVc0aUhFam9NeWJkVlBybW5QdlBxdXAyODdibmRqQUJaYTJCSERILWVOQ3NIeERKeEFsckFOLTJRTmdOS1ZRcXBKODVUR0pqUjZoOUFKN0d2eGg5QTRqZThCM0ZZUmRvd240Y21hU3lvWWc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORGZ0ejRzeGJDaFpsWGNwLXRaZm1FaWJpXzlZRDdaOTgxcUl4N0V4NzZqU3pQZHZVZlFiRGpvYVdZNDR2a3U5Mm9BMXNIYlkyQlRTbnVfUEtzclFYYjdyQ3dNWDhrdTFYbnpJSl85TG9WYmhMYVpEaDh4NWloT1UtMktrUElfSFZiNDUyMnZ4UHpNakJTbXludHN3T2o5OERXLUNrc0dKYUV0QmdndGVzeG9uWkZOU2ZT?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcmlFSDlHcWcxR1R3QlYzRTlxbUZsRm9KM29JNk9LVzRtLU5vc2tPZ2VPME5XcF9zd1hpNW9rMkhjUGdYZzY5X01ESDdsemthYU04MUcwb2hUZUJwaVVEaEh4dUVVcGhYc056U3ZQQTJYM3YwLV9QWEhrMll2M2F6UGZmSHZGeXN5WHpYcVZjNjNLaUJVNnJwYzgySmFaLU1pTGZkdVBDQVFRX3cySlJIZV9weXk5cllTS0xUOVNQS1prdw?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5209354",
-    "name": "Kendall Guervil",
-    "team": "Florida Gators",
-    "team_short": "Florida",
-    "abbr": "FLA",
-    "color": "#0021a5",
-    "alt": "#fa4616",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-    "pos": "DL",
-    "jersey": "94",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5209354.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5209354/kendall-guervil"
-   }
-  },
-  {
-   "key": "a3258e14aa10cb49",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Purdue football transfer portal tracker",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNXRYeGlTRy12anowMExfcUc4b3JKSFZfUFdkSU1iWjRnTnEtLU5PcjNzSHUzN2s5VXhxUUxOYWdrbXdLS0ZiY1VPSGdWSmVHRTZzTm96Nzk4QzByZEt1Y0dQV1NDOXdmaHhwWXI3WExpdVZTVFNzTHJMcjVjeDRsWlAtZjA0QWlwMllRdFVldEFQVWI3Q1dPZTRwVUJibkJtY2s0ZlQyTk5OYmZTYzFvLXRGRWNKc0x1cXloZWdVb01IYkFqWGRqeVZxLURPTW5zOUlwSQ?oc=5",
-   "outlet": "Journal & Courier",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T19:19:00.000Z",
-   "first_seen_at": "2026-12-02T19:58:07.393Z",
-   "sources": [
-    {
-     "outlet": "Journal & Courier",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNXRYeGlTRy12anowMExfcUc4b3JKSFZfUFdkSU1iWjRnTnEtLU5PcjNzSHUzN2s5VXhxUUxOYWdrbXdLS0ZiY1VPSGdWSmVHRTZzTm96Nzk4QzByZEt1Y0dQV1NDOXdmaHhwWXI3WExpdVZTVFNzTHJMcjVjeDRsWlAtZjA0QWlwMllRdFVldEFQVWI3Q1dPZTRwVUJibkJtY2s0ZlQyTk5OYmZTYzFvLXRGRWNKc0x1cXloZWdVb01IYkFqWGRqeVZxLURPTW5zOUlwSQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "jconline.com",
-     "url": "https://www.jconline.com/story/sports/college/purdue/football/2026/12/02/purdue-football-transfer-portal-departures-additions/93055031007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "indystar.com",
-     "url": "https://www.indystar.com/story/sports/college/purdue/football/2026/12/02/purdue-football-transfer-portal-departures-additions/93055031007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTZZVjNlYnkwdWpZaXFHWEFBU2lYeEc0S2FPcjRka2l5Y2xrdkRWUGdXbFJyQzFwcXRsWExQS0VUYU82cnNDcFNmRWxJUUkxMjAyN1I2NFhhejBTbWNjWnJXRGtBS3U3NjRVREVPbV9uekR4WFpIR0xhYnhNTHB3SVloemF4WDVwUzlnQUJkdmJNd3F4aDV6dGJLTFFRbVdKWk1FM1NCN1Q?oc=5",
      "source": "Google News"
     }
    ]
