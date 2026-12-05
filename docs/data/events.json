@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "6142517b98ff5858",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State Withdraws From Bowl Consideration, Ends 2026 Season After Michigan Win",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkZqNmpELXpZYXJrVHlDVmFJRnN4Y3gxOGZqNkZMTXdYbEphd0t2TjIzX2tWR0k3aU1ZeHZ4dnpGdjdSTWpEUGtmZ3pCNXFhRW1FS0FhU2hzQWt1ZzVFWWJDMU9zQ0ZLY2VCT3lKdWhCdTlYVTFnM3pJOUJsLTJBMEQ2Wk5vTHVvR21qQ3VUV0lhWU9aMHhuQXBGY2ZoUXhE0gGmAUFVX3lxTE92NEZSQnc1QjRZd25KSTZZN2NHekhNTVI0UkZVOTloRXJITjdHOTc3S0g4VWJQb2tfVnlQd09oUVJHbjl6c2RpTEp5V180LUI2NGI2VGxnSGNQM0piUzJDNzVuYVNKZzNXTWhDRVl5MDdWZk9iX2VVekk2QkotMkxFd3VDUmQzd0lOY3k0aVdCVHJHOTE1bnpycXdEZVZQWHpDQVFvbXc?oc=5",
+   "outlet": "The-Ozone",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:17:11.000Z",
+   "first_seen_at": "2026-12-05T01:20:46.862Z",
+   "sources": [
+    {
+     "outlet": "The-Ozone",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkZqNmpELXpZYXJrVHlDVmFJRnN4Y3gxOGZqNkZMTXdYbEphd0t2TjIzX2tWR0k3aU1ZeHZ4dnpGdjdSTWpEUGtmZ3pCNXFhRW1FS0FhU2hzQWt1ZzVFWWJDMU9zQ0ZLY2VCT3lKdWhCdTlYVTFnM3pJOUJsLTJBMEQ2Wk5vTHVvR21qQ3VUV0lhWU9aMHhuQXBGY2ZoUXhE0gGmAUFVX3lxTE92NEZSQnc1QjRZd25KSTZZN2NHekhNTVI0UkZVOTloRXJITjdHOTc3S0g4VWJQb2tfVnlQd09oUVJHbjl6c2RpTEp5V180LUI2NGI2VGxnSGNQM0piUzJDNzVuYVNKZzNXTWhDRVl5MDdWZk9iX2VVekk2QkotMkxFd3VDUmQzd0lOY3k0aVdCVHJHOTE1bnpycXdEZVZQWHpDQVFvbXc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "4792c822857e2486",
    "type": "entered",
    "player": "Sophomore Jamar Browder",
@@ -98,7 +121,7 @@
    "player": "Michael Clayton",
    "position": "CB",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Rutgers CB Michael Clayton Announces Intentions to Transfer",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMTZxRHViX2pxc3p2NFpabWhZZ0xGSV9tYS1paHZxa21zWUdrV2lrMEV3RWtaR1BPamNWRXFTellwUVNTYnI2T3pSZjZNLTNZYUJFcFZuOXVNVlR5YXFSZjNzNExmQmpMeGdVQ3o1MllUaE1oUHVZMUNySWxHUEF0QlMtdDNlZXNta0YxejI0WlNISk9lVUJZbHFtYm40c25kbUdkYnV2X2J5ei1DMHc?oc=5",
    "outlet": "On the Banks",
@@ -112,6 +135,16 @@
      "outlet": "On the Banks",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMTZxRHViX2pxc3p2NFpabWhZZ0xGSV9tYS1paHZxa21zWUdrV2lrMEV3RWtaR1BPamNWRXFTellwUVNTYnI2T3pSZjZNLTNZYUJFcFZuOXVNVlR5YXFSZjNzNExmQmpMeGdVQ3o1MllUaE1oUHVZMUNySWxHUEF0QlMtdDNlZXNta0YxejI0WlNISk9lVUJZbHFtYm40c25kbUdkYnV2X2J5ei1DMHc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLWRSdDRYVldHNV9CdXZaNnpWczBwbFpIRHJUcXVnNS1mR2xuVHUyS3pTaG9DeW9zc0l1S0ZGNHVISHNGOFhQQUdEWHduYTdUZE1tT3NFZDZFcFpZTThVT0VTdVdidmVZa0dSaEc2cFV3WTl3d21jd0NUMWFGa3ZySXpBM0xucDdTQWFpLVRnbkNVMWc0RDFoX1FCcUxFVVFzQ0Y4UA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/rutgers-cb-michael-clayton-announces-004402509.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -427,6 +460,11 @@
     {
      "outlet": "wisevoter.com",
      "url": "https://wisevoter.com/world/us/2026/12/05/michael-clayton-enters-ncaa-transfer-portal",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "onthebanks.com",
+     "url": "https://www.onthebanks.com/rutgers-football/59163/rutgers-cb-michael-clayton-announces-intentions-to-transfer",
      "source": "Perplexity Search"
     }
    ],
@@ -5504,6 +5542,11 @@
      "outlet": "Wisevoter",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQlpCZGFpQ1ZNczJoaThFM21hWERITzdHdG51U2lfNFZtUllob3NSNHRBanFkYWdkMVZ0UHRCZTN1d1doV3FVbWhVc0ZSNmVnck03N0wxWXFNTE43NmZxX0pTbjhzZWttckdXY182MU9NYTVCRXY1enlRb3JRTWVnV2gxY3huQnlsbjJuMFZGc3NmdGdiUUJBM0JKT0lvN2M4?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "@grimaldi.tv",
+     "url": "https://bsky.app/profile/grimaldi.tv/post/3n3v4xgltub2d",
+     "source": "Bluesky"
     }
    ],
    "pinfo": {
@@ -18381,34 +18424,6 @@
      "outlet": "News On 6",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFhVb1o2TEZMcXVVWVFPQjlNWmpFc004RWFiUjVRZmtMYkNra2l4YUkxcm1MWmNJcS0tS0dSZDg5NGJoNUh1VXM0bDNYUGZaWk15OEoxTU5qd1VKTzQ3SVVHbklzZE1YS3BxWDBfUE42bDJwSE56SkVESnJLc3NfbFZMaVdGT2lyMVJfNXBPdHVMSll0TjVwLUZSWkQ4Q3VZNlQzNWpORUFWNzF3eUV3?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "91deb8b815cd7e94",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Rutgers football lands commitment from recruit with family tie to program",
-   "url": "https://www.northjersey.com/story/sports/college/rutgers/2026/12/01/rutgers-football-lands-commitment-from-recruit-with-family-tie-to-program/93035483007/",
-   "outlet": "northjersey.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T23:57:13.757Z",
-   "sources": [
-    {
-     "outlet": "northjersey.com",
-     "url": "https://www.northjersey.com/story/sports/college/rutgers/2026/12/01/rutgers-football-lands-commitment-from-recruit-with-family-tie-to-program/93035483007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/rutgers-football-lands-commitment-recruit-202824195.html",
-     "source": "Perplexity Search"
     }
    ]
   }
