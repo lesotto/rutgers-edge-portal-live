@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "78523854fd265424",
+   "type": "rumor",
+   "player": "Mason Posa Stays",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Mason Posa Stays at Wisconsin as Badgers Eye Transfer Portal Targets",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFV0k5R05kUnplRkdVZmI1cEpWRkxJYXVJTHEyTVhpamhYMENHQXo0LWYxNktQMXIycGozMlJxbGZWY1RKbjE5c0RHWi1ORmM?oc=5",
+   "outlet": "懂球帝",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T13:51:00.000Z",
+   "first_seen_at": "2026-12-05T15:41:23.839Z",
+   "sources": [
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFV0k5R05kUnplRkdVZmI1cEpWRkxJYXVJTHEyTVhpamhYMENHQXo0LWYxNktQMXIycGozMlJxbGZWY1RKbjE5c0RHWi1ORmM?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d73f016317322101",
+   "type": "entered",
+   "player": "Art Kerry",
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Art Kerry (@art_Kerry) on X",
+   "url": "https://x.com/art_Kerry/status/2129026232515695025",
+   "outlet": "x.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T15:41:23.839Z",
+   "sources": [
+    {
+     "outlet": "x.com",
+     "url": "https://x.com/art_Kerry/status/2129026232515695025",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "bf56bcd70292299e",
    "type": "committed",
    "player": "Jason Eck",
@@ -18602,62 +18648,6 @@
      "outlet": "CollegeNetWorth.com",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVHlYTEVDNktwQTViYnNGaFBXeE02OERQeFREVXNoOWxGbFB5VWhQZENGQ0R5cWwwNzhMN2lteVZnOTl6bjFCV29iczRmckNtbGR0Slh5UUU4UktObTdYQ3E5QS1haUNxQWhWcmtjeVNqWF8zZFdMeFpIT1A1SmZxaHlCcjZHemZMLUxFVzdtZVYwaGJwcmdXUUlIVkdLMzA?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "67937d41896034be",
-   "type": "news",
-   "player": "Men Soccer Became",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Men’s Soccer Became the Ranked Reapers in 2026, Higher Expectations Await",
-   "url": "https://www.sports.yahoo.com/college-sports/articles/men-soccer-became-ranked-reapers-130000829.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T12:47:49.607Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://www.sports.yahoo.com/college-sports/articles/men-soccer-became-ranked-reapers-130000829.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "f42b69106a9841a4",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Potential FSU QB option to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd1cwOWJGbHdLaWZvc0VJbUdsa0FPRW5DamdhYTlTUEZJeTY4ZWd6ZFRmVi1xZmZlMEFoMlpQOV9HcTJicjc4eUVIdlF4dHZpdWs4TVJpUzlYc2FNN3hjdjkwa0xIb3RfM0lhQVRQT2Q2TDQyLS1LMjh6R0FFSG9fT0xWRm9EbEs4LTBaa0VBR085cmROVF9sT1dtZWtmSVBtTWR4UGMxcmNPSkUxTEpNb2lEaDhHZmNDUlNNd1V1YWJOWVlEREREMFcyTllzdGRuWXNvQzZ1YUhyTXJaNGc?oc=5",
-   "outlet": "FSU Wire",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T12:14:00.000Z",
-   "first_seen_at": "2026-12-02T12:37:49.718Z",
-   "sources": [
-    {
-     "outlet": "FSU Wire",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd1cwOWJGbHdLaWZvc0VJbUdsa0FPRW5DamdhYTlTUEZJeTY4ZWd6ZFRmVi1xZmZlMEFoMlpQOV9HcTJicjc4eUVIdlF4dHZpdWs4TVJpUzlYc2FNN3hjdjkwa0xIb3RfM0lhQVRQT2Q2TDQyLS1LMjh6R0FFSG9fT0xWRm9EbEs4LTBaa0VBR085cmROVF9sT1dtZWtmSVBtTWR4UGMxcmNPSkUxTEpNb2lEaDhHZmNDUlNNd1V1YWJOWVlEREREMFcyTllzdGRuWXNvQzZ1YUhyTXJaNGc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWlBOdl8zcFFlZmdyRjBNYTFzMVo3dkhsZHF6M2VYcjdTMndYYjMxRlhVSklpS3NYcVBJWlV2bU1lSjNwT3dheWlEcFVaak9tTmtZc3lSc25CYi12Vld5TVBaV2dNaXp3WE5rVy1hTExfZGs1dmJMOWQwckxDRmxJTG1HeXhkeEtwSEVZcDJKTkZvVk1DZ2pja2FyZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "fsuwire.usatoday.com",
-     "url": "https://fsuwire.usatoday.com/story/sports/college/fsu/football/2026/12/02/fsu-football-transfer-portal-qb-option-marcus-stoles-enter/93046988007/",
-     "source": "Perplexity Search"
     }
    ]
   }
