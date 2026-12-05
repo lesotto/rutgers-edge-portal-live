@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "56192c91c1e84a94",
+   "type": "committed",
+   "player": "Charles Davis",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "WR Charles Davis rejoins Cal's 2027 recruiting class days after decommitting",
+   "url": "https://www.espn.com/college-football/story/_/id/50689055/wr-charles-davis-recommits-cal-golden-bears-2027-recruiting-class",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T03:15:51.000Z",
+   "first_seen_at": "2026-12-05T03:20:58.640Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50689055/wr-charles-davis-recommits-cal-golden-bears-2027-recruiting-class",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
+   "key": "e31d251eea94ea15",
+   "type": "committed",
+   "player": "Derail Michigan",
+   "position": "WR",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "New Indecent Exposure Allegations Could Derail Michigan Wide Receiver's Transfer Portal Strategy",
+   "url": "https://brobible.com/sports/article/andrew-marsh-indecent-exposure-food-delivery-driver-michigan-football-transfer-portal/",
+   "outlet": "brobible.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T03:20:58.640Z",
+   "sources": [
+    {
+     "outlet": "brobible.com",
+     "url": "https://brobible.com/sports/article/andrew-marsh-indecent-exposure-food-delivery-driver-michigan-football-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "abae46950f3434ed",
    "type": "news",
    "player": null,
@@ -5373,7 +5419,7 @@
    "player": "Colin Simmons",
    "position": "EDGE",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Texas DE Colin Simmons Has Strong Message After Transfer Portal Decision",
    "url": "https://trending.thespun.com/college-football/texas-de-colin-simmons-has-strong-message-after-transfer-portal-decision",
    "outlet": "trending.thespun.com",
@@ -5386,6 +5432,11 @@
     {
      "outlet": "trending.thespun.com",
      "url": "https://trending.thespun.com/college-football/texas-de-colin-simmons-has-strong-message-after-transfer-portal-decision",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "yardbarker.com",
+     "url": "https://www.yardbarker.com/college_football/articles/texas_de_colin_simmons_has_strong_message_after_transfer_portal_decision/s1_17615_44661407",
      "source": "Perplexity Search"
     }
    ],
@@ -18432,52 +18483,6 @@
      "outlet": "saturdaydownsouth.com",
      "url": "https://www.saturdaydownsouth.com/news/college-football/trio-of-florida-freshmen-announce-plans-to-enter-transfer-portal/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "995b868306570427",
-   "type": "committed",
-   "player": "Are Tigers",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Clemson Commit Enters Portal: Are Tigers in Trouble?",
-   "url": "https://www.headlinesplus.com/story/former-clemson-commit-enters-portal-are-tigers-in-trouble",
-   "outlet": "headlinesplus.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T02:17:13.798Z",
-   "sources": [
-    {
-     "outlet": "headlinesplus.com",
-     "url": "https://www.headlinesplus.com/story/former-clemson-commit-enters-portal-are-tigers-in-trouble",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "05f0f145a258f7d6",
-   "type": "committed",
-   "player": null,
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "COMMIT: Iowa Adds 2027 Three-Star CB and Hawkeye Legacy AJ Hodge",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORGdZRUtnMmFycnZDSmdRSXZJLTVQQmljMDJFMDYwV3lpbW5IREZnMTA5NmRQUU5PdmV2Z0F6YXlGZVhDUUw0RDR5czdyNVRlcXVubGJ4NUxKWmRlNEFsX0xveE5Bd21ZWm5BclhFQWJGcWdYUFRyQThQUEp2bDZ4Rl9LMW1melRHQWl6bkpyMmEzMWloNDBZeU42Q01jdlQ1VzFycWFjV0dYbFk5a0pjUkxfSHJqdmRJ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T01:23:56.000Z",
-   "first_seen_at": "2026-12-02T02:07:13.807Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORGdZRUtnMmFycnZDSmdRSXZJLTVQQmljMDJFMDYwV3lpbW5IREZnMTA5NmRQUU5PdmV2Z0F6YXlGZVhDUUw0RDR5czdyNVRlcXVubGJ4NUxKWmRlNEFsX0xveE5Bd21ZWm5BclhFQWJGcWdYUFRyQThQUEp2bDZ4Rl9LMW1melRHQWl6bkpyMmEzMWloNDBZeU42Q01jdlQ1VzFycWFjV0dYbFk5a0pjUkxfSHJqdmRJ?oc=5",
-     "source": "Google News"
     }
    ]
   }
