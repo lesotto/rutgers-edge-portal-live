@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "9c02633213142866",
+   "type": "entered",
+   "player": null,
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "NCAA creates new database to help athletes make an informed transfer portal choice",
+   "url": "https://www.wxow.com/news/national/ncaa-creates-new-database-to-help-athletes-make-an-informed-transfer-portal-choice/article_2744992d-a7cb-53e6-931b-06c0efd93cd1.html",
+   "outlet": "wxow.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T23:31:37.463Z",
+   "sources": [
+    {
+     "outlet": "wxow.com",
+     "url": "https://www.wxow.com/news/national/ncaa-creates-new-database-to-help-athletes-make-an-informed-transfer-portal-choice/article_2744992d-a7cb-53e6-931b-06c0efd93cd1.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "7362e91feb001551",
    "type": "news",
    "player": "Tripp Woody",
@@ -1304,6 +1327,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/former-fsu-dl-commit-enter-152311299.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "fsuwire.usatoday.com",
+     "url": "https://fsuwire.usatoday.com/story/sports/college/fsu/football/2026/12/05/fsu-football-transfer-portal-tico-crittendon-jr-enter/93101693007/",
      "source": "Perplexity Search"
     }
    ]
@@ -18598,39 +18626,6 @@
      "outlet": "wruf.com",
      "url": "https://www.wruf.com/headlines/2026/12/05/2026-florida-gators-football-transfer-portal-tracker/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "ae2eec4a8ca1cbe4",
-   "type": "committed",
-   "player": "Red River Rivalry",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Texas lost Red River Rivalry, but they just stole an Oklahoma commit",
-   "url": "https://sports.yahoo.com/college-football/articles/texas-lost-red-river-rivalry-190038347.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T20:08:07.226Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/texas-lost-red-river-rivalry-190038347.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "yahoo.com",
-     "url": "https://www.yahoo.com/college-football/articles/texas-lost-red-river-rivalry-190038347.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDN6enhYeW9IUVlSMDBZWUNtZGVVY0hlODlYbmpjdlNKNW9yeld2bTlJeFZvbUFFLWd6eU1HUjRTMmdjckVEeVpNMkljQjJtdFZ5a1ZDRDZLaVFnclJtV2xPY3pxQ2FWTDNtOTdjaW5zaDFZLUI4ZHFnV3U5QVc2WWJ1Q2t6LVZ6NVhaMlVLRHg0eXo5Tk9TN19R?oc=5",
-     "source": "Google News"
     }
    ]
   }
