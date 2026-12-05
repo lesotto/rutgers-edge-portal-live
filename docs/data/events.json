@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "2116919e5c4cb681",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "NCAA creates new dashboard to help athletes make more informed transfer portal choices",
+   "url": "https://www.wcnc.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
+   "outlet": "wcnc.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T02:10:58.735Z",
+   "sources": [
+    {
+     "outlet": "wcnc.com",
+     "url": "https://www.wcnc.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "7d04194b266e87a5",
    "type": "news",
    "player": "Great Person",
@@ -1228,6 +1251,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHZvNHF3U2J4cmc3dGhWYzFudU0tcUw4LVU0ZHRCeHBzRGQtYVZ3UkRVWGRjYnhiaTY4U0k5ZVhhQVdaSnh5YnFXLUh3c2ZoWDh5VldNU0xmOXJsemdUOVhPRFVzYWppb3VLLUw4aXgwSEQ3RHdfQTU4UmxIVkZrSGYxWG1YUGJTUnBGcURlSlp5dmpQdTg1azJXX1BYXzdqZkRFazE3Mlp6LXQtLXc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/michigan-state-quarterback-leaving-transfer-010613123.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -2756,6 +2784,11 @@
     {
      "outlet": "shelbystar.com",
      "url": "https://www.shelbystar.com/story/sports/college/2026/12/04/ncaa-transfer-portal-dashboard-launch/93087526007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "naplesnews.com",
+     "url": "https://www.naplesnews.com/story/sports/college/2026/12/04/ncaa-transfer-portal-dashboard-launch/93087526007/",
      "source": "Perplexity Search"
     }
    ]
@@ -18416,29 +18449,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/longformarticle/tennessee-vols-football-transfer-tracker-how-offseason-portal-additions-performed-vanderbilt-game-293683293/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "189a4df01e33770d",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Who's on the College Football Playoff bubble after committee's fifth ranking?",
-   "url": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
-   "outlet": "ESPN",
-   "source": "ESPN News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:25:27.000Z",
-   "first_seen_at": "2026-12-02T00:37:14.023Z",
-   "sources": [
-    {
-     "outlet": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
-     "source": "ESPN News"
     }
    ]
   }
