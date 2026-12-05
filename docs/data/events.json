@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "dc4d7d19b8c744cc",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "transfer portal — SportsWire Live",
+   "url": "https://sportswirelive.site/en/tag/transfer%20portal",
+   "outlet": "sportswirelive.site",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T22:11:38.034Z",
+   "sources": [
+    {
+     "outlet": "sportswirelive.site",
+     "url": "https://sportswirelive.site/en/tag/transfer%20portal",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "099a83c3ac3e5e41",
+   "type": "rumor",
+   "player": null,
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Revisiting Notre Dame's 2023 De-Commitments: Who Among Those Players Could Help the Irish in 2026?",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbU9sUHh2VXdueUR4RDZfeG1vcHRRbjM2WkMwYUZZQThRUTY4LWJYMUp4dUlXUFg4MDV6UWcyVzdwam5scTBvYjZfREVIYWhCWk5TSmpDOHBfNkJfODVORGo5UzUzY2ZocmtUdHZtaUgydXdBMjJ1emJtbmVNcTBvbDJrOGsxQ2MxN04zMVdYZGJmSzRCaWJuaDA1SHF5NzRMRGRpTVJwZ3REa1dxbm1aZ2tCYkh2cnJrTTVKY3NfQ3owMFo1dVNOTlpkeTRSSFNpNkNvR3M2TzZKUE4yenZjQnBvZTY4YnBxclpsSUNidS0xNVljV2c?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T20:31:20.000Z",
+   "first_seen_at": "2026-12-05T22:11:38.034Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbU9sUHh2VXdueUR4RDZfeG1vcHRRbjM2WkMwYUZZQThRUTY4LWJYMUp4dUlXUFg4MDV6UWcyVzdwam5scTBvYjZfREVIYWhCWk5TSmpDOHBfNkJfODVORGo5UzUzY2ZocmtUdHZtaUgydXdBMjJ1emJtbmVNcTBvbDJrOGsxQ2MxN04zMVdYZGJmSzRCaWJuaDA1SHF5NzRMRGRpTVJwZ3REa1dxbm1aZ2tCYkh2cnJrTTVKY3NfQ3owMFo1dVNOTlpkeTRSSFNpNkNvR3M2TzZKUE4yenZjQnBvZTY4YnBxclpsSUNidS0xNVljV2c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "10bb33b8c01e0d20",
    "type": "committed",
    "player": null,
@@ -18606,57 +18652,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/minnesota/article/minnesota-football-signing-day-early-enrollees-293679701/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "8ea44c107020c5e0",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "BREAKING: WVU adds former Big12 commitment",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbW9yMzRfMzZRN2JyYnIwbnVGVkVmN0F4TG9ZcFhkc191QmhkdjZHeTAzWi1nNXViLXRFdy1mQnlZUDR5eDhKVnFxUGlVaEJzcm5pTl9lS2RleEJGbVRfWjZaRkdWNkFCbFQwRFotSi1RUzAwV0VWV0Q4OXlJTlZxS2FubEYweFlXQUNYVF95VGNiZWU2dklJcVRaSVZWQQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T19:19:13.000Z",
-   "first_seen_at": "2026-12-02T19:38:07.486Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbW9yMzRfMzZRN2JyYnIwbnVGVkVmN0F4TG9ZcFhkc191QmhkdjZHeTAzWi1nNXViLXRFdy1mQnlZUDR5eDhKVnFxUGlVaEJzcm5pTl9lS2RleEJGbVRfWjZaRkdWNkFCbFQwRFotSi1RUzAwV0VWV0Q4OXlJTlZxS2FubEYweFlXQUNYVF95VGNiZWU2dklJcVRaSVZWQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmFRTk5VWkQ1SDFkem92LUk5VVBIeFEyTjN2VFlNaW5LT29NeG1FdXNpMHY0akJNWHN2b0hoNFRBeDBTVndaUDNTb2laLWFJbkJiTzlfaTJOVzhwdE56RGxBbDZBNkcwRExPVXpGVjlFWXFUUmktZXhoVHNQaTlQZVQzckVfUUlLR0Rydlp5emxZazFyLVY2WVdMR0M0c2YxcEFzY3R2TQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8be7eeb5b7a662da",
-   "type": "committed",
-   "player": "Neal Roberts",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "West Virginia lands commitment, signing from OL Neal Roberts",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYk8walNzZFdTZ3ExSmF3em9ucnBpZTFzS3J4dU5LZUVPWC1iLW5kdWxFdEZXMlhTa3VqRGpDMkJab0Z1SmpseVYzQnNNN1JVaHVmcWV2Yi1zRXBvb1U1ZVE4MWRYcEw4QlhmMGREekJpSHlqQXVxOXFoeGhfUS1CUUdhOGZVNWZMYjJaVTdMenBha3JDSDlwb3d4RFQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T18:47:40.000Z",
-   "first_seen_at": "2026-12-02T19:38:07.486Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYk8walNzZFdTZ3ExSmF3em9ucnBpZTFzS3J4dU5LZUVPWC1iLW5kdWxFdEZXMlhTa3VqRGpDMkJab0Z1SmpseVYzQnNNN1JVaHVmcWV2Yi1zRXBvb1U1ZVE4MWRYcEw4QlhmMGREekJpSHlqQXVxOXFoeGhfUS1CUUdhOGZVNWZMYjJaVTdMenBha3JDSDlwb3d4RFQ?oc=5",
-     "source": "Google News"
     }
    ]
   }
