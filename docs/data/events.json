@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "4792c822857e2486",
+   "type": "entered",
+   "player": "Sophomore Jamar Browder",
+   "position": "WR",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Michigan is set to lose another wide receiver. Sophomore Jamar Browder intends to enter the NCAA transfer portal. https://detroitsportsnation.com/michigan-football-jamar-browder-transfer-portal/richar",
+   "url": "https://bsky.app/profile/grimaldi.tv/post/3n3v4o6b75i2r",
+   "outlet": "@grimaldi.tv",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T01:10:21.056121+00:00",
+   "first_seen_at": "2026-12-05T01:10:47.163Z",
+   "sources": [
+    {
+     "outlet": "@grimaldi.tv",
+     "url": "https://bsky.app/profile/grimaldi.tv/post/3n3v4o6b75i2r",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "269c63f7c919dad3",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "USC Trojans Named Team to Watch in 'Weird' Transfer Portal Quarterback Market",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU183YnR3WklKU1ZPVW84Q1M2Ukt5U0JGd2Y1aTJNSm4zTEhnVHZLWmhLMkZxTVZFaE1iWmNGUWhBRzNudi1SV1BJdkMweUpqWm4xRGZTalNfazRWbmJMSFZSbHZNSFVQcEhkRlR1Z2oxaUpCblBweWxVU1pJUzNBdHJjamE4TjFYRno2T1FZTkpKb2htRXlEZ01oTElsRHhJcVctc2FvOHNXZw?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T01:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:10:47.163Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU183YnR3WklKU1ZPVW84Q1M2Ukt5U0JGd2Y1aTJNSm4zTEhnVHZLWmhLMkZxTVZFaE1iWmNGUWhBRzNudi1SV1BJdkMweUpqWm4xRGZTalNfazRWbmJMSFZSbHZNSFVQcEhkRlR1Z2oxaUpCblBweWxVU1pJUzNBdHJjamE4TjFYRno2T1FZTkpKb2htRXlEZ01oTElsRHhJcVctc2FvOHNXZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "093ea6207825b18f",
+   "type": "rumor",
+   "player": null,
+   "position": "K/P",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Syracuse football expected to lose starting kicker in transfer portal (report)",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMmJCQkV0TzZlS2FIRVFZZTVDSHJTeXB3TUdTa3J2R21xNDRDMV9yQnJYNEIybC01S3pxU2VkOVdkVGljSlVGd3BXSVZZX0tYUkc1Z1VpWlFWWmtuSl9RQXk5MzZLNWdWRUczVTRGVUswdkhPSzBHTXY1bEh3ZE9ybFlJVHdCcFo2ZWo5YXNuNnlqNHhaN2ZkX0xRY3o3TnNkREVlR2tNRC1MamF2Q0FEU1pyV0VnOXNUR3JleFpmbzVOQ19YejRpQQ?oc=5",
+   "outlet": "Syracuse.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:57:00.000Z",
+   "first_seen_at": "2026-12-05T01:10:47.163Z",
+   "sources": [
+    {
+     "outlet": "Syracuse.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMmJCQkV0TzZlS2FIRVFZZTVDSHJTeXB3TUdTa3J2R21xNDRDMV9yQnJYNEIybC01S3pxU2VkOVdkVGljSlVGd3BXSVZZX0tYUkc1Z1VpWlFWWmtuSl9RQXk5MzZLNWdWRUczVTRGVUswdkhPSzBHTXY1bEh3ZE9ybFlJVHdCcFo2ZWo5YXNuNnlqNHhaN2ZkX0xRY3o3TnNkREVlR2tNRC1MamF2Q0FEU1pyV0VnOXNUR3JleFpmbzVOQ19YejRpQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "f58c2ff7d521aaf0",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2027 Wyoming Football Transfer Portal Tracker",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ERVlaTTczbGVaUnRabWJrM243RHFWUFBfMGp3ZUlpNlc1WHZRRWxmalVTVEFyN2MwRkNKYjJjWmFvd2J0WWN0MEdEenBuZ29Rdmw2RUNpRzRjTVExOUhGSkNYbExFVFVQamtyekxnZV9BcGNBbGdZ?oc=5",
+   "outlet": "7220 Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T20:07:08.000Z",
+   "first_seen_at": "2026-12-05T01:10:47.163Z",
+   "sources": [
+    {
+     "outlet": "7220 Sports",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ERVlaTTczbGVaUnRabWJrM243RHFWUFBfMGp3ZUlpNlc1WHZRRWxmalVTVEFyN2MwRkNKYjJjWmFvd2J0WWN0MEdEenBuZ29Rdmw2RUNpRzRjTVExOUhGSkNYbExFVFVQamtyekxnZV9BcGNBbGdZ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "e7ed66aace53d91d",
    "type": "news",
    "player": "Michael Clayton",
@@ -5406,6 +5498,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQekpyMGhzMng1NnVEelREcTFVR0dhVGlObnBFcGF5VlgzeFc4WEFrMDZIczVYYnFzbzJBMks1LVdaTU8zbFFORTlCVm1xLUtHRzg0YWlMeFNDSnNuYzFVMC1GNG9qM0FvNTFZbmQ0amVZbFJSQ3VXX3VwaGkxdGlDOVBiaDlCSVhaT2NpczZnMzhGM3hNQ1RCM0FCS1JMLTZqR2ZoNUpR?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQlpCZGFpQ1ZNczJoaThFM21hWERITzdHdG51U2lfNFZtUllob3NSNHRBanFkYWdkMVZ0UHRCZTN1d1doV3FVbWhVc0ZSNmVnck03N0wxWXFNTE43NmZxX0pTbjhzZWttckdXY182MU9NYTVCRXY1enlRb3JRTWVnV2gxY3huQnlsbjJuMFZGc3NmdGdiUUJBM0JKT0lvN2M4?oc=5",
      "source": "Google News"
     }
    ],
@@ -18312,127 +18409,6 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/rutgers-football-lands-commitment-recruit-202824195.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "b3340dce06fafc4f",
-   "type": "entered",
-   "player": "Hudson Aultman",
-   "position": "DL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan State DT Hudson Aultman to enter transfer portal; What it means & what's next",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdjRiTUJPcXBsMXBySV80c1VhdFZIYjlnYUgyNjJRb3ZlZDNtM19ncmxHMjlSSDRyc0hpMUV4cURIVzRxUVRNc3piNmx2SWZOc2FPMWczLTFHZkhaMXN0a0pHbHVqX3JCejBsNHBEeVVTT1JxdGpzZHlXMjBJNndqQlQ5VC1VeFBRRlZja24zY1lPeEYtV3dqZXQwY0lIRVBtZ1lFRlRoWE5LTU5hcHoySU5SMzJsX0ZGenU2R3VaZkZDNlJuYXc?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T23:30:28.000Z",
-   "first_seen_at": "2026-12-01T23:47:13.546Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdjRiTUJPcXBsMXBySV80c1VhdFZIYjlnYUgyNjJRb3ZlZDNtM19ncmxHMjlSSDRyc0hpMUV4cURIVzRxUVRNc3piNmx2SWZOc2FPMWczLTFHZkhaMXN0a0pHbHVqX3JCejBsNHBEeVVTT1JxdGpzZHlXMjBJNndqQlQ5VC1VeFBRRlZja24zY1lPeEYtV3dqZXQwY0lIRVBtZ1lFRlRoWE5LTU5hcHoySU5SMzJsX0ZGenU2R3VaZkZDNlJuYXc?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5275212",
-    "name": "Hudson Aultman",
-    "team": "Michigan State Spartans",
-    "team_short": "Michigan St",
-    "abbr": "MSU",
-    "color": "#173f35",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-    "pos": "DL",
-    "jersey": "57",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5275212.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5275212/hudson-aultman"
-   }
-  },
-  {
-   "key": "b26dd5f28f77a0ea",
-   "type": "committed",
-   "player": "Jeff Traylor",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Baylor Flips TCU QB Commit After Jeff Traylor Hire",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeGNhUVdpalhabUZtY2QtOXJ4XzJsc2p1WmpQMENuTWJVcUY0TTlTbzdvbzRCZjE4eWtPX0d3dWd3d1ZVLU9Obnk3QnF6ZEdJR0Y1MVhfMXhRQmVrTFowUWxqRFh6SjdRbzI0N24wOVF5RnloYXJ4ejRNRWJLc0I0aEE1T1ZLYjVrY2pwUEJGbnR4QQ?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T23:00:01.000Z",
-   "first_seen_at": "2026-12-01T23:47:13.546Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeGNhUVdpalhabUZtY2QtOXJ4XzJsc2p1WmpQMENuTWJVcUY0TTlTbzdvbzRCZjE4eWtPX0d3dWd3d1ZVLU9Obnk3QnF6ZEdJR0Y1MVhfMXhRQmVrTFowUWxqRFh6SjdRbzI0N24wOVF5RnloYXJ4ejRNRWJLc0I0aEE1T1ZLYjVrY2pwUEJGbnR4QQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bc8e9aae05e7a991",
-   "type": "news",
-   "player": "Can Mike Elko",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Texas A&M football 2027 transfer portal tracker: Can Mike Elko rebuild this roster?",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEZUSXNDd2x1M1FENnZ2VFBOTlVyTk5JR2tvYkRfdjlCYTdnSWFTV2IwV3M1bWt2TFEyX0tpWTFtemJzWHZfSkt3UENYY0M5S1FkOHhtM2pSRUY5M2I1aE1kODV5aV9YYkgwdno3YnhCVERzUnJHSVo4V3hWU0dYemthV1cySWJUYWh2RU1QVE1pcHFsT1FMelh1NG5FOTAwc3Y4d21HQ29hUQ?oc=5",
-   "outlet": "Gig Em Gazette",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T22:52:02.000Z",
-   "first_seen_at": "2026-12-01T23:47:13.546Z",
-   "sources": [
-    {
-     "outlet": "Gig Em Gazette",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEZUSXNDd2x1M1FENnZ2VFBOTlVyTk5JR2tvYkRfdjlCYTdnSWFTV2IwV3M1bWt2TFEyX0tpWTFtemJzWHZfSkt3UENYY0M5S1FkOHhtM2pSRUY5M2I1aE1kODV5aV9YYkgwdno3YnhCVERzUnJHSVo4V3hWU0dYemthV1cySWJUYWh2RU1QVE1pcHFsT1FMelh1NG5FOTAwc3Y4d21HQ29hUQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "f85b27a2d2ea6db6",
-   "type": "news",
-   "player": "Southern Miss",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Southern Miss football transfer tracker: Who's in, who's out for Blake Anderson in 2027",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkUtM1RpbzdCNDNVZ0RrTnBEbUc4dTg2eW11TzVONWRBSG12Wlp1Q2k5Z3ZsZmMtLXlzUkNrUVdrdmFQdVNycnUweTdMY2JNbXdIeElMNENDN2dYZmx2bnE1UjlyUk5CcFktM0hNNVRlc0FHT3FPeTItX3hiUHFpVVpwTzZNZWFOMWJFX18yLUswbjZSU1h5ZFpXQUhRbDk5YWN6akZBdnQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T22:45:13.000Z",
-   "first_seen_at": "2026-12-01T23:47:13.546Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkUtM1RpbzdCNDNVZ0RrTnBEbUc4dTg2eW11TzVONWRBSG12Wlp1Q2k5Z3ZsZmMtLXlzUkNrUVdrdmFQdVNycnUweTdMY2JNbXdIeElMNENDN2dYZmx2bnE1UjlyUk5CcFktM0hNNVRlc0FHT3FPeTItX3hiUHFpVVpwTzZNZWFOMWJFX18yLUswbjZSU1h5ZFpXQUhRbDk5YWN6akZBdnQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "clarionledger.com",
-     "url": "https://www.clarionledger.com/story/sports/college/southern-miss/football/2026/12/01/southern-miss-football-transfer-portal-tracker--live/93039194007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ2s0UEdFVmVVTkxWMHFBMHdENU9rQ3ZqUUg0V0dwVzRrZWhKc1lvZVIwbTI4LThDcjhJVnRaYUl6WjRSeDJHYm0xYVRqajE4QThKV1pvTFB3N2s2RWg4Y2NSRU5VOE5uMXBMQ09jMlNUUmFqY1FabFlqME1lQjl0YTg4MjYzZDdkdlF5T05MakNsZ3lKTEVLWE0yZGQ5ZXNoRlFiMGlHVlgzbEIzVlBYTUthbXFMMk1SQnR2dWpBSTNGN08wZXc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnhKTDJzWXBaZk1KNUtSazQxRjJtZHVaOUdGaWJibG9mek1xWWMwS1owVTFFMkUtb09qaFlnSkxZcWhpR3RrR1Bid2VFRUJ6RUNTaDgyZlN4ZnVBV1RyVnpURExSRzE2dWdhOUxDR01FWmRDMEZZM1BUNXdTdHk2UWY2Ql9fYnJmQmFpa3pBQWlpanB4WUxvMEpzNmtFSWhvMlBoa0xB?oc=5",
-     "source": "Google News"
     }
    ]
   }
