@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "66e12454356cf07f",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Transfer portal: The 5 most important positions OU must add at",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHB6S2lCM0p2dHEzWDhBSGFjWThSV3VJcEl6eEFWVFdrYnFZMEpBRVAzTDFDUzBvU21IZDJnMDE0aFVtaEszTzREMG1tODZ2Wjkxb0xHWGVmV2pPVE9CN3ZtMG11WEExNExzRXJoMTdaeDVlZnJ6UzRXaEcxN3czTlJqaVRibEJUZUR2aVlnMmZSNGstN2VjSGREeXpZV3c2QjBqYkRjTlRHM3BUYnZN?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T16:32:55.000Z",
+   "first_seen_at": "2026-12-05T15:11:23.678Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHB6S2lCM0p2dHEzWDhBSGFjWThSV3VJcEl6eEFWVFdrYnFZMEpBRVAzTDFDUzBvU21IZDJnMDE0aFVtaEszTzREMG1tODZ2Wjkxb0xHWGVmV2pPVE9CN3ZtMG11WEExNExzRXJoMTdaeDVlZnJ6UzRXaEcxN3czTlJqaVRibEJUZUR2aVlnMmZSNGstN2VjSGREeXpZV3c2QjBqYkRjTlRHM3BUYnZN?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "aeecccd162dc3fb0",
    "type": "rumor",
    "player": null,
@@ -18625,29 +18648,6 @@
      "outlet": "The Daily Targum",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRmJES2pRWEQzMlpQeU1XVW1DUldZUHVyTXAwUjRDUzhOWjJ1ZkIzczRhZUFyLVR3ck8xeDNHYldkWWREZXJOTTFOckl0ekxOaEZSREZtTm9TR2ZQVm8tM2JZT3U1Tm1vWVBfYmpNMllvSE1tQV9Pbl9jNjFFVVJmR01fRTNEZURTbXVlV1NFeEJTcDBicGNxekpJYXMwVkZsaXg4R3k1WE1waVg4UGYxVUViaHZYV0dQQThDSlpn?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "db629019313a0b8a",
-   "type": "news",
-   "player": "ScoutVirginiaPreps.com Home",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "ScoutVirginiaPreps.com Home",
-   "url": "https://247sports.com/high-school/virginia",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T11:07:50.110Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/high-school/virginia",
-     "source": "Perplexity Search"
     }
    ]
   }
