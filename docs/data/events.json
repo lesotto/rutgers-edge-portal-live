@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "dd12d9321d5174f2",
+   "type": "withdrew",
+   "player": "Game Over",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State Withdraws From Bowl Game Over Roster Shortages",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wdnB3NDEydm5hZGY3Y1VpZGhyQmhnSE5CV1lrTUlSVjBab2FnMVJwdGd6R2Y5LUduSlFTWU5iT0Z4OEU5cENQbjltQnpZNTZXYktYYjlaYTBOc0k0RWFhcmxjd1FvMHBlREE?oc=5",
+   "outlet": "SuaraGarut.ID",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T02:02:24.000Z",
+   "first_seen_at": "2026-12-05T02:30:59.076Z",
+   "sources": [
+    {
+     "outlet": "SuaraGarut.ID",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wdnB3NDEydm5hZGY3Y1VpZGhyQmhnSE5CV1lrTUlSVjBab2FnMVJwdGd6R2Y5LUduSlFTWU5iT0Z4OEU5cENQbjltQnpZNTZXYktYYjlaYTBOc0k0RWFhcmxjd1FvMHBlREE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "bc58140a61af0b63",
    "type": "committed",
    "player": null,
@@ -2058,7 +2081,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State football withdraws from bowl consideration",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaV9iZWRid2dqUThad3lCUE5uLWdqUDIzRG14eE4xQjdiU0IyYWJKdzkxUTBwaURqcTlfcGtQSmFIV2hnck1XSFE5WHhtcWZBQUFJZjMzT1F1LXBUN18wc3E2bEVGZWtyV1VEWTF6T25RMU15YXlyUUVkNXViLXZmTmoweE9lMnNPU1c1Z3Y2RVVmMUpzR085d2tENlZDMjBpS3VZd2hvcVdoLW9HS3hQTWpWbDdGMWtVVVpHaDlIRTV1cjR2V0F4aVJ3?oc=5",
    "outlet": "The Columbus Dispatch",
@@ -2071,6 +2094,11 @@
     {
      "outlet": "The Columbus Dispatch",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaV9iZWRid2dqUThad3lCUE5uLWdqUDIzRG14eE4xQjdiU0IyYWJKdzkxUTBwaURqcTlfcGtQSmFIV2hnck1XSFE5WHhtcWZBQUFJZjMzT1F1LXBUN18wc3E2bEVGZWtyV1VEWTF6T25RMU15YXlyUUVkNXViLXZmTmoweE9lMnNPU1c1Z3Y2RVVmMUpzR085d2tENlZDMjBpS3VZd2hvcVdoLW9HS3hQTWpWbDdGMWtVVVpHaDlIRTV1cjR2V0F4aVJ3?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Merced Sun-Star",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kRklqd1ZJeEwyT3c3LWV1SzZ0NVFSajNER3BpaFRLRWRqcjhlS3lydHdfdEJqYkRjN3JrZGYtWnlMVWllQnhIRW1QSzdYVmN1R1lNTEdqZ1RjTUtBbFpSUTBVYW1iQjQ2dWc?oc=5",
      "source": "Google News"
     }
    ]
@@ -18450,29 +18478,6 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeG84VjE1WS1ldlJFOXZVUi11eW9faXZaQlhBOUgtbDRGSlZkcGxxa3VfYnRpU05zSnVsYlAzSzd3cXA5RG5ZT0x3ZUkzdzRrc2N4cTJ5Y0JpUFp6SFl2VXhnZ2JieHhHdENPU1BmQ3Z5ejFHcGdDa1lDNWpsb1JtOFBPT3d5ZzNacmpSSHNMbG9Wb2VlZXdsUlVLSmhiRlNZ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d3a31844920de4c6",
-   "type": "committed",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "3-star QB from prestigious high school flips commitment to ASU",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQThncnZ1eld0Z2VDOGRsVXB3NE5CVjZfSzlPdHhKSnBra2FGb185eG95ZlZVbERkOU1CVElPSjM2S0lJN2w4em8ya2t3OG45cS0yTzNtQkxVd2hxRkZQcDJka1RzR3FOdnRNUWl2aFNHMzZlVy1iS2hJLVMyZDUwbVByZDdJaW80aXBLY055elhFUQ?oc=5",
-   "outlet": "Arizona Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:01:46.000Z",
-   "first_seen_at": "2026-12-02T01:17:13.892Z",
-   "sources": [
-    {
-     "outlet": "Arizona Sports",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQThncnZ1eld0Z2VDOGRsVXB3NE5CVjZfSzlPdHhKSnBra2FGb185eG95ZlZVbERkOU1CVElPSjM2S0lJN2w4em8ya2t3OG45cS0yTzNtQkxVd2hxRkZQcDJka1RzR3FOdnRNUWl2aFNHMzZlVy1iS2hJLVMyZDUwbVByZDdJaW80aXBLY055elhFUQ?oc=5",
      "source": "Google News"
     }
    ]
