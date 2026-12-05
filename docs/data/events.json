@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "aeecccd162dc3fb0",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Potential 2027 Rutgers Football Transfer Portal Targets: Interior Offensive Linemen",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclF4cnZ1ZW9nd3A4aWhCaHJ3c2ZzQ1ZfMEdlbUhRZ1pjUHFUblhaN3VUb2tuazZIOGJhSllsQkZIaHpKRWEzcnIxR0JXb255ekhwNzh1QWNIeVhPNHNhMXA1N2tZLWs2djNFeXFOUVhPSVU4YWFFUF9LaFlWd3pLbnZGbnZIM3RJLXRHZnRTY2hvOEh4c2xiTkNFUW1Sd3I4cE01cEgxWVRkeGRNSVBPTHJuQ0F1ZnU1alE?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T14:30:30.000Z",
+   "first_seen_at": "2026-12-05T14:41:23.366Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclF4cnZ1ZW9nd3A4aWhCaHJ3c2ZzQ1ZfMEdlbUhRZ1pjUHFUblhaN3VUb2tuazZIOGJhSllsQkZIaHpKRWEzcnIxR0JXb255ekhwNzh1QWNIeVhPNHNhMXA1N2tZLWs2djNFeXFOUVhPSVU4YWFFUF9LaFlWd3pLbnZGbnZIM3RJLXRHZnRTY2hvOEh4c2xiTkNFUW1Sd3I4cE01cEgxWVRkeGRNSVBPTHJuQ0F1ZnU1alE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "efeb5acfc1a597cf",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse Football: Orange Set to See Another Key Contributor Leave in Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVHdYWmRBWWh3U01DZHFKYnhYYjVncmZ3Vm1SSDc3dllHb0lESFR6WkNUa3JUNU9OSU05UmhoLVBUZTdvenpDSFBCcHlvdjlERVBXQWtCQ3VrWkEyV2ZLM0lhR3J5cVRaSjVjQ1RtQlNUbGI0NzJobUdRVU5JYXFPR211MGJJOFJHamlEODBYR0Y0S2l0SFBXYVRlenNKTi1ZOS1LazZnNmNDQjB3eVdHSG1EWmczSG1sX1BwVFRGcGJYeTAyVkdYWjFCQzRGVTFVREE?oc=5",
+   "outlet": "roundtable.io",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T13:38:23.000Z",
+   "first_seen_at": "2026-12-05T14:41:23.366Z",
+   "sources": [
+    {
+     "outlet": "roundtable.io",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVHdYWmRBWWh3U01DZHFKYnhYYjVncmZ3Vm1SSDc3dllHb0lESFR6WkNUa3JUNU9OSU05UmhoLVBUZTdvenpDSFBCcHlvdjlERVBXQWtCQ3VrWkEyV2ZLM0lhR3J5cVRaSjVjQ1RtQlNUbGI0NzJobUdRVU5JYXFPR211MGJJOFJHamlEODBYR0Y0S2l0SFBXYVRlenNKTi1ZOS1LazZnNmNDQjB3eVdHSG1EWmczSG1sX1BwVFRGcGJYeTAyVkdYWjFCQzRGVTFVREE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "baf49f7f9b3db5b7",
    "type": "committed",
    "player": null,
@@ -18597,57 +18643,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/high-school/virginia",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "5c79d505c4ebd9c4",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Warriors get jump, expect to sign 9 early commitments",
-   "url": "https://www.staradvertiser.com/2026/12/02/sports/warriors-get-jump-expect-to-sign-9-early-commitments/",
-   "outlet": "staradvertiser.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T10:37:49.486Z",
-   "sources": [
-    {
-     "outlet": "staradvertiser.com",
-     "url": "https://www.staradvertiser.com/2026/12/02/sports/warriors-get-jump-expect-to-sign-9-early-commitments/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/warriors-jump-expect-sign-9-170500032.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "7f65ced74ec2258c",
-   "type": "committed",
-   "player": "Ace Herman-Dawson",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Huskies Get Late Commitment From Three-Star OL Ace Herman-Dawson",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMWNKLUZUX0RSdjFGQ2w1NnotMDFGYWYzX1JsZE52Wm56RENBaE1sLV81THJEczloTjJUV0lPOXRqZWdyOHNnUDJkSzdueHlKU1d6a2dGNndIeE1GTm9wV2pSNk9CX3c5bEdWeFQ2dnk0MTNES0M1LVl4UlpZakpMbjJPOGFBakdkaER4YmVfQkRjRmR5Q1BjbDlsOXM3Q3d0eVhiYUtBX1NxWGR4dC1JQ0RIWkJZWE5CZU9TSzVaQ1BLa00yakk2WXJ2T0VKY1dGaURlOGRPMjZUNHFNbnl6NzhRQUJ0eWs?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T07:08:13.000Z",
-   "first_seen_at": "2026-12-02T09:27:34.839Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMWNKLUZUX0RSdjFGQ2w1NnotMDFGYWYzX1JsZE52Wm56RENBaE1sLV81THJEczloTjJUV0lPOXRqZWdyOHNnUDJkSzdueHlKU1d6a2dGNndIeE1GTm9wV2pSNk9CX3c5bEdWeFQ2dnk0MTNES0M1LVl4UlpZakpMbjJPOGFBakdkaER4YmVfQkRjRmR5Q1BjbDlsOXM3Q3d0eVhiYUtBX1NxWGR4dC1JQ0RIWkJZWE5CZU9TSzVaQ1BLa00yakk2WXJ2T0VKY1dGaURlOGRPMjZUNHFNbnl6NzhRQUJ0eWs?oc=5",
-     "source": "Google News"
     }
    ]
   }
