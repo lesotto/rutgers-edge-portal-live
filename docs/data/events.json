@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "baf49f7f9b3db5b7",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "https://luxxbuzz.pp.ua/p/5282cdbf-f16f-32b3-8c93-41548fb28773",
+   "url": "https://bsky.app/profile/luxxbuzz.bsky.social/post/3n3wipvxsax2b",
+   "outlet": "@luxxbuzz.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T14:18:45.872Z",
+   "first_seen_at": "2026-12-05T14:21:24.164Z",
+   "sources": [
+    {
+     "outlet": "@luxxbuzz.bsky.social",
+     "url": "https://bsky.app/profile/luxxbuzz.bsky.social/post/3n3wipvxsax2b",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "6c3615c93408f3dd",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "https://forte-mag.blogspot.com/2026/12/former-georgia-football-commitment.html",
+   "url": "https://bsky.app/profile/memo-forte.bsky.social/post/3n3wioibfry2z",
+   "outlet": "@memo-forte.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T14:17:58.185Z",
+   "first_seen_at": "2026-12-05T14:21:24.164Z",
+   "sources": [
+    {
+     "outlet": "@memo-forte.bsky.social",
+     "url": "https://bsky.app/profile/memo-forte.bsky.social/post/3n3wioibfry2z",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
    "key": "abcccb9a11b26768",
    "type": "entered",
    "player": "Layton Starks",
@@ -1158,6 +1204,11 @@
      "outlet": "x.com",
      "url": "https://x.com/247sportsportal/status/2129005563283427771",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "x.com",
+     "url": "https://x.com/247SportsPortal/status/2129005563283427771/photo/1",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -2073,6 +2124,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQmQwbUo1MUp5cWEwQTJkRzNrNXFpcUdCMFV4ZG9mZDVPSHhvTF9LRUttZHFjUkRiUEhGZEtSZnNCcjhuMmlndFE5NWRCY3FFbUQ2NHpTSTdvQlBzVzQ3MlJsYzJta0lVLW1WVUNLblhua0NEb0tnN1JMbzV4WkU0SjdJVTZENnQxUDRQOWZNa255M2tqandVeUE4bnM1RzRZb2dN?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "San Luis Obispo Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04bzZoZ3M4VmRaTVpYYktGRDNkaEpSNDdLdWFuWVJLTVh5WlpOVmV4TlM0VFpEdnFsVHpid1J6VG9FMjR1cE9nb3Z1WmFWSG5LcFN1LXpYNGZ2ZDc4YWxnQzQwMG85amtZbmc?oc=5",
      "source": "Google News"
     }
    ]
@@ -18577,57 +18633,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMWNKLUZUX0RSdjFGQ2w1NnotMDFGYWYzX1JsZE52Wm56RENBaE1sLV81THJEczloTjJUV0lPOXRqZWdyOHNnUDJkSzdueHlKU1d6a2dGNndIeE1GTm9wV2pSNk9CX3c5bEdWeFQ2dnk0MTNES0M1LVl4UlpZakpMbjJPOGFBakdkaER4YmVfQkRjRmR5Q1BjbDlsOXM3Q3d0eVhiYUtBX1NxWGR4dC1JQ0RIWkJZWE5CZU9TSzVaQ1BLa00yakk2WXJ2T0VKY1dGaURlOGRPMjZUNHFNbnl6NzhRQUJ0eWs?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "325fcfcb8051135e",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "A Pair Of Kansas State Wildcats Set To Enter Football Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjBDRVpFWXdsOGJxUlZDRTJqQVQ4VEd1cVRfbDB6OVV3SkRSOTNxRS1VVXFXT0VINTJ3anR4MjV0LTdDTVo4Wk1fZUR1M05NV09pSWhJY09ySlItdmJ5V3NvVUp3anBuUFFKc01wX0JtM3RDVmY1bVY4TkQwa1RVSkRudkxvczVUTHdQN3RnY2stYXltZFNNNkdMV1F6c1hDSFVBdmFLR21Pc2Q3dlhnbmJYUXNQd25vdG9IMTFmd3NHX00?oc=5",
-   "outlet": "roundtable.io",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:33:43.000Z",
-   "first_seen_at": "2026-12-02T09:27:34.839Z",
-   "sources": [
-    {
-     "outlet": "roundtable.io",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjBDRVpFWXdsOGJxUlZDRTJqQVQ4VEd1cVRfbDB6OVV3SkRSOTNxRS1VVXFXT0VINTJ3anR4MjV0LTdDTVo4Wk1fZUR1M05NV09pSWhJY09ySlItdmJ5V3NvVUp3anBuUFFKc01wX0JtM3RDVmY1bVY4TkQwa1RVSkRudkxvczVUTHdQN3RnY2stYXltZFNNNkdMV1F6c1hDSFVBdmFLR21Pc2Q3dlhnbmJYUXNQd25vdG9IMTFmd3NHX00?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ef91d1c0a404ee6c",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Elite ATH Jai Jones set to commit live on 247Sports National Signing Day Show",
-   "url": "http://247sports.com/college/air-force/article/jai-jones-announcement-time-commitment-stream-live-link-293745504/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T09:17:34.955Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/air-force/article/jai-jones-announcement-time-commitment-stream-live-link-293745504/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/louisiana-monroe/article/jai-jones-announcement-time-commitment-stream-live-link-293745504/",
-     "source": "Perplexity Search"
     }
    ]
   }
