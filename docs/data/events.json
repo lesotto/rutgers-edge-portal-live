@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "abae46950f3434ed",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "First USC Trojans Player Announces Transfer Portal Entry",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1hWQ2tXOVlhcUJlUDhhdzFUekV2LTluaG1faGU3MUw4REszdS0wR0ItSzlfUmhaUHc5WEU4SDlxNGV0eGRiRm5BXzFuN2dQNHZfNFVDWk1FUDVjeUs3X0psRU4wdGpzNUdHVWNoSFlEUlYzUnF4eGtvZWJXRHlRZlZQTkJySWI1LTdVYl83aUxjTFlMYTE4M1NCUFlMSG92Ync?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T22:42:43.000Z",
+   "first_seen_at": "2026-12-05T03:10:58.477Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1hWQ2tXOVlhcUJlUDhhdzFUekV2LTluaG1faGU3MUw4REszdS0wR0ItSzlfUmhaUHc5WEU4SDlxNGV0eGRiRm5BXzFuN2dQNHZfNFVDWk1FUDVjeUs3X0psRU4wdGpzNUdHVWNoSFlEUlYzUnF4eGtvZWJXRHlRZlZQTkJySWI1LTdVYl83aUxjTFlMYTE4M1NCUFlMSG92Ync?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "df44f0239aad3452",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State football hit with second transfer portal decision right after they opted out of bowl game contention",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXVqM011MHc1WUU3SmVsT016N2Nvei1MSWRwTXRtR1I3ZGdEMkg3WVNqa3lMb2xCLVFwc3Qza0h1cDFobVBvRHN6WEtGNGpteVhhTEc4N1E0TUhua3dsTUhIREJuQW1BdEpTakR6TGduOEZHR25VcFF6d3F4YWVPRWwwclpQUjNiQ0tEMmNFMWRhcDF1NERZazlzb0xoNkpSa0wzVmZvZ3F1MWJVeHFpVWZ2cFA5N3R1Z09wWndB?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:07:24.000Z",
+   "first_seen_at": "2026-12-05T03:10:58.477Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXVqM011MHc1WUU3SmVsT016N2Nvei1MSWRwTXRtR1I3ZGdEMkg3WVNqa3lMb2xCLVFwc3Qza0h1cDFobVBvRHN6WEtGNGpteVhhTEc4N1E0TUhua3dsTUhIREJuQW1BdEpTakR6TGduOEZHR25VcFF6d3F4YWVPRWwwclpQUjNiQ0tEMmNFMWRhcDF1NERZazlzb0xoNkpSa0wzVmZvZ3F1MWJVeHFpVWZ2cFA5N3R1Z09wWndB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "4788539b7b911091",
    "type": "news",
    "player": "Nick Oliveira",
@@ -1996,7 +2042,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Reacts: Transfer Portal Help",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXh4dm5IN2VjYjNhUHNLeDRyUzhXOHhKa0g5ZG1vX2xXNFJLc29tcGdRdjVtbnRNTDNJWTBta1RYN0dJOWZzdkpzQlJTY05fUUx4QlpMV3BoeHplWi00QnkzUHpydWktWmJFRG9FdXlvSjNtUUhOekpHaUliQ1ZTM1E1bGJ4WUh1TDVLRXZ2SE52ZHA5RVpWVA?oc=5",
    "outlet": "Yahoo Sports",
@@ -2009,6 +2055,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXh4dm5IN2VjYjNhUHNLeDRyUzhXOHhKa0g5ZG1vX2xXNFJLc29tcGdRdjVtbnRNTDNJWTBta1RYN0dJOWZzdkpzQlJTY05fUUx4QlpMV3BoeHplWi00QnkzUHpydWktWmJFRG9FdXlvSjNtUUhOekpHaUliQ1ZTM1E1bGJ4WUh1TDVLRXZ2SE52ZHA5RVpWVA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Addicted To Quack",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlREdETVVrTFYtMnlnR1ZiMUtYeUlRTFB4TzBuSUdYSTBaNk1HY0RSY0pHRDBGWDVRZmRrNXRBTmZYWUgxcU5LcmRsdFN3ZEgwTHliUVFXWFdSNFpzeVBUbm1jQW9OQ3R3MkJiLTFZWTFQckp2RXFCX2RoRE8?oc=5",
      "source": "Google News"
     }
    ]
@@ -3692,6 +3743,11 @@
     {
      "outlet": "sacbee.com",
      "url": "https://www.sacbee.com/sports/college/article318397746.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/fsu-football-quarterback-plans-enter-164301899.html",
      "source": "Perplexity Search"
     }
    ]
@@ -18422,52 +18478,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORGdZRUtnMmFycnZDSmdRSXZJLTVQQmljMDJFMDYwV3lpbW5IREZnMTA5NmRQUU5PdmV2Z0F6YXlGZVhDUUw0RDR5czdyNVRlcXVubGJ4NUxKWmRlNEFsX0xveE5Bd21ZWm5BclhFQWJGcWdYUFRyQThQUEp2bDZ4Rl9LMW1melRHQWl6bkpyMmEzMWloNDBZeU42Q01jdlQ1VzFycWFjV0dYbFk5a0pjUkxfSHJqdmRJ?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "b3f63a2eb64fedbb",
-   "type": "committed",
-   "player": "Ismael Camara Enrolling",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Latest on 2027 Texas OL commit Ismael Camara Enrolling Early Status",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSkcxc0ZOdVlpZjZOU2VpRmowNlNWdEpRVGVKV3J1ak1kV216dkEyeFhPcWQxUGtmaGczV3BmYkl1OTNQdjJZeWRtei1CLWt1UTl2R3pIeWdLaDQxaTFrS0NrTkE3cF9WWEFKQWduSktkTW94a3pjM2l0OGp1UEhMV1ZWd1NGMlNmUWZoUTgxWjRWVmJFU2liTm9WX1hKbk5fc3NkMVBWTjAtYVdqU2s5clNGTTBWQQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T23:36:20.000Z",
-   "first_seen_at": "2026-12-02T02:07:13.807Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSkcxc0ZOdVlpZjZOU2VpRmowNlNWdEpRVGVKV3J1ak1kV216dkEyeFhPcWQxUGtmaGczV3BmYkl1OTNQdjJZeWRtei1CLWt1UTl2R3pIeWdLaDQxaTFrS0NrTkE3cF9WWEFKQWduSktkTW94a3pjM2l0OGp1UEhMV1ZWd1NGMlNmUWZoUTgxWjRWVmJFU2liTm9WX1hKbk5fc3NkMVBWTjAtYVdqU2s5clNGTTBWQQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8782f4603d5cb71b",
-   "type": "news",
-   "player": "Window Dates",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "College Football Transfer Portal 2027: Window Dates and Rules | RFE",
-   "url": "https://recruitfitengine.com/transfer-portal",
-   "outlet": "recruitfitengine.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T01:57:14.107Z",
-   "sources": [
-    {
-     "outlet": "recruitfitengine.com",
-     "url": "https://recruitfitengine.com/transfer-portal",
-     "source": "Perplexity Search"
     }
    ]
   }
