@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "73b26b0f4430556b",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "FSU football turns to transfer portal after national signing day",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY2xaQWVZU1lzRmU5azRXd1k5b054cjVrMlJyMzlnR2pWa2oxa3lpaUowVnlZZnR2Rl80MWhJc19fbF9fRldLUlNrbnlRZkNGMDRLU0tMclFyMy1CYzd3R3VnbmZDSU5SX0F4QXNweWhpSDNQYnBDcjdqckZFZXkwYmREWWE4Wk9oV3lvZ05RbGpabzVHMXloRGxBR0RJb244SUE?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T11:02:40.000Z",
+   "first_seen_at": "2026-12-05T11:41:10.570Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY2xaQWVZU1lzRmU5azRXd1k5b054cjVrMlJyMzlnR2pWa2oxa3lpaUowVnlZZnR2Rl80MWhJc19fbF9fRldLUlNrbnlRZkNGMDRLU0tMclFyMy1CYzd3R3VnbmZDSU5SX0F4QXNweWhpSDNQYnBDcjdqckZFZXkwYmREWWE4Wk9oV3lvZ05RbGpabzVHMXloRGxBR0RJb244SUE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "2af109b6f774eee5",
    "type": "withdrew",
    "player": "Kashibai Navale Medical",
@@ -7111,6 +7134,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLXR0M0NhTTc1NDVGc0xnaHZOWDdEczRKWFRvanlqdnRNZndkaFFSTVhjX3ZZazdqcGZ5amlvTklPN0VwMUZORHIxMGoyajZFYVBFWnlvdThRTW1PSDNxTmMxN0xyb3lTRmlhdVNLUVhyWGFRZkU2ZFRqMDNlcmVTbXFicmtCUDhsM193aFN1WnczdldYYW9UZEozNVN2a2RhVTZPd3RWRlo0ODBTM0pfOElQWjJjQjhkemtYSTl3?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVV2UEV5dHNrR0h4UXRYTG5BMF9mUjVudkpQYnFONG1aN1BuOHJ2QUNIcXlIdEVldU51VGxybjg5VVoyem9nTFlsLXlvVEdmWVI5aXJBeFdMZHdROEpUNVk1dVdMVmVhLTZhN1FxOW95RV90NDN0cjFKd241MDFWaVMySS13U1FMRVY1V3ZuX1NvbjNSMU9ncTVn?oc=5",
      "source": "Google News"
     }
    ],
@@ -18518,43 +18546,6 @@
     "jersey": "12",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5119841.png",
     "url": "https://www.espn.com/college-football/player/_/id/5119841/dru-deshields"
-   }
-  },
-  {
-   "key": "933bfa1f57d9b95b",
-   "type": "entered",
-   "player": "Lee Fuimaono",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "LB Lee Fuimaono (Arizona State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Arizona State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:07:34.699Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5296142",
-    "name": "Lee Fuimaono",
-    "team": "Arizona State Sun Devils",
-    "team_short": "Arizona St",
-    "abbr": "ASU",
-    "color": "#ffc627",
-    "alt": "#8c1d40",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-    "pos": "LB",
-    "jersey": "48",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296142.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5296142/lee-fuimaono"
    }
   }
  ]
