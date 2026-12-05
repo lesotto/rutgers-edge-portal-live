@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "13215d9046565802",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "First USC Trojans Player Announces Transfer Portal Entry | Yardbarker",
+   "url": "https://www.yardbarker.com/college_football/articles/first_usc_trojans_player_announces_transfer_portal_entry/s1_16541_44665248",
+   "outlet": "yardbarker.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T21:31:37.956Z",
+   "sources": [
+    {
+     "outlet": "yardbarker.com",
+     "url": "https://www.yardbarker.com/college_football/articles/first_usc_trojans_player_announces_transfer_portal_entry/s1_16541_44665248",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "453ab83ef77faf40",
    "type": "entered",
    "player": null,
@@ -2368,6 +2391,11 @@
     {
      "outlet": "x.com",
      "url": "https://x.com/247SportsPortal/status/2129005563283427771/photo/1",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "x.com",
+     "url": "https://x.com/247SportsPortal/status/2129005563283427771",
      "source": "Perplexity Search"
     }
    ]
@@ -5741,7 +5769,7 @@
    "player": "Careers Go",
    "position": "WR",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "“Michigan Is Where WR Careers Go to Die”: CFB World Reacts as Andrew Marsh Plans to Enter Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSC1oLXJ6QTlXMnQ3bnFSSHB1UXR6TFdLd3pnZFNSSlpEMzNpRDZmT1poMl9vX3NscTNNNmJhZkgtVm4xWUpIYlEwNHJrT19EdnRTV3U1RFNJbWg0eDBOVU91djZMYmIzOTl4dDYxc2cxMndzcmZ2a0hIV3QwOUpMNTBCeWNqa2d1TXRiTk1TLU16QkR4ZVhGak5obw?oc=5",
    "outlet": "Yahoo Sports",
@@ -5755,6 +5783,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSC1oLXJ6QTlXMnQ3bnFSSHB1UXR6TFdLd3pnZFNSSlpEMzNpRDZmT1poMl9vX3NscTNNNmJhZkgtVm4xWUpIYlEwNHJrT19EdnRTV3U1RFNJbWg0eDBOVU91djZMYmIzOTl4dDYxc2cxMndzcmZ2a0hIV3QwOUpMNTBCeWNqa2d1TXRiTk1TLU16QkR4ZVhGak5obw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "collegefootballnetwork.com",
+     "url": "https://collegefootballnetwork.com/michigan-is-where-wr-careers-go-to-die-cfb-world-reacts-as-andrew-marsh-plans-to-enter-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18615,29 +18648,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/nba/philadelphia-76ers/longformarticle/national-signing-day-top-25-recruiting-rankings-classes-293697165/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "339bc8a6c1951b04",
-   "type": "news",
-   "player": "Atlantic Transactions",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida Atlantic Transactions: Transfers and Commitments",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZDNBS2tIN0FKOGtycVdYT0kydWFYQS1RS0Q0aWt1V1pJRm5reTZpM21CWGtzZFdfYmx4aW5Cemp1dmV2VGhfVjBPaGY1S0J2d0tKRjhXQVFQNUVTVzZ5UVR1R25tdWRjVVJjYTlWWTNuUU94OUE2X2pUdmdzbnJaRUJGNVg?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:55:48.000Z",
-   "first_seen_at": "2026-12-02T19:38:07.486Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZDNBS2tIN0FKOGtycVdYT0kydWFYQS1RS0Q0aWt1V1pJRm5reTZpM21CWGtzZFdfYmx4aW5Cemp1dmV2VGhfVjBPaGY1S0J2d0tKRjhXQVFQNUVTVzZ5UVR1R25tdWRjVVJjYTlWWTNuUU94OUE2X2pUdmdzbnJaRUJGNVg?oc=5",
-     "source": "Google News"
     }
    ]
   }
