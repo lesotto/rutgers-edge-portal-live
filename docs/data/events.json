@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "7362e91feb001551",
+   "type": "news",
+   "player": "Tripp Woody",
+   "position": "K/P",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse's Tripp Woody Makes Transfer Decision",
+   "url": "https://heavy.com/sports/college-football/syracuse-tripp-woody-makes-transfer-decision/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T23:01:38.095Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/syracuse-tripp-woody-makes-transfer-decision/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5218933",
+    "name": "Tripp Woody",
+    "team": "Syracuse Orange",
+    "team_short": "Syracuse",
+    "abbr": "SYR",
+    "color": "#000e54",
+    "alt": "#ff431b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+    "pos": "PK",
+    "jersey": "47",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5218933.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5218933/tripp-woody"
+   }
+  },
+  {
+   "key": "2a5864ad82a70c6b",
+   "type": "news",
+   "player": null,
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Virginia 435-Yard RB Leaving for Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdDUzTlhGVEJwVlJOaXdqQXhMMmtiRUxzWDllRm56eGVkX2NBbHJQYm1BVUZCWW5BUzQxemZ5OHRmQmJnUGE5U0FCcGdUUlo3UWo1WTM5SFFJMDg2cmN6MWdocW4tLTI2S09scVFkbnpBSWFkdnc2aHBQVHZmdl9XNHB4V0tJMWRlbElBcGNlQS1mNFBpRm44?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T15:47:24.000Z",
+   "first_seen_at": "2026-12-05T23:01:38.095Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdDUzTlhGVEJwVlJOaXdqQXhMMmtiRUxzWDllRm56eGVkX2NBbHJQYm1BVUZCWW5BUzQxemZ5OHRmQmJnUGE5U0FCcGdUUlo3UWo1WTM5SFFJMDg2cmN6MWdocW4tLTI2S09scVFkbnpBSWFkdnc2aHBQVHZmdl9XNHB4V0tJMWRlbElBcGNlQS1mNFBpRm44?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "1cc62ec96b11db29",
    "type": "entered",
    "player": "Serious Stinyard",
@@ -18550,57 +18610,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDN6enhYeW9IUVlSMDBZWUNtZGVVY0hlODlYbmpjdlNKNW9yeld2bTlJeFZvbUFFLWd6eU1HUjRTMmdjckVEeVpNMkljQjJtdFZ5a1ZDRDZLaVFnclJtV2xPY3pxQ2FWTDNtOTdjaW5zaDFZLUI4ZHFnV3U5QVc2WWJ1Q2t6LVZ6NVhaMlVLRHg0eXo5Tk9TN19R?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "e9bbcdb299ee822d",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Vanderbilt QB Leaving for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc3NJWVhpV0pjZlpNamVZSTRSRUxidGhlMVdpZjZfZkhmUWl1MTBGUnlaRWFZTnVIVzhNWHg0OEs5NzU5WGhWdFlFTTZYVG1yOUk2SVp5bXBSekVkTlNyU21ZLWpPQmplLWR6Um9LREhXaERUN0tYUzNtNkNkZ2hoQldlekNLTXc?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T19:38:03.000Z",
-   "first_seen_at": "2026-12-02T19:58:07.393Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc3NJWVhpV0pjZlpNamVZSTRSRUxidGhlMVdpZjZfZkhmUWl1MTBGUnlaRWFZTnVIVzhNWHg0OEs5NzU5WGhWdFlFTTZYVG1yOUk2SVp5bXBSekVkTlNyU21ZLWpPQmplLWR6Um9LREhXaERUN0tYUzNtNkNkZ2hoQldlekNLTXc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "db7bb9a571109eb1",
-   "type": "entered",
-   "player": "Third Arkansas",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Third Arkansas specialist plans to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWMtd242dmtwX01HVms0V3lnS3NhZzBzc0lSXzFSVHJaZkh2M2tpVWliRmloR0xlaHdVc3FBUnhSLWFueUdOWmlhQjk3aTFzMXlPZGZSUG9nV3NIdGp4eGlPX0Z0Mjd6YWhsd25oSDIyX1lJVWxtMG92Q0UyU2oyQmIzcUVZVnpkUlNYMkx1YWNucnBQU3FUVmdVZWZHNjA?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T19:33:56.000Z",
-   "first_seen_at": "2026-12-02T19:58:07.393Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWMtd242dmtwX01HVms0V3lnS3NhZzBzc0lSXzFSVHJaZkh2M2tpVWliRmloR0xlaHdVc3FBUnhSLWFueUdOWmlhQjk3aTFzMXlPZGZSUG9nV3NIdGp4eGlPX0Z0Mjd6YWhsd25oSDIyX1lJVWxtMG92Q0UyU2oyQmIzcUVZVnpkUlNYMkx1YWNucnBQU3FUVmdVZWZHNjA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWlNxV0Z5RWlWREI3S0gyZklWaEo1bG85UEpaV1JhSmRmZ3ptcGFVN2x2RTM1SHBBNk04b3ZkeXFUOFJWRTdZeVRqdDk1dUF2d1hUU1FDVTgzUHpFb2o5NzNKNkxES0tMYi1sWGpJWFpYZThQRlBiWHgyYlZKQmZmMFdvbHB2ZFdLaWRqelBQUTRzT1J5QldjQVdtai11QQ?oc=5",
      "source": "Google News"
     }
    ]
