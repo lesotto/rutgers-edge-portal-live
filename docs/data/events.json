@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "127813840c1f83ea",
+   "type": "news",
+   "player": "Leslie Woodson",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Four star EDGE rusher Leslie Woodson flips from Iowa State to Boston College",
+   "url": "https://247sports.com/college/boston-college/Article/four-star-edge-rusher-leslie-woodson-flips-from-iowa-state-to-boston-college-293759959/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T18:11:23.518Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/boston-college/Article/four-star-edge-rusher-leslie-woodson-flips-from-iowa-state-to-boston-college-293759959/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "c4aca5a0a7c19c9b",
    "type": "news",
    "player": "Tavien St. Clair",
@@ -18683,64 +18706,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWWJQZVA0TWZjakxVYTBVUF9ib0dvLW9pS0JfdDhTdFRjMkI2UVlCS2pIMWNVeHZYbTN0NUdobGlGTEVXdkp5aVhnZ3B6RXlMNTB3UkNWd0ZqSERoTnZRQjd4VGpvOEZiaFMxbzVqT0stY1dxTEN5STVHOXRZOFRhUjBrc3RMX1JKbmw3X0VTUC0zUFpMOG1kVVpzaTJvU2o4RFQxWUlXbEVDZnFhZGxWWjhZb19LUko1X2I5X2hnRC1ESUZBSmhxY2lvZ2NDN0xBdXFpOTVn?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "262232092a0cd8eb",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "College football early signing period live updates: 2027 commits, recruiting",
-   "url": "https://collegesportswire.usatoday.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
-   "outlet": "collegesportswire.usatoday.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T17:18:07.283Z",
-   "sources": [
-    {
-     "outlet": "collegesportswire.usatoday.com",
-     "url": "https://collegesportswire.usatoday.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "dispatch.com",
-     "url": "https://www.dispatch.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "desmoinesregister.com",
-     "url": "https://www.desmoinesregister.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "jacksonville.com",
-     "url": "https://www.jacksonville.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "newsherald.com",
-     "url": "https://www.newsherald.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "usatoday.com",
-     "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "cincinnati.com",
-     "url": "https://www.cincinnati.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "centraloregondaily.com",
-     "url": "https://www.centraloregondaily.com/sports/college-football-early-signing-period-live-updates-2027-commits-recruiting/article_b5a909e3-11a2-51ef-9ad8-aaf7230b0023.html",
-     "source": "Perplexity Search"
     }
    ]
   }
