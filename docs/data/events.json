@@ -1,12 +1,72 @@
 {
  "events": [
   {
+   "key": "e7ed66aace53d91d",
+   "type": "news",
+   "player": "Michael Clayton",
+   "position": "CB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers CB Michael Clayton Announces Intentions to Transfer",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMTZxRHViX2pxc3p2NFpabWhZZ0xGSV9tYS1paHZxa21zWUdrV2lrMEV3RWtaR1BPamNWRXFTellwUVNTYnI2T3pSZjZNLTNZYUJFcFZuOXVNVlR5YXFSZjNzNExmQmpMeGdVQ3o1MllUaE1oUHVZMUNySWxHUEF0QlMtdDNlZXNta0YxejI0WlNISk9lVUJZbHFtYm40c25kbUdkYnV2X2J5ei1DMHc?oc=5",
+   "outlet": "On the Banks",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:44:00.000Z",
+   "first_seen_at": "2026-12-05T00:50:46.627Z",
+   "sources": [
+    {
+     "outlet": "On the Banks",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMTZxRHViX2pxc3p2NFpabWhZZ0xGSV9tYS1paHZxa21zWUdrV2lrMEV3RWtaR1BPamNWRXFTellwUVNTYnI2T3pSZjZNLTNZYUJFcFZuOXVNVlR5YXFSZjNzNExmQmpMeGdVQ3o1MllUaE1oUHVZMUNySWxHUEF0QlMtdDNlZXNta0YxejI0WlNISk9lVUJZbHFtYm40c25kbUdkYnV2X2J5ei1DMHc?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5214831",
+    "name": "Michael Clayton",
+    "team": "Rutgers Scarlet Knights",
+    "team_short": "Rutgers",
+    "abbr": "RUTG",
+    "color": "#ce0e2d",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+    "pos": "DB",
+    "jersey": "22",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5214831.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5214831/michael-clayton"
+   }
+  },
+  {
+   "key": "a413ec218771aee8",
+   "type": "news",
+   "player": "Seeks Gasparilla",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alabama Seeks Gasparilla Bowl and Threatens Postseason Withdrawal",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XbWVxTE1sNWFTejVzenBlbEktQm9MV0pzLUlxaXVRYzU2empTVDl1QWRLcUFXX01fbXZuTHRfczZIdk5NX1NlQzRVNFdtSWR0MElEWENUSTZOaDdQR1U1bkZjN1RmU1ZFbVV3?oc=5",
+   "outlet": "Demokratis.co.id",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:36:00.000Z",
+   "first_seen_at": "2026-12-05T00:50:46.627Z",
+   "sources": [
+    {
+     "outlet": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XbWVxTE1sNWFTejVzenBlbEktQm9MV0pzLUlxaXVRYzU2empTVDl1QWRLcUFXX01fbXZuTHRfczZIdk5NX1NlQzRVNFdtSWR0MElEWENUSTZOaDdQR1U1bkZjN1RmU1ZFbVV3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "662bec360730c5b0",
    "type": "entered",
    "player": "Nick Oliveira",
    "position": "OL",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Rutgers Football OL Nick Oliveira set to enter the Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObkFGNWh5TS1sOXFQTldxelhtbmI4WENoOGtYOUJyOGFhSWZ1alVLRXlvRlJHMHZmQkE1VUdnVUVVSzUwa3F0ZmdwR3FCQzAwWTMtbnVBdGNKVUo4VThoZ2dXUXAtWE5SV3FMQnVGTkE4NkZwZDBscE9nWWE0TmJjQy0zdG5yOXpKeGN4T0lsdkY0RnFQdUp5Z0dsSXNzTW9YVUVvdmU5Y3hHUlhKRzZUTzVyaWFYVjQ?oc=5",
    "outlet": "On3",
@@ -20,6 +80,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObkFGNWh5TS1sOXFQTldxelhtbmI4WENoOGtYOUJyOGFhSWZ1alVLRXlvRlJHMHZmQkE1VUdnVUVVSzUwa3F0ZmdwR3FCQzAwWTMtbnVBdGNKVUo4VThoZ2dXUXAtWE5SV3FMQnVGTkE4NkZwZDBscE9nWWE0TmJjQy0zdG5yOXpKeGN4T0lsdkY0RnFQdUp5Z0dsSXNzTW9YVUVvdmU5Y3hHUlhKRzZUTzVyaWFYVjQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/sites/the-knight-report/news/rutgers-football-ol-nick-oliveira-set-to-enter-the-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18368,67 +18433,6 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnhKTDJzWXBaZk1KNUtSazQxRjJtZHVaOUdGaWJibG9mek1xWWMwS1owVTFFMkUtb09qaFlnSkxZcWhpR3RrR1Bid2VFRUJ6RUNTaDgyZlN4ZnVBV1RyVnpURExSRzE2dWdhOUxDR01FWmRDMEZZM1BUNXdTdHk2UWY2Ql9fYnJmQmFpa3pBQWlpanB4WUxvMEpzNmtFSWhvMlBoa0xB?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d7d1f8bc6f53f5eb",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Ohio State WR Enters Transfer Portal After One Year Under Brian Hartline",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbldydnE0dmVCZUZfN0Etck0tRkRrM1JCVDNhdHRJbkNJTVZFUV9LWC1OSVRLOGhXYVpDWTNxS0FaN1pNdkVLUG1TY0xxUThFQ3FaR0ZHSFdlYmFCMTFiYV81WTR0bFZJYnMtUm5OcmliZC1lVXh2N1lUdExkeGFaT29wdmc5VWd0SUUxVjJ4aDY5VFhKSmtTSThoLXBtbmc2MlZzRWR4Yk45eVNuZHpMSFNqQlpsUjVTcjJScWFYaGN5SDN5S1FPZmthUFg1cUhxOTJmOEpjdVM4TTJmUzIxeXlB?oc=5",
-   "outlet": "NewsBreak: Local News & Alerts",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T22:39:26.000Z",
-   "first_seen_at": "2026-12-01T23:47:13.546Z",
-   "sources": [
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbldydnE0dmVCZUZfN0Etck0tRkRrM1JCVDNhdHRJbkNJTVZFUV9LWC1OSVRLOGhXYVpDWTNxS0FaN1pNdkVLUG1TY0xxUThFQ3FaR0ZHSFdlYmFCMTFiYV81WTR0bFZJYnMtUm5OcmliZC1lVXh2N1lUdExkeGFaT29wdmc5VWd0SUUxVjJ4aDY5VFhKSmtTSThoLXBtbmc2MlZzRWR4Yk45eVNuZHpMSFNqQlpsUjVTcjJScWFYaGN5SDN5S1FPZmthUFg1cUhxOTJmOEpjdVM4TTJmUzIxeXlB?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d52b0af48e8acc4a",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former Clemson football commit hits transfer portal: Tigers trending?",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU2NMcWJvVFR3TzRIUVY5TGhGVEowUW9ZNjF3bEVWWHh0Umh0OUFtbXMwcV9kVHRJZm1MaEQ1LUk1NXR3VEJTclEzUTJVdGZCVHVfOUlOSktuTTNfVElBenZOalVEZnh1cjdwbHpuWjRWX2FJemNrQkdldEh6SEY1OFN0TGUxMEhJbmxreWRrVk9GVEpkMGlIM1VJbVRfT195MHV3UlVHQzBBMlpTeVVNUHh1ZUs1aGpKTTREUXh3aHM2X3lJZjlLdmRaWGU0M0FvODJUU2NXNXBjd1FyNjkxZ2JMb25BUQ?oc=5",
-   "outlet": "Clemson Wire",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T22:30:00.000Z",
-   "first_seen_at": "2026-12-01T23:47:13.546Z",
-   "sources": [
-    {
-     "outlet": "Clemson Wire",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU2NMcWJvVFR3TzRIUVY5TGhGVEowUW9ZNjF3bEVWWHh0Umh0OUFtbXMwcV9kVHRJZm1MaEQ1LUk1NXR3VEJTclEzUTJVdGZCVHVfOUlOSktuTTNfVElBenZOalVEZnh1cjdwbHpuWjRWX2FJemNrQkdldEh6SEY1OFN0TGUxMEhJbmxreWRrVk9GVEpkMGlIM1VJbVRfT195MHV3UlVHQzBBMlpTeVVNUHh1ZUs1aGpKTTREUXh3aHM2X3lJZjlLdmRaWGU0M0FvODJUU2NXNXBjd1FyNjkxZ2JMb25BUQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "cincinnati.com",
-     "url": "https://www.cincinnati.com/story/sports/college/clemson/football/2026/12/01/clemson-football-tae-harris-transfer-portal-georgia-tech/93037629007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "freep.com",
-     "url": "https://www.freep.com/story/sports/college/clemson/football/2026/12/01/clemson-football-tae-harris-transfer-portal-georgia-tech/93037629007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "columbiatribune.com",
-     "url": "https://www.columbiatribune.com/story/sports/college/clemson/football/2026/12/01/clemson-football-tae-harris-transfer-portal-georgia-tech/93037629007/",
-     "source": "Perplexity Search"
     }
    ]
   }
