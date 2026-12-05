@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "12893f4d9183d07c",
+   "type": "entered",
+   "player": "Careers Go",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "“Michigan Is Where WR Careers Go to Die”: CFB World Reacts as Andrew Marsh Plans to Enter Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSC1oLXJ6QTlXMnQ3bnFSSHB1UXR6TFdLd3pnZFNSSlpEMzNpRDZmT1poMl9vX3NscTNNNmJhZkgtVm4xWUpIYlEwNHJrT19EdnRTV3U1RFNJbWg0eDBOVU91djZMYmIzOTl4dDYxc2cxMndzcmZ2a0hIV3QwOUpMNTBCeWNqa2d1TXRiTk1TLU16QkR4ZVhGak5obw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T05:39:00.000Z",
+   "first_seen_at": "2026-12-05T07:20:58.718Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSC1oLXJ6QTlXMnQ3bnFSSHB1UXR6TFdLd3pnZFNSSlpEMzNpRDZmT1poMl9vX3NscTNNNmJhZkgtVm4xWUpIYlEwNHJrT19EdnRTV3U1RFNJbWg0eDBOVU91djZMYmIzOTl4dDYxc2cxMndzcmZ2a0hIV3QwOUpMNTBCeWNqa2d1TXRiTk1TLU16QkR4ZVhGak5obw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "f1c4a1acbf0f6349",
    "type": "withdrew",
    "player": null,
@@ -18473,29 +18496,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4685465.png",
     "url": "https://www.espn.com/college-football/player/_/id/4685465/jacoby-mathews"
    }
-  },
-  {
-   "key": "4e39a1fab8d4ad15",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "2026-27 transfer tracker: Who is transferring in and out for Louisville football?",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDRXcFlLeVN0SDM5d3pIR3FEUjc2Tm1VX205Z3B4dUllb0R6OWpNOHJ6ME1mRzdmMXRneUdNelRLQ2p0Ynp4MXd6V21oRFYwOW83ZjBvRllUNXE5WHB0VmJWczNGTVlETXhxbjBMVUVFQjNGb25OVmFubkJMcFZfLW1PZVlUbFQtTFVSbGhzbjdzUllrM2xyeWEwVHBuQ2NTVkd4bC1GOFVwdlpYNXB5MDBOVW5VX0RyaTkxVy1PUDJkdUhpTGZtM2lkNWM?oc=5",
-   "outlet": "WHAS11",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T21:40:00.000Z",
-   "first_seen_at": "2026-12-02T04:27:35.272Z",
-   "sources": [
-    {
-     "outlet": "WHAS11",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDRXcFlLeVN0SDM5d3pIR3FEUjc2Tm1VX205Z3B4dUllb0R6OWpNOHJ6ME1mRzdmMXRneUdNelRLQ2p0Ynp4MXd6V21oRFYwOW83ZjBvRllUNXE5WHB0VmJWczNGTVlETXhxbjBMVUVFQjNGb25OVmFubkJMcFZfLW1PZVlUbFQtTFVSbGhzbjdzUllrM2xyeWEwVHBuQ2NTVkd4bC1GOFVwdlpYNXB5MDBOVW5VX0RyaTkxVy1PUDJkdUhpTGZtM2lkNWM?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
