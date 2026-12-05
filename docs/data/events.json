@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "d4b87209536aa051",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Cornell Star QB Leaving for Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWJPXy16RlA2TFYzTmpMUFR5M3h2SzZ4R3ZJQV9ZSGswMGZhRTFwVzM0WUlSSmU1ckZXa0Y0U0VLalFBOHFobWlaeDVnS2trM3NKeXN0Rmo5MzR3SGxmX2JETUhla1N3MGpTTVM0M2o5M1VlbDU3RDJ5eC1oWUxSNkhYV3VVQ3FuUUE?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T13:51:00.000Z",
+   "first_seen_at": "2026-12-05T20:21:37.511Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWJPXy16RlA2TFYzTmpMUFR5M3h2SzZ4R3ZJQV9ZSGswMGZhRTFwVzM0WUlSSmU1ckZXa0Y0U0VLalFBOHFobWlaeDVnS2trM3NKeXN0Rmo5MzR3SGxmX2JETUhla1N3MGpTTVM0M2o5M1VlbDU3RDJ5eC1oWUxSNkhYV3VVQ3FuUUE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "45f22b1727306842",
    "type": "news",
    "player": null,
@@ -18661,44 +18684,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5121691.png",
     "url": "https://www.espn.com/college-football/player/_/id/5121691/blaze-berlowitz"
    }
-  },
-  {
-   "key": "eebbfb7eb08bb18f",
-   "type": "committed",
-   "player": "Recruiting Class",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Texas A&M Recruiting Class 2027: Commits and Rankings",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5obGZONWptQ0YxMUsyaTlRVG9OT1RCTDhBSG9YRW9ZUWFwaUg5a1AyWUVsWU9DVUlibjZUemhRSnJITF8wNlkxaUNIQ0pQdW5WV0NGQWVsM05xYnFaR0c5NEg4TDBIWGRId2w2T1R0OHMxUXhORjdN?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:49:28.000Z",
-   "first_seen_at": "2026-12-02T18:38:07.196Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5obGZONWptQ0YxMUsyaTlRVG9OT1RCTDhBSG9YRW9ZUWFwaUg5a1AyWUVsWU9DVUlibjZUemhRSnJITF8wNlkxaUNIQ0pQdW5WV0NGQWVsM05xYnFaR0c5NEg4TDBIWGRId2w2T1R0OHMxUXhORjdN?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQWWhBcU1VR1NiMS1lSzFJem1JaWxmdXlZV3FDZzNNUFRvWWVNZmJSWUxQcjAtTnNicXY5TWxzUnNkdnI3MTF1RGs3akszRmFFLTY3YUl0bzlNS3pYWWRmbnBkN1JXR1NvMnBkNS05NW4?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EcjNiRUgtWWlSTU14OTNmUFhIc2Y1SnVyN25iSjBOdWhiazJqX0NWR3FQZUtYUl9wOHJXM1NRWHhUeWh6UDV1OTFYcE9id0RyRXQ1dnZrNE5ucW9tZHF6bFdpRHF5RG1KcE1PTnJ2WW5EQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50bmNXUC1NMFdBOUdnd0tPRGk2UDZMbkNkdEJxazNQR3h3MDVZOTlRdDdwSC1Fd21YV0Z0ZFdDczdqTi1rUUM5T2U5VllBUjlYTWk1TTVDUV80NkZXbHd3VDE1ZUhLYlRKT1M5amR2bGhaVmdhZlRR?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
