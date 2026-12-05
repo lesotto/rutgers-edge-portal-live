@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "4a6a272e58e59c42",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers football sees 1st transfer portal departure of offseason - Worldnews.com",
+   "url": "https://article.wn.com/view/2026/12/05/Rutgers_football_sees_1st_transfer_portal_departure_of_offse/",
+   "outlet": "article.wn.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T05:20:59.079Z",
+   "sources": [
+    {
+     "outlet": "article.wn.com",
+     "url": "https://article.wn.com/view/2026/12/05/Rutgers_football_sees_1st_transfer_portal_departure_of_offse/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "ce2d96cb74a97c6c",
    "type": "withdrew",
    "player": "Bad Mark",
@@ -1299,6 +1322,11 @@
      "outlet": "onthebanks.com",
      "url": "https://www.onthebanks.com/rutgers-football/59163/rutgers-cb-michael-clayton-announces-intentions-to-transfer",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTjBkWkljRWxjb0tzdnBUUC1mcDlWdl9nRFdhSWcteW5xenpDTkkyOWM4eld1Um5OMXo4WmhvLXQzMHltNXpTa0o3YUpTRWxUX1NBTXJTZTQta2Q5M3RuSU1sNGRQeUZCVlZUempyQ1hHOU0wdG10ZU1pZGE1SU9GY09QanZ1SlMyakNwMkpR?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18511,29 +18539,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/129643.png",
     "url": "https://www.espn.com/college-football/player/_/id/129643/jon-sumrall"
    }
-  },
-  {
-   "key": "2878984d25f9a910",
-   "type": "committed",
-   "player": "Andre Adams",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Colorado commit Andre Adams ready to join Buffs, compete for spot",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzJHWFN3ckdOeFNwQXVVcE1hNGtYVXlUNWVWWEZRXzdoZURBNHVTUnlDNWFUeW90UzNMZGhZamF2RFl6M1BjdmhOeTJOSHhZRTFTemh1MzllTTZVbG5xZUlkd2ZlR2s5bklEWUdQZDIzWEJlcnZfeHZnNjRPNXdwVFRFM19vTG93WnlDOXEtQUFtQVhVZ29SZGRXMDlubC1Ta3JSeUxYZXhFMzQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T03:00:55.000Z",
-   "first_seen_at": "2026-12-02T03:17:14.027Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzJHWFN3ckdOeFNwQXVVcE1hNGtYVXlUNWVWWEZRXzdoZURBNHVTUnlDNWFUeW90UzNMZGhZamF2RFl6M1BjdmhOeTJOSHhZRTFTemh1MzllTTZVbG5xZUlkd2ZlR2s5bklEWUdQZDIzWEJlcnZfeHZnNjRPNXdwVFRFM19vTG93WnlDOXEtQUFtQVhVZ29SZGRXMDlubC1Ta3JSeUxYZXhFMzQ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
