@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "5ecf4c92cfdba709",
+   "type": "news",
+   "player": null,
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Big Man Suffers Broken Nose In Practice",
+   "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/rutgers-big-man-suffers-broken-nose-in-practice-18648834",
+   "outlet": "chatsports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T10:51:10.470Z",
+   "sources": [
+    {
+     "outlet": "chatsports.com",
+     "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/rutgers-big-man-suffers-broken-nose-in-practice-18648834",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "6dce97197dbe59a7",
    "type": "withdrew",
    "player": null,
@@ -3247,6 +3270,11 @@
     {
      "outlet": "kens5.com",
      "url": "https://www.kens5.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "king5.com",
+     "url": "https://www.king5.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
      "source": "Perplexity Search"
     }
    ]
@@ -18550,43 +18578,6 @@
     "jersey": "12",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5148995.png",
     "url": "https://www.espn.com/college-football/player/_/id/5148995/brady-kluse"
-   }
-  },
-  {
-   "key": "955f038874b3a922",
-   "type": "entered",
-   "player": "Brandon Tullis",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "RB Brandon Tullis (Michigan State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Michigan State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:07:34.699Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5150125",
-    "name": "Brandon Tullis",
-    "team": "Michigan State Spartans",
-    "team_short": "Michigan St",
-    "abbr": "MSU",
-    "color": "#173f35",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-    "pos": "RB",
-    "jersey": "7",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5150125.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5150125/brandon-tullis"
    }
   }
  ]
