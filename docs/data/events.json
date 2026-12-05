@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "e504e79fc1bf1d3f",
+   "type": "news",
+   "player": "Julian McFadden",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Julian McFadden becomes Syracuse's 3rd wide receiver who intends to transfer",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0pidVY2RkZsa3VOY0NONEl3bDlxQUJPeFNCYkpqZTIydU5FQlVlQWM5eW0ydGhyRFNSVVR4U3JjQVNTcWw5dVNtV2RjMmd1d2hKUHF6U3lrcXRodGd2b3BYUnVBenpvN1ZFVjlCQzdKNkhBay1UTk1fX1dHRFdwMlY1ZHRUb2hIS3RwTGEtU2RGUFFIejV2bHdEV3ZhRDZla21VR3BVU203c3FmMi1JU2J2Zm9uQQ?oc=5",
+   "outlet": "Syracuse.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T18:32:00.000Z",
+   "first_seen_at": "2026-12-05T21:41:37.630Z",
+   "sources": [
+    {
+     "outlet": "Syracuse.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0pidVY2RkZsa3VOY0NONEl3bDlxQUJPeFNCYkpqZTIydU5FQlVlQWM5eW0ydGhyRFNSVVR4U3JjQVNTcWw5dVNtV2RjMmd1d2hKUHF6U3lrcXRodGd2b3BYUnVBenpvN1ZFVjlCQzdKNkhBay1UTk1fX1dHRFdwMlY1ZHRUb2hIS3RwTGEtU2RGUFFIejV2bHdEV3ZhRDZla21VR3BVU203c3FmMi1JU2J2Zm9uQQ?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5209143",
+    "name": "Julian McFadden",
+    "team": "Syracuse Orange",
+    "team_short": "Syracuse",
+    "abbr": "SYR",
+    "color": "#000e54",
+    "alt": "#ff431b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+    "pos": "WR",
+    "jersey": "83",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5209143.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5209143/julian-mcfadden"
+   }
+  },
+  {
    "key": "13215d9046565802",
    "type": "news",
    "player": null,
@@ -6066,6 +6103,11 @@
      "outlet": "Auburn Wire",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYmdzUk1KZXl3SVNjSnVMeTBsbzNQZi00Tm1OZU5FdjdYQkZKNGhzZWtlRnBCMXhCSWp2WGdtYV9LM0dDODdFQnRWWmw1LS1kMnU4Tld0LTlkMkJoczBTeUZIOXYxeUJid1FoVHloS2Q5OVlNX2NfMXJTT196bm1vYjB0anczUVZkeUQ3OTNXbG1QQ2plY1BZcG5oVERsYzIzbjZ5dnN5bjJES0syVkoyZG9penJCMTlNNThLZmhKUk1hYlFnVl9ITFluRFp6T2RCbGt4dXVqa242ZlY4ZnVwTFd5TXF0dw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAL93104205007?channel=gfa437",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18610,44 +18652,6 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWnp6QmNIS09BbEw5ZkJ0X3dXNmd5ZUdNQWVJOWVQVnRRbThSUW9SN2F1a3pOR0tlSThTVnNLUGdzcUdnWk5seXRRQVpXQVFISmtSN3lxS3FFWEpIMDZYOGtBWXZNSHA3UmdsSkdpakdadG5xMVBGMm9yVWFFM19lQWsyT3l0ZVdrcFdVOWR6OVZxbUYyOXV3ZQ?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "204bf4cf4cdb9f8b",
-   "type": "news",
-   "player": "National Signing",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Florida Gators National Signing Day 2026: Commitments, rankings for Class of 2027",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3djTEE2dmEzWmo0bVpUaGMtVjJrQTJnbTgzX0RXemY5NFhTNVVyc1c3OGY5Tm1kbHNScUp1aVJwS2lFSUdOT3g5eWRpSG8zRXV5MnNRUzVqc1gweGxBTmVoQUN3VGZtQWdjQ3p1UTJUV3VEUlBCcFRIYUFXb19nb3pWeldpeWoxMHpPWXJXXzJNSUZiT2VUeVZfTEN6eFRjdVFBR3J4eG5NNmxIa0hnREFHN2wwc18wdlE?oc=5",
-   "outlet": "OnlyGators.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T14:40:19.000Z",
-   "first_seen_at": "2026-12-02T19:38:07.486Z",
-   "sources": [
-    {
-     "outlet": "OnlyGators.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3djTEE2dmEzWmo0bVpUaGMtVjJrQTJnbTgzX0RXemY5NFhTNVVyc1c3OGY5Tm1kbHNScUp1aVJwS2lFSUdOT3g5eWRpSG8zRXV5MnNRUzVqc1gweGxBTmVoQUN3VGZtQWdjQ3p1UTJUV3VEUlBCcFRIYUFXb19nb3pWeldpeWoxMHpPWXJXXzJNSUZiT2VUeVZfTEN6eFRjdVFBR3J4eG5NNmxIa0hnREFHN2wwc18wdlE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/transfer-portal/Article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/transfer-portal/article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/nba/philadelphia-76ers/longformarticle/national-signing-day-top-25-recruiting-rankings-classes-293697165/",
-     "source": "Perplexity Search"
     }
    ]
   }
