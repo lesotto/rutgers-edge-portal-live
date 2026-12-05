@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "7170c07ba5e48790",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2027 College Football Transfer Portal",
+   "url": "https://transferportl.com/portal?page=2&per_page=50&sort=date&dir=desc&date=2026-12-04",
+   "outlet": "transferportl.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T08:11:10.733Z",
+   "sources": [
+    {
+     "outlet": "transferportl.com",
+     "url": "https://transferportl.com/portal?page=2&per_page=50&sort=date&dir=desc&date=2026-12-04",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "8ee998701e1eb8b8",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Wisconsin Badgers positional recruit snapshot: 2028 quarterbacks",
+   "url": "https://247sports.com/college/wisconsin/Article/wisconsin-badgers-quarterbacks-kenny-guiton-brayden-tilman-293871370/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T08:11:10.733Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/wisconsin/Article/wisconsin-badgers-quarterbacks-kenny-guiton-brayden-tilman-293871370/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "12893f4d9183d07c",
    "type": "entered",
    "player": "Careers Go",
@@ -5133,6 +5179,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/louisiana-monroe/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/semo/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
      "source": "Perplexity Search"
     }
    ]
@@ -18431,80 +18482,6 @@
     "jersey": "98",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5149497.png",
     "url": "https://www.espn.com/college-football/player/_/id/5149497/brandon-caesar"
-   }
-  },
-  {
-   "key": "1c58317e2bed4c89",
-   "type": "entered",
-   "player": "Chris Booker",
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "IOL Chris Booker (Alabama) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Alabama",
-   "to": null,
-   "published_at": "2026-09-22T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:07:34.699Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5269389",
-    "name": "Chris Booker",
-    "team": "Alabama Crimson Tide",
-    "team_short": "Alabama",
-    "abbr": "ALA",
-    "color": "#9e1b32",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-    "pos": "OL",
-    "jersey": "73",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5269389.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5269389/chris-booker"
-   }
-  },
-  {
-   "key": "99b7828917579fbd",
-   "type": "entered",
-   "player": "Jacoby Mathews",
-   "position": "S",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "S Jacoby Mathews (Auburn) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Auburn",
-   "to": null,
-   "published_at": "2026-09-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:07:34.699Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4685465",
-    "name": "Jacoby Mathews",
-    "team": "Auburn Tigers",
-    "team_short": "Auburn",
-    "abbr": "AUB",
-    "color": "#002b5c",
-    "alt": "#f26522",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-    "pos": "S",
-    "jersey": "20",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4685465.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4685465/jacoby-mathews"
    }
   }
  ]
