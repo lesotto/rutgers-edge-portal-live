@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "ef3829d1ff9826b5",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Who's going to the playoff? CFP committee's final ranking and bracket",
+   "url": "https://www.espn.com/college-football/story/_/id/50702058/cfp-2026-final-committee-ranking-bracket",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T17:39:55.000Z",
+   "first_seen_at": "2026-12-06T17:42:21.055Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50702058/cfp-2026-final-committee-ranking-bracket",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
    "key": "6e8daf69ea3072fb",
    "type": "news",
    "player": null,
@@ -561,6 +584,11 @@
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVFl5YTkyOHZwT0NfeS02bGQwRXJ2QVI2N21PYU1MM3MwVWhYU3dwY0g2QzEyVHA4UU1NMjZNNWlkMHpmRnFyNlBCdmswWVNrdERNQjNrNWVYYnE3aXBGQTNtbWJWbGVlYzNXSGg2cVFqajJ2Nk9hdW9sYTl3SDVWclUxQWFjMy1MU2ZpeExENDMzdmZ0U0E5Vg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/former-indiana-qb-recruit-enters-162457988.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1862,6 +1890,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQekV1T2pJN0NGZzZEb3hqY2NLM3VzVUkzMEo1ODNhUU53cnExTDVydXFRRC1oVjZla3U3QWJJMnBBbVNPRWJiaEp0ZUFfd090X2k1ZEwyV09oNXF2Ym14c0pRUWVnbFE4Z2MzQUFIWGh4b1NQTnEwTDdJV0hXRTI5TkIxQ1JDRllwN25NZFdFYVhkM2J5T2RTT3NR?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "roundtable.io",
+     "url": "https://roundtable.io/sports/ncaa/ucf/football/ucf-db-antione-jackson-plans-to-enter-transfer-portal",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18640,29 +18673,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144959.png",
     "url": "https://www.espn.com/college-football/player/_/id/5144959/drake-lindsey"
    }
-  },
-  {
-   "key": "5f9f3c7323c5b58f",
-   "type": "entered",
-   "player": "In One",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Kansas State Wildcats Reel In One Of Best Recruiting Classes In Years",
-   "url": "https://sports.yahoo.com/college-football/articles/kansas-state-wildcats-reel-one-000046976.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T08:28:46.016Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/kansas-state-wildcats-reel-one-000046976.html",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
