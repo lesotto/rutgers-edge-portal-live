@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "d76c5e1f5c1865dd",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Withdraws From 2026 Bowl Season After Coaching Change",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oZll5ZnlBSjNEVFZOZjZ5NTh2b0NjdUZNTEV1eG9LbnF5ZEpURlp0MFFEa0RGWUF0VGo3cXFKZ29GVy1wanNlamRSMDRkZzk3eW9aYXkxQkZmVWN0TEZRcVJxVXlIdEEyenVR?oc=5",
+   "outlet": "Demokratis.co.id",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T15:48:56.000Z",
+   "first_seen_at": "2026-12-06T16:12:21.104Z",
+   "sources": [
+    {
+     "outlet": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oZll5ZnlBSjNEVFZOZjZ5NTh2b0NjdUZNTEV1eG9LbnF5ZEpURlp0MFFEa0RGWUF0VGo3cXFKZ29GVy1wanNlamRSMDRkZzk3eW9aYXkxQkZmVWN0TEZRcVJxVXlIdEEyenVR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "bbfeb8afbc4c36e4",
    "type": "news",
    "player": "Nainoa Lopes Becomes",
@@ -18598,34 +18621,6 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/rutgers/article/isaiah-alvarez-cant-wait-to-represent-new-jersey-in-the-big-ten-believes-in-the-direction-of-rutgers-293777322/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "c15703eb2b2a3d78",
-   "type": "news",
-   "player": "Osani Yates",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Alabama Football Suffers Recruiting Blow With Loss of Osani Yates",
-   "url": "https://ca.sports.yahoo.com/news/alabama-football-suffers-recruiting-blow-004410955.html",
-   "outlet": "ca.sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T03:18:24.573Z",
-   "sources": [
-    {
-     "outlet": "ca.sports.yahoo.com",
-     "url": "https://ca.sports.yahoo.com/news/alabama-football-suffers-recruiting-blow-004410955.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/alabama-football-suffers-recruiting-blow-004410955.html",
      "source": "Perplexity Search"
     }
    ]
