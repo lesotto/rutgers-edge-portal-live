@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "a9010a77ddea8dac",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Loses Another Wide Receiver to Transfer Portal",
+   "url": "https://sports.yahoo.com/college-football/articles/michigan-loses-another-wide-receiver-211625346.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T21:42:34.269Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/michigan-loses-another-wide-receiver-211625346.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "f8a0755809b67566",
    "type": "news",
    "player": "Which Illini",
@@ -127,6 +150,11 @@
      "outlet": "@grimaldi.tv",
      "url": "https://bsky.app/profile/grimaldi.tv/post/3n3zqv7od2r2m",
      "source": "Bluesky"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/michigan-football-wr-jaime-ffrench-210239200.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18689,29 +18717,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870971.png",
     "url": "https://www.espn.com/college-football/player/_/id/4870971/marcel-reed"
    }
-  },
-  {
-   "key": "874be8b964d17e48",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse football’s second-leading rusher plans to enter name into transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS2pWN0RqYVMtd29FYmNUQ3ZDbWI0WmRSN0IyVk8tVUQzQXR3cU5hbzZzWE9xbzRHN3J2azlTb1VFUkdRUEY0RFVORnh1T2JRbHU2MVNta3Eyc1hSUl9Mc0VDUjJhRW1tUWE5dHYxVHdHNGtUUkFwTzlrblhSR1VVXzJOXzJSbVFOZy1zYVVfQ0YyMTFMckVUVEF2aVBaMmk5N3Z5azhrTEJnNGtkYjBLZGliZHNwaHRrNzRycmxvSFpDcTU4V0JLNnNJMEx3VGc?oc=5",
-   "outlet": "Syracuse.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T15:30:00.000Z",
-   "first_seen_at": "2026-12-03T15:49:19.934Z",
-   "sources": [
-    {
-     "outlet": "Syracuse.com",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS2pWN0RqYVMtd29FYmNUQ3ZDbWI0WmRSN0IyVk8tVUQzQXR3cU5hbzZzWE9xbzRHN3J2azlTb1VFUkdRUEY0RFVORnh1T2JRbHU2MVNta3Eyc1hSUl9Mc0VDUjJhRW1tUWE5dHYxVHdHNGtUUkFwTzlrblhSR1VVXzJOXzJSbVFOZy1zYVVfQ0YyMTFMckVUVEF2aVBaMmk5N3Z5azhrTEJnNGtkYjBLZGliZHNwaHRrNzRycmxvSFpDcTU4V0JLNnNJMEx3VGc?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
