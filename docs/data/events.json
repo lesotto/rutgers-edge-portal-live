@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "a3d87c207ced1758",
+   "type": "entered",
+   "player": "UH Otis",
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "UH's Otis enters portal with intent to play for Power 4 team",
+   "url": "https://www.staradvertiser.com/2026/12/06/sports/uhs-otis-enters-portal-with-intent-to-play-for-power-4-team/",
+   "outlet": "staradvertiser.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T11:02:06.914Z",
+   "sources": [
+    {
+     "outlet": "staradvertiser.com",
+     "url": "https://www.staradvertiser.com/2026/12/06/sports/uhs-otis-enters-portal-with-intent-to-play-for-power-4-team/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "c02de8811b871a81",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "How Kentucky's outgoing transfers fared elsewhere in 2026",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObXdzQmVUZkRld19ZaGhyal8tWUZ6V25BaW84azg3c3dkOERxR3hqUWpvUWE3cEpDNWhTaWJweFZwc0hNZG5hVV9KaEJJc0wtblNRY0RlNk5xY1JIeEpiNlc3bkZXaFIwenpELUIwNTk5bzR4VnNTeW5oMTN2cDRRVmNaT3M4NDBhY2FVV2hMdHBuVDYzUWdUdHF3X3YzR3ND?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T12:00:00.000Z",
+   "first_seen_at": "2026-12-06T11:02:06.914Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObXdzQmVUZkRld19ZaGhyal8tWUZ6V25BaW84azg3c3dkOERxR3hqUWpvUWE3cEpDNWhTaWJweFZwc0hNZG5hVV9KaEJJc0wtblNRY0RlNk5xY1JIeEpiNlc3bkZXaFIwenpELUIwNTk5bzR4VnNTeW5oMTN2cDRRVmNaT3M4NDBhY2FVV2hMdHBuVDYzUWdUdHF3X3YzR3ND?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ae029043b05f24a8",
    "type": "news",
    "player": null,
@@ -18562,57 +18608,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5109274.png",
     "url": "https://www.espn.com/college-football/player/_/id/5109274/dre-kirkpatrick-jr"
    }
-  },
-  {
-   "key": "361f6c224b0dbe88",
-   "type": "committed",
-   "player": "Where We'd Rank",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Where We'd Rank the Sooners Commits on Offense",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbVFRdm9jRVhiaFRtRWtQbExpYmxBYWZwZ3pWb25jWXpZcTZQNmhXR3cwU2NsZmVIS3hjX2gzM3hKWnhsdlYtWUpBdGFjNHNhRld5OHU4MVYydjRYbVFqSDE1elBsTDVCLUF2b3kxY1paa3FUb1dGODlEOHh2X253a3JVaVZkam4wc2pwVTRKQ1dzTjZmQXBBYklESTRsVXlFcjhQaA?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T21:10:10.000Z",
-   "first_seen_at": "2026-12-03T00:38:24.552Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbVFRdm9jRVhiaFRtRWtQbExpYmxBYWZwZ3pWb25jWXpZcTZQNmhXR3cwU2NsZmVIS3hjX2gzM3hKWnhsdlYtWUpBdGFjNHNhRld5OHU4MVYydjRYbVFqSDE1elBsTDVCLUF2b3kxY1paa3FUb1dGODlEOHh2X253a3JVaVZkam4wc2pwVTRKQ1dzTjZmQXBBYklESTRsVXlFcjhQaA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "2cda7fdbba3bc555",
-   "type": "committed",
-   "player": "AJ Tillman",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Georgia Tech Flips Former Four-Star Louisville RB Commit AJ Tillman",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOME5McmZCTU1RNWJwZW1UR2Vjdk1zMUdFR0hNdE92a2tZdXJlMUdkOUNJN3hmc0pRTGtCWUpMSDF4Y2lmVVZ3dWpvX0Yza1ZIRWVjY1diNGY1bnREY3ZYS0xGb0p3cU5GTFlBNjFFd3pzUjBvcUczRUhPTnpDX0FHZ3ZDQzljdVNTenp5UDYzZHVVUnFWeTdNVDFYLXE?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T20:04:27.000Z",
-   "first_seen_at": "2026-12-03T00:38:24.552Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOME5McmZCTU1RNWJwZW1UR2Vjdk1zMUdFR0hNdE92a2tZdXJlMUdkOUNJN3hmc0pRTGtCWUpMSDF4Y2lmVVZ3dWpvX0Yza1ZIRWVjY1diNGY1bnREY3ZYS0xGb0p3cU5GTFlBNjFFd3pzUjBvcUczRUhPTnpDX0FHZ3ZDQzljdVNTenp5UDYzZHVVUnFWeTdNVDFYLXE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQamt0TU5zR0pKck1VaFVsSDdqNkpiUFNhMmxBZHY0RUF6N1NhRVBsM3p4VXRVSkw5MGZSQlBldUJNeFQyS2kyRDI4MkN2dmU2aXA0WFQ1QkpOVy1XSFV5eW5DQlZRTmJCQ2hMdUZPQW9WY3FlTzNTSXVVN1Iyb3ljX1NCUWN2S3k2WHVpQUZDenNlLWN2bjN4WElqUjY1anBoMmhZck1DMzNZOFFodkEwdi1hNUVYRmNZaG5Bc09OYmpKaGNDb2stNA?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
