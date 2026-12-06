@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "bd83f36352c4583d",
+   "type": "committed",
+   "player": "Mikey Munn",
+   "position": "CB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Mikey Munn, Rutgers, Cornerback",
+   "url": "https://247sports.com/Player/Mikey-Munn-46165181/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T20:12:34.220Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/Player/Mikey-Munn-46165181/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5227946",
+    "name": "Mikey Munn",
+    "team": "Rutgers Scarlet Knights",
+    "team_short": "Rutgers",
+    "abbr": "RUTG",
+    "color": "#ce0e2d",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+    "pos": "DB",
+    "jersey": "35",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5227946.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5227946/mikey-munn"
+   }
+  },
+  {
    "key": "ee1f2b10f1ae17aa",
    "type": "news",
    "player": "Jake Fette",
@@ -18698,29 +18735,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdy0zV2VlUmo4RzhUUzN2REVtYU9OYVljX0ZoVHc5WVhfc0cxZ1hpVU9JTTlLM0R4SWdCLXVDUFlIbTJHQVBGS1FMbzdlbjBmbmJCX2Y4R3ZiX29GRGhEd0VBMnZLbC1XamFiWl80SGxLeldaS1ZMUHBuQlNKM0d3a0hubnhuRXhfVFQ0a1dpRklHMVRKMU02MkNiOHlYdHN1OUFUSzZhTEktb2NXYkJYWHZSekt6aEdzaDdWazlURk1FQllPY1ZFTGU1Zlp1LXhWNmFkR3lram1ubUJ0OW1XV04weFVRdw?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "5916808f90d992a4",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Position by position breakdown of how the 2027 Rutgers recruiting class fits into the roster",
-   "url": "https://247sports.com/college/rutgers/longformarticle/position-by-position-breakdown-of-how-the-2027-rutgers-recruiting-class-fits-into-the-roster--293771169/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T14:09:03.596Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/rutgers/longformarticle/position-by-position-breakdown-of-how-the-2027-rutgers-recruiting-class-fits-into-the-roster--293771169/",
-     "source": "Perplexity Search"
     }
    ]
   }
