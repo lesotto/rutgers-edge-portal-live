@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "0524bff6612fb9bc",
+   "type": "news",
+   "player": "Riley Selvais Headlines",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Riley Selvais Headlines",
+   "url": "https://247sports.com/player/riley-selvais-46165592/headlines/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T04:51:51.932Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/player/riley-selvais-46165592/headlines/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "897e59fbe641c1b7",
    "type": "news",
    "player": null,
@@ -18558,49 +18581,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5109274.png",
     "url": "https://www.espn.com/college-football/player/_/id/5109274/dre-kirkpatrick-jr"
    }
-  },
-  {
-   "key": "9363efdd7a11078d",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former Alabama DB Makes Transfer Decision After Arrest Dismissal",
-   "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/former-alabama-db-makes-transfer-decision-after-arrest-dismissal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T22:58:25.014Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/former-alabama-db-makes-transfer-decision-after-arrest-dismissal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "football-techs.com",
-     "url": "https://football-techs.com/story/former-alabama-db-makes-transfer-decision-after-arrest-dismissal-a5222ecce0/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "highlights.mainmarket.com",
-     "url": "https://www.highlights.mainmarket.com/news/former-alabama-db-makes-transfer-decision-after-arrest-1hihj6i",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/former-alabama-db-makes-transfer-013658153.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMWxFNUhwSmplank0QXFFT2tvZFQ3TTZXdWZxZW5DTWhMWWxiZWtCTWQ1UWtPRFlocFBNMFNBV0hjcFNkVDR4LUdwdVNEdmdGVkNWNHFER2dEWGJtV0xCTlc2bzZMdldvcjFWWWxZb1ZxV2VMTC1OaG5OUkozVHFGRlpuY0JTYWxueV9vd1FKLWt5R2VndDNSdDVwMUVucFU?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
