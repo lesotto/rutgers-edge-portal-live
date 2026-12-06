@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "56bfc5941b764f44",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "UCF Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kRjJaRTNlVUFyMEI0UzFOYk5ZcTdfcXdUVmEzY01FdFl3UWpqVVJsVEt1dDQ4b01KMDhUZHN1ZFp5ZnZYY2pvSlVoeWVvQk8xWkhzbkQ3Qkp4OWg1T1lJeVZxT3B3bWVVSlpzeEdXczNnTXlrbEV3?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T22:42:33.000Z",
+   "first_seen_at": "2026-12-06T00:41:38.122Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kRjJaRTNlVUFyMEI0UzFOYk5ZcTdfcXdUVmEzY01FdFl3UWpqVVJsVEt1dDQ4b01KMDhUZHN1ZFp5ZnZYY2pvSlVoeWVvQk8xWkhzbkQ3Qkp4OWg1T1lJeVZxT3B3bWVVSlpzeEdXczNnTXlrbEV3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "4a90776268044df6",
+   "type": "visiting",
+   "player": "Muck Rack",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Muck Rack | Rutgers Rant (Podcast) - Rutgers blows 2nd half lead to Michigan State, finishes dreadful season in Big Ten basement",
+   "url": "https://muckrack.com/podcast/rutgers-rant-podcast/episodes/6786669-rutgers-blows-2nd-half-lead-to-michigan-st/",
+   "outlet": "muckrack.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T00:41:38.122Z",
+   "sources": [
+    {
+     "outlet": "muckrack.com",
+     "url": "https://muckrack.com/podcast/rutgers-rant-podcast/episodes/6786669-rutgers-blows-2nd-half-lead-to-michigan-st/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "6f31220d3671854e",
    "type": "entered",
    "player": null,
@@ -18565,52 +18611,6 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0swbXQ3bU9RaW84ZkhObHoxM1dLWUFsLXFtUVM2SXRQQW5TZlVVdGtTMHIwRU5wLWZxX0xoTDZzVWNCQWtidE5ibFhtWXEtMjRMRFdsbHI4R1d1VEg2OEI0Rnd0VEhFMHlGWm9yVlNGRWFIRElrb05OdnZrN05mbjkwTVhiaTRBTzNqRGs3N3hfYWpYUEo1TVdBczQ3cWJfUVl4YXhlZzJ2V19RTEk0?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "b0eb05ffbcb1001c",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Tyler Heggins-Hill Timeline Events",
-   "url": "https://247sports.com/Player/tyler-heggins-hill-46171520/TimelineEvents/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T22:18:24.965Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/Player/tyler-heggins-hill-46171520/TimelineEvents/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "492bfb951a172ed3",
-   "type": "news",
-   "player": "Cancer Institute",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Rutgers Cancer Institute and RWJBarnabas Health Share New Discoveries in Blood Cancer Research at the 68th American Society of Hematology Annual Meeting and Exposition",
-   "url": "https://cinj.org/rutgers-cancer-institute-and-rwjbarnabas-health-share-new-discoveries-blood-cancer-research-68th",
-   "outlet": "cinj.org",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T22:08:25.324Z",
-   "sources": [
-    {
-     "outlet": "cinj.org",
-     "url": "https://cinj.org/rutgers-cancer-institute-and-rwjbarnabas-health-share-new-discoveries-blood-cancer-research-68th",
-     "source": "Perplexity Search"
     }
    ]
   }
