@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "8af7b5b7d15795f5",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Mike Elko's Defensive Rebuild Continues With Another Portal Departure",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWpWUGRJUlNWWjRmdlN1ZFZYQXR2STg2aFdhbm5CNU9WTXVnS3kydFdTZlpOSHNKLVBfNzVzdFNnaklWNHlFb0prY1IyMGhkVmtvZ1VUaG5MMDNjNVRremxQS0JOYXhoZXUyQnp1UzFrMV9ITW5TYzVTOGlncFktekJNWHJ4MFVKTkQyQnFDX1B0MGJGb0JvU0s0M2g0WThDcER4a0tvcw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:00:42.000Z",
+   "first_seen_at": "2026-12-06T02:21:51.232Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWpWUGRJUlNWWjRmdlN1ZFZYQXR2STg2aFdhbm5CNU9WTXVnS3kydFdTZlpOSHNKLVBfNzVzdFNnaklWNHlFb0prY1IyMGhkVmtvZ1VUaG5MMDNjNVRremxQS0JOYXhoZXUyQnp1UzFrMV9ITW5TYzVTOGlncFktekJNWHJ4MFVKTkQyQnFDX1B0MGJGb0JvU0s0M2g0WThDcER4a0tvcw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "3906d9dadc65faca",
    "type": "entered",
    "player": null,
@@ -18602,43 +18625,6 @@
      "source": "Bluesky"
     }
    ]
-  },
-  {
-   "key": "a4b68b5a1d3564c4",
-   "type": "entered",
-   "player": "Andrew Indorf",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Towson Football QB Andrew Indorf Plans To Enter Portal",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONWwwV0I5eFVHdHo1MzJWM0F2Yk1iRF9jTndDMUZHeEZsb1JVclNoZGgwZDYxSEVTUDJXQmRDTTVRT0puaEt3aWtmaVViTVNCZS1LeWUzQy03OUhYTVVEVnFRaTVWSkpDa25BZ3AxYzNGMkVNR01SdUdrNTJ3RUNhbE4zWkYwcDlpeXdOSlBVTXZlQ3MtM2tKU1JNYWZyRDRFUlE?oc=5",
-   "outlet": "FloFootball",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T21:57:00.000Z",
-   "first_seen_at": "2026-12-02T22:18:24.965Z",
-   "sources": [
-    {
-     "outlet": "FloFootball",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONWwwV0I5eFVHdHo1MzJWM0F2Yk1iRF9jTndDMUZHeEZsb1JVclNoZGgwZDYxSEVTUDJXQmRDTTVRT0puaEt3aWtmaVViTVNCZS1LeWUzQy03OUhYTVVEVnFRaTVWSkpDa25BZ3AxYzNGMkVNR01SdUdrNTJ3RUNhbE4zWkYwcDlpeXdOSlBVTXZlQ3MtM2tKU1JNYWZyRDRFUlE?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5301657",
-    "name": "Andrew Indorf",
-    "team": "Towson Tigers",
-    "team_short": "Towson",
-    "abbr": "TOW",
-    "color": "#FFC229",
-    "alt": null,
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/119.png",
-    "pos": "QB",
-    "jersey": "13",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5301657.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5301657/andrew-indorf"
-   }
   }
  ]
 }
