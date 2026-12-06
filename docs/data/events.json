@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "6bd7a0e1f7114b12",
+   "type": "entered",
+   "player": "Jakob Weatherspoon",
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "UNC Freshman Safety Jakob Weatherspoon Plans Portal Entry",
+   "url": "https://wisevoter.com/world/us/nc/chapel-hill/2026/12/06/unc-jakob-weatherspoon-transfer-portal-intent",
+   "outlet": "wisevoter.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T13:02:07.025Z",
+   "sources": [
+    {
+     "outlet": "wisevoter.com",
+     "url": "https://wisevoter.com/world/us/nc/chapel-hill/2026/12/06/unc-jakob-weatherspoon-transfer-portal-intent",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5209393",
+    "name": "Jakob Weatherspoon",
+    "team": "North Carolina Tar Heels",
+    "team_short": "North Carolina",
+    "abbr": "UNC",
+    "color": "#7bafd4",
+    "alt": "#13294b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+    "pos": "DB",
+    "jersey": "17",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5209393.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5209393/jakob-weatherspoon"
+   }
+  },
+  {
    "key": "578a57fe9f957fc2",
    "type": "committed",
    "player": null,
@@ -18540,34 +18577,6 @@
      "outlet": "247sports.com",
      "url": "https://www.247sports.com/college/minnesota/article/osani-gayles-flips-alabama-washington-national-signing-day-293784498/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "b281f6423b2ab000",
-   "type": "committed",
-   "player": "Junfu Han",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan football lost one of its top offensive linemen commits, which decided to flip to Washington on Wednesday, Dec. 2. See link below ⬇️\n\n📸 Junfu Han, Detroit Free Press",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdW50bS1neUkyQXFOZkkxa2REd3NmUHVKX1VlZzI3azB3MXFxV2JkYzlMQUczeTZzZHIxUFY5UGt3YXdQSTZudWE0b0F4dS1abXNJNFFEa0lkYncta3g4TkJfV2RDVDF4WGpSZlZoc2V1YV9kci1lV3VYWmtreGRCSVVJRXFUcUVaZXJEMUxiSzUweXg0d1Q3cUJ1bGJVMk5FS2hUVDlLb0R4WWtCcEVjellSNDhIS3BPdUJpQVJ2bnFzWUZ3NEdVVzRvOHFhR0kwcmlZOVc4MGY3eWp5a3NIZA?oc=5",
-   "outlet": "Facebook",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T01:00:15.000Z",
-   "first_seen_at": "2026-12-03T01:28:24.795Z",
-   "sources": [
-    {
-     "outlet": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdW50bS1neUkyQXFOZkkxa2REd3NmUHVKX1VlZzI3azB3MXFxV2JkYzlMQUczeTZzZHIxUFY5UGt3YXdQSTZudWE0b0F4dS1abXNJNFFEa0lkYncta3g4TkJfV2RDVDF4WGpSZlZoc2V1YV9kci1lV3VYWmtreGRCSVVJRXFUcUVaZXJEMUxiSzUweXg0d1Q3cUJ1bGJVMk5FS2hUVDlLb0R4WWtCcEVjellSNDhIS3BPdUJpQVJ2bnFzWUZ3NEdVVzRvOHFhR0kwcmlZOVc4MGY3eWp5a3NIZA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOTVhWmZ3RUpoSDJ0c2J3cjV6Nl9KeEwxWjUxX3R0Y3lJa3psWThtNHhraTBMZ3FVX0dsUmd3LXlUYUNUTUx5dE95RS1meUFKUDdwTE9WbEFJN0x2d3EtREJmQ1hKQlZ6TEt5bU9QUzdMX1NmWkhwYWRKbzRYaGlQbE14UUtWZkJHa29xdWlsS0xvQm80cldxeVZ5a25Scm15eTdoQU1WMFpUZXNJSjdiMEg0SGh4N0t6Y3kzUWxMeE9mNjRZTXhHb3dBblkxOUhuQW8zLW9lQXhQZ3gteHpF?oc=5",
-     "source": "Google News"
     }
    ]
   }
