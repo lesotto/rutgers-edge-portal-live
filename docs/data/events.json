@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "f6d299cc828fd7c8",
+   "type": "entered",
+   "player": "Jamie Ffrench",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan WR Jamie Ffrench to enter NCAA transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYVR3cG9TcVpxSnp1RE53VC1OcFBMVklCck1IcFdCTkduV3lmakhlU3U2dEVYQkVRN204eU54RGlfMmtyRnVTcWRmVkFKc3VsaVREbUw3ci1HVjFnS2NNOXNCNFZVSS1XZi1aRGpyenVzUk9ScWJlMkdwQ3NtMGZ1SjA0cU9EcFlMdV9PLUV5RGstaUViUXZfUDB0RE9IWUEyaWV6VUtzclRNT28?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T20:38:40.000Z",
+   "first_seen_at": "2026-12-06T21:02:34.387Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYVR3cG9TcVpxSnp1RE53VC1OcFBMVklCck1IcFdCTkduV3lmakhlU3U2dEVYQkVRN204eU54RGlfMmtyRnVTcWRmVkFKc3VsaVREbUw3ci1HVjFnS2NNOXNCNFZVSS1XZi1aRGpyenVzUk9ScWJlMkdwQ3NtMGZ1SjA0cU9EcFlMdV9PLUV5RGstaUViUXZfUDB0RE9IWUEyaWV6VUtzclRNT28?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "c10de1a60291ed91",
    "type": "news",
    "player": null,
@@ -725,6 +748,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdmVFVFl3dU13eU5HY21LeV94dzZvRE5UeE1IZzc0ZG1GZEUyRWRkbTQ4U3EyTlRyU2ZrbDJ6ZDNPLTFSUjZ5MGV5cHhNU3otWFNscHMtdldTaEptT09FQ0RTbkdFUFJ2OS03bmg0ZU1LZzlDeXdLLWFaUlA1Rl9MY1d6YzNHZUxMblRyWXNlNzBNTFd6NGpLTFZyZFlQMDhXU1JrT3VTaGFPNlJhRE1ILXNrX0RxaFBKXy1XeENkS2FvSFRkZEQ4?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNelhMWVZrYjl4OHpkVkhxYm1xRmFvQWgyVF9RX3E2VmhGMHBNdU5Gd3lnbUpZelNlNE9GQnVzeTJicTBiRzg0T3ZBZ0IwUUNObTN2VGpqbDhxTnBIeWI0TnFUTzJRMmdMUlBlSGpkQWRxU3ZLekg1ajBIMmZjZkNIcU9aVlIxc0plVG5QVmhsRVhxS2l2WDB3SGlGTQ?oc=5",
      "source": "Google News"
     }
    ]
@@ -2466,6 +2494,11 @@
     {
      "outlet": "Wisevoter",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRk5wRjI2RHRITlRNeTN2blE0aUJ4VjBGclVyZkxaYmF6UzJuOVRtRVVVMUhTOUFHLS10aDNROHl3YkRGSWZTYUk1TGsyMEU0UnA3VHZQU3F0MG1MVkNtOUw0MXNOS0V1bzVCNmwzZzFldTB4Q3lKYV9Uc0hEYU5ONGdOTGgtd3BWWUI3bm8tRGkxc1RlYWhpNW11NA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT01KamVnbjBSSThVM05YZjBDYkV5b216SVNwVnFoVHBSNFYwTTNidko3LS1JcjlKb1EyT0RseDZjQ2FSamJNMTgwTkJ6bWFNbU9TdVNWNnQ2Szd0Z3N0ZVJqMXoyTnJkRXBvc3BxdnpQZ2tsaUs4ZVk0WHV4RmZsa3pyLWNudW4wby1qZGtqb2E?oc=5",
      "source": "Google News"
     }
    ],
@@ -18730,34 +18763,6 @@
     {
      "outlet": "Syracuse.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNWFQUTkwZ1ZneDh0STM4RVBSWDFNSGFtLS1RRURENV80ZUYzbmtfVG5HZFRVTXc4eFFyZ2VGd01BcHVYMVotT1RjbENxSmtLWlV4RnNaSFExNFhRMTNLQ2Vqb19nSUo3V0dXSkNHWlQ2MHBYQzJMTGdid01qOGp0Y2dzRU5Cdmg1TkNMMzJSM0M1MUhfY1FYNE9BZEE0czhvRzN4bkZXV1ZnNnNBT1NGLTlxaHNMeU5YZ3UwNXk3a2pNY3BQdUxkZldNUXA1WEVxb1kwUURRWjNuY3NN?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "fbeb29455f53fbfb",
-   "type": "committed",
-   "player": "Tucker Laslovich",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Carroll football lands commitment of Missoula Sentinel QB Tucker Laslovich",
-   "url": "https://406mtsports.com/college/frontier-conference/carroll-college/carroll-football-lands-commitment-of-missoula-sentinel-qb-tucker-laslovich/article_b9a34498-3613-4dce-a47b-a18e88c8ad0a.html",
-   "outlet": "406mtsports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T14:49:03.304Z",
-   "sources": [
-    {
-     "outlet": "406mtsports.com",
-     "url": "https://406mtsports.com/college/frontier-conference/carroll-college/carroll-football-lands-commitment-of-missoula-sentinel-qb-tucker-laslovich/article_b9a34498-3613-4dce-a47b-a18e88c8ad0a.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "406 Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQY2lOTENNWWotbXJkQ0hKRnZzOEZ3R0xhRzA1OUdLb0VFY1FxT0xYWms5ZHhDOGZacHVpS3R5anprcnZsTmxtMGNReHVrVC1FQ3dLMHk0WFdfRm5qbXgwV1hPaG5ndDlBSlBFaDRtTWkzcGI1LXdiV2RrLXNqaEp3NVBMTE1GbTNYd2VuUnZGSmhkeVNNVmRvbll4cGxnMGlXdDQ1T0MzSFNrR0k3alZOZUpsUHBBSDZ3V2d0Rm9VcEdDd2FzZXdEdllkSnh5WGhVQUNvdEZkUXdjX1NHc0MxU0tleEJIUnNJTGJfMkxlLXBfRElkdkNHeV96SUhGZkJRdVZGb2hEMlNVTzFiSy01cUplWVBHd0VWLTIzbw?oc=5",
      "source": "Google News"
     }
    ]
