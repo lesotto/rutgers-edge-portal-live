@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "1fe3cbbff4a272dc",
+   "type": "entered",
+   "player": "Mikey Munn",
+   "position": "CB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers parts ways with CB Mikey Munn",
+   "url": "https://247sports.com/college/rutgers/article/rutgers-parts-ways-with-cb-mikey-munn-293896722/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T19:12:33.893Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/rutgers-parts-ways-with-cb-mikey-munn-293896722/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5227946",
+    "name": "Mikey Munn",
+    "team": "Rutgers Scarlet Knights",
+    "team_short": "Rutgers",
+    "abbr": "RUTG",
+    "color": "#ce0e2d",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+    "pos": "DB",
+    "jersey": "35",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5227946.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5227946/mikey-munn"
+   }
+  },
+  {
    "key": "69f45d193c2d8b4a",
    "type": "entered",
    "player": null,
@@ -18669,29 +18706,6 @@
      "outlet": "espn.in",
      "url": "https://www.espn.in/college-football/story/_/id/50666103/transfer-portal-qb-shoppers",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "66ba0aeb90ef2e10",
-   "type": "entered",
-   "player": "Fresh Start",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Vanderbilt Quarterback Enters Transfer Portal Looking for Fresh Start",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU19EdFQ5U3NOWEpNZnlJSHNhdmh5Wi1YbkhQbkZ2WUMxX3J2bVJxcXNZMVlJR19PTUN5TGxJS0FtZG9Sb2VYMS0xZ3A5S1prMUVfLU9WOEhQamtrWGhPdzdTVV9GY243UmRXYjB4UnYxQTE4WTVzNzVUZnBJX0ptdHpQVWk3ZVB0bFVNdUFaUEpNZ1VxTThxQ2pyajdEUnpWNXFTWUhvUmZlUndyclNJXw?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T11:00:00.000Z",
-   "first_seen_at": "2026-12-03T12:19:03.836Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU19EdFQ5U3NOWEpNZnlJSHNhdmh5Wi1YbkhQbkZ2WUMxX3J2bVJxcXNZMVlJR19PTUN5TGxJS0FtZG9Sb2VYMS0xZ3A5S1prMUVfLU9WOEhQamtrWGhPdzdTVV9GY243UmRXYjB4UnYxQTE4WTVzNzVUZnBJX0ptdHpQVWk3ZVB0bFVNdUFaUEpNZ1VxTThxQ2pyajdEUnpWNXFTWUhvUmZlUndyclNJXw?oc=5",
-     "source": "Google News"
     }
    ]
   }
