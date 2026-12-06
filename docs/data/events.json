@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "4846034ef34aea21",
+   "type": "news",
+   "player": "Firing Kyle Whittingham",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Faces Roster Exodus After Firing Kyle Whittingham as Transfer Portal Deadline Nears",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbnRUMHdVTl9hR05UWFhoM1BxcE92LWFSemZKcW1KTUVjNlR5TXFLY2R3c1hHS2NiQk1fcnRjR2tieUZyUmFUeXZldGdReUg1Nk9PTXZHa1J6d2ZVcTR6WUVyVklULWJ6WEpnUmk0XzhhZmhEdzNhSGFQcjJLeDgwaExfTDExUU1TZ0MtM0JyUWNHUThZb0wxVFRLa3BsM19xNWV5ZThnQ0RkbW1uamU1aElBM0xvSHd1V1E?oc=5",
+   "outlet": "International Business Times, Singapore Edition",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T18:08:34.000Z",
+   "first_seen_at": "2026-12-06T18:32:20.740Z",
+   "sources": [
+    {
+     "outlet": "International Business Times, Singapore Edition",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbnRUMHdVTl9hR05UWFhoM1BxcE92LWFSemZKcW1KTUVjNlR5TXFLY2R3c1hHS2NiQk1fcnRjR2tieUZyUmFUeXZldGdReUg1Nk9PTXZHa1J6d2ZVcTR6WUVyVklULWJ6WEpnUmk0XzhhZmhEdzNhSGFQcjJLeDgwaExfTDExUU1TZ0MtM0JyUWNHUThZb0wxVFRLa3BsM19xNWV5ZThnQ0RkbW1uamU1aElBM0xvSHd1V1E?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "6c2da362b7eff7a5",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "UCF football 2027 transfer portal tracker: Which players are leaving?",
+   "url": "https://www.news-journalonline.com/story/sports/college/ucf/2026/12/06/ucf-football-transfer-portal-tracker-departures-commitments/93043554007/",
+   "outlet": "news-journalonline.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T18:32:20.740Z",
+   "sources": [
+    {
+     "outlet": "news-journalonline.com",
+     "url": "https://www.news-journalonline.com/story/sports/college/ucf/2026/12/06/ucf-football-transfer-portal-tracker-departures-commitments/93043554007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "357534824172fe30",
    "type": "entered",
    "player": null,
@@ -287,7 +333,7 @@
    "player": "Nainoa Lopes",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Cal QB Nainoa Lopes Plans to Transfer",
    "url": "https://wisevoter.com/world/us/ca/berkeley/2026/12/06/nainoa-lopes-cal-football-transfer",
    "outlet": "wisevoter.com",
@@ -300,6 +346,11 @@
     {
      "outlet": "wisevoter.com",
      "url": "https://wisevoter.com/world/us/ca/berkeley/2026/12/06/nainoa-lopes-cal-football-transfer",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/cal/football/cal-freshman-qb-nainoa-lopes-plans-to-transfer-01m966ky4df0",
      "source": "Perplexity Search"
     }
    ],
@@ -10548,7 +10599,7 @@
    "player": "DI Men Undergrad",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "DI Men's Undergrad Transfer Portal Tracker for 2027",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
    "outlet": "Inside Lacrosse",
@@ -10561,6 +10612,11 @@
     {
      "outlet": "Inside Lacrosse",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaU9LX1diUlBpV3dPaUk1elJ5cldMQkU4WlhBMklVVXU0UHpIdVFCcVdXVEFLV0Qyb2xiSnlCRDdQZzFrdmt1SHVHWGVlZ3hQWmJiSTVSaTFGZTRwSlNHazBmck9rLWNVREVqN0FsY0FIcHR6N1pRV3poR2RMWjVuUDFOUDMtMjlTMkFvZGNPVzdtUC1WTmdfRnFPT2Y1Zw?oc=5",
      "source": "Google News"
     }
    ]
@@ -18630,62 +18686,6 @@
     {
      "outlet": "Aggies Wire",
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPLUR0OTA2cEh6SlFnYW4tVm81SWJZazMyY0Z2YXVTeGk2aUtPQXc0WjM5NDVtLXg3bTM3dTU0TUIzZFpKRHJjTHBSTFYtb094cmJPOXU1cFN1eFRrTlhOblpZV3VmUEdhSGR4V2RwVjctR0lmVVhJT0dXNDN4MUltRDJQZDNrR3NGSDUteklLN2JNMVg1cldhWk1lUnpFWm9yUS1tb2hRTVVKUXNyYnIweWxmSEJieHM1STBrZnJNMTZpYU5lOHd6TUV2cFFEaEhxQ1lndk8yQnVaWktMYk1vS1ZoajAxSjZGZ1dJYlJxTlNGOEUybHBFYVl2NV8?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8dada08e60903c00",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Signing day's strong finishers, overachievers, impact QBs - ESPN",
-   "url": "https://www.espn.com/college-football/recruiting/story/_/id/50658011/2027-signing-day-notre-dame-miami-alabama",
-   "outlet": "espn.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T11:09:04.052Z",
-   "sources": [
-    {
-     "outlet": "espn.com",
-     "url": "https://www.espn.com/college-football/recruiting/story/_/id/50658011/2027-signing-day-notre-dame-miami-alabama",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "06bfaa903eac97f5",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Purdue football's signing day flip of Georgia commit shows 'night and day' difference in resources",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaG91ZjlyZGtaRElna19iYzU4TXg5bWlnbEIxdy0xYzhjbm90S3BkSWlmbDBJMEFtTXFrTkdPNFpxcEhxNTA5M2loY2xLdE53YXVrWjE4RklsQTRUUDRfa2I0NldSLXVidUhQSmRkSWtlODNJRk5fYURISjNHRjlfWEZFS2RxNFBhUkxOT2RKXzhOUFNFRWk1UXdlTXdNTks5c2hyTV82TkVOc1FPSTNYbktMeFNTWDlqR2t1d1Z1aWR1Y3NZMUwxUXZob0wwcXRjRjRNTUNLM1FQaEJJSlFINnQzYlNvVHNESTJjTDJtREUtU0JWT0JDZkJPcw?oc=5",
-   "outlet": "IndyStar",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T09:47:00.000Z",
-   "first_seen_at": "2026-12-03T10:49:03.474Z",
-   "sources": [
-    {
-     "outlet": "IndyStar",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaG91ZjlyZGtaRElna19iYzU4TXg5bWlnbEIxdy0xYzhjbm90S3BkSWlmbDBJMEFtTXFrTkdPNFpxcEhxNTA5M2loY2xLdE53YXVrWjE4RklsQTRUUDRfa2I0NldSLXVidUhQSmRkSWtlODNJRk5fYURISjNHRjlfWEZFS2RxNFBhUkxOT2RKXzhOUFNFRWk1UXdlTXdNTks5c2hyTV82TkVOc1FPSTNYbktMeFNTWDlqR2t1d1Z1aWR1Y3NZMUwxUXZob0wwcXRjRjRNTUNLM1FQaEJJSlFINnQzYlNvVHNESTJjTDJtREUtU0JWT0JDZkJPcw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "indystar.com",
-     "url": "https://www.indystar.com/story/sports/college/purdue/2026/12/03/purdue-football-recruiting-flip-alius-mayo-georgia-roster-resources-class-coach-barry-odom/93060317007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Courier & Press",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVGJzVnppZENiZHpCSlVMRnBITUQ3Q0MzemhER28xMkRSdjQ3Q0V1aXdCN3dFRk00ZTkxYlYwVFMyMnk2aHlOTHFLaUoxZWI5b3dsTzVtUy00Unl1dzBCeFZKUTdKX2o5SnpZazJVMjA0MW1xVV9fQ3hyNWhwaExma2pxMXlNYjZGQnJKWDRLWllzZGEyN0l2bDlaRThCUVhZV08yb2tlemVqRGV1YVBBLU9Za2JaN0xPS2x0TTAxaXlOaDI2VzJuTF9rZXl5OU9zYm1TV01TTDFDX3VLSTBjbkIyQnpvTG1iSlNJTFlsU3hXcDBBT1hvN0c2bHF3eUFj?oc=5",
      "source": "Google News"
     }
    ]
