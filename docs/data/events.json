@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "896773b1d0f64746",
+   "type": "news",
+   "player": "Most Un-Rutgers Rutgers",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "The Most Un-Rutgers Rutgers Season of All Time? Not Quite",
+   "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/the-most-un-rutgers-rutgers-season-of-all-time-not-quite-18650078",
+   "outlet": "chatsports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T00:11:37.475Z",
+   "sources": [
+    {
+     "outlet": "chatsports.com",
+     "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/the-most-un-rutgers-rutgers-season-of-all-time-not-quite-18650078",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "2dabee240f570f8a",
    "type": "committed",
    "player": null,
@@ -18626,29 +18649,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVFmVkNOQkRSdnRSSzlxTloxOU9pYUZpX05jZHZZdmRVVVZDbkZYWlpLVG92b21BZnhPMEFkQTZsYzdXbkxPbFNESVhESXl5anNxUXkyU2F3RlVjdTJMOEdzS0hfUDZrbEhwQlhONFdVbExkaTVEeFpKTHZjVWN5TE1jbGJuUmVsSnhWWkxIQW0tQ3Fn?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "4152cbc97be54082",
-   "type": "committed",
-   "player": "Tavarco Jackson",
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "COMMITMENT: Versatile WR Tavarco Jackson flips to Alabama",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZjBNcXhZa0swSnI4SlJqaEI0RHlSbUxkd1RqTm0xZElCXzVTZk5qcllEX2syYzlHWjk4eEZRVm9obzBXRTV4RnpUallLeHBjdTktQTVYX0haYUZkcXVkRmM5bDJMYVVyQlZBQ2ZtSFJfVGVKSk9JUTBPVFdyU1ZfVUxSZE5tR3ZiUjVxdTFjYTVHV3RvSEprUlBlWGhqS1FKLUl3QU8xd2h6c2s2ZU9tTXBDQQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T19:08:13.000Z",
-   "first_seen_at": "2026-12-02T21:58:25.346Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZjBNcXhZa0swSnI4SlJqaEI0RHlSbUxkd1RqTm0xZElCXzVTZk5qcllEX2syYzlHWjk4eEZRVm9obzBXRTV4RnpUallLeHBjdTktQTVYX0haYUZkcXVkRmM5bDJMYVVyQlZBQ2ZtSFJfVGVKSk9JUTBPVFdyU1ZfVUxSZE5tR3ZiUjVxdTFjYTVHV3RvSEprUlBlWGhqS1FKLUl3QU8xd2h6c2s2ZU9tTXBDQQ?oc=5",
      "source": "Google News"
     }
    ]
