@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "ed4a6e8471ac6561",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Big Ten power rankings: Final order after championship weekend",
+   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93111079007?channel=med415",
+   "outlet": "rmb.reuters.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T09:32:06.354Z",
+   "sources": [
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93111079007?channel=med415",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "079bfeb6b136207b",
+   "type": "entered",
+   "player": null,
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Who’s staying, who’s leaving, who hasn’t decided.",
+   "url": "https://cfbportalwatch.com/",
+   "outlet": "cfbportalwatch.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T09:32:06.354Z",
+   "sources": [
+    {
+     "outlet": "cfbportalwatch.com",
+     "url": "https://cfbportalwatch.com/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "048da46de3ee1751",
+   "type": "news",
+   "player": "This Rutgers",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "First comes the layoff — then what? This Rutgers expert explains the impact.",
+   "url": "https://take.news/news/4f6191164b5d-first-comes-the-layoff-then-what-this-rutgers-expert-explains-the-impa/",
+   "outlet": "take.news",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T09:32:06.354Z",
+   "sources": [
+    {
+     "outlet": "take.news",
+     "url": "https://take.news/news/4f6191164b5d-first-comes-the-layoff-then-what-this-rutgers-expert-explains-the-impa/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "b5a6699168e59d39",
+   "type": "committed",
+   "player": null,
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "RUYES Compensated Summer Experience",
+   "url": "https://careerandlife.ucmo.edu/jobs/rutgers-cancer-institute-of-new-jersey-ruyes-compensated-summer-experience/",
+   "outlet": "careerandlife.ucmo.edu",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T09:32:06.354Z",
+   "sources": [
+    {
+     "outlet": "careerandlife.ucmo.edu",
+     "url": "https://careerandlife.ucmo.edu/jobs/rutgers-cancer-institute-of-new-jersey-ruyes-compensated-summer-experience/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "d5818a4b356752de",
    "type": "entered",
    "player": "Jakob Weatherspoon",
@@ -7687,6 +7779,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/rutgers-lineman-nick-oliveira-announces-023314806.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "recruitsignal.ai",
+     "url": "https://recruitsignal.ai/portal/p/nick-oliveira-rutgers",
      "source": "Perplexity Search"
     }
    ],
@@ -18561,123 +18658,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWIxelVIeXVLVC0zTUkydVhvSlNtNzZFZVVzejkxV0FUSnpLV211QzhTMmM0RUNmWDVnSnRwMG01UDBxNkEwS1NZaExMYTVUenI2Uk52c1I5UlVEZnlodFNTZUQ3RUNob0laZGpfWThLdXRjc1JocGZqZUdFX01NbjZKdzlrbXVyNUtERklVekRWNEhXLTVneDdYS2VJOGFQbjY1ank3UVUyMUc2NFE?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "daa4ba6847410458",
-   "type": "committed",
-   "player": "Trent Seaborn",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Alabama QB Commit Trent Seaborn Sends Message on Recruiting Class",
-   "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/alabama-qb-commit-trent-seaborn-sends-message-recruiting-class/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T00:18:25.067Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/alabama-qb-commit-trent-seaborn-sends-message-recruiting-class/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/alabama-qb-commit-trent-seaborn-224952000.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRzJkR2tsaE8tWklzQmUxZDJ2SmZqVkNLSEw5dG1wMjlvYmVEbHY5UFYtSEpZRmpTNDhnNXJKVWYxekwxbTBXQXlybF9rS1VxazZQSl9MX3Rva3VQRS1fQlIyUHZfdXlJRVZCLW1aWTNjZndjZzlxb3hsMkVwNjRZMjFpZlcwbHVVaGZnUHJxX2VscG1TTkh1ZFFjaUhFUQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8efe4d359aa20afd",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "ASU football 2026-27 transfer portal tracker",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVU5oMWMxdmlIM3NOYmZEMW00eEs1NWdPOWNVSUVCVkRGYVNOSnJPREMwdllROHpnX0o5R3U1SzdqNy1PaXhzRFBLY1ZqS2p4Rmx2ZlY4TDdoWlI0c1BMSVoyUVFvT3RWWVVweWZaNUJUZTZndU1CN0JObzRIckg1R0xmaEhQalI4RlpRUFRBOVJBTHlwOGVObGRSVUgwaWRuVDlsMFVYRE96bUVyQzVZOHdmUk50Q25DMUZZcVg2TE9uZ09oSGFqV2VGN0ozZUNmRkVlQWlPSVZGR3pidmVsV0k2NEx2T1N0SklrYnNHaHdJQQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:53:00.000Z",
-   "first_seen_at": "2026-12-03T00:18:25.067Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVU5oMWMxdmlIM3NOYmZEMW00eEs1NWdPOWNVSUVCVkRGYVNOSnJPREMwdllROHpnX0o5R3U1SzdqNy1PaXhzRFBLY1ZqS2p4Rmx2ZlY4TDdoWlI0c1BMSVoyUVFvT3RWWVVweWZaNUJUZTZndU1CN0JObzRIckg1R0xmaEhQalI4RlpRUFRBOVJBTHlwOGVObGRSVUgwaWRuVDlsMFVYRE96bUVyQzVZOHdmUk50Q25DMUZZcVg2TE9uZ09oSGFqV2VGN0ozZUNmRkVlQWlPSVZGR3pidmVsV0k2NEx2T1N0SklrYnNHaHdJQQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "797d1d62dcf1e1c9",
-   "type": "committed",
-   "player": "Osani Gayles",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Sources: Receiver recruit Osani Gayles flips from Alabama to Washington",
-   "url": "https://www.espn.com/college-football/story/_/id/50668999/sources-recruit-osani-gayles-flips-alabama-washington",
-   "outlet": "ESPN",
-   "source": "ESPN News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:05:23.000Z",
-   "first_seen_at": "2026-12-03T00:08:25.066Z",
-   "sources": [
-    {
-     "outlet": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50668999/sources-recruit-osani-gayles-flips-alabama-washington",
-     "source": "ESPN News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://www.247sports.com/college/arizona-state/article/osani-gayles-flips-alabama-washington-national-signing-day-293784498/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/nba/philadelphia-76ers/Article/osani-gayles-has-not-yet-signed-washington-293823235/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "aeb52011745e8221",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Brown details recruiting approach, SU’s 2027 commits at signing day presser",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFJxNjVFLUwxNVVOSURxY2dEelhMZ2NDT3oxSC00Y05nSTRUcnVacnllZ2FoNjU0amJmVGpuYVBCZ1QzanA3SkhTNklacEhzaU4yZERtSmN2X1l3MngwYmdpdGt4NUtvdXhSX19uQVRfTWFRanprTHd2bzZESVRTX2pONmlzM0NLb0dZajVBNG81M3ZibGhnd0RDRFpwQQ?oc=5",
-   "outlet": "The Daily Orange",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T23:48:41.000Z",
-   "first_seen_at": "2026-12-03T00:08:25.066Z",
-   "sources": [
-    {
-     "outlet": "The Daily Orange",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFJxNjVFLUwxNVVOSURxY2dEelhMZ2NDT3oxSC00Y05nSTRUcnVacnllZ2FoNjU0amJmVGpuYVBCZ1QzanA3SkhTNklacEhzaU4yZERtSmN2X1l3MngwYmdpdGt4NUtvdXhSX19uQVRfTWFRanprTHd2bzZESVRTX2pONmlzM0NLb0dZajVBNG81M3ZibGhnd0RDRFpwQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "The Daily Orange",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGpTMDlLdnI1dHg3ZmdfVVY1U3NhUk9wQVhVTF81N09zb05WUjVPMXVRMmVwdzdteFQ5NnFOS3dnRmNmZTJ1aE1ITG5DSFJEWkZYUTYybFBxeFoxNHNSMTBpZkZ2T0E4OVVnbmM3Si0tOER4ZW96RnBfRG82ZDN6YWpFS184cmNydDN6YWtvaUZUdmh2LTVsYXVHTE9kZUxHWk00?oc=5",
      "source": "Google News"
     }
    ]
