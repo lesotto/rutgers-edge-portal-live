@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "897e59fbe641c1b7",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Projecting the final College Football Playoff field",
+   "url": "https://www.espn.com/college-football/story/_/id/50692840/projecting-final-2026-playoff-field",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T04:37:07.000Z",
+   "first_seen_at": "2026-12-06T04:41:51.675Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50692840/projecting-final-2026-playoff-field",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
    "key": "0c88b0859a14a14d",
    "type": "committed",
    "player": null,
@@ -18575,39 +18598,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMWxFNUhwSmplank0QXFFT2tvZFQ3TTZXdWZxZW5DTWhMWWxiZWtCTWQ1UWtPRFlocFBNMFNBV0hjcFNkVDR4LUdwdVNEdmdGVkNWNHFER2dEWGJtV0xCTlc2bzZMdldvcjFWWWxZb1ZxV2VMTC1OaG5OUkozVHFGRlpuY0JTYWxueV9vd1FKLWt5R2VndDNSdDVwMUVucFU?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c1628492d50996d2",
-   "type": "entered",
-   "player": "Four Quarterbacks Across",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Four Quarterbacks Across Big 12 & G6 Enter Transfer Portal in Less Than 24 Hours",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1J2U2Y4ZmZ5dnBFTElqNzh1dmQxYXF6NHhYZTFpUGRnNjFOd0dmbE9Dc1E5YmdfYU44M0pUY1ZveDlBM1puc2xtZ3VWV00ySHpoUWF4cXBkOGpfSWlpX0xmTVE0b3ZqcC03eGl3S3Q0alFWcFlyRnNvVDlNdC1EbDd1YlM0NGdQVGw2RGpOVThhVS14SVNjXzRXdUlvLXlrLVl1OWVxbXhuLUFxSEtJZXNWUXY1dzRNdDlZOGtFU1E5ellhM0JmNnNEcFhkNk56SzEyYXNodDlIWXdMRVhlYQ?oc=5",
-   "outlet": "NewsBreak: Local News & Alerts",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T19:25:04.000Z",
-   "first_seen_at": "2026-12-02T22:48:25.175Z",
-   "sources": [
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1J2U2Y4ZmZ5dnBFTElqNzh1dmQxYXF6NHhYZTFpUGRnNjFOd0dmbE9Dc1E5YmdfYU44M0pUY1ZveDlBM1puc2xtZ3VWV00ySHpoUWF4cXBkOGpfSWlpX0xmTVE0b3ZqcC03eGl3S3Q0alFWcFlyRnNvVDlNdC1EbDd1YlM0NGdQVGw2RGpOVThhVS14SVNjXzRXdUlvLXlrLVl1OWVxbXhuLUFxSEtJZXNWUXY1dzRNdDlZOGtFU1E5ellhM0JmNnNEcFhkNk56SzEyYXNodDlIWXdMRVhlYQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "essentiallysports.com",
-     "url": "https://www.essentiallysports.com/ncaa-college-football-news-four-quarterbacks-across-big-twelve-g-six-enter-transfer-portal-in-less-than-twenty-four-hours-david-mccomb-baylor-hayes-isaac-wilson-marcus-stokes/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "EssentiallySports",
-     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOLU5Ycjk4OFIzRXU1eFhveTh4UTlsVDNOUkNVb1NfVGpCWjU0d3Q5WHFpTXNjb2lOQmtPdWd0dkRnUWs1MnZVTjhTdjQzS1VzZUJUaEJudlJzbW81MzU0MkdDYnM0NWtxNkRTM1VNOGhMNldieUlZZDEzLXA2ZElSNDRMMGsta05SQTFUMTd4OS01MUxJRWdMUUNuazMzUnNrYnI2bGRmbmNZcTZ4c2VDVDdqSFI4OVlpRkdId0E5T1A0NDdvSXZIczBUU2NKQWYxNVRFZDRaX0ZtY0N3N1pGVEREaUVieDJlOUNCM1lXamZrWF9nTmladU5QZ2R0cWNxVEhKSlBlS0NzV2x1anBJclpnSkhMdzBXRWhwVzBpX1VFT3hac21pbW1TLTlSX3k4Qklz?oc=5",
      "source": "Google News"
     }
    ]
