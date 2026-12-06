@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "0277ac008cb3e4e4",
+   "type": "entered",
+   "player": "Trevaughn Martinez",
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State safety Trevaughn Martinez to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fVkJDd3BlVWdKZWtGdUtISDJtWS00OHo4cUYtYVVFMGc1dTU2MEEyaE54YmU4RElDSVU5MXZ0TDNmQi12QnlVZnVXak5MRnc?oc=5",
+   "outlet": "懂球帝",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T18:02:00.000Z",
+   "first_seen_at": "2026-12-06T23:42:35.142Z",
+   "sources": [
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fVkJDd3BlVWdKZWtGdUtISDJtWS00OHo4cUYtYVVFMGc1dTU2MEEyaE54YmU4RElDSVU5MXZ0TDNmQi12QnlVZnVXak5MRnc?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870888",
+    "name": "Trevaughn Martinez",
+    "team": "Michigan State Spartans",
+    "team_short": "Michigan St",
+    "abbr": "MSU",
+    "color": "#173f35",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+    "pos": "S",
+    "jersey": "26",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870888.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870888/trevaughn-martinez"
+   }
+  },
+  {
    "key": "eee025b45296f1d0",
    "type": "entered",
    "player": "Rodney Gallagher III",
@@ -1287,6 +1324,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNelhMWVZrYjl4OHpkVkhxYm1xRmFvQWgyVF9RX3E2VmhGMHBNdU5Gd3lnbUpZelNlNE9GQnVzeTJicTBiRzg0T3ZBZ0IwUUNObTN2VGpqbDhxTnBIeWI0TnFUTzJRMmdMUlBlSGpkQWRxU3ZLekg1ajBIMmZjZkNIcU9aVlIxc0plVG5QVmhsRVhxS2l2WDB3SGlGTQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/wvu-pass-rusher-tobi-haastrup-162842433.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -3053,6 +3095,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT01KamVnbjBSSThVM05YZjBDYkV5b216SVNwVnFoVHBSNFYwTTNidko3LS1JcjlKb1EyT0RseDZjQ2FSamJNMTgwTkJ6bWFNbU9TdVNWNnQ2Szd0Z3N0ZVJqMXoyTnJkRXBvc3BxdnpQZ2tsaUs4ZVk0WHV4RmZsa3pyLWNudW4wby1qZGtqb2E?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ucf-db-antione-jackson-plans-163004470.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18711,29 +18758,6 @@
     {
      "outlet": "Howl.Link",
      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41VFQtVHBDUzdNay1EQ1NSN1NBLWE5V2o4QWowZVk2ajkzMkJVWno4a3dUVjItX0lGdk93?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "e364518083fdbb67",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan Football to address one position in particular through the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0NHdzJOT3c0SWZUOVk3bGJOWE1fdHRVQWc1NmVrQnJDSW1zTlNVbWxLbVdzNk9Ddm5xb3cyM2g2WkRNaXNSUVlodFkxQnVOaWdHWk90MHAta2h3dDZCcUMyc2JJeHk2WVpWZ2dUTkpobVloOUR1dWdjcV9QRWdXclprY1pQY0FCcGJrYzN2QktBWFBoWFJLUzdKNEg3MEhLV3Q0RmJHNA?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T17:00:00.000Z",
-   "first_seen_at": "2026-12-03T17:49:20.285Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0NHdzJOT3c0SWZUOVk3bGJOWE1fdHRVQWc1NmVrQnJDSW1zTlNVbWxLbVdzNk9Ddm5xb3cyM2g2WkRNaXNSUVlodFkxQnVOaWdHWk90MHAta2h3dDZCcUMyc2JJeHk2WVpWZ2dUTkpobVloOUR1dWdjcV9QRWdXclprY1pQY0FCcGJrYzN2QktBWFBoWFJLUzdKNEg3MEhLV3Q0RmJHNA?oc=5",
      "source": "Google News"
     }
    ]
