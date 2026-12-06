@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "0d195660cebc41d4",
+   "type": "news",
+   "player": "South Florida",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "South Florida Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaS1jemktUGdWWUkwa25MTFBHdE9ydkhBWmF0WHJ5ZjZEMkdmOVJyYXpiLUNIU0czdmhybFppdlZDbl80TDc0WlIwVGFCSUJTQ2NkVHFyWl9pS3ZLWGlvV0djTmszc2pIRVJHOXFWby1OeXFIbUN1LUw1LWVPMWVQbjJ3ci0?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:58:48.000Z",
+   "first_seen_at": "2026-12-06T02:31:51.219Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaS1jemktUGdWWUkwa25MTFBHdE9ydkhBWmF0WHJ5ZjZEMkdmOVJyYXpiLUNIU0czdmhybFppdlZDbl80TDc0WlIwVGFCSUJTQ2NkVHFyWl9pS3ZLWGlvV0djTmszc2pIRVJHOXFWby1OeXFIbUN1LUw1LWVPMWVQbjJ3ci0?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "8af7b5b7d15795f5",
    "type": "news",
    "player": null,
@@ -18602,29 +18625,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144959.png",
     "url": "https://www.espn.com/college-football/player/_/id/5144959/drake-lindsey"
    }
-  },
-  {
-   "key": "42e140ed8f8ec4d1",
-   "type": "entered",
-   "player": null,
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "WVU Football DE to Enter Transfer Portal",
-   "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3keuz5fvr2e",
-   "outlet": "@mountaineersfandom.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T18:38:06+00:00",
-   "first_seen_at": "2026-12-02T22:28:24.638Z",
-   "sources": [
-    {
-     "outlet": "@mountaineersfandom.bsky.social",
-     "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3keuz5fvr2e",
-     "source": "Bluesky"
-    }
-   ]
   }
  ]
 }
