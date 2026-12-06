@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "69f45d193c2d8b4a",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Southern Star Trey Holly Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3lZbVlzVl9CTkhDMXB0enZvelNSbnpUUTdla0VPVHhfQmpvaXhHSDF3cGFRRXJMSHdFLXNxUnRGaTV5aDJnWFc1ZDNKZFJreXZaZGNZT1lFS1l5YjhlSXVnYVJhV1kxR3RTLU1zeVRrNnZCdGpldnNuWVc3UzdPcGRVdWxJeGNXdGZqMWwtWUh0VTJO?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T04:12:00.000Z",
+   "first_seen_at": "2026-12-06T18:42:20.824Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3lZbVlzVl9CTkhDMXB0enZvelNSbnpUUTdla0VPVHhfQmpvaXhHSDF3cGFRRXJMSHdFLXNxUnRGaTV5aDJnWFc1ZDNKZFJreXZaZGNZT1lFS1l5YjhlSXVnYVJhV1kxR3RTLU1zeVRrNnZCdGpldnNuWVc3UzdPcGRVdWxJeGNXdGZqMWwtWUh0VTJO?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a8151179ba680e81",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "4 Arizona State freshman football players say they're staying",
+   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93115334007?channel=sde526",
+   "outlet": "rmb.reuters.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T18:42:20.824Z",
+   "sources": [
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93115334007?channel=sde526",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "3483ef1611090e6a",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Report: FSU QB Sperry to Enter the Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnk0MXRiXzlad2tpTVUzNWlhOWdMWUV1ZXVoSXlfTzhIMS1yMnREUWJkN1dNZmo4VVR4ZnYtd2ZhUjgyX1dGOVYzbE1aY1pyb3hDOGlySm9FcFczT2I1WHBmdVUwQzB2THpJVnFuSDVpdTExNElmVy1CNU9URldqSmcwRDZXMm80MnRoTHowc2VHVjhzeElVd3hUMlg?oc=5",
+   "outlet": "roundtable.io",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:38:04.000Z",
+   "first_seen_at": "2026-12-06T18:42:20.824Z",
+   "sources": [
+    {
+     "outlet": "roundtable.io",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnk0MXRiXzlad2tpTVUzNWlhOWdMWUV1ZXVoSXlfTzhIMS1yMnREUWJkN1dNZmo4VVR4ZnYtd2ZhUjgyX1dGOVYzbE1aY1pyb3hDOGlySm9FcFczT2I1WHBmdVUwQzB2THpJVnFuSDVpdTExNElmVy1CNU9URldqSmcwRDZXMm80MnRoTHowc2VHVjhzeElVd3hUMlg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "4846034ef34aea21",
    "type": "news",
    "player": "Firing Kyle Whittingham",
@@ -29,7 +98,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "UCF football 2027 transfer portal tracker: Which players are leaving?",
    "url": "https://www.news-journalonline.com/story/sports/college/ucf/2026/12/06/ucf-football-transfer-portal-tracker-departures-commitments/93043554007/",
    "outlet": "news-journalonline.com",
@@ -42,6 +111,11 @@
     {
      "outlet": "news-journalonline.com",
      "url": "https://www.news-journalonline.com/story/sports/college/ucf/2026/12/06/ucf-football-transfer-portal-tracker-departures-commitments/93043554007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETFL93043554007?channel=htt810",
      "source": "Perplexity Search"
     }
    ]
@@ -421,6 +495,11 @@
     {
      "outlet": "Lexington Herald Leader",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DZjN4YmRmVnRzeDNuZi1IaHVoNDRKUHhFS1BaY1MxWkZvRFEwSGJDUnQ5UklHTThEcFFzZVp0SF9ER2FBcFBSQ0NzMGZKbnNaNTh5LVJlNVl3eHl5Nm4wUUtPWQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDlTMFZjRzdzMjlYQ01kYVZoaXVEdDdrME1YX29jWmJyMUtvc2doREhDeVZVS2pmSHFmeHJNZUJTNmFFa2Vjd0QxWkJsS3ZMODNEN21hSXlLa3NQZE92b1JrMHdUUXdqeDZobDU4b2kwSUJmQ0dETmtzNTZSZHVxWmNGcVpneVE?oc=5",
      "source": "Google News"
     }
    ]
@@ -2035,6 +2114,11 @@
      "outlet": "roundtable.io",
      "url": "https://roundtable.io/sports/ncaa/ucf/football/ucf-db-antione-jackson-plans-to-enter-transfer-portal",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRk5wRjI2RHRITlRNeTN2blE0aUJ4VjBGclVyZkxaYmF6UzJuOVRtRVVVMUhTOUFHLS10aDNROHl3YkRGSWZTYUk1TGsyMEU0UnA3VHZQU3F0MG1MVkNtOUw0MXNOS0V1bzVCNmwzZzFldTB4Q3lKYV9Uc0hEYU5ONGdOTGgtd3BWWUI3bm8tRGkxc1RlYWhpNW11NA?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -9292,6 +9376,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/arizona-state-losing-great-person-040736661.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkJSRFVrWEpQR05rcTZoZkVQT0ZNaUVPWWlGR2llUEJJZVYxZXBLQ25NTEV4RVNUSnZWLXZva1RuTV9yUVl2bkZtTHRKQk1zYkdzVC01eXB5QTJXM0xsWWd2dzI5bXREaTZyazRZUHRuVnZRbVluRkxUUjJ4OUt2MjVLTkt0NnN4S1NDUjRlbXg5WmI3T19IRVhkNms1V08wLUhQbEN0R2k5RE9SdWk2RUI4MlU2eVU5TmE3RlJsZDlmZw?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18602,90 +18691,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU19EdFQ5U3NOWEpNZnlJSHNhdmh5Wi1YbkhQbkZ2WUMxX3J2bVJxcXNZMVlJR19PTUN5TGxJS0FtZG9Sb2VYMS0xZ3A5S1prMUVfLU9WOEhQamtrWGhPdzdTVV9GY243UmRXYjB4UnYxQTE4WTVzNzVUZnBJX0ptdHpQVWk3ZVB0bFVNdUFaUEpNZ1VxTThxQ2pyajdEUnpWNXFTWUhvUmZlUndyclNJXw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "26f0bba364da6bfa",
-   "type": "entered",
-   "player": "Rocket Ritarita",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "MM 12.3: Maryland men’s soccer’s Rocket Ritarita enters transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd2hrUlJqZ19rdThid1BaX2RNcGVmTkdYdlJ2UVoxbUhWbnRvcGc4T05DTEVYY1hKWXNWTWFCTk13LXAzWE5OWEdFcW5HZ0hYQ1FsRUlLOHdqRFVSUW52Ykx4d2NtQXE2NXpkaWIzQU5nWHNOSUlSOXBEcTZfOVhZVk5zSGlDWFFNT3E1Yg?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T11:30:00.000Z",
-   "first_seen_at": "2026-12-03T11:59:03.721Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd2hrUlJqZ19rdThid1BaX2RNcGVmTkdYdlJ2UVoxbUhWbnRvcGc4T05DTEVYY1hKWXNWTWFCTk13LXAzWE5OWEdFcW5HZ0hYQ1FsRUlLOHdqRFVSUW52Ykx4d2NtQXE2NXpkaWIzQU5nWHNOSUlSOXBEcTZfOVhZVk5zSGlDWFFNT3E1Yg?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "1db61474e8676195",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Top 15 Players Expected to Enter the College Football Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUXh0eUpUVmU3eXZfX296bm5aWVlKTjBsMWoyVnpsMjA1Y1NWVXJJLXNyalRIcndQUTBxUi00RUNsRzdXVHNGTU5xNWt3N0wyUVM2dHN6bjFPNjhNSk5aS1FyRkFUOWNXS0JxVVlnOW9FYVBSYVhtVFc2X0J1X3VSM042NWl0NGx0ZDJGTDNPVG8zRmlqeVc2RjBjVHE3X3RyVFFteUpuYjIwZzR3RXdPbm91YUx2dDVHQ21j?oc=5",
-   "outlet": "SportsGrid",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T11:08:39.000Z",
-   "first_seen_at": "2026-12-03T11:29:03.539Z",
-   "sources": [
-    {
-     "outlet": "SportsGrid",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUXh0eUpUVmU3eXZfX296bm5aWVlKTjBsMWoyVnpsMjA1Y1NWVXJJLXNyalRIcndQUTBxUi00RUNsRzdXVHNGTU5xNWt3N0wyUVM2dHN6bjFPNjhNSk5aS1FyRkFUOWNXS0JxVVlnOW9FYVBSYVhtVFc2X0J1X3VSM042NWl0NGx0ZDJGTDNPVG8zRmlqeVc2RjBjVHE3X3RyVFFteUpuYjIwZzR3RXdPbm91YUx2dDVHQ21j?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sportsgrid.com",
-     "url": "https://www.sportsgrid.com/motor-racing/article/top-15-players-expected-to-enter-the-college-football-transfer-portal-2",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "1255811205e4d8a6",
-   "type": "entered",
-   "player": null,
-   "position": "S",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Texas A&M junior safety will reportedly enter the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3NUbVJJSjVuR1FZdlJkQmNjYWRsZUdRTHlwdlRCcUtteHZMX281b1RRZG9RTG13YjgzaXRqU2RVU2FDTjdfMzZicXFKTWExeXdjOGZKenlaaXVXcm8zLUFJWVhrSEg3YkRvVlNRVXFBRnk3a1RCd0c3OXdTU2pTdUJUZmt6RVRJRHdieS1YakI4R0kyQzVDdThaaWRVdUU?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T10:13:12.000Z",
-   "first_seen_at": "2026-12-03T11:09:04.052Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3NUbVJJSjVuR1FZdlJkQmNjYWRsZUdRTHlwdlRCcUtteHZMX281b1RRZG9RTG13YjgzaXRqU2RVU2FDTjdfMzZicXFKTWExeXdjOGZKenlaaXVXcm8zLUFJWVhrSEg3YkRvVlNRVXFBRnk3a1RCd0c3OXdTU2pTdUJUZmt6RVRJRHdieS1YakI4R0kyQzVDdThaaWRVdUU?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "football-techs.com",
-     "url": "https://football-techs.com/story/texas-a-m-junior-safety-will-reportedly-enter-the-transfer-portal-2c9e5e3e0b/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Aggies Wire",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPLUR0OTA2cEh6SlFnYW4tVm81SWJZazMyY0Z2YXVTeGk2aUtPQXc0WjM5NDVtLXg3bTM3dTU0TUIzZFpKRHJjTHBSTFYtb094cmJPOXU1cFN1eFRrTlhOblpZV3VmUEdhSGR4V2RwVjctR0lmVVhJT0dXNDN4MUltRDJQZDNrR3NGSDUteklLN2JNMVg1cldhWk1lUnpFWm9yUS1tb2hRTVVKUXNyYnIweWxmSEJieHM1STBrZnJNMTZpYU5lOHd6TUV2cFFEaEhxQ1lndk8yQnVaWktMYk1vS1ZoajAxSjZGZ1dJYlJxTlNGOEUybHBFYVl2NV8?oc=5",
      "source": "Google News"
     }
    ]
