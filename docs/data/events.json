@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "ee1f2b10f1ae17aa",
+   "type": "news",
+   "player": "Jake Fette",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Jake Fette to stay at ASU",
+   "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/jake-fette-stay-transfer-portal",
+   "outlet": "arizonasports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T19:42:33.353Z",
+   "sources": [
+    {
+     "outlet": "arizonasports.com",
+     "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/jake-fette-stay-transfer-portal",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5209295",
+    "name": "Jake Fette",
+    "team": "Arizona State Sun Devils",
+    "team_short": "Arizona St",
+    "abbr": "ASU",
+    "color": "#ffc627",
+    "alt": "#8c1d40",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+    "pos": "QB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5209295.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5209295/jake-fette"
+   }
+  },
+  {
    "key": "682959a33a0d5afb",
    "type": "entered",
    "player": null,
@@ -18653,29 +18690,6 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/rutgers/longformarticle/position-by-position-breakdown-of-how-the-2027-rutgers-recruiting-class-fits-into-the-roster--293771169/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "38b65332b0453c66",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "WVU Football Transfer and Roster Tracker - Four new additions, one more out",
-   "url": "https://247sports.com/college/west-virginia/longformarticle/wvu-football-transfer-and-roster-tracker-fourth-cornerback-enters-the-portal-293615444/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T13:59:03.249Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/west-virginia/longformarticle/wvu-football-transfer-and-roster-tracker-fourth-cornerback-enters-the-portal-293615444/",
      "source": "Perplexity Search"
     }
    ]
