@@ -1,12 +1,86 @@
 {
  "events": [
   {
+   "key": "1864862117da197f",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Former West Virginia QB Recruit Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTHBFR1V4a1JXRTBLNUdwcHdjMGd0cl9CdkltRnRzbkFKVm5FcW1IZE0zMEdKTkV5R1FvUm15LWJvOVpyMDRyaDVRUVlFTFFBWWU4azBta1Q0bk11NC1IWlctLV85aUxkVUJVektNS09YcTRCNzJYOW44bnpHLTY0aWxkQUVycDZZOUZWZDZlMEhPQW1sa08tdXFnN2NyNUFQV0h4V2lKaWlPcHo5dDlkbW1sQ28yOU13N1pMUjdLRy01UQ?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T13:29:13.000Z",
+   "first_seen_at": "2026-12-06T13:42:20.714Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTHBFR1V4a1JXRTBLNUdwcHdjMGd0cl9CdkltRnRzbkFKVm5FcW1IZE0zMEdKTkV5R1FvUm15LWJvOVpyMDRyaDVRUVlFTFFBWWU4azBta1Q0bk11NC1IWlctLV85aUxkVUJVektNS09YcTRCNzJYOW44bnpHLTY0aWxkQUVycDZZOUZWZDZlMEhPQW1sa08tdXFnN2NyNUFQV0h4V2lKaWlPcHo5dDlkbW1sQ28yOU13N1pMUjdLRy01UQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/west-virginia-mountaineers/former-west-virginia-qb-recruit-enters-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "a5cb57dc507e80c2",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Indiana QB Recruit Enters Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/indiana-hoosiers/former-indiana-qb-recruit-enters-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T13:42:20.714Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/indiana-hoosiers/former-indiana-qb-recruit-enters-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "d154d7ccb5811988",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Boston College Losing QB to Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/boston-college-losing-qb-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T13:42:20.714Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/boston-college-losing-qb-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "6bd7a0e1f7114b12",
    "type": "entered",
    "player": "Jakob Weatherspoon",
    "position": "S",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "UNC Freshman Safety Jakob Weatherspoon Plans Portal Entry",
    "url": "https://wisevoter.com/world/us/nc/chapel-hill/2026/12/06/unc-jakob-weatherspoon-transfer-portal-intent",
    "outlet": "wisevoter.com",
@@ -19,6 +93,11 @@
     {
      "outlet": "wisevoter.com",
      "url": "https://wisevoter.com/world/us/nc/chapel-hill/2026/12/06/unc-jakob-weatherspoon-transfer-portal-intent",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "tarheeltimes.com",
+     "url": "https://www.tarheeltimes.com/article170333.aspx",
      "source": "Perplexity Search"
     }
    ],
@@ -18525,75 +18604,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141723.png",
     "url": "https://www.espn.com/college-football/player/_/id/5141723/dallas-wilson"
    }
-  },
-  {
-   "key": "45a1e613180d99b1",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Rutgers at Mercer Instant Decision Day",
-   "url": "https://statewide.rutgers.edu/event-rutgers-at-mercer-instant-decision-day-120826",
-   "outlet": "statewide.rutgers.edu",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T01:58:24.498Z",
-   "sources": [
-    {
-     "outlet": "statewide.rutgers.edu",
-     "url": "https://statewide.rutgers.edu/event-rutgers-at-mercer-instant-decision-day-120826",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "d6d8a94384cf6a61",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Alabama Defensive Back Plans to Enter Transfer Portal",
-   "url": "https://www.tigerdroppings.com/alabama-sports/former-alabama-defensive-back-plans-to-enter-transfer-portal/125969990/",
-   "outlet": "tigerdroppings.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T01:38:25.213Z",
-   "sources": [
-    {
-     "outlet": "tigerdroppings.com",
-     "url": "https://www.tigerdroppings.com/alabama-sports/former-alabama-defensive-back-plans-to-enter-transfer-portal/125969990/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "7c46079d85a9ffe9",
-   "type": "news",
-   "player": "Osani Gayles",
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Five-star WR Osani Gayles flips from Alabama to Washington on National Signing Day",
-   "url": "https://www.247sports.com/college/minnesota/article/osani-gayles-flips-alabama-washington-national-signing-day-293784498/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T01:38:25.213Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://www.247sports.com/college/minnesota/article/osani-gayles-flips-alabama-washington-national-signing-day-293784498/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
