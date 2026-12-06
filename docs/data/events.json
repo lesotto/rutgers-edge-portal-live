@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "c10de1a60291ed91",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Indiana, Big Ten have little reason to feel disrespected by College Football Playoff selection committee",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa3JsZlpPWGNDazg4Y21EYnlJNEktU2QwSjhWNnpQT2JsbWQ4LXlNUmlCUndFQ2l1RnNhNTNZS3NRZ1hPNzdMcW9WZjFlSWtLTFAtVGFGNll0dzc0NUprQjNEM08zc3Rac2R0TDhwYnRwaXdLSU96bnZtYlhwbzk4bXg1Z2ZJZGl4Tjc0WjZwVEg3NGpuV1ZqMUp5MHB2ZGhDYktXdk1SZmN1eHNEVm1zaDdiQzZfMmdVSUZOaF80U1lPUGVnLVg1MHMyUUsyM2d0TDVIeXdKTUx4VmZ3MVlGZXBXZXNrNlQ4bVlzTndyYmkwQQ?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T20:40:27.000Z",
+   "first_seen_at": "2026-12-06T20:52:34.675Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa3JsZlpPWGNDazg4Y21EYnlJNEktU2QwSjhWNnpQT2JsbWQ4LXlNUmlCUndFQ2l1RnNhNTNZS3NRZ1hPNzdMcW9WZjFlSWtLTFAtVGFGNll0dzc0NUprQjNEM08zc3Rac2R0TDhwYnRwaXdLSU96bnZtYlhwbzk4bXg1Z2ZJZGl4Tjc0WjZwVEg3NGpuV1ZqMUp5MHB2ZGhDYktXdk1SZmN1eHNEVm1zaDdiQzZfMmdVSUZOaF80U1lPUGVnLVg1MHMyUUsyM2d0TDVIeXdKTUx4VmZ3MVlGZXBXZXNrNlQ4bVlzTndyYmkwQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "1a522506b195cbbb",
+   "type": "news",
+   "player": "Jaime Ffrench",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan's Jaime Ffrench Plans Transfer Portal Entry",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFY1c2Q4T3I5ZVR5X0pvd1hOOUlmdzBUNUVkOV9lelhKcU1qM3lKbVpGRU1HY1JnN19URVRsa3VXUmR1RWU0aEFTZlgyZ1Vtczk3RlBuSFQxcTZTTkNWUVpjNGNfU0o4WFZaYkJkcGRqTGI3TDViMHU5YTh4d2NPOTBvQzcydXREaVR1VC10ZU00cmJhU1hQaA?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T20:24:00.000Z",
+   "first_seen_at": "2026-12-06T20:52:34.675Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFY1c2Q4T3I5ZVR5X0pvd1hOOUlmdzBUNUVkOV9lelhKcU1qM3lKbVpGRU1HY1JnN19URVRsa3VXUmR1RWU0aEFTZlgyZ1Vtczk3RlBuSFQxcTZTTkNWUVpjNGNfU0o4WFZaYkJkcGRqTGI3TDViMHU5YTh4d2NPOTBvQzcydXREaVR1VC10ZU00cmJhU1hQaA?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141435",
+    "name": "Jaime Ffrench Jr.",
+    "team": "Michigan Wolverines",
+    "team_short": "Michigan",
+    "abbr": "MICH",
+    "color": "#00274c",
+    "alt": "#ffcb05",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "pos": "WR",
+    "jersey": "10",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141435.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141435/jaime-ffrench-jr"
+   }
+  },
+  {
    "key": "bd83f36352c4583d",
    "type": "committed",
    "player": "Mikey Munn",
@@ -18698,57 +18758,6 @@
     {
      "outlet": "406 Sports",
      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQY2lOTENNWWotbXJkQ0hKRnZzOEZ3R0xhRzA1OUdLb0VFY1FxT0xYWms5ZHhDOGZacHVpS3R5anprcnZsTmxtMGNReHVrVC1FQ3dLMHk0WFdfRm5qbXgwV1hPaG5ndDlBSlBFaDRtTWkzcGI1LXdiV2RrLXNqaEp3NVBMTE1GbTNYd2VuUnZGSmhkeVNNVmRvbll4cGxnMGlXdDQ1T0MzSFNrR0k3alZOZUpsUHBBSDZ3V2d0Rm9VcEdDd2FzZXdEdllkSnh5WGhVQUNvdEZkUXdjX1NHc0MxU0tleEJIUnNJTGJfMkxlLXBfRElkdkNHeV96SUhGZkJRdVZGb2hEMlNVTzFiSy01cUplWVBHd0VWLTIzbw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "89d4b57094fabfcf",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "High school class raises pressure on Arkansas football in transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT3d6STNzUWtTZVpNMEdKeWVSaW5aOXd5Y2MxcDREM042dmEwV0RlSUh6VnRfVWw4RllZLU1TWHUwcXh5aWhJNDVsZVN4bWJlRXU2bmR3d3VvWWtDX2ZqV3p4Zmh2Y19XWkxXVG1OaFcyNWJEZlF5X2hSX1YwbEVTZkxyNmstalo1T2JoV2w3YnlHdFBKVWFocFhpTExpOUk3?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T14:01:02.000Z",
-   "first_seen_at": "2026-12-03T14:39:04.170Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT3d6STNzUWtTZVpNMEdKeWVSaW5aOXd5Y2MxcDREM042dmEwV0RlSUh6VnRfVWw4RllZLU1TWHUwcXh5aWhJNDVsZVN4bWJlRXU2bmR3d3VvWWtDX2ZqV3p4Zmh2Y19XWkxXVG1OaFcyNWJEZlF5X2hSX1YwbEVTZkxyNmstalo1T2JoV2w3YnlHdFBKVWFocFhpTExpOUk3?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUHM3ckZPMTlwdF9GVW9ZMDZlQnBvZEIwQ1E2alowMXNkY0VEQXp5azdtZlBacExGTWExSEFPSEpMclFjcEUxZDRJaUR6TjNta2VNa3FKUkEwLWljajlEQjA4RE5tZFk5dDc1ZGVsekp6MkRMd004YkNURFA1Q0VrNnNFbw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a9bca39f3ed2a419",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Alabama football signs 22 of 23 commits, loses 5-star to Washington on first day of early signing period",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdy0zV2VlUmo4RzhUUzN2REVtYU9OYVljX0ZoVHc5WVhfc0cxZ1hpVU9JTTlLM0R4SWdCLXVDUFlIbTJHQVBGS1FMbzdlbjBmbmJCX2Y4R3ZiX29GRGhEd0VBMnZLbC1XamFiWl80SGxLeldaS1ZMUHBuQlNKM0d3a0hubnhuRXhfVFQ0a1dpRklHMVRKMU02MkNiOHlYdHN1OUFUSzZhTEktb2NXYkJYWHZSekt6aEdzaDdWazlURk1FQllPY1ZFTGU1Zlp1LXhWNmFkR3lram1ubUJ0OW1XV04weFVRdw?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T04:01:57.000Z",
-   "first_seen_at": "2026-12-03T14:39:04.170Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdy0zV2VlUmo4RzhUUzN2REVtYU9OYVljX0ZoVHc5WVhfc0cxZ1hpVU9JTTlLM0R4SWdCLXVDUFlIbTJHQVBGS1FMbzdlbjBmbmJCX2Y4R3ZiX29GRGhEd0VBMnZLbC1XamFiWl80SGxLeldaS1ZMUHBuQlNKM0d3a0hubnhuRXhfVFQ0a1dpRklHMVRKMU02MkNiOHlYdHN1OUFUSzZhTEktb2NXYkJYWHZSekt6aEdzaDdWazlURk1FQllPY1ZFTGU1Zlp1LXhWNmFkR3lram1ubUJ0OW1XV04weFVRdw?oc=5",
      "source": "Google News"
     }
    ]
