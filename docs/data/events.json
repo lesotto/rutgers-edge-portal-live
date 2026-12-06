@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "ae029043b05f24a8",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "New Jersey Local News, Breaking News, Sports & Weather",
+   "url": "https://www.nj.com/?chr=1791438880819",
+   "outlet": "nj.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T10:42:06.442Z",
+   "sources": [
+    {
+     "outlet": "nj.com",
+     "url": "https://www.nj.com/?chr=1791438880819",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "77af2edc957e674e",
    "type": "visiting",
    "player": null,
@@ -18588,39 +18611,6 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQamt0TU5zR0pKck1VaFVsSDdqNkpiUFNhMmxBZHY0RUF6N1NhRVBsM3p4VXRVSkw5MGZSQlBldUJNeFQyS2kyRDI4MkN2dmU2aXA0WFQ1QkpOVy1XSFV5eW5DQlZRTmJCQ2hMdUZPQW9WY3FlTzNTSXVVN1Iyb3ljX1NCUWN2S3k2WHVpQUZDenNlLWN2bjN4WElqUjY1anBoMmhZck1DMzNZOFFodkEwdi1hNUVYRmNZaG5Bc09OYmpKaGNDb2stNA?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "603a1c5b347a5511",
-   "type": "entered",
-   "player": "Kiyomi McMiller",
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Florida dismisses SEC scoring leader Kiyomi McMiller and two teammates after reported altercation",
-   "url": "https://www.foxnews.com/outkick-sports/florida-dismisses-sec-scoring-leader-kiyomi-mcmiller-two-teammates-reported-altercation",
-   "outlet": "foxnews.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T00:38:24.552Z",
-   "sources": [
-    {
-     "outlet": "foxnews.com",
-     "url": "https://www.foxnews.com/outkick-sports/florida-dismisses-sec-scoring-leader-kiyomi-mcmiller-two-teammates-reported-altercation",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "aol.com",
-     "url": "https://www.aol.com/articles/florida-dismissal-echoed-kiyomi-mcmiller-101152000.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "app.com",
-     "url": "https://www.app.com/story/sports/college/rutgers/2026/12/04/nj-kiyomi-mcmiller-rutgers-florida-locker-room-parking-lot-teammate-altercations-college-basketball/93074043007/",
-     "source": "Perplexity Search"
     }
    ]
   }
