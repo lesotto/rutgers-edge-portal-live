@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "fd1a3af12f2398ee",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan football transfer portal tracker: Who's coming, going at U-M",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3VadmhqTzF3UGthV3V4eUZqUG9TR2JMOUpCSFQxY016dWhlUXB1NHhIZU83UXlvY3J5cHp0eF94NW1QdjQ5T1JoN3M4N1RyUlhrdUdSX2R4WjRZSDVtRG5kMklybHFYZ0Y0SkJublhCRGlSVnlJVFowS0R5eHVhOWNCMVRzWFp0VGl6M2xoYTRWc1ZmbzQ4QkphYlNUUkd6WXZMVEdwTHI1STc1QnluTWdOYnFVSHkwVDZyNGFiUjMxeURna0swaUxiem51M1BMSWtybVE5YTRWRFFE?oc=5",
+   "outlet": "Detroit Free Press",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T21:10:00.000Z",
+   "first_seen_at": "2026-12-06T21:52:34.827Z",
+   "sources": [
+    {
+     "outlet": "Detroit Free Press",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3VadmhqTzF3UGthV3V4eUZqUG9TR2JMOUpCSFQxY016dWhlUXB1NHhIZU83UXlvY3J5cHp0eF94NW1QdjQ5T1JoN3M4N1RyUlhrdUdSX2R4WjRZSDVtRG5kMklybHFYZ0Y0SkJublhCRGlSVnlJVFowS0R5eHVhOWNCMVRzWFp0VGl6M2xoYTRWc1ZmbzQ4QkphYlNUUkd6WXZMVEdwTHI1STc1QnluTWdOYnFVSHkwVDZyNGFiUjMxeURna0swaUxiem51M1BMSWtybVE5YTRWRFFE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c4977d59e20cde34",
+   "type": "news",
+   "player": "Four Arizona",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Four Arizona State freshman football players say they're staying",
+   "url": "https://www.azcentral.com/story/sports/college/asu/2026/12/06/jake-fette-leads-key-freshman-players-returning/93115334007/",
+   "outlet": "azcentral.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T21:52:34.827Z",
+   "sources": [
+    {
+     "outlet": "azcentral.com",
+     "url": "https://www.azcentral.com/story/sports/college/asu/2026/12/06/jake-fette-leads-key-freshman-players-returning/93115334007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "3a2991c7529e011c",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "SparkNight",
+   "url": "https://zimmerli.rutgers.edu/event/sparknight-2",
+   "outlet": "zimmerli.rutgers.edu",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T21:52:34.827Z",
+   "sources": [
+    {
+     "outlet": "zimmerli.rutgers.edu",
+     "url": "https://zimmerli.rutgers.edu/event/sparknight-2",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "26113fcec2baee28",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "How Texas A&M signees, commits reacted to offensive coaching changes",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWVqVTh3MlRfRHNqYzNOMlZjaDhiZDU4MWs1aVZfV0ZGdjRWZ2VmX252c1VlbHhfSkowOHQ2TTBHT09IV0I5ZEE5YTV0Vl9wVHR1bXBMQlJGZ0tsQ3VKQ0ZpNklUeEFndGdhQW5wSl96VlZTUXBnRXNNaVluQWQxOGVZTzlBMEZCaExWNXIyT2dGUUt2dENxVEYzcW9QUVBZUWUzdFlXVU1QTTJWUnc?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:31:23.000Z",
+   "first_seen_at": "2026-12-06T21:52:34.827Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWVqVTh3MlRfRHNqYzNOMlZjaDhiZDU4MWs1aVZfV0ZGdjRWZ2VmX252c1VlbHhfSkowOHQ2TTBHT09IV0I5ZEE5YTV0Vl9wVHR1bXBMQlJGZ0tsQ3VKQ0ZpNklUeEFndGdhQW5wSl96VlZTUXBnRXNNaVluQWQxOGVZTzlBMEZCaExWNXIyT2dGUUt2dENxVEYzcW9QUVBZUWUzdFlXVU1QTTJWUnc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "a9010a77ddea8dac",
    "type": "entered",
    "player": null,
@@ -75,7 +167,7 @@
    "player": null,
    "position": "WR",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan Football WR Set to Enter Transfer Portal.",
    "url": "https://www.si.com/college/michigan/football/michigan-football-wr-set-to-enter-transfer-portal",
    "outlet": "si.com",
@@ -89,6 +181,11 @@
      "outlet": "si.com",
      "url": "https://www.si.com/college/michigan/football/michigan-football-wr-set-to-enter-transfer-portal",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd0FJdGk0U0E4ZzRqLXBJTzRQaWg1empsN0J5WklnSHRNcTF3blJHS3ZLdGdNVWJzcnBzYjcycldWQzRnMXpPYmZzR0IyaF9lZms2OXNBZGxPTXZCRWxvRlUxc05CTWtCN3EzN3hreDRTWUpZV0ZYb09SLUhqR3JDeGVKdlNrTUo0TGYwM1U5UUVvVEJDd3FQRUpR?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -534,6 +631,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWY4S1N1M2g1OHk5c0lGUlZIQklDaTNUVjNiODNPTm1YaG11alUzQ0NfbDFkeklQWTgtM1BXQTNOWFJPMGVDYWRQbWRVT1lPaUtLMm1hNm1LUUt0QXVTSzZwTTJ1SDluck5kQXQycXcyeElhWXhueDJBckt1cmVES0N3dlFfNzBrNk55bkk4T2xIY2hWU1ZEZ2tMYUxuTEZHbEcyYzlRRzEtY3IzcE1rY2dLQUoxUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/sites/the-knight-report/news/rutgers-football-cb-mikey-munn-plans-to-enter-the-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -1067,6 +1169,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/michigan-state-football-safety-enter-160541302.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdXRtRXZnNVYyMlZ5ZF9nVUpBV0VMWUVzamk5ZzhsQW1DbWxYanVjSS1adUJ0MGpIRWFoQUNWZnFYZjNSUkY5bEhtaG5VWlE1UzFjUEh5dmdFUGY2NkNrUmNMYU9JNU9QdXVFZE5qUTRQVV92NHNvY0VwRklPZ2FxZjE0VU9hYkdZX29SVzZ6V0s0ZDBxbzAwb3QyTnRGQVZrLXhmNw?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18597,126 +18704,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "31a7e373cc2f123d",
-   "type": "committed",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Why one South Carolina commit's signing day included a live rooster",
-   "url": "https://www.espn.com/college-football/story/_/id/50670513/south-carolina-gamecocks-national-signing-day-jerry-meyer-iii",
-   "outlet": "ESPN",
-   "source": "ESPN News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T16:37:34.000Z",
-   "first_seen_at": "2026-12-03T16:49:19.874Z",
-   "sources": [
-    {
-     "outlet": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50670513/south-carolina-gamecocks-national-signing-day-jerry-meyer-iii",
-     "source": "ESPN News"
-    }
-   ]
-  },
-  {
-   "key": "8ffb84957f8f8c51",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ole Miss Football Transfer Portal Tracker 2027: Incoming and Outgoing Players",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMkt6aGIzcE45eXZxdGptOEVNdFBBUC0zTDhvNFhnb0RHX0NoOGdlbktOQVVuenpPQWkybk96REQxREVNUFpHaEYzRGJqTjROY0R6cXh1bVNGRVZvU1pkNzJDdURJcGtBNXRBa1UzcjdPSmpVd1hYV2t3YndkYjE4a09UemRxZHh5akE1ZFdoTXdoZ0otN2lyV0U4dENEX3ptYWU3MjlZbUk0SHp1XzN3?oc=5",
-   "outlet": "The Rebel Walk",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T16:19:35.000Z",
-   "first_seen_at": "2026-12-03T16:39:19.914Z",
-   "sources": [
-    {
-     "outlet": "The Rebel Walk",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMkt6aGIzcE45eXZxdGptOEVNdFBBUC0zTDhvNFhnb0RHX0NoOGdlbktOQVVuenpPQWkybk96REQxREVNUFpHaEYzRGJqTjROY0R6cXh1bVNGRVZvU1pkNzJDdURJcGtBNXRBa1UzcjdPSmpVd1hYV2t3YndkYjE4a09UemRxZHh5akE1ZFdoTXdoZ0otN2lyV0U4dENEX3ptYWU3MjlZbUk0SHp1XzN3?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "6ac8ab9236d4d6b9",
-   "type": "entered",
-   "player": "Connor Smith",
-   "position": "K/P",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Arkansas punter Connor Smith to enter the portal",
-   "url": "https://247sports.com/college/arkansas/Article/arkansas-punter-connor-smith-to-enter-the-transfer-portal-293787249/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T16:29:19.997Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/arkansas/Article/arkansas-punter-connor-smith-to-enter-the-transfer-portal-293787249/",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5296696",
-    "name": "Connor Smith",
-    "team": "Arkansas Razorbacks",
-    "team_short": "Arkansas",
-    "abbr": "ARK",
-    "color": "#a32136",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
-    "pos": "P",
-    "jersey": "41",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296696.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5296696/connor-smith"
-   }
-  },
-  {
-   "key": "c4239fc9b7c90d5b",
-   "type": "entered",
-   "player": "Marcel Reed",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Colorado QB Makes Decision to Enter NCAA Transfer Portal After Marcel Reed News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEpxbUR6Sm1ZejBKVjJyRkJHTExXUzFPb2RWV2RCQi1obmZ3RlZLTlM5T2s3c1RnNlBrVFFGQUt5b2NzNGNCeFhENndhRWhfMnFaWFQxUzJmbmlYOXE5eWdkNTE2dUt5cUVkclh0UFBHNjlzUjF2bV9oRTNQeUhIOWNtQVlSUG9aV3VjSGd0TkFKN1BwRjktSjgtTXozN1k?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T21:39:14.000Z",
-   "first_seen_at": "2026-12-03T16:09:20.292Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEpxbUR6Sm1ZejBKVjJyRkJHTExXUzFPb2RWV2RCQi1obmZ3RlZLTlM5T2s3c1RnNlBrVFFGQUt5b2NzNGNCeFhENndhRWhfMnFaWFQxUzJmbmlYOXE5eWdkNTE2dUt5cUVkclh0UFBHNjlzUjF2bV9oRTNQeUhIOWNtQVlSUG9aV3VjSGd0TkFKN1BwRjktSjgtTXozN1k?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4870971",
-    "name": "Marcel Reed",
-    "team": "Texas A&M Aggies",
-    "team_short": "Texas A&M",
-    "abbr": "TA&M",
-    "color": "#500000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
-    "pos": "QB",
-    "jersey": "10",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870971.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4870971/marcel-reed"
-   }
   }
  ]
 }
