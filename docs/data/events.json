@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "0e2adb86e052d4b7",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "How Illini will approach the 2027 transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXJhOVZiemhBZk9VOVBURlFhOEFRUEtCanZfaS1LQVd5akN0Z3FkajNhcXRrdnBPdUctN2RNM2x5ZzlKT1dWcWFQRnkwcnAwYV9pQ0FhaFM0U2VkWVBEWk5WRXV2YmpvTUxNZG9XTkxXTV9STXhPUHE5R043VUMySFBPWXZQbVNOMjM4NmRxVm1acXJmMElweFlmcmpiLVNSQS03Zkc0Mm5GU1BrT0xwVFcta3o?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T14:54:00.000Z",
+   "first_seen_at": "2026-12-06T15:42:20.972Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXJhOVZiemhBZk9VOVBURlFhOEFRUEtCanZfaS1LQVd5akN0Z3FkajNhcXRrdnBPdUctN2RNM2x5ZzlKT1dWcWFQRnkwcnAwYV9pQ0FhaFM0U2VkWVBEWk5WRXV2YmpvTUxNZG9XTkxXTV9STXhPUHE5R043VUMySFBPWXZQbVNOMjM4NmRxVm1acXJmMElweFlmcmpiLVNSQS03Zkc0Mm5GU1BrT0xwVFcta3o?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "9e151787b1956aaa",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Penn State Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1dnQUx2LWtVTFJ2Zmp6TUtScVEycEVXcGE3THdUaUlPNURsdlB0bXowNWtqWHp5Z252Tl9nQUdhZ3lZN0pXUkNGWHAyOUJ1eUNRc1pWb240R3pleXd3ckkzSFdpRHdJU0lMcW1vRVNJcFpmWXV5Rk1wdkJTekZTcg?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:36:18.000Z",
+   "first_seen_at": "2026-12-06T15:42:20.972Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1dnQUx2LWtVTFJ2Zmp6TUtScVEycEVXcGE3THdUaUlPNURsdlB0bXowNWtqWHp5Z252Tl9nQUdhZ3lZN0pXUkNGWHAyOUJ1eUNRc1pWb240R3pleXd3ckkzSFdpRHdJU0lMcW1vRVNJcFpmWXV5Rk1wdkJTekZTcg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "79e48de1fdc801f1",
    "type": "committed",
    "player": "Keisean Henderson",
@@ -11608,6 +11654,11 @@
      "outlet": "hattiesburgamerican.com",
      "url": "https://www.hattiesburgamerican.com/story/sports/college/2026/12/04/ncaa-transfer-portal-dashboard-launch/93087526007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVpmSGF5Tk8yUFQ2U0V5bnIydFgwT29kR1FDaWUxaHpWdHRWeG1uUzAzLTBVWklEMkp3SUF1NWFjYXRoOGhCZnJVbTNsZmdOMUdESEwxWnNoVFFiU25YS01nS3I0YTZvUTBRX05XbmI2ZjlYaVZ4WFpxZzVDVUxHaEVmWWVmNmpfd1hteg?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -11829,7 +11880,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Oklahoma State Champion QB, 4-Star Recruit in Transfer Portal After Sooners Miss",
    "url": "https://heavy.com/sports/college-football/oklahoma-sooners/oklahoma-state-champion-qb-4-star-recruit-transfer-portal-sooners-miss/",
    "outlet": "heavy.com",
@@ -11843,6 +11894,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/oklahoma-sooners/oklahoma-state-champion-qb-4-star-recruit-transfer-portal-sooners-miss/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUDQxbndhakQzZWd3QVdZSEYwTEtSbGZxOG5KdkRaamJ5Y0VnUEtfdlY2WnItTVNuY3dza1hxYlEzYVF2STJiclJtQzRJWm9fU0ZwR1JxaGd2U2ZLVUt5SUtRRkw0aUdmOXZGZlFBeDBrOUUtSGN5bzViT182bXVidU1OY3N0cTJzSWh1QmxJREExanpQWXVmbGN1ZzUxZTMzOWRfcW1xMm1kSFUtWm82c0cyalJKNFY0dGpGVHpYVWVJSW1UQjJPaFdR?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -12568,6 +12624,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/stanford/article/fsu-qb-kevin-sperry-transfer-portal-293872443/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12N196TFRfRFFIcEpZWVNQZFM2UHdNbFlHRW1HU01sa1pwbEZ2Y2tfS3Jva1JmN3dkQlEtbHEzUEFhZkdXZ05ZWkxvVmczTl9jRzROejFqajdJSjkyMm92OXlQaTZuMHhKc1dtSGV6R2dxRGJwSWp6Q2NuLVk?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -17166,6 +17227,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNjFBTlVkMlRvYUtQTVJwY1llcFlSWEFQd1lFa05UaHlNTVNyZnFoRjloOHNyd2hJal9CNXlYWWFXTzJWYUY1aTdwZVFEQmpCRWJ5SDRFRHFDdFd6ZDRmU0twUGJKSnl1QUkxVnhJQ2daNkJIVU9nNnVPbDBaTDZkckxjdXVhaWlhVy15SDNBcFRNM2MwZ2wzQ1YxUEJWa1lKb2ZoNlMwdVJicHhsYi14REdCQ2lXa2FRSmZEa2pncEs1THdNbmdRZWVQTkprY3pxOTBqVGpvSWtSS2t1S0hhbXRR?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOWYtOEp5bEs4enl0NnliLWI4RzdZMVFZNzdKVkhrS0ZIdm5rTG1VQWc0dzRMcDdKdHJvS2FoU2hBdVlxZWZXY09GS3ZXYXJDbzd6TkZ0emlJN3l5OE01MWU3ZXVlV0xadXJSWld5N2UwUEdWa19abVhxZ1RlN0MtSGFCZTVzbjNZRThxVHdIY0l5dVFUUmxlQ0h3SU41eUx0cmRwcnpkMzZzb3RYNG80NHc1OGVYNktMYThtNjJPVnE3ZjBKNFlmTkVvQmk3VUNVODJwcGRJejdBcHRrVGR0ZnNB?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18571,52 +18637,6 @@
      "outlet": "football-techs.com",
      "url": "https://football-techs.com/story/another-texas-a-m-defensive-back-enters-transfer-portal-f6b224773e/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "e24a43539ac7cf41",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida Gators have intriguing option available in the transfer portal, but something stands in the way",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT05aUUpTWGVmeTkzakhsN0otMWJ0ZDU4REhOM1BzbWVPU19rWVRGYS1aNWJJb2tIbnlrWi1PdlpDdDVPS1BFS0FJTzNROUQxWEMtTlV1cTFNT0s2d0x6NjNLU2VVNFVjVzNKS3N2QVF2Z3UzeEJMdHN4cEFkeW1LTjJaUVpieHAxWWIxOGFCeS1iTnFpQ0E1X1hqVVJPRW5WekhsZ2xlaFZmLVBr?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T12:00:00.000Z",
-   "first_seen_at": "2026-12-03T02:18:24.346Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT05aUUpTWGVmeTkzakhsN0otMWJ0ZDU4REhOM1BzbWVPU19rWVRGYS1aNWJJb2tIbnlrWi1PdlpDdDVPS1BFS0FJTzNROUQxWEMtTlV1cTFNT0s2d0x6NjNLU2VVNFVjVzNKS3N2QVF2Z3UzeEJMdHN4cEFkeW1LTjJaUVpieHAxWWIxOGFCeS1iTnFpQ0E1X1hqVVJPRW5WekhsZ2xlaFZmLVBr?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "697e21eb60c500b9",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "UNA star receiver Johnson intends to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNE01RFRHVnk4aWYyTGlKV2Q3aE9OS1YxM3JpSmV1MUhaZ3V3Z2RZTFdkdkxSRjdYZE0zRVB6Y0pJaDBLTHdNWjMzQ01MUzJDVkNFTWk1SDQ5OG5pT0NwbUNZYTlidnZXd0dqS29XelpNRVJzMjFVOVRFVVF0MVVVbFd3cHIxa2hQUFNnalpYWnNUMFBjTkZNZGhNdGNxMlV5NkRvZ0F6ZDZHWFAweHlmUUVaZEJRS1c4anl6MkJqcnI3V3ZPODhuRjZ6c21TTWNvbGF5RGtyZldkdw?oc=5",
-   "outlet": "timesdaily.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T19:37:00.000Z",
-   "first_seen_at": "2026-12-03T02:08:25.142Z",
-   "sources": [
-    {
-     "outlet": "timesdaily.com",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNE01RFRHVnk4aWYyTGlKV2Q3aE9OS1YxM3JpSmV1MUhaZ3V3Z2RZTFdkdkxSRjdYZE0zRVB6Y0pJaDBLTHdNWjMzQ01MUzJDVkNFTWk1SDQ5OG5pT0NwbUNZYTlidnZXd0dqS29XelpNRVJzMjFVOVRFVVF0MVVVbFd3cHIxa2hQUFNnalpYWnNUMFBjTkZNZGhNdGNxMlV5NkRvZ0F6ZDZHWFAweHlmUUVaZEJRS1c4anl6MkJqcnI3V3ZPODhuRjZ6c21TTWNvbGF5RGtyZldkdw?oc=5",
-     "source": "Google News"
     }
    ]
   }
