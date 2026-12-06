@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "fe2def783d8f1e49",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "SMU Football Faces Critical Portal Decisions After Uneven 2026 Season",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRF9KLVAtQjdaOXBVQkc4eUgxS0p3WENIdlBEQWE1ZlIydzRIX2VfX3ljdEVtZzdFTE55STE1RV9HUHRmeTJkem9VWllBQjFqWXBteVd0Nk8ycVBqUmJyYmpzNHp1bVBwUlJqNjEyOXJHbUdkTDFmVmRaLWdESE5iSjlvVE5lNFBRNmpRVXlzdUdEOVRldEIycFZPNUZfTFBSZHc?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T23:00:04.000Z",
+   "first_seen_at": "2026-12-06T23:52:35.005Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRF9KLVAtQjdaOXBVQkc4eUgxS0p3WENIdlBEQWE1ZlIydzRIX2VfX3ljdEVtZzdFTE55STE1RV9HUHRmeTJkem9VWllBQjFqWXBteVd0Nk8ycVBqUmJyYmpzNHp1bVBwUlJqNjEyOXJHbUdkTDFmVmRaLWdESE5iSjlvVE5lNFBRNmpRVXlzdUdEOVRldEIycFZPNUZfTFBSZHc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "0277ac008cb3e4e4",
    "type": "entered",
    "player": "Trevaughn Martinez",
@@ -945,7 +968,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "4 Arizona State freshman football players say they're staying",
    "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93115334007?channel=sde526",
    "outlet": "rmb.reuters.com",
@@ -958,6 +981,11 @@
     {
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93115334007?channel=sde526",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "azcentral.com",
+     "url": "https://www.azcentral.com/story/sports/college/asu/2026/12/06/jake-fette-leads-key-freshman-players-returning/93115334007/",
      "source": "Perplexity Search"
     }
    ]
@@ -1357,6 +1385,11 @@
      "outlet": "si.com",
      "url": "https://www.si.com/college/cal/football/cal-freshman-qb-nainoa-lopes-plans-to-transfer-01m966ky4df0",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeFFlX3gxaHotUjNGMTg4NmtRU21xeVVKelVyLXA0WDdhRkh3UjQ3SlYyUVlFeF9GWkVBaXZpVGlWV1BHZHJVSk8yMXVYN3ItQXRSZnFMc1V1OTQzeXpPOWJFUU5iRjZKbUczSFN0V3l6bTNkQ3VEUHlsX0JOQkVmek1SWjVqOTB6VnFySktjWU55NlFQV3lpTWNodWVublJp?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18736,29 +18769,6 @@
      "outlet": "www2.kusports.com",
      "url": "https://www2.kusports.com/sports/college/football/2026/dec/03/starting-safety-davis-headed-for-portal-per-reports/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "bb881a6dbf7a979a",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "What did we learn about Penn State's transfer portal class this season? - YouTube",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41VFQtVHBDUzdNay1EQ1NSN1NBLWE5V2o4QWowZVk2ajkzMkJVWno4a3dUVjItX0lGdk93?oc=5",
-   "outlet": "Howl.Link",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T17:31:25.000Z",
-   "first_seen_at": "2026-12-03T17:49:20.285Z",
-   "sources": [
-    {
-     "outlet": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41VFQtVHBDUzdNay1EQ1NSN1NBLWE5V2o4QWowZVk2ajkzMkJVWno4a3dUVjItX0lGdk93?oc=5",
-     "source": "Google News"
     }
    ]
   }
