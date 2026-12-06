@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "eee025b45296f1d0",
+   "type": "entered",
+   "player": "Rodney Gallagher III",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Arizona receiver Rodney Gallagher III to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZyU2pabzBfOXRKSWc0aUVUdEdrQ01VQjFFRGFQU0E1LXRiV3FlYS1mS0xkQk03YUpQQkhadG5xN1V0eGV5djlxd3RSaWpaSHBCUHhOMzFmS1Q2Vjg5ekVqUnhNWnZBOG91T1ZwOS1hRC1XSVdURDJPRHNrYnkxS0ZBaEJzY3F1Wl90QUJnSTlndTlNalBPc0MwZTJrVVEzNkE?oc=5",
+   "outlet": "Arizona Daily Star",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T22:21:56.000Z",
+   "first_seen_at": "2026-12-06T23:22:34.360Z",
+   "sources": [
+    {
+     "outlet": "Arizona Daily Star",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZyU2pabzBfOXRKSWc0aUVUdEdrQ01VQjFFRGFQU0E1LXRiV3FlYS1mS0xkQk03YUpQQkhadG5xN1V0eGV5djlxd3RSaWpaSHBCUHhOMzFmS1Q2Vjg5ekVqUnhNWnZBOG91T1ZwOS1hRC1XSVdURDJPRHNrYnkxS0ZBaEJzY3F1Wl90QUJnSTlndTlNalBPc0MwZTJrVVEzNkE?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870754",
+    "name": "Rodney Gallagher III",
+    "team": "Arizona Wildcats",
+    "team_short": "Arizona",
+    "abbr": "ARIZ",
+    "color": "#cc0033",
+    "alt": "#003366",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+    "pos": "WR",
+    "jersey": "84",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870754.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870754/rodney-gallagher-iii"
+   }
+  },
+  {
    "key": "b25216f831795445",
    "type": "news",
    "player": "Ongoing Discussion Thread",
@@ -416,6 +453,11 @@
      "outlet": "wolverineswire.usatoday.com",
      "url": "https://wolverineswire.usatoday.com/story/sports/college/wolverines/football/2026/12/06/michigan-football-transfer-portal-jaime-ffrench-to-leave-wolverines/93119713007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Sacramento Bee",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TdnEzbnFUbjJ0ZWMyd3RIVlpiVnhHOFBvM3VwYzRQVGVxN3BINE5CUU53VERrUmFCV2Jrc3Ewa0hsTzZvcmF2dFVIcUwyVHY5dkJ0M0JlX0NwZm5MRVJPdw?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -481,6 +523,11 @@
      "outlet": "on3.com",
      "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-wr-jamie-ffrench-to-enter-ncaa-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "The Michigan Daily",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd054N1pKTDBuWU9JTjlpMHNILXZVRnFGQWR4M1BONUo5VjRJU1JjVjVXSEU2bWYxQ1NleUZjSHlVT3lLWGtuVGdHcmFrOXhWaXg0ZENBZE1XYjJTdVNQdWk0ci1zV1RhRU5JVEZCZWdjUVMwcGU3VnRlelB4d196NnhnajNRSEdwSDQzY0FB?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -949,6 +996,11 @@
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETFL93043554007?channel=htt810",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ucf-football-2027-transfer-portal-181733108.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1408,7 +1460,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Gators Linked to Former 4-Star Recruit in Transfer Portal",
    "url": "https://heavy.com/sports/college-football/florida-gators/gators-linked-to-antione-jackson/",
    "outlet": "heavy.com",
@@ -1422,6 +1474,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/florida-gators/gators-linked-to-antione-jackson/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLTZXUndrNVY5R19DRWtQRWNQc3hzQzYzbFFJMmxUcDNna2JpZlBRX2UxekM4amZaSFpCWnRMRTc4cWt0Z0YxMWVSaU84QjRCQ3AtQ29JTV9iT0t2ZkVJWERKQ1R2bFdudDFRakw1M01vLU5MZnM3Y25NeHo3a2RPdDN3M081ejNwemlhNkNEdUpYSmhmM3c4Yg?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18677,29 +18734,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0NHdzJOT3c0SWZUOVk3bGJOWE1fdHRVQWc1NmVrQnJDSW1zTlNVbWxLbVdzNk9Ddm5xb3cyM2g2WkRNaXNSUVlodFkxQnVOaWdHWk90MHAta2h3dDZCcUMyc2JJeHk2WVpWZ2dUTkpobVloOUR1dWdjcV9QRWdXclprY1pQY0FCcGJrYzN2QktBWFBoWFJLUzdKNEg3MEhLV3Q0RmJHNA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8a1563bcb249b8c8",
-   "type": "committed",
-   "player": null,
-   "position": "S",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Louisville secures flip from Indiana commit and local safety",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONjc4cnVSYmNHUGxJLU9wSm5pRHZpNjJ4cmIwYzZYS0dXdzUydXRScktLZlBMcDVELXdCRWhYNW9ENXRnZ21DSnFrcGtHeGpIYXlxS0VBcUJWT1lhSkRSSjJvd2tJNWlRNHdoZWRLRk1DTUVXOC1kZkFJeTdrUW5ZbV9RWmdRd2FpckMzbjI3UGdEamdoWGZFdU1BREVkSkVYRjNpcWRPT2E4VHM4SFhaX2hQaHJDM0szUkhrTw?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T07:31:15.000Z",
-   "first_seen_at": "2026-12-03T17:49:20.285Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONjc4cnVSYmNHUGxJLU9wSm5pRHZpNjJ4cmIwYzZYS0dXdzUydXRScktLZlBMcDVELXdCRWhYNW9ENXRnZ21DSnFrcGtHeGpIYXlxS0VBcUJWT1lhSkRSSjJvd2tJNWlRNHdoZWRLRk1DTUVXOC1kZkFJeTdrUW5ZbV9RWmdRd2FpckMzbjI3UGdEamdoWGZFdU1BREVkSkVYRjNpcWRPT2E4VHM4SFhaX2hQaHJDM0szUkhrTw?oc=5",
      "source": "Google News"
     }
    ]
