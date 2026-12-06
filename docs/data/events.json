@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "bea5988eff0faecf",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "West Virginia Losing Speedy WR to Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/west-virginia-mountaineers/west-virginia-losing-speedy-wr-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T21:22:34.792Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/west-virginia-mountaineers/west-virginia-losing-speedy-wr-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "1756acfb4f7c3142",
    "type": "entered",
    "player": "Jaime Ffrench",
@@ -18741,29 +18764,6 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVpBaVBTY0dZSFJodll2ZjRYRzJjd01GOXgyM0hJOHpJN2RqU0lnbUd4LWprR2M3TlQ3Wm1qTXJmNFBKZ1g3VVEzbHNXUEd2UzFjQVg5bjAtT1I3ZlFHTEo3X2d6RVZJUVU3UklPdTNDdG5Qd093aEpUa2hVSXFhSEVSVzlIR044ZlQzX1FvZHloR2ZkZzkyb3FXUW52ekxKSEtQWDVn?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "6f37cc47a20c23d8",
-   "type": "entered",
-   "player": "KR Tony Phillips",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Grambling State RB/KR Tony Phillips Announces Plans to Enter Transfer Portal",
-   "url": "https://sneakershoptalk.com/grambling-state-rb-kr-tony-phillips-announces-plans-to-enter-transfer-portal/",
-   "outlet": "sneakershoptalk.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T15:09:20.192Z",
-   "sources": [
-    {
-     "outlet": "sneakershoptalk.com",
-     "url": "https://sneakershoptalk.com/grambling-state-rb-kr-tony-phillips-announces-plans-to-enter-transfer-portal/",
-     "source": "Perplexity Search"
     }
    ]
   }
