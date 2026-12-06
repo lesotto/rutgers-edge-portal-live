@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "f8a0755809b67566",
+   "type": "news",
+   "player": "Which Illini",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Transfer portal tracker: Which Illini players are leaving via the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRjl1eDREekRCLXVsWXZsLXludzRXdkZmZi1qVHpJQU42Rm5UM2Y3X0lPNXloV1pKUjE3bTJ1b1l5am1rS0p1a2VkT0hTSUpsTklDckFWcVJWWjl2TWpyVjQ3WGtYb09BYVlxRlE0akVBemRMSG5pdUtabEF4MmFCU01CdHY5UXNlYTZQUnpzdmFJNDZsTlJGTkk5TjJqd0g0MGNsbzRJWlRraGpBbENtdmZVd1JyWUtkQXdIUjVSbGlIdlVJZkMyM2pZU2VodnhicFhmUHptVkFEdmp4SWtTT2hMNWJZazQ?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T21:13:34.000Z",
+   "first_seen_at": "2026-12-06T21:32:34.723Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRjl1eDREekRCLXVsWXZsLXludzRXdkZmZi1qVHpJQU42Rm5UM2Y3X0lPNXloV1pKUjE3bTJ1b1l5am1rS0p1a2VkT0hTSUpsTklDckFWcVJWWjl2TWpyVjQ3WGtYb09BYVlxRlE0akVBemRMSG5pdUtabEF4MmFCU01CdHY5UXNlYTZQUnpzdmFJNDZsTlJGTkk5TjJqd0g0MGNsbzRJWlRraGpBbENtdmZVd1JyWUtkQXdIUjVSbGlIdlVJZkMyM2pZU2VodnhicFhmUHptVkFEdmp4SWtTT2hMNWJZazQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "ff2ea101add24e9e",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Curt Cignetti learned a hard CFP truth: No coach is bigger than the selection committee",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdzhNNU1lTlJlMDRVZ1BMYmZXSTNvams2VGNJTFFjQVJ1eEtlZGk1WFlpS2tFbWlvX1NFRjd0WHllRXNQbmp2dVFod2tfanB4LVhSbW9zVFZUb0g5N1lVakRiV0pobDNkX3lkSWtQN0NBaVlwQnJrZHJiNFppVEdZbTQ3eF9LUHpQSWY2QXBsLTlLSll2bS05bHg0SUxOQ3Z5OUI1MHNfVkVXWDBSQ3Fr?oc=5",
+   "outlet": "CBS Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T20:03:21.000Z",
+   "first_seen_at": "2026-12-06T21:32:34.723Z",
+   "sources": [
+    {
+     "outlet": "CBS Sports",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdzhNNU1lTlJlMDRVZ1BMYmZXSTNvams2VGNJTFFjQVJ1eEtlZGk1WFlpS2tFbWlvX1NFRjd0WHllRXNQbmp2dVFod2tfanB4LVhSbW9zVFZUb0g5N1lVakRiV0pobDNkX3lkSWtQN0NBaVlwQnJrZHJiNFppVEdZbTQ3eF9LUHpQSWY2QXBsLTlLSll2bS05bHg0SUxOQ3Z5OUI1MHNfVkVXWDBSQ3Fr?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "cf97b924da63fdae",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Football WR Set to Enter Transfer Portal.",
+   "url": "https://www.si.com/college/michigan/football/michigan-football-wr-set-to-enter-transfer-portal",
+   "outlet": "si.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T21:32:34.723Z",
+   "sources": [
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/michigan/football/michigan-football-wr-set-to-enter-transfer-portal",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "bea5988eff0faecf",
    "type": "entered",
    "player": null,
@@ -42,6 +111,21 @@
     {
      "outlet": "@maizenbrewsbn.bsky.social",
      "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3zptipsvg2e",
+     "source": "Bluesky"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONXRUSFM0N3BrRGp6WDhZOVBJYk52N09LZzNmaVBNUmJiWmt6Vk92VDB3M0o0TDc5anplRzhGSExtcXhXSl9tMEVjSzlmekF2NnJqNlItUGpUNlZiU2QycFl4RWpHUWQwN0taLTdYZnRfNmp6bGlXZkJQbU5VQ3E3andhVUNsXy1wd1RndjNpX2xmVXZxODV6OVFIYS05Z2Mzemc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUF9yUFYySlpwWFQtZlI1ekt3T0hPWlJ1OUptY2Q4bHJfelZyWjhuQUZVRG9HOERqYy1CaUJWZEF5MFRyVUdVNlJEd2x4N0JGVGRjbjZ1dGFiQW92d0d5WWRQU25rNDJsUkhuVXpka1R1QWprX19pby1GQTB3ZURNWEVTRnQydHRkdkJNSXlJbjZtZl9ndS1yUEhUQnRkYnQzeWZCa1RpYw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "@grimaldi.tv",
+     "url": "https://bsky.app/profile/grimaldi.tv/post/3n3zqv7od2r2m",
      "source": "Bluesky"
     }
    ],
@@ -17788,6 +17872,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/southern-university-star-trey-holly-045122965.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "clutchpoints.com",
+     "url": "https://clutchpoints.com/hbcu/southern-university-star-trey-holly-enters-transfer-portal-after-two-seasons",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18620,149 +18709,6 @@
     {
      "outlet": "Syracuse.com",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS2pWN0RqYVMtd29FYmNUQ3ZDbWI0WmRSN0IyVk8tVUQzQXR3cU5hbzZzWE9xbzRHN3J2azlTb1VFUkdRUEY0RFVORnh1T2JRbHU2MVNta3Eyc1hSUl9Mc0VDUjJhRW1tUWE5dHYxVHdHNGtUUkFwTzlrblhSR1VVXzJOXzJSbVFOZy1zYVVfQ0YyMTFMckVUVEF2aVBaMmk5N3Z5azhrTEJnNGtkYjBLZGliZHNwaHRrNzRycmxvSFpDcTU4V0JLNnNJMEx3VGc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "1dc06e323578690c",
-   "type": "entered",
-   "player": "Blake Barnett",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Kansas State QB Blake Barnett plans to enter NCAA Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdVFONmItYUp0YzVfbjVycjRjQXBURnVLNEpsaFhsUWR4NHc5aU1na28zSFVud0VheFZvejYwa2JxVEd2MHgyQm4xYzVQdnpsMG5UbUFFclRfTzFoZi1RTU5Kek9jQ1U4Ml8zdl9qZjZEcjNIQkpEbl9uYkphVnhrUERfdjVRSzBYTGdtaDRRUDFOVzlPWmc?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T15:26:37.000Z",
-   "first_seen_at": "2026-12-03T15:49:19.934Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdVFONmItYUp0YzVfbjVycjRjQXBURnVLNEpsaFhsUWR4NHc5aU1na28zSFVud0VheFZvejYwa2JxVEd2MHgyQm4xYzVQdnpsMG5UbUFFclRfTzFoZi1RTU5Kek9jQ1U4Ml8zdl9qZjZEcjNIQkpEbl9uYkphVnhrUERfdjVRSzBYTGdtaDRRUDFOVzlPWmc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSVFMemhuMEVsc2ZoMkh3aU1VZzU4MVVkaTdWUF92WXp0a2dBUWRMOTB6RkdMdGNhdnRQd014c0R1VFhWWlRkeHFnc3Z4VTdTdjZ2X2VuV2VYc3lPMXgyZVFNOUs0VmV1b2I2Q2w3MmNoY2pVM3pBdHBTejRMREozS25lOFBPNkdqam9fd0gtdDJjM0tJemJ2MThtNjh4aE53cng1V3JUTlVpODc2VVhUd3lIMThydG5LN2dF?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbHVZM05ic1B4QTJVdDJyd2FRV0pCbXhJVWdqZ3pVOHVQX3E4MmdXbkhmUmR2clhHZ1UxdHN4Z2hidkljTWVOQmVOSzZuVU1KbEJESlQ4UFdIWHZxcTlOVkppTC1qbmxTWlIyTUZ5V3UwanQzWlNENTIzUmZYSlZYRTZaaS0wUVQzbHRVRjN4MkZZaHBfcmU4alNxdw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "The Topeka Capital-Journal",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2phZE12NnMyVDY3NXpFMVRUS3NRYTZjTnVMT0xMZGo3N0I1em8wd3FaSkVfdmdCRllXZU1TNnA4NklsNjh0Tm5Gcl85MHB5SGZtRV9YSk9GaEUtNE55VGItaGdEcnFfTzRySDlqdEdKY0Z2VnRDWWw4V2t6dkg1NDN1Ym5pc1ZHNGdIRkhZMG4xTERhWWF6T09TYW9YM0lQaFVJdFhMU3hHOGhBdGhZVUl4dnB3Ujhqa2tqM3hRMjMwVnVReFgyNXln?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "RotoWire",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT3U1YUZfZUFlMGYxVXF3VUI4dUVuX01lZ1lHNzE2aGdTa0g5TmpoUWFYa1g1bXhBMlNLZWhpMkU2N2JYTEFLSzVKcldZODI1MHNYVEd1VU1kLWZFTHNad0wzV2FZRmRUQjVLVlVaZk9ZVElfNGhKZ3lobC1HRGYxWnhaVTF5VHl4UnNLRFpyel92TUNxTl9oLS10S241dw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXB3RXpqUUlxczhUZ0QzV3owbWEwWnd3ZmFGS1RieERxeTF3Q2ZFc2oxN0ZSYWdSOTBQeVpfNlUxNHlyY1R0b3dNZ2FRVGZGS1RmRGRvWFFkSnQ0R0ZnbG5NYllXdW01eXhwUjNaRlE3S0dhRXBseERkOXhLeThOczlSa1RWV1RGckNQNnE2Snp3Y1huSENOaWJrWQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/kansas-state-qb-blake-barnett-154409959.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1B3MmkzZ0ZUb0k1bkt5ZVdvSVBCNHVvNHllNlNjeDRKaFRtbGh3NHV1TnYzV3RqcG1qZFF1ZHFqNDJzaXFGOHotWDF6VGtJclI4dHV1WlJUSVRGZy1HRUR1UDRoVW9LQ0E4eVZNVGpmU2ptMXhaUVYzRmh4bHZBX1A4UFhBY0VuME9fV3hIVFdVYUZQZWU5UE9Db0lrYndRa2lZY3ZnMG55YUU?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmNWRERPOGVjemFFLU1xOG5JWUhqS1dPX1QtVUxSWFlRbGxmTlFDelViOUJFclRtdWhVN1ljODl1dHlGSEw5MEJkVXBoQ1o4d0pEb0s5N1FtV1JfcWE2eDRYUE4ydEFsVDgyTHB3S1IzUzAxOEJwQ3AzOURIVWwwVWhlU25iZGhNWnJCOHE5Vzk1dld6M3RQOHJtd21Jc3V0LWVTYVFpeEgzMFZXOTFvT0FpQjhFTnlzSWFiQmxsQ20?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-blake-barnett-293827355/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "themercury.com",
-     "url": "https://themercury.com/k_state_sports/k-state-qb-blake-barnett-announces-transfer/article_4855b492-5647-4c07-9b03-0b7fb9c2d823.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/kansas-state-qb-blake-barnett-152500049.html",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5124584",
-    "name": "Blake Barnett",
-    "team": "Kansas State Wildcats",
-    "team_short": "Kansas St",
-    "abbr": "KSU",
-    "color": "#330a57",
-    "alt": "#e2e3e4",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
-    "pos": "QB",
-    "jersey": "3",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5124584.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5124584/blake-barnett"
-   }
-  },
-  {
-   "key": "05b83f41c767fb10",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Mississippi State football transfer tracker",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRldqdjQ4MVhpSE53Mm1nby1TX1V6T2V4LU9FQjR6YUNNS3NhUUtxNDE3cUpIX1ltYWpDTUFEdkxZc25ZaGtvX09lUTNsVVI1TnE2R2tNMjZhUUtsNlRRdHIzbmtieWppdExuVmNHaVRmT1AxUmk0UHVJQXhpNFpRWEFmNmUyX2dXN3JxalJEUlE3SE5vSUE2MG53UHROVkd1b29halJyb3V5TTd5bHcw?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T15:22:48.000Z",
-   "first_seen_at": "2026-12-03T15:29:20.153Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRldqdjQ4MVhpSE53Mm1nby1TX1V6T2V4LU9FQjR6YUNNS3NhUUtxNDE3cUpIX1ltYWpDTUFEdkxZc25ZaGtvX09lUTNsVVI1TnE2R2tNMjZhUUtsNlRRdHIzbmtieWppdExuVmNHaVRmT1AxUmk0UHVJQXhpNFpRWEFmNmUyX2dXN3JxalJEUlE3SE5vSUE2MG53UHROVkd1b29halJyb3V5TTd5bHcw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "e324b3c7770ec5f7",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "UCLA Football Transfer Portal Tracker: Who's In, Who's Out",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kWU1UbDZmbDRKVTZHcHRyazBRV0JoRkRoQi16bS1Sb3o2T1k4VE90amdScUFjZDNCQi1acS1WdDQ1MTVxYm1Wb0ZTTjk1UTM2eUg3VjFveGtmc0FpNE9yWE1nVVBwSXUwT2xrVy15eWkxTkxXS0NWWnlFWQ?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T15:00:00.000Z",
-   "first_seen_at": "2026-12-03T15:09:20.192Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kWU1UbDZmbDRKVTZHcHRyazBRV0JoRkRoQi16bS1Sb3o2T1k4VE90amdScUFjZDNCQi1acS1WdDQ1MTVxYm1Wb0ZTTjk1UTM2eUg3VjFveGtmc0FpNE9yWE1nVVBwSXUwT2xrVy15eWkxTkxXS0NWWnlFWQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVpBaVBTY0dZSFJodll2ZjRYRzJjd01GOXgyM0hJOHpJN2RqU0lnbUd4LWprR2M3TlQ3Wm1qTXJmNFBKZ1g3VVEzbHNXUEd2UzFjQVg5bjAtT1I3ZlFHTEo3X2d6RVZJUVU3UklPdTNDdG5Qd093aEpUa2hVSXFhSEVSVzlIR044ZlQzX1FvZHloR2ZkZzkyb3FXUW52ekxKSEtQWDVn?oc=5",
      "source": "Google News"
     }
    ]
