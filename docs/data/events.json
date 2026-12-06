@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "9975f6d144dbcd09",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nebraska Football 2027 Transfer Portal Tracker",
+   "url": "https://www.wowt.com/2026/12/06/nebraska-football-2027-transfer-portal-tracker/",
+   "outlet": "wowt.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T05:21:51.987Z",
+   "sources": [
+    {
+     "outlet": "wowt.com",
+     "url": "https://www.wowt.com/2026/12/06/nebraska-football-2027-transfer-portal-tracker/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "0524bff6612fb9bc",
    "type": "news",
    "player": "Riley Selvais Headlines",
@@ -18549,48 +18572,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "f83d06f14506425d",
-   "type": "entered",
-   "player": "Dre Kirkpatrick",
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Alabama DB Dre Kirkpatrick plans to enter NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHFuYjlUal9XWDZna3ZaYmtGbnlYcHFTd3ZCUExGMTBKbmpLSV9acVhhdHR1a0c3SWdLTnNmVnpqQU5SV2lDaDNzZ3o2UnVvUkFxbnYwVXNBNUY4Um1RUFdCcWR4MXBmU0hsYVF4RWtuMmV0Y0ZTUUxwSWlqTXRzZ0Zxbmt5WTd6Q1c2SEptaUU4ZUN2SFo4YTQzYzBQSHBzdlFZbDliaEdaWEtqdENiT0hIaHB5OUR3STFpWWRnZw?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T22:29:51.000Z",
-   "first_seen_at": "2026-12-02T23:08:24.677Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHFuYjlUal9XWDZna3ZaYmtGbnlYcHFTd3ZCUExGMTBKbmpLSV9acVhhdHR1a0c3SWdLTnNmVnpqQU5SV2lDaDNzZ3o2UnVvUkFxbnYwVXNBNUY4Um1RUFdCcWR4MXBmU0hsYVF4RWtuMmV0Y0ZTUUxwSWlqTXRzZ0Zxbmt5WTd6Q1c2SEptaUU4ZUN2SFo4YTQzYzBQSHBzdlFZbDliaEdaWEtqdENiT0hIaHB5OUR3STFpWWRnZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2JJTGZqcU1ZeDduSmFZUWZVdU45aHQxSllMbHdGcDR1cENJc01NSVlUMklraXJwWTRBNk9SMkQ0ZnlRQVl3MGF0VFgtVmo2bEVPc2wyRng0YUhYeGxvejlibFZEU3k3OVBqS21TZ3B6Rmx6dFVpdnE2Q3lZcUtpS0hobWFrN0VrTllRd0dRWnd5VmRyOWZnd3U0Yw?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5109274",
-    "name": "Dre Kirkpatrick Jr.",
-    "team": "Alabama Crimson Tide",
-    "team_short": "Alabama",
-    "abbr": "ALA",
-    "color": "#9e1b32",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-    "pos": "DB",
-    "jersey": "21",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5109274.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5109274/dre-kirkpatrick-jr"
-   }
   }
  ]
 }
