@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "2dabee240f570f8a",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Diagnosing Pat Fitzgerald’s Game Plan Heading Into Year Two",
+   "url": "https://sports.yahoo.com/college-football/articles/diagnosing-pat-fitzgerald-game-plan-035334578.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T00:01:37.433Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/diagnosing-pat-fitzgerald-game-plan-035334578.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "469504887fc8a402",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Football Added Grandson Of Former Coach The Night Before Signing Day",
+   "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/rutgers-football-added-grandson-of-former-coach-the-night-before-signing-day-18644324",
+   "outlet": "chatsports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T00:01:37.433Z",
+   "sources": [
+    {
+     "outlet": "chatsports.com",
+     "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/rutgers-football-added-grandson-of-former-coach-the-night-before-signing-day-18644324",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "553b16ed9eb80e87",
+   "type": "news",
+   "player": "Saleh Atariwa",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Saleh Atariwa was locked-in for awhile on Rutgers",
+   "url": "https://247sports.com/college/rutgers/Article/saleh-atariwa-was-locked-in-for-awhile-on-rutgers-football-293899390/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T00:01:37.433Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/Article/saleh-atariwa-was-locked-in-for-awhile-on-rutgers-football-293899390/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "a4bddb8ee01ed2ab",
    "type": "news",
    "player": null,
@@ -592,6 +661,11 @@
      "outlet": "247sports.com",
      "url": "http://247sports.com/college/syracuse/article/marcus-jones-not-sign-tennessee-signing-period-remains-committed-vols-293921799/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/tennessee/Article/marcus-jones-not-sign-tennessee-signing-period-remains-committed-vols-293921799/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -629,7 +703,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Cornell Star QB Leaving for Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWJPXy16RlA2TFYzTmpMUFR5M3h2SzZ4R3ZJQV9ZSGswMGZhRTFwVzM0WUlSSmU1ckZXa0Y0U0VLalFBOHFobWlaeDVnS2trM3NKeXN0Rmo5MzR3SGxmX2JETUhla1N3MGpTTVM0M2o5M1VlbDU3RDJ5eC1oWUxSNkhYV3VVQ3FuUUE?oc=5",
    "outlet": "Heavy.com",
@@ -643,6 +717,11 @@
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWJPXy16RlA2TFYzTmpMUFR5M3h2SzZ4R3ZJQV9ZSGswMGZhRTFwVzM0WUlSSmU1ckZXa0Y0U0VLalFBOHFobWlaeDVnS2trM3NKeXN0Rmo5MzR3SGxmX2JETUhla1N3MGpTTVM0M2o5M1VlbDU3RDJ5eC1oWUxSNkhYV3VVQ3FuUUE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/cornell-star-qb-leaving-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18571,75 +18650,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZjBNcXhZa0swSnI4SlJqaEI0RHlSbUxkd1RqTm0xZElCXzVTZk5qcllEX2syYzlHWjk4eEZRVm9obzBXRTV4RnpUallLeHBjdTktQTVYX0haYUZkcXVkRmM5bDJMYVVyQlZBQ2ZtSFJfVGVKSk9JUTBPVFdyU1ZfVUxSZE5tR3ZiUjVxdTFjYTVHV3RvSEprUlBlWGhqS1FKLUl3QU8xd2h6c2s2ZU9tTXBDQQ?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c48878888580bfcd",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "ASU transfer portal tracker: Who is headed elsewhere",
-   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93044635007?channel=sde526",
-   "outlet": "rmb.reuters.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T21:28:06.745Z",
-   "sources": [
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93044635007?channel=sde526",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "2f6033dd5327ad97",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Arizona State QB Leaving for Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-qb-leaving-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T21:18:06.921Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-qb-leaving-transfer-portal/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "25a8ad89797c6a03",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida Losing 4-Star WR to Transfer Portal After 1 Year",
-   "url": "https://heavy.com/sports/college-football/florida-gators/florida-losing-4-star-wr-transfer-portal-1-year/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T21:18:06.921Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/florida-gators/florida-losing-4-star-wr-transfer-portal-1-year/",
-     "source": "Perplexity Search"
     }
    ]
   }
