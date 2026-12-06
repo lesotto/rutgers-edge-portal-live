@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "14a46b680e601207",
+   "type": "committed",
+   "player": "Allen Kennett",
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Wisconsin Badgers Commitment 101: Four-star linebacker Allen Kennett V",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNGFKR1hoZmh5M1BNVW0xdXpodXRCaUYwTl9vVWF5ZVEwNkdjUGJrUnlxX2tsdzhyb2JuSVB6blVBckhFbFFxb1poV0NoU29sbGF4bkVDTHMwa3JjZ1JxbGJYOS1KTkstTXNIYmVlSGUzZHNHT1Etdm15aVl2alhUWXVHeDVUX2NkT1RkN0VPR1ZCR2NLVi1LZkVIUmoyU0dlakVJaG1zOFl5SWhleWcyc1JUcVFyUjQxbzQwa0NJQkozSTBibDg4QlF6cWE?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T22:15:22.000Z",
+   "first_seen_at": "2026-12-06T06:21:51.808Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNGFKR1hoZmh5M1BNVW0xdXpodXRCaUYwTl9vVWF5ZVEwNkdjUGJrUnlxX2tsdzhyb2JuSVB6blVBckhFbFFxb1poV0NoU29sbGF4bkVDTHMwa3JjZ1JxbGJYOS1KTkstTXNIYmVlSGUzZHNHT1Etdm15aVl2alhUWXVHeDVUX2NkT1RkN0VPR1ZCR2NLVi1LZkVIUmoyU0dlakVJaG1zOFl5SWhleWcyc1JUcVFyUjQxbzQwa0NJQkozSTBibDg4QlF6cWE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "9975f6d144dbcd09",
    "type": "news",
    "player": null,
@@ -18579,29 +18602,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/129643.png",
     "url": "https://www.espn.com/college-football/player/_/id/129643/jon-sumrall"
    }
-  },
-  {
-   "key": "b3516f3c2e0142ac",
-   "type": "news",
-   "player": "Southern Transactions",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Georgia Southern Transactions: Transfers and Commitments",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2Y4NFMzSnVtYTJaaXd2cENEZDVhbGZkUkJreDY5cDl0ampyeUwwTzVFLU9MeUQ5MXhMRTVTdC0wcVJsY0c5eEk0VUtrak1CS3VYZG1oQnlYRUg4cktFTlpsYWlFT2JzSnNiNXAzczFjTXdhV3J0c0hjUlhHZVFBSkxwM3g?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:57:58.000Z",
-   "first_seen_at": "2026-12-02T23:18:25.230Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2Y4NFMzSnVtYTJaaXd2cENEZDVhbGZkUkJreDY5cDl0ampyeUwwTzVFLU9MeUQ5MXhMRTVTdC0wcVJsY0c5eEk0VUtrak1CS3VYZG1oQnlYRUg4cktFTlpsYWlFT2JzSnNiNXAzczFjTXdhV3J0c0hjUlhHZVFBSkxwM3g?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
