@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "9deffe8fb3b0784c",
+   "type": "entered",
+   "player": "Caden Jones",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida Gators OT Caden Jones among six planning to transfer",
+   "url": "https://gatorswire.usatoday.com/story/sports/college/gators/football/2026/12/07/florida-football-caden-jones-transfer-portal/93123288007/",
+   "outlet": "gatorswire.usatoday.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T23:43:32.206Z",
+   "sources": [
+    {
+     "outlet": "gatorswire.usatoday.com",
+     "url": "https://gatorswire.usatoday.com/story/sports/college/gators/football/2026/12/07/florida-football-caden-jones-transfer-portal/93123288007/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4921252",
+    "name": "Caden Jones",
+    "team": "Florida Gators",
+    "team_short": "Florida",
+    "abbr": "FLA",
+    "color": "#0021a5",
+    "alt": "#fa4616",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "pos": "OL",
+    "jersey": "63",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4921252.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4921252/caden-jones"
+   }
+  },
+  {
    "key": "f041096c607e8656",
    "type": "entered",
    "player": "Connor Lingren",
@@ -18408,34 +18445,6 @@
     {
      "outlet": "The New York Times",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzd2eExyMnNNR2FBM1RCdEV3a0JlQl8yWkt6cml5cWFmdk5NejdyR1FLdkUzbmdkaHBIc1VETW1ycXJfeEc2UWVVck1xRzRDVUVQRjhNLVRjT0YyTWFlWVhFejFPN3A5V0ZZN3pUUHlwWm16UjNWWGNMSkFrQUp3d1pQSEtrNHVVR0JGS1JWRnZrdw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c65f46639a2ecb9e",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan State football transfer portal tracker: 2027 offseason",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVFma2lhclBhSW9ZSVd1WXNHc1lLd3VKQ09UNlBCNG9WUHktWnFPQWlINzZmajJweEpRQ0NlYlVjOXdZOHk4ajdrT2JZVjFiUnZoX1VtaDBmbmxNYzhMX29NdWpSbnpwZzVvdE5WUWZnbTFYbEZ4YkJaLURVa1Q0bmRianJOZmU0Zk9WUExQbVlrMldjN1ROR3BrZEhieVdtb2NHaWZNZzNiZTNRb09sOUFyOXFuT0FvX3NWNFpqdy1BN0ZveVE?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T19:22:39.000Z",
-   "first_seen_at": "2026-12-04T19:30:31.276Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVFma2lhclBhSW9ZSVd1WXNHc1lLd3VKQ09UNlBCNG9WUHktWnFPQWlINzZmajJweEpRQ0NlYlVjOXdZOHk4ajdrT2JZVjFiUnZoX1VtaDBmbmxNYzhMX29NdWpSbnpwZzVvdE5WUWZnbTFYbEZ4YkJaLURVa1Q0bmRianJOZmU0Zk9WUExQbVlrMldjN1ROR3BrZEhieVdtb2NHaWZNZzNiZTNRb09sOUFyOXFuT0FvX3NWNFpqdy1BN0ZveVE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT19DaURsbXNqbmpDa0F4bXVHVE5KS0VXajVUa0VzSHlUdjdNZGdvYmFJdUpBT1RKbDBMdUJpanNFY1pUcklmbHBhSExhN084S2w3T0o5RzFHWlZPYm91UTJEZTExM0Z4VTBtY0IyZGE1QndybUgxajcxd0wtQmRkdm1VWjFHUTFNT2N6dVRrNS1qT2c1WG0xamxBNGltdV9iUkVZSmhrWVEyWEQ4dUZmS0tfZmhSZDl2YUl1QVZSSE1sR0FfQ0ZtNU5xb3RyOFU?oc=5",
      "source": "Google News"
     }
    ]
