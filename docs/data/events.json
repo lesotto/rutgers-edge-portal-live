@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "cddd0d84fdb66967",
+   "type": "news",
+   "player": "Akron Zips",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Akron Zips football transfer portal tracker. Updates on who's in and out",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdmQ2Qlk4NFhWaDducGlDOFJPaWFxd0NtTnlMdXYxQ040QXlzUkgxLUg0RThUYjhYNjk3R19KZUYybnFQOVdNNF9CdVZ4b25EMzAwYzRzMERFam80M2x0bk44dFloeXhzdGdFSnpKdldPV0JRUkhtLS01cTRaTUUwSVZoOHVxRXNHM3EwemM0WTJRR002Sno2b3ZJekR4SXdGbkE4?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T10:55:45.000Z",
+   "first_seen_at": "2026-12-07T11:33:04.147Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdmQ2Qlk4NFhWaDducGlDOFJPaWFxd0NtTnlMdXYxQ040QXlzUkgxLUg0RThUYjhYNjk3R19KZUYybnFQOVdNNF9CdVZ4b25EMzAwYzRzMERFam80M2x0bk44dFloeXhzdGdFSnpKdldPV0JRUkhtLS01cTRaTUUwSVZoOHVxRXNHM3EwemM0WTJRR002Sno2b3ZJekR4SXdGbkE4?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "1f7260c5a3e0451f",
+   "type": "news",
+   "player": "If Kalen DeBoer",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "If Kalen DeBoer leaves Alabama, can players transfer? How the portal window would work",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVkNKNmZWTGRJaWdncHE0V3hCbk1Gci1JWURDY3l6Tm9tYy1mYUZVTHNOdnFTUjVoZUd0d2tUa3JjNFlTc0hhc05tZUp5djRsVkZNRURQZjhoY05FYVBZcmRtVWhwMXJSbGgwNTRlUzVWeW9ncXNROEtsQV9kTU5YSmlZVmFqeFNPTkJUWGJ6LTZyOURMT0tTeGZzRk8zcWt1Y0thc1NmLS1FRnNUN2w3NQ?oc=5",
+   "outlet": "Nacionale",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T04:51:00.000Z",
+   "first_seen_at": "2026-12-07T11:33:04.147Z",
+   "sources": [
+    {
+     "outlet": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVkNKNmZWTGRJaWdncHE0V3hCbk1Gci1JWURDY3l6Tm9tYy1mYUZVTHNOdnFTUjVoZUd0d2tUa3JjNFlTc0hhc05tZUp5djRsVkZNRURQZjhoY05FYVBZcmRtVWhwMXJSbGgwNTRlUzVWeW9ncXNROEtsQV9kTU5YSmlZVmFqeFNPTkJUWGJ6LTZyOURMT0tTeGZzRk8zcWt1Y0thc1NmLS1FRnNUN2w3NQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "dbb909815f9f83f3",
    "type": "entered",
    "player": "Akron Zips",
@@ -42,6 +88,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbTNlYnBoZlJTam9PNG5RTDBYZjl5NmdiRVk1Y3c1T1c1bTdBQnFsb2dpUTV2dEdWYklVZDdqcUdzNDRsdUdfNkNCbGJlZDRsX2JzSXk1bUhzVWtsZHpRaURYNTRYeWRlWFpjWUNXZ3FuUVVTVWlLTmEtbXoxMWthc2ppYXRXdEVqYTN2bTFPam5tU0FZYUl4SFhGUVhlSE5xZ2d0WEZvaUVheHBlRGJqWWRYZWdCNG9Ea0gwcUt4MkUxdlB2RDdOeUJWTjVfZVVhcGdFVE9BSTJVVW9MVGdXcVJUZlozMWVKdkY1aGZaek12RGJKX1ppaURCcnM?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOR0RTYXJJbXRXWmNCVEgwNFJ1bG5XRnBnRGVyMmgxd3pmc0tfOWlhck5ZdEQtMTNaQUZ3aE16WXVjdm5TZVgyMEpDVG1XWml2MUJvbDk1NEc2X3dOSW1uMHJTbjNUN3Rwd3UwUWRCd3dINU93MEtpSl9TbFlpTFZEckU0YkZYeW5HZVFOeXVSd3Q5TlVKeDh0dnFuSm1xempQYmc4ZE5DX2h3ekcydHQwNkdDTzRFd3J4cnBsRE1xMVM4WXR4SGdSbWhZR0tXaXlIUUhMbjc3SVVSaHNEenVkbE1kdXZFd2NuVVU2VEJMOGRwZ2hHeW45SWk2MzA?oc=5",
      "source": "Google News"
     }
    ]
@@ -18454,52 +18505,6 @@
      "outlet": "CollegeNetWorth.com",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONnlmNGVfaEF2bmhCcVVNa2dZYllDR3pNM1p5dWMxa1d3OUcyV29BWXZnUFluRHo1OTlUMmxOcGt0Njg0eEVmaU1nV0p4ckZUT0tvZjgtS1FkcV85ci1NOWxDWXB6akVLaGhHNFRFV29sNlNjZW53dk5wZWktTFpCVWR6bG5rNDdiRUhLRkJ0dmdJMjdmNTBpVGkwdDRIZw?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "3aefefb9a00028a7",
-   "type": "committed",
-   "player": "Trenton Blaylock",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Steve Sarkisian makes major NSD move to flip Oklahoma commit Trenton Blaylock to Texas",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdlF1bkozVDdXQkRnR3ZfVlJnWER1X19yRTdhMlB4UFpoSXI4ODA1U3AtczJqYWlKNnZIQnl0N3ZKeUcwcjdaNFFPdlVLLWtLTHltUzUwWVNSS3RFZWFpcmZwUmZSbC04VFdBb1dTQVlNY2FoVm1abFltSXlLeXl1bHhnWE8wb1lRbUVDNzB3TTVXR2ltM0NwNXdJaUFLb0JtMDhRQUprSlVFbThxUzRKYUw2Vko?oc=5",
-   "outlet": "Hook'em Headlines",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T17:40:23.000Z",
-   "first_seen_at": "2026-12-03T21:19:37.179Z",
-   "sources": [
-    {
-     "outlet": "Hook'em Headlines",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdlF1bkozVDdXQkRnR3ZfVlJnWER1X19yRTdhMlB4UFpoSXI4ODA1U3AtczJqYWlKNnZIQnl0N3ZKeUcwcjdaNFFPdlVLLWtLTHltUzUwWVNSS3RFZWFpcmZwUmZSbC04VFdBb1dTQVlNY2FoVm1abFltSXlLeXl1bHhnWE8wb1lRbUVDNzB3TTVXR2ltM0NwNXdJaUFLb0JtMDhRQUprSlVFbThxUzRKYUw2Vko?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "2441c2409b254685",
-   "type": "news",
-   "player": "Women Basketball",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Women's Basketball Opens Big Ten Play Against No. 19/19 Ohio State",
-   "url": "https://scarletknights.com/news/2026/12/3/womens-basketball-opens-big-ten-play-against-no-19-19-ohio-state",
-   "outlet": "scarletknights.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T21:09:36.521Z",
-   "sources": [
-    {
-     "outlet": "scarletknights.com",
-     "url": "https://scarletknights.com/news/2026/12/3/womens-basketball-opens-big-ten-play-against-no-19-19-ohio-state",
-     "source": "Perplexity Search"
     }
    ]
   }
