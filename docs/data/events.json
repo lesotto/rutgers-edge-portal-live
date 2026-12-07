@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "acca9b28492511c0",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State DB, Former WVU Commit Leaving for Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/michigan-state-spartans-college-football/michigan-state-db-former-wvu-commit-leaving-for-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T16:03:18.041Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/michigan-state-spartans-college-football/michigan-state-db-former-wvu-commit-leaving-for-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "4f151dfc677731d3",
    "type": "entered",
    "player": "Garrick Ponder",
@@ -18452,39 +18475,6 @@
      "outlet": "The Daily Northwestern",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0k1Z2c2dEFSR2FxYnRPU29QT0ZERndrR01DM3lHSGl4cVU0UU9HaGw2bk1yTkZKeUVtUXJpc25LV1lPc3g1ZVlGTzNjX0NYRmhieWpsMmZNeHlYamM5VkxBd1ZaV2VYM1hyc3ZFZEhZem9Rd0dQRFlHbXR3WjVNU1hfdWtQeHpLaWZlVmIxOHFXTkMxaTVZTFVGd0ZLaVNXN2xjVHlNcmlBSzZP?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "427fb8fece1462f5",
-   "type": "entered",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Auburn Running Back Hits Transfer Portal, First Transfer of 2026 Season",
-   "url": "https://www.si.com/college/auburn/football/auburn-running-back-hits-transfer-portal-first-transfer-of-2026-season-bryson-washington",
-   "outlet": "si.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T01:19:37.224Z",
-   "sources": [
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/auburn/football/auburn-running-back-hits-transfer-portal-first-transfer-of-2026-season-bryson-washington",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSnlLRUVndnpiZEZ0M2tRa0dMS3VzejdzdWVJb0sxSnRuVy1EeGt3R3JyYmFUeXZFWEpjQktiLXZobTdBSUVDZklTb1pMaFhfYnRLWURLNk8tXzlkb1NTcnF6STF3MVphTnBkWWpveldTWm1vc3hKTkU4a0I0aDEtNmVhUFgydnZ2VU5fZEMxVnpqTDg0aF9mMXZRNFl5clZtRm42S0dyaEJ5dVVDRTczUmMtZUtWU0pxOXU1ekdIREFuZnR5OUJuOTFFNA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/auburn-running-back-hits-transfer-010120758.html",
-     "source": "Perplexity Search"
     }
    ]
   }
