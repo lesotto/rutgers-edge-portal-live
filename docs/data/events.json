@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "1c267fc3864c14c7",
+   "type": "committed",
+   "player": "Jarrid Williams",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Twitter reacts to Jarrid Williams commitment to Miami",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmFZd3pRb2xONmNCX3ZfRkZLWjRycmg0dDl2Q0dXbGZOaDQ2YjNHZVdVdlJJQUowdmJmYzlxT0RCRmQ3c1hfdDJ4WFA1eDZGckdsVm00bko4NTllazY4azgtbXoyS29jcWtqNVUtNjFfYnR5SFRFSWVfa3c4WGxxNXliR1AxNFY1NkNneUZ3OXhyNFduUjRLZGFYX00zWGV1YzVyV21FSTNDQzFyeGNmRGxjdjBXWVJyM2NQMmpuWngzWmdZamkzU2IwTElvSU9FUWpGU1N2bGRLYzJMeWYtQ1JISVhpT1pr?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T02:37:30.000Z",
+   "first_seen_at": "2026-12-07T04:32:48.132Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmFZd3pRb2xONmNCX3ZfRkZLWjRycmg0dDl2Q0dXbGZOaDQ2YjNHZVdVdlJJQUowdmJmYzlxT0RCRmQ3c1hfdDJ4WFA1eDZGckdsVm00bko4NTllazY4azgtbXoyS29jcWtqNVUtNjFfYnR5SFRFSWVfa3c4WGxxNXliR1AxNFY1NkNneUZ3OXhyNFduUjRLZGFYX00zWGV1YzVyV21FSTNDQzFyeGNmRGxjdjBXWVJyM2NQMmpuWngzWmdZamkzU2IwTElvSU9FUWpGU1N2bGRLYzJMeWYtQ1JISVhpT1pr?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b030437dcb7cb650",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Louisville Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWJsd2ZyODdEdFpmdjBlTV9tV2JuWGtGX3Z6VzNnQzlMejhfTmtHRmVOZWJIMTM4Slg2MF9MWlNBYkc0d1hvRXlkdDRYdEFhMEVqQzlkTTlZYWF1SlBUQko2Z0hDMTd2Wk1wMUp1eXRPT0pSNGMwenBCbHkzRk4zbQ?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T02:16:50.000Z",
+   "first_seen_at": "2026-12-07T04:32:48.132Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWJsd2ZyODdEdFpmdjBlTV9tV2JuWGtGX3Z6VzNnQzlMejhfTmtHRmVOZWJIMTM4Slg2MF9MWlNBYkc0d1hvRXlkdDRYdEFhMEVqQzlkTTlZYWF1SlBUQko2Z0hDMTd2Wk1wMUp1eXRPT0pSNGMwenBCbHkzRk4zbQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "92803b548f15a360",
    "type": "news",
    "player": null,
@@ -18612,52 +18658,6 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWHN3elJIMXNpTW0yY1lWYjJUN3RxYnk5SmUxbHRrMS1RMVJrckUyM1c5eDk2SE1UeDFHZWxoSFpwSXdnWXRWQ0xQdS04clpyZzNYbjJ1Nk12NXZEWU1IVTBCdUdLWXNHbTZZQlZQc204TUREaGU4UE8wUHFseVV1QlBvVU9LNGx4ODZoQmV1YWVnSmho?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "49969877ee6a95ad",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Former Spartan reportedly heading back to transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQazJwNjh0SEsxMjBZLUllQVo4TVlPSzlJODlIX3ktLVZBaHVTQWxCY2lnUFZ4M2NvTFNjQXp6S2E1VWZzbHJOSWlveUJiWHo3SjRGUzBVWXNmRzRrRXNweVMzblRmS0JsUjl2UFlPZ09lcnMtcFNEaDl0dXJPNWg1NU8weXg0T3IzZENQcGJtalhDOUlWU1dFTEp4d0lxX05kbGdOLXh6WQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:03:53.000Z",
-   "first_seen_at": "2026-12-03T19:19:20.018Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQazJwNjh0SEsxMjBZLUllQVo4TVlPSzlJODlIX3ktLVZBaHVTQWxCY2lnUFZ4M2NvTFNjQXp6S2E1VWZzbHJOSWlveUJiWHo3SjRGUzBVWXNmRzRrRXNweVMzblRmS0JsUjl2UFlPZ09lcnMtcFNEaDl0dXJPNWg1NU8weXg0T3IzZENQcGJtalhDOUlWU1dFTEp4d0lxX05kbGdOLXh6WQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "27401df4bee6c37b",
-   "type": "news",
-   "player": "Thursday Edition",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ask the Staff: Thursday Edition",
-   "url": "https://247sports.com/college/rutgers/article/ask-the-staff-thursday-edition-293828890/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T19:19:20.018Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/rutgers/article/ask-the-staff-thursday-edition-293828890/",
-     "source": "Perplexity Search"
     }
    ]
   }
