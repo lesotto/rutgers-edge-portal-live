@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "2a1333d4bcbb6da6",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "USC Football Q&A:Transfer Portal, Quarterback Plans, NIL Budget",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOREIzbDg5NTdDaDIycEgyZVFBa3hrYWF5SjR6bkNvV3pxd1ZQZzhDUFhsbzJsZEMzcTNuTEZRSS01ZlZOVWlLeUpVUzQ2N1pmSWt5d1Q0ZkZaS1g5V1VkRFh6b0VrenVHV0pqVDRMVGpVRk1uTDZHLXFpejd2ZE5qSnBYMGlmRlJjN0JxTnQ5STdNdmpFUi1sS0JfRVVJdDhFaGJEMklOQnM5T1VBY0tkN1p2YnFHbkdfS29rUmdaWXZRc0tuVEtOb2IwSF9fZ1hIRFpWTVdtWGRLd21JTk9WWFdLYlEyRzJER3c?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T18:42:17.000Z",
+   "first_seen_at": "2026-12-07T19:43:31.344Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOREIzbDg5NTdDaDIycEgyZVFBa3hrYWF5SjR6bkNvV3pxd1ZQZzhDUFhsbzJsZEMzcTNuTEZRSS01ZlZOVWlLeUpVUzQ2N1pmSWt5d1Q0ZkZaS1g5V1VkRFh6b0VrenVHV0pqVDRMVGpVRk1uTDZHLXFpejd2ZE5qSnBYMGlmRlJjN0JxTnQ5STdNdmpFUi1sS0JfRVVJdDhFaGJEMklOQnM5T1VBY0tkN1p2YnFHbkdfS29rUmdaWXZRc0tuVEtOb2IwSF9fZ1hIRFpWTVdtWGRLd21JTk9WWFdLYlEyRzJER3c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "6ce29b0d8577acac",
+   "type": "entered",
+   "player": "Brock Purdy",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Auburn QB With Brock Purdy Connection Entering Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/auburn-locklan-hewlett-transfer-portal-brock-purdy/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T19:43:31.344Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/auburn-locklan-hewlett-transfer-portal-brock-purdy/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "8bcd0e906534480c",
    "type": "entered",
    "player": "Deuce Bailey",
@@ -1122,6 +1168,11 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPblBxb3BfTjQ0Z1pmT2hJQzhCa1otalpoZzdLS3lsQlUtWmo3NzNwREV3NzBoQkx2bDhWeGZMTVYzVzVTaW9zY2o2WVJZZS1lcktBSzdIdmt4aHhnTXBOMi1EUm4wLTVsZXJiT0V5ZkJRVy1FTzI4MG9uMHJNUTIxdlNzVGVvQnhYTm9DZ1pRbFZKeFdMVmxaR2llOXBmTExFN0VNTzFqYndLc291clE2Ty1obzNPeDhUWG4yX2h1NEZncS1SYzIzZ0NmUk5DeDR3R2NlbjZidFJoaE1LVG1RXw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSU8wTmNFZUozdnZyTzl4a1U2ajRjOG9EbE9LOU1ha056UUpTcEFKb2hRXzN1Y1JEb2NaZVctZDRNYS11LWsydmVmZzlicXFDNjhlZENDTm9jR1ZEdk5YcHdZN0tIOU51MG4zN3I2Wk5GdWFxVHpmZ0Mzc0QweDVMc1Zyc3liWTA0YjJLbVF5Yzd0bUYxeXRiOHB3?oc=5",
      "source": "Google News"
     }
    ]
@@ -4763,6 +4814,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOajVHN3VCSEs2N3VMSTJwejMtbmVFbGR1bXFfOW1KeGxERzR3akE0dVNoVXQyOVhYQ044NVk1aC1iX3BhLW94WDItdHFjNk1ncTVzQjBNdWs2bXFqWEZJUmFieW1wZkFYc2Z1UnlTUnZTdW16b1dzV3hqM3pabXBZQ2xWRFJXZXBuSUgwaGo4OVI5RU9mcmd1elZ3?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iTklxVEVfcHNjYzQtQzd4NTY1bDE3X3V1NEJMWm1KRmdOUlB5LXpacG1mNGdxa0l2R2FrVkJsbFhyV3hGVXI1bElDaVhyMW8?oc=5",
      "source": "Google News"
     }
    ],
@@ -18530,57 +18586,6 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/penn-state-2027-recruiting-class-200021834.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "e5b810713b0f0a5e",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Buckeyes News: Ohio State Targets Elite Transfer Portal Prospects",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXlXQXZEV3VpNmlHcnp6ejNVNmxIeHpqbEc1MkhwanpWZ1BRNW9IS3JrR2w3a29oV0d3SDVjTEl4RzI2Q2FraEw1Z24xdWg2VDZRMlpCN0dhbXE0OFAzVEpON0RIUEhFeHg2SUthQlRmM0d0RlhTMUp0dHh4NkQxRUdLMXdhU0VvVWh3V3lkNGVRbHhvTmRjNzhnTUphclBKa2RqSWctSUQ0Sm5NN0JLSnllM2dkbFc0eW00?oc=5",
-   "outlet": "Chat Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T13:05:03.000Z",
-   "first_seen_at": "2026-12-04T13:30:13.363Z",
-   "sources": [
-    {
-     "outlet": "Chat Sports",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXlXQXZEV3VpNmlHcnp6ejNVNmxIeHpqbEc1MkhwanpWZ1BRNW9IS3JrR2w3a29oV0d3SDVjTEl4RzI2Q2FraEw1Z24xdWg2VDZRMlpCN0dhbXE0OFAzVEpON0RIUEhFeHg2SUthQlRmM0d0RlhTMUp0dHh4NkQxRUdLMXdhU0VvVWh3V3lkNGVRbHhvTmRjNzhnTUphclBKa2RqSWctSUQ0Sm5NN0JLSnllM2dkbFc0eW00?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bf82fcdfabd9df26",
-   "type": "committed",
-   "player": "Daniel Watkins",
-   "position": "LB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "BREAKING: Oregon adds commitment from No. 2 JuCo linebacker Daniel Watkins",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPekpXb2NTQnp3eGhpLWhaYzUtZFJTOXRMMnFzS2NBRmtWLS1GanowZWk3M2NKYkpzMXJtTHhXa09jbks3LW1EQTF6X3NkZUZCaS1Dby1zVkpmTXV3U21NUnhrRFRpeHAwWlFycGl4My0tTGRoNU5XZFp0U1BzXzB1eEFBNFhPV2hGVXFKMC0wNW13ckN4ajBPVFFvbmd6XzN6ekE2OFpQY0Y4bGNmU2xBOWZHLTJZbm1JdExZWkpIMzc4U09hbXN6U1RZNVZxamRMYUV4enhZOVQ2OVZfVVViRkhQTXYyLVloMzdEZzVIV0xPZDBScUlEVTBtRmFHTnpU?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:22:29.000Z",
-   "first_seen_at": "2026-12-04T13:30:13.363Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPekpXb2NTQnp3eGhpLWhaYzUtZFJTOXRMMnFzS2NBRmtWLS1GanowZWk3M2NKYkpzMXJtTHhXa09jbks3LW1EQTF6X3NkZUZCaS1Dby1zVkpmTXV3U21NUnhrRFRpeHAwWlFycGl4My0tTGRoNU5XZFp0U1BzXzB1eEFBNFhPV2hGVXFKMC0wNW13ckN4ajBPVFFvbmd6XzN6ekE2OFpQY0Y4bGNmU2xBOWZHLTJZbm1JdExZWkpIMzc4U09hbXN6U1RZNVZxamRMYUV4enhZOVQ2OVZfVVViRkhQTXYyLVloMzdEZzVIV0xPZDBScUlEVTBtRmFHTnpU?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQN09NRUFWTXZUYnc1dzZWcGRhcXp0UzZyeXZsWUl0TDBEQmZyeUFSbDEtV3FMaW40cG5RWkk0RlA4Tmg0QUJOaXhWWXdnaU5mY2I4Z3NlM3o5cTN5eVh0U0NWeUZFUEpfRDktWGx3bHBYNmN3STAza0dEVW4tSkRRY1Viel9ydDdDZUNLZDlHYTNKMTZDQ25KYkhwMGhQZ1E1SnBsVkJhSlBuNjM1a0p6bEFMdXVPT1ZCa181bFFKWk44OVNPa3d2bFExNGNpbmM0SUFfSzVQOFl4cXItOUM3NjZ4SmJMNk04RV9PcUFtOTRjQ1d0M050cmxFeDZOa1B0LW1Z?oc=5",
-     "source": "Google News"
     }
    ]
   }
