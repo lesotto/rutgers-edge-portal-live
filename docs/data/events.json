@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "f38adc03b9531d2a",
+   "type": "entered",
+   "player": null,
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former No. 8 Edge Rusher Plans to Enter College Football's Transfer Portal",
+   "url": "https://www.si.com/fannation/college/cfb-hq/transfer-portal/college-football-transfer-portal-noah-carter-2027",
+   "outlet": "si.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T21:53:32.005Z",
+   "sources": [
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/fannation/college/cfb-hq/transfer-portal/college-football-transfer-portal-noah-carter-2027",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "447a425da7b29104",
    "type": "entered",
    "player": null,
@@ -209,6 +232,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/alabama/article/geo-mcknight-finalists-commitment-cbs-sports-college-football-youtube-channel-294067491/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ucla/article/geo-mcknight-finalists-commitment-cbs-sports-college-football-youtube-channel-294067491/",
      "source": "Perplexity Search"
     }
    ]
@@ -454,6 +482,16 @@
      "outlet": "@grimaldi.tv",
      "url": "https://bsky.app/profile/grimaldi.tv/post/3n44bggtrlq2l",
      "source": "Bluesky"
+    },
+    {
+     "outlet": "miamiherald.com",
+     "url": "https://www.miamiherald.com/sports/article318441870.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/alabama-quarterback-austin-mack-plans-203204699.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18489,39 +18527,6 @@
      "outlet": "miamiherald.com",
      "url": "https://www.miamiherald.com/sports/college/article318397746.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "f1d54f23b911c378",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Auburn Tigers Transfer Portal Tracker: Who's Leaving, Who's Entering Program in 2027",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQTJWNUc1bzl6QzU3cGQ1cFlDT0xmWFJSN01IM3ZCYzFmQ3dBMklwWV9rM3NLTlppWHR2SkZ5cFB1d1gySHFuYzBsMnpHLTNXMmdzbnZTMTVydDJWWGRZWVNkUjVSUllyV3poT0cxWVVWU1Z2OWFDNEYzT2p2bnQ5dEc0RmtqUTJuZkQ1MlZB?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T16:30:00.000Z",
-   "first_seen_at": "2026-12-04T17:20:30.780Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQTJWNUc1bzl6QzU3cGQ1cFlDT0xmWFJSN01IM3ZCYzFmQ3dBMklwWV9rM3NLTlppWHR2SkZ5cFB1d1gySHFuYzBsMnpHLTNXMmdzbnZTMTVydDJWWGRZWVNkUjVSUllyV3poT0cxWVVWU1Z2OWFDNEYzT2p2bnQ5dEc0RmtqUTJuZkQ1MlZB?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/auburn-tigers-transfer-portal-tracker-163001386.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1BDNWlWX0tsdHk3YTZxVTRIeDFiWFNoWGtUVk1mVVdzXzdfWmJsQk9PblpXOWtOX0g1QThLT3UxeTlCNHgzUk9OSzNmLXZacmtCUDdVVHJxbFNISWwtcHFMUWp3WDR1ZGNtazRsLUNYN2sxd0kzNE04X1V5R2w5SW5hTzNGb0dqbWFwQmRSeHV1OHhXMk1CU1BlUmhlams0bGhGNU53?oc=5",
-     "source": "Google News"
     }
    ]
   }
