@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "bc0f7d70b80d5296",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Sarkisian confused by Texas players leaving team before CFP",
+   "url": "https://www.newsweek.com/sports/ncaa/steve-sarkisian-confused-by-texas-players-leaving-team-before-cfp-12798896",
+   "outlet": "newsweek.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T04:12:47.402Z",
+   "sources": [
+    {
+     "outlet": "newsweek.com",
+     "url": "https://www.newsweek.com/sports/ncaa/steve-sarkisian-confused-by-texas-players-leaving-team-before-cfp-12798896",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "d77677d362054679",
    "type": "news",
    "player": null,
@@ -18634,29 +18657,6 @@
     {
      "outlet": "on3.com",
      "url": "https://www.on3.com/sites/the-knight-report/news/2027-rutgers-football-national-signing-day-recap-and-review/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "d658e857fda03de2",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "The Knight Report - Ask The Experts Chat: December 3rd Edition",
-   "url": "https://www.on3.com/sites/the-knight-report/news/the-knight-report-ask-the-experts-chat-december-3rd-edition/",
-   "outlet": "on3.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T19:19:20.018Z",
-   "sources": [
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/sites/the-knight-report/news/the-knight-report-ask-the-experts-chat-december-3rd-edition/",
      "source": "Perplexity Search"
     }
    ]
