@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "11919850020e5e0f",
+   "type": "withdrew",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Arizona football returns to the Holiday Bowl to face Duke",
+   "url": "https://tucson.com/sports/arizonawildcats/football/article_76a49bfd-7103-415f-8c85-e31295619efa.html",
+   "outlet": "tucson.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T08:53:03.211Z",
+   "sources": [
+    {
+     "outlet": "tucson.com",
+     "url": "https://tucson.com/sports/arizonawildcats/football/article_76a49bfd-7103-415f-8c85-e31295619efa.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "5b2dcd017bffd0e1",
    "type": "visiting",
    "player": "Tech Matters",
@@ -18528,29 +18551,6 @@
      "outlet": "rockytopinsider.com",
      "url": "https://www.rockytopinsider.com/2026/12/03/josh-heupel-discusses-transfer-portal-timing-with-college-football-playoffs-imminent/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "562bb5952562a7bc",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse football's second-leading rusher this season plans to enter transfer portal when it opens",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEt0dkFYZEFyWnUzb3Q0bGVMdFlqaDEwUUdsRTdpTUU3aVhWeGVqeTdaekIyRDUzVklyOGhPRGZRWUNpTEl3SFVIdDJJTTg2TU9LWXVyaEo1cTFiTGp1d3p6elpVSDVGWGZMcldUb3k2dVl1QndxNEEya2dGWk00LUtHVlhqa1VBLWExT3JmRjRoamZRRUpSVElkaFU0NTZ0cXNDQmYzaHZsNDBqM1ItWkR5a3VaLXkzUXRnRlhNMGstaDRqWjN2ag?oc=5",
-   "outlet": "Inside the Loud House",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T19:19:18.000Z",
-   "first_seen_at": "2026-12-03T19:39:19.637Z",
-   "sources": [
-    {
-     "outlet": "Inside the Loud House",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEt0dkFYZEFyWnUzb3Q0bGVMdFlqaDEwUUdsRTdpTUU3aVhWeGVqeTdaekIyRDUzVklyOGhPRGZRWUNpTEl3SFVIdDJJTTg2TU9LWXVyaEo1cTFiTGp1d3p6elpVSDVGWGZMcldUb3k2dVl1QndxNEEya2dGWk00LUtHVlhqa1VBLWExT3JmRjRoamZRRUpSVElkaFU0NTZ0cXNDQmYzaHZsNDBqM1ItWkR5a3VaLXkzUXRnRlhNMGstaDRqWjN2ag?oc=5",
-     "source": "Google News"
     }
    ]
   }
