@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "594b83c2ecdf984f",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nemo’s notes...T-Town turbulence",
+   "url": "https://247sports.com/college/mississippi-state/article/nemos-notes-latest-observations-college-sports-related-mississippi-state-athletics-sec-294046637/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T14:23:16.913Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/mississippi-state/article/nemos-notes-latest-observations-college-sports-related-mississippi-state-athletics-sec-294046637/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "33467fcf72fc915d",
    "type": "committed",
    "player": "Jakyi Miles",
@@ -18425,34 +18448,6 @@
      "outlet": "centredaily.com",
      "url": "https://www.centredaily.com/sports/article318386790.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "4cd236d44db0d3ba",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Syracuse Football: Orange Set to Lose Multiple Players to Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2dsUHYzaFZkQ1N4WEpiWlpId1JPYWhZRTZ3UXQ2cTFiNDVmcGZRbEFsMmJZNDctUFZJUWx4SjB4bjJ2Q3hSaE5RTFpLUXhNNVFXaVIwSzg3SlYtRV94bVUyTXFUUzg5OFBnRkMyd0JPUmlKdGl3Q3JvTEdzZFk4aXg4cTlDTUVwQmcxOHJsZHk3RFZ6ZHA1bWpwM2VHOHJud2NZYjBLQ0Nuc0dGR1ZBZURPV1Y0d0Y4LUdtdGEyT1dyQQ?oc=5",
-   "outlet": "roundtable.io",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T22:46:37.000Z",
-   "first_seen_at": "2026-12-03T23:09:36.487Z",
-   "sources": [
-    {
-     "outlet": "roundtable.io",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2dsUHYzaFZkQ1N4WEpiWlpId1JPYWhZRTZ3UXQ2cTFiNDVmcGZRbEFsMmJZNDctUFZJUWx4SjB4bjJ2Q3hSaE5RTFpLUXhNNVFXaVIwSzg3SlYtRV94bVUyTXFUUzg5OFBnRkMyd0JPUmlKdGl3Q3JvTEdzZFk4aXg4cTlDTUVwQmcxOHJsZHk3RFZ6ZHA1bWpwM2VHOHJud2NZYjBLQ0Nuc0dGR1ZBZURPV1Y0d0Y4LUdtdGEyT1dyQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdmZqc0o1MDZUdWdqRTZ6M3paMThPVjExVFNKbmlRTHkxb05sZHVmTjFuS2NWUm5XSzEtdlhFSG01OXcxSWpaR1JTa3hCREFyVXFsNTg5Nkg1SUxqYnp3RkVRUzlBZXFnbFVnd3hTMzNQZENSMHFTcHdPcldVTnJGQktvcW5BMDN2Uk1HSXdSSE1na1pMbS1UbmZRRTVPTTdo?oc=5",
-     "source": "Google News"
     }
    ]
   }
