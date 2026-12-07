@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "186a1236db72a5f5",
+   "type": "entered",
+   "player": "Chastan Brown",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida State offensive tackle Chastan Brown plans to enter the NCAA Transfer Portal",
+   "url": "https://247sports.com/college/florida-state/article/florida-state-offensive-tackle-chastan-brown-plans-to-enter-the-ncaa-transfer-portal-294076027/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T23:23:31.679Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/florida-state/article/florida-state-offensive-tackle-chastan-brown-plans-to-enter-the-ncaa-transfer-portal-294076027/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5195290",
+    "name": "Chastan Brown",
+    "team": "Florida State Seminoles",
+    "team_short": "Florida St",
+    "abbr": "FSU",
+    "color": "#782f40",
+    "alt": "#ceb888",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
+    "pos": "OL",
+    "jersey": "54",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5195290.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5195290/chastan-brown"
+   }
+  },
+  {
    "key": "927da85f253a258b",
    "type": "entered",
    "player": "Samuel Madu",
@@ -18485,29 +18522,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5384821.png",
     "url": "https://www.espn.com/college-football/player/_/id/5384821/martavious-boswell"
    }
-  },
-  {
-   "key": "4e3a7645ae04be35",
-   "type": "entered",
-   "player": "Zay Gentry",
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "SMU CB Zay Gentry entering NCAA Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjhvT09DUnFxOE9UZ3YyOVRrNFB5QTFYSVFwR2gyWkY3NEN5Vnh4MjdGUGk3Z0xhdmxqbFl1RE1ZTnIwT3IzVkdyWEp4cU91dXBTTzdacVhOakZUZzJhUFM5QlRDd2tzZmp3d0ktaTQxT0RkcTBEbGVHUUlCcmxhakZnVXlXeXlQampwSXl5UlZrLWlMVmM0?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T17:37:27.000Z",
-   "first_seen_at": "2026-12-04T18:30:30.838Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjhvT09DUnFxOE9UZ3YyOVRrNFB5QTFYSVFwR2gyWkY3NEN5Vnh4MjdGUGk3Z0xhdmxqbFl1RE1ZTnIwT3IzVkdyWEp4cU91dXBTTzdacVhOakZUZzJhUFM5QlRDd2tzZmp3d0ktaTQxT0RkcTBEbGVHUUlCcmxhakZnVXlXeXlQampwSXl5UlZrLWlMVmM0?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
