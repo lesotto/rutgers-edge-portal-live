@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "33467fcf72fc915d",
+   "type": "committed",
+   "player": "Jakyi Miles",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "'It was a no-brainer': Top-50 recruit Jakyi Miles talks Arizona State commitment",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb3BZZ0tHRTJuR05aTkJtQllBdnNFOWRJMFR3SURXdGgxeFQxXzEydkZJTDVPbnBOWkVEdXEwdHY5bXVMUXh6anhhVlh5cUUxcjljOVl4RU00UEE1cEhPTHp5eGxCb1JwZExSMlRUYmZaQzdrcndCZDVEekQwQXEycXNNdmdYOUx6OF9XWmYyMUtpc2dxcUJWUDU5YnlXQWVtbzNhNWlYWHRWRXFSTllETDY4cTk4NmIyQlVWTFdHMHpfQ2dfRzliVWZnY0hoR1VNY0ktZGRRc2diOGNyTzB0Szd1My1PbDJJUldweUhuN2FNWl9XbWxqeEx2dE5TZw?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T17:35:00.000Z",
+   "first_seen_at": "2026-12-07T14:13:17.145Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb3BZZ0tHRTJuR05aTkJtQllBdnNFOWRJMFR3SURXdGgxeFQxXzEydkZJTDVPbnBOWkVEdXEwdHY5bXVMUXh6anhhVlh5cUUxcjljOVl4RU00UEE1cEhPTHp5eGxCb1JwZExSMlRUYmZaQzdrcndCZDVEekQwQXEycXNNdmdYOUx6OF9XWmYyMUtpc2dxcUJWUDU5YnlXQWVtbzNhNWlYWHRWRXFSTllETDY4cTk4NmIyQlVWTFdHMHpfQ2dfRzliVWZnY0hoR1VNY0ktZGRRc2diOGNyTzB0Szd1My1PbDJJUldweUhuN2FNWl9XbWxqeEx2dE5TZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "52b027da7e963ab3",
    "type": "news",
    "player": "Women Basketball Edged",
@@ -4774,6 +4797,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/ucf-db-antione-jackson-plans-163004470.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Sun Sentinel",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZEtUOG1tQnJNN2JEZzNEbm5NWUcwekNXYUNtRHU0NjRBVnM4VjctRDdEUWIxcUpDV0kzYUdxUVJPZ3R5bk5uLVotX0dHSWNlVjVsVnNaV2xQelFUZjB2WExTbjRxZzMyUml3cGwxY1E4M2RaY3JMWXc4aHhlTzRXWHBULTMtVlgwelgxdzlONm1JQ0Y2UHB4ZFhJQkk4dw?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18427,43 +18455,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "2c7558e7d09e4fb7",
-   "type": "entered",
-   "player": "Tylik Hill",
-   "position": "RB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Syracuse RB Tylik Hill will reportedly enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYjBZXzBBVXozcVZWaFZoaFREX2h5NlBDNWZHbVdSWHE2eXBrUGg1V1dTVkVLcjZsV0IyeUg2aUtPM0tzdkJoMkdmZHIwbi02R1liWThSY2FZdTBMQmpUM09rOFl2eDZSTVhQaUJzVmFZMUQ5OUxxbU54UDVCeTJRRjFZVFZWV2dRZXJn?oc=5",
-   "outlet": "The Daily Orange",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T17:03:28.000Z",
-   "first_seen_at": "2026-12-03T23:09:36.487Z",
-   "sources": [
-    {
-     "outlet": "The Daily Orange",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYjBZXzBBVXozcVZWaFZoaFREX2h5NlBDNWZHbVdSWHE2eXBrUGg1V1dTVkVLcjZsV0IyeUg2aUtPM0tzdkJoMkdmZHIwbi02R1liWThSY2FZdTBMQmpUM09rOFl2eDZSTVhQaUJzVmFZMUQ5OUxxbU54UDVCeTJRRjFZVFZWV2dRZXJn?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5261613",
-    "name": "Tylik Hill",
-    "team": "Syracuse Orange",
-    "team_short": "Syracuse",
-    "abbr": "SYR",
-    "color": "#000e54",
-    "alt": "#ff431b",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
-    "pos": "RB",
-    "jersey": "20",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5261613.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5261613/tylik-hill"
-   }
   }
  ]
 }
