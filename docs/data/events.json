@@ -1,6 +1,57 @@
 {
  "events": [
   {
+   "key": "aba0bf91f37b7ef0",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "USC Losing Record Setter to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDF0MHZaU04tOXV5bG9EVkg1a2JQTGhGVkpLeFVhZ1Y1Q3dsQVdLUUs1aHMtajlDdDhCT0R4aW13UnVvUVVnN2pCVVpnVG1IUzFiRGNLSGZEQUJPMEwyMVlReURXRGd4N1A0VHVlNlNYWHFjb055UjdBMnNkVUlYdGFsS18za3lGTnQ4dzVySXJQenVWN2s1bmVkVQ?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T20:48:49.000Z",
+   "first_seen_at": "2026-12-07T02:42:48.119Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDF0MHZaU04tOXV5bG9EVkg1a2JQTGhGVkpLeFVhZ1Y1Q3dsQVdLUUs1aHMtajlDdDhCT0R4aW13UnVvUVVnN2pCVVpnVG1IUzFiRGNLSGZEQUJPMEwyMVlReURXRGd4N1A0VHVlNlNYWHFjb055UjdBMnNkVUlYdGFsS18za3lGTnQ4dzVySXJQenVWN2s1bmVkVQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaERsbzhIZ3JsSldmNHJRak02WGhtZlBjMjZMa2tKS1BpNTVGaVVPRWJrY0tWYkFIc3JSa2hTZGFhaFowQUJHQUNTN29XTkViZkgxQlhaTEdHaGsteTM1QTRvUzk0SFpjM1pOMHJuOHdHb196RE5HbGgzamNOakJRcVFtODE4X0tuUllYV0o2UDFYZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "1e10a89bc5fcc413",
+   "type": "withdrew",
+   "player": "Hero World Challenge",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Justin Thomas Abruptly Withdraws From Hero World Challenge After Back Injury Scare",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOblBFRVM1R2JvMHVpSnhKY2RvYmtISUJ6TTJuOEpMN1V5TEQwTFRGMEJWbzdnbFdtQUgzM2Y3TElCTjZLQ0lzUUVRSVU3bzJ5eVZHQXM5Tm1CTXlRcEpicHM2ejMxd0lfd2ZfOVdEbUF4dDBDWlFhR09RSVMwWV9sZTRvUnJ3MnFFRm1yU3phQ3kteTU2SjJSNmFGSHVJcl8zZFZpakRZNW5EZWlwT21vOHN5ZExCRV9MNnZwd1A2NGtkZnNqY1RyM2FMQWk1RUMycjRNWXFzcE00dEFzZzM2cWNwdXk4UQ?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T11:46:02.000Z",
+   "first_seen_at": "2026-12-07T02:42:48.119Z",
+   "sources": [
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOblBFRVM1R2JvMHVpSnhKY2RvYmtISUJ6TTJuOEpMN1V5TEQwTFRGMEJWbzdnbFdtQUgzM2Y3TElCTjZLQ0lzUUVRSVU3bzJ5eVZHQXM5Tm1CTXlRcEpicHM2ejMxd0lfd2ZfOVdEbUF4dDBDWlFhR09RSVMwWV9sZTRvUnJ3MnFFRm1yU3phQ3kteTU2SjJSNmFGSHVJcl8zZFZpakRZNW5EZWlwT21vOHN5ZExCRV9MNnZwd1A2NGtkZnNqY1RyM2FMQWk1RUMycjRNWXFzcE00dEFzZzM2cWNwdXk4UQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "f152d744a4551514",
    "type": "news",
    "player": "New Mexico",
@@ -18582,52 +18633,6 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0o5Y3hDTERSVjlraVVxY1JuUGdjczdxeGhJT3JrZDZWelo0UVVaekhTeUJ6VzVBclczRnp1eUlSQVl2dHhtdkhFZTIxMGRRX0VqVEJ0ZkpuenFibDNOdWh3RWxGY3FyelhZRDJ5SHBFX1VhbENhckFEb0dhaHAtbDNBU2NUOGVlWWhhSDJXOTJneE1FS2ZXeHVuUFA2ZGl0Qy1KUkR3YzRvNkMzQWhjTw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "dcd8e49558c491ef",
-   "type": "entered",
-   "player": "Retaining These",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Mizzou Football Must Prioritize Retaining These 3 Players in the Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzJqRFl3cTNwTHdXT0NNQmlxWjVteFNPd2RmSnExUWl6a2dyMlJXUXRQTjg4bTdlb1M4X0I5WVlXeXZTQXlOV0R1Y0pQWDZRRGpCcWpNQ3FpU181Q1ZFRDJCWm1oVmFCTlUxMGNtbUVpYVBFTnpUYjVIdEFqUG5tWXRDdEhEdjduUGZ5QjdqTnh4R3Z2ZFRqN1NjQWxYYThwOTVKSGxWRkVsY1U?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T12:00:07.000Z",
-   "first_seen_at": "2026-12-03T18:59:19.702Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzJqRFl3cTNwTHdXT0NNQmlxWjVteFNPd2RmSnExUWl6a2dyMlJXUXRQTjg4bTdlb1M4X0I5WVlXeXZTQXlOV0R1Y0pQWDZRRGpCcWpNQ3FpU181Q1ZFRDJCWm1oVmFCTlUxMGNtbUVpYVBFTnpUYjVIdEFqUG5tWXRDdEhEdjduUGZ5QjdqTnh4R3Z2ZFRqN1NjQWxYYThwOTVKSGxWRkVsY1U?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "86c71eb3429c50e3",
-   "type": "news",
-   "player": "Things Are Going",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Kalen DeBoer Addresses Growing Frustration as Alabama Receives Transfer Portal Ultimatum: “Things Are Going to Get Real Dicey”",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObTV5aXctZkNNZnd4Tm5PTEdkZ2IzQ1NmVGd1LUhnOTFoV1NIZkpyVmhlajUwOXVfT3BpZC03dzFZdVgwS1hyQng0a3UzVDcydG1Na3hTWXgzcWRiNVo1eC1yb2taTGRwNGdBUlBvcWVzMDdWc2Nuekk3dG0xbmFvUU0ta3JON25zMUpoYktLZ2RuSVFFRmx2RFJaRnRBZmNiOWdKV1VISHFYVVdtMFVRNzViTERhbk9BRXl5RTdzem16WEZPemNWZ0o2TGkwNDVkWml2d1JnakhwVGFGYnBKQzk4d2tKZ3FBNzdsOG5FbmZZZFFDMTFod3RvLVhiY0dzdC1lZmNZMTdJUFBkMU5ZVjVReTVMcm5BcWZUZw?oc=5",
-   "outlet": "NewsBreak: Local News & Alerts",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T03:55:36.000Z",
-   "first_seen_at": "2026-12-03T18:59:19.702Z",
-   "sources": [
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObTV5aXctZkNNZnd4Tm5PTEdkZ2IzQ1NmVGd1LUhnOTFoV1NIZkpyVmhlajUwOXVfT3BpZC03dzFZdVgwS1hyQng0a3UzVDcydG1Na3hTWXgzcWRiNVo1eC1yb2taTGRwNGdBUlBvcWVzMDdWc2Nuekk3dG0xbmFvUU0ta3JON25zMUpoYktLZ2RuSVFFRmx2RFJaRnRBZmNiOWdKV1VISHFYVVdtMFVRNzViTERhbk9BRXl5RTdzem16WEZPemNWZ0o2TGkwNDVkWml2d1JnakhwVGFGYnBKQzk4d2tKZ3FBNzdsOG5FbmZZZFFDMTFod3RvLVhiY0dzdC1lZmNZMTdJUFBkMU5ZVjVReTVMcm5BcWZUZw?oc=5",
      "source": "Google News"
     }
    ]
