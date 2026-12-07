@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "447a425da7b29104",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Report: Alabama QB Mack entering transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTkY3R0VEanNTTVAyUGtJTERYOXNTUnVrMXB4ZnIyOWVEREdLVEU1Q2Nla3JnWFRsRFZJS19kVHJ5aGxwWGRaalJ0VFU3QjVBYi1uamxDbEoyTDdmZ0FoNkFUYmdPNGlqM3VJTjNLZVJ1V2pBOFVaMl9LVXYxR3NUVGdELVNwNjFaczVWeVUtLVk3alhqc3c?oc=5",
+   "outlet": "theScore",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T20:25:47.000Z",
+   "first_seen_at": "2026-12-07T21:43:31.639Z",
+   "sources": [
+    {
+     "outlet": "theScore",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTkY3R0VEanNTTVAyUGtJTERYOXNTUnVrMXB4ZnIyOWVEREdLVEU1Q2Nla3JnWFRsRFZJS19kVHJ5aGxwWGRaalJ0VFU3QjVBYi1uamxDbEoyTDdmZ0FoNkFUYmdPNGlqM3VJTjNLZVJ1V2pBOFVaMl9LVXYxR3NUVGdELVNwNjFaczVWeVUtLVk3alhqc3c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "5210c5c1e0841181",
    "type": "entered",
    "player": "AJ Hill",
@@ -18498,34 +18521,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1BDNWlWX0tsdHk3YTZxVTRIeDFiWFNoWGtUVk1mVVdzXzdfWmJsQk9PblpXOWtOX0g1QThLT3UxeTlCNHgzUk9OSzNmLXZacmtCUDdVVHJxbFNISWwtcHFMUWp3WDR1ZGNtazRsLUNYN2sxd0kzNE04X1V5R2w5SW5hTzNGb0dqbWFwQmRSeHV1OHhXMk1CU1BlUmhlams0bGhGNU53?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "b92e2d08687635c5",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Michigan reserve wide receiver plans to enter NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOTdzcXhxMTd2Vld1T3JGNG9iemNiRlJ3dmNVS1ZDeEJsT1JuZkt6Sy1vd2ExSldnN1U0STEzR0JJQzFNblBxTF9feU0yTUM5alJHalA0NE5JUXY4OUNqYl9zTnBMQjFnY0duTXFhMFNqSE5PYzdFU3Z0ZWphSWo1Z05WRWthT2FfUWRTemVuV0JqN0ljZ0dla19Pd0Q0QW1BaldqbmxiQ3ZRWmZGbWhuYkxRNldOUjRiRXhwSkxB0gHSAUFVX3lxTE5EbE1nZktlWU9FaVZhbktpVTJZaXJLWFluSlUybXdzdVhfTnF2bXh1cEZ4TXlWdmNIMjk5YUgzemFYbmJaWVE5THhXZDV4YjNzMmNFRnFYZUQ5dmJzUkpPSmZmcmNfQ21MRTg5c0g5VFZpOXlnRGltdGlZMHRIYms1X2l6RjFNaW9RQmVKajJMQ2EzRTRfVjZNX2xpYk5BSHg2bEMtdzZqRnROQTllaXBEYmpOdlQyN2x0X1BaczZLMV93dnhCLTg4ZDQ4RUNpZTBXZw?oc=5",
-   "outlet": "MLive.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T16:29:00.000Z",
-   "first_seen_at": "2026-12-04T17:20:30.780Z",
-   "sources": [
-    {
-     "outlet": "MLive.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOTdzcXhxMTd2Vld1T3JGNG9iemNiRlJ3dmNVS1ZDeEJsT1JuZkt6Sy1vd2ExSldnN1U0STEzR0JJQzFNblBxTF9feU0yTUM5alJHalA0NE5JUXY4OUNqYl9zTnBMQjFnY0duTXFhMFNqSE5PYzdFU3Z0ZWphSWo1Z05WRWthT2FfUWRTemVuV0JqN0ljZ0dla19Pd0Q0QW1BaldqbmxiQ3ZRWmZGbWhuYkxRNldOUjRiRXhwSkxB0gHSAUFVX3lxTE5EbE1nZktlWU9FaVZhbktpVTJZaXJLWFluSlUybXdzdVhfTnF2bXh1cEZ4TXlWdmNIMjk5YUgzemFYbmJaWVE5THhXZDV4YjNzMmNFRnFYZUQ5dmJzUkpPSmZmcmNfQ21MRTg5c0g5VFZpOXlnRGltdGlZMHRIYms1X2l6RjFNaW9RQmVKajJMQ2EzRTRfVjZNX2xpYk5BSHg2bEMtdzZqRnROQTllaXBEYmpOdlQyN2x0X1BaczZLMV93dnhCLTg4ZDQ4RUNpZTBXZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeS1iNlRfTXVxNGwtRTBTV1pMUjBYYjNIX2NYZkNqdEZDM1k5aDVNdjhXYzNnYUplbUlweHF0WklTd0lkN1ZyZk1fck1VMC03ZW13dUhGYjBDX1pSUTV3UkJHYTlQTnlWam9XaG9iN0FIWG51dEZpNzlSQTNSQ1BoWDJ0N1dpZjRfQ0U4VnFNeEFHV3J5UjBkc3ZCMUZoYTY2bHc?oc=5",
      "source": "Google News"
     }
    ]
