@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "ee52e5450d68553d",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Football WR Set to Enter Transfer Portal | Yardbarker",
+   "url": "https://www.yardbarker.com/college_football/articles/michigan_football_wr_set_to_enter_transfer_portal/s1_16580_44673893",
+   "outlet": "yardbarker.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T05:32:47.871Z",
+   "sources": [
+    {
+     "outlet": "yardbarker.com",
+     "url": "https://www.yardbarker.com/college_football/articles/michigan_football_wr_set_to_enter_transfer_portal/s1_16580_44673893",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "88bc9218d54ea5bc",
    "type": "entered",
    "player": "Jason Eck",
@@ -18622,43 +18645,6 @@
     "jersey": "30",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4954455.png",
     "url": "https://www.espn.com/college-football/player/_/id/4954455/bryson-washington"
-   }
-  },
-  {
-   "key": "e23b1c016f0caf1a",
-   "type": "entered",
-   "player": "Devin Farrell",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "All-CAA Football QB Devin Farrell Plans To Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUJfVl9GMThxRU9tZ1RXaVM1QnI0UlBpNTRIVGprSFo3b01xYWM1Qk41b2Q1eHBPZXhJNXJrLVJ0QU9QdHlUWHdDVnJoSlR4Mi1zVjBQaW9udmJYNlRaNzVwd1g1bzAxMGd2SUNCeHg3cE1SZll0enlWMVFjMC1nZnMyelFTUjZhLUE4WndoalhfZTN0cm5UMnh1bWwwNVpmeFcxVk9QZDllSl8wamk4?oc=5",
-   "outlet": "FloFootball",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:59:00.000Z",
-   "first_seen_at": "2026-12-03T19:19:20.018Z",
-   "sources": [
-    {
-     "outlet": "FloFootball",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUJfVl9GMThxRU9tZ1RXaVM1QnI0UlBpNTRIVGprSFo3b01xYWM1Qk41b2Q1eHBPZXhJNXJrLVJ0QU9QdHlUWHdDVnJoSlR4Mi1zVjBQaW9udmJYNlRaNzVwd1g1bzAxMGd2SUNCeHg3cE1SZll0enlWMVFjMC1nZnMyelFTUjZhLUE4WndoalhfZTN0cm5UMnh1bWwwNVpmeFcxVk9QZDllSl8wamk4?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4715345",
-    "name": "Devin Farrell",
-    "team": "Rhode Island Rams",
-    "team_short": "Rhode Island",
-    "abbr": "URI",
-    "color": "#091f3f",
-    "alt": "#5ab3e8",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/227.png",
-    "pos": "QB",
-    "jersey": "7",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4715345.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4715345/devin-farrell"
    }
   }
  ]
