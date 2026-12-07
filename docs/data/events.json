@@ -1,12 +1,81 @@
 {
  "events": [
   {
+   "key": "c5ae10add70fc1cb",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2027 UConn Football Transfer Portal Tracker",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXdNU1dQT25pREtjOVU4bWFZU21JWFZ4alJQSkRPQnpQOUZsMVg1R1JKNGhfajVmVG5PUXdSV2RPenl2Mnk3aHg4RWZPbk9UOHprVmZxSHNVb1NyU2Nvc3R2RWFibUdxQVNYVnZVa2VGdVZFNHBENXNVVmVVRjZYbDlkZ25UQklTcWh4RUJ5Wkoydw?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T13:15:23.000Z",
+   "first_seen_at": "2026-12-07T16:13:18.209Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXdNU1dQT25pREtjOVU4bWFZU21JWFZ4alJQSkRPQnpQOUZsMVg1R1JKNGhfajVmVG5PUXdSV2RPenl2Mnk3aHg4RWZPbk9UOHprVmZxSHNVb1NyU2Nvc3R2RWFibUdxQVNYVnZVa2VGdVZFNHBENXNVVmVVRjZYbDlkZ25UQklTcWh4RUJ5Wkoydw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c9309ed0fc3ad08c",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kiffin Says LSU Has Work to Do in Portal",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmZQU19VTDRrUkIzU2t1aVNGc2oxeXp5bThNZkt2NDgybnN6NGVkaEt6OEJpYWhZekZtdXNXVTJpcEF0NVNBelY0VlVkNnZtclAwbUE2NXdEc2RUWExEOGFwXzNqR3AwakZ0MlYzbWZGRXFRNTByWVJyZGZHaU9NWUdYU1kyNm56aDlEMHVkUXQ5ZEZKM0JCQVZR?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T02:44:00.000Z",
+   "first_seen_at": "2026-12-07T16:13:18.209Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmZQU19VTDRrUkIzU2t1aVNGc2oxeXp5bThNZkt2NDgybnN6NGVkaEt6OEJpYWhZekZtdXNXVTJpcEF0NVNBelY0VlVkNnZtclAwbUE2NXdEc2RUWExEOGFwXzNqR3AwakZ0MlYzbWZGRXFRNTByWVJyZGZHaU9NWUdYU1kyNm56aDlEMHVkUXQ5ZEZKM0JCQVZR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "99fc920963f55a58",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan hit with another transfer blow following Kyle Whittingham firing",
+   "url": "https://www.newsweek.com/sports/ncaa/michigan-hit-with-another-transfer-blow-following-kyle-whittingham-firing-12800254",
+   "outlet": "newsweek.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T16:13:18.209Z",
+   "sources": [
+    {
+     "outlet": "newsweek.com",
+     "url": "https://www.newsweek.com/sports/ncaa/michigan-hit-with-another-transfer-blow-following-kyle-whittingham-firing-12800254",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "acca9b28492511c0",
    "type": "committed",
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan State DB, Former WVU Commit Leaving for Transfer Portal",
    "url": "https://heavy.com/sports/college-football/michigan-state-spartans-college-football/michigan-state-db-former-wvu-commit-leaving-for-transfer-portal/",
    "outlet": "heavy.com",
@@ -20,6 +89,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/michigan-state-spartans-college-football/michigan-state-db-former-wvu-commit-leaving-for-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPblBxb3BfTjQ0Z1pmT2hJQzhCa1otalpoZzdLS3lsQlUtWmo3NzNwREV3NzBoQkx2bDhWeGZMTVYzVzVTaW9zY2o2WVJZZS1lcktBSzdIdmt4aHhnTXBOMi1EUm4wLTVsZXJiT0V5ZkJRVy1FTzI4MG9uMHJNUTIxdlNzVGVvQnhYTm9DZ1pRbFZKeFdMVmxaR2llOXBmTExFN0VNTzFqYndLc291clE2Ty1obzNPeDhUWG4yX2h1NEZncS1SYzIzZ0NmUk5DeDR3R2NlbjZidFJoaE1LVG1RXw?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -2283,6 +2357,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOWYtOEp5bEs4enl0NnliLWI4RzdZMVFZNzdKVkhrS0ZIdm5rTG1VQWc0dzRMcDdKdHJvS2FoU2hBdVlxZWZXY09GS3ZXYXJDbzd6TkZ0emlJN3l5OE01MWU3ZXVlV0xadXJSWld5N2UwUEdWa19abVhxZ1RlN0MtSGFCZTVzbjNZRThxVHdIY0l5dVFUUmxlQ0h3SU41eUx0cmRwcnpkMzZzb3RYNG80NHc1OGVYNktMYThtNjJPVnE3ZjBKNFlmTkVvQmk3VUNVODJwcGRJejdBcHRrVGR0ZnNB?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNjFBTlVkMlRvYUtQTVJwY1llcFlSWEFQd1lFa05UaHlNTVNyZnFoRjloOHNyd2hJal9CNXlYWWFXTzJWYUY1aTdwZVFEQmpCRWJ5SDRFRHFDdFd6ZDRmU0twUGJKSnl1QUkxVnhJQ2daNkJIVU9nNnVPbDBaTDZkckxjdXVhaWlhVy15SDNBcFRNM2MwZ2wzQ1YxUEJWa1lKb2ZoNlMwdVJicHhsYi14REdCQ2lXa2FRSmZEa2pncEs1THdNbmdRZWVQTkprY3pxOTBqVGpvSWtSS2t1S0hhbXRR?oc=5",
      "source": "Google News"
     }
    ]
@@ -18400,80 +18479,6 @@
     {
      "outlet": "Wisevoter",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWWhRN3lwUWtXVFcxU2t6YmhPLWVZY0R3WjFuQk5NeUlhR0JjQ1NWZ3JPcGY3QXpoenRLZUZWaWtiYy1EX2RyR0VsakZsT0ttb2RKN3JUTVJVSGk1OFlwNE5KUy1UWVlXQXJnM1cxUHBtZnNSeW9fdTRtbnNkN184Nm1UUmtQbjA5d1l6THdDakRBSXZIRkdka0dYblE3akx0U0s4?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "1706eb9d4c507737",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Who could be Alabama’s next commitment? 5 names to watch",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWNxYzZLem45cThONGV5UzRMNTUxODF3RW5JaU5VNml6QUgybkZLNTBXcG9sdmpJcE9BcWpBVXBCMjlhdTFfV0RVdlpteC1TVzI4aVZUcTRmM2JJSWk1bGRGeHIxSWdFOUViNzdNZlpyNFRuRVpRM0U5eHBvS2dBT0JyR1FuQzU4T0xxbm5scEl5MGFwaFkxWThSTzJENjd6RTMwYUdZRGtZYWFKTWVSMWdoT1dLMVVxVEhB?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T13:43:47.000Z",
-   "first_seen_at": "2026-12-04T02:19:36.769Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWNxYzZLem45cThONGV5UzRMNTUxODF3RW5JaU5VNml6QUgybkZLNTBXcG9sdmpJcE9BcWpBVXBCMjlhdTFfV0RVdlpteC1TVzI4aVZUcTRmM2JJSWk1bGRGeHIxSWdFOUViNzdNZlpyNFRuRVpRM0U5eHBvS2dBT0JyR1FuQzU4T0xxbm5scEl5MGFwaFkxWThSTzJENjd6RTMwYUdZRGtZYWFKTWVSMWdoT1dLMVVxVEhB?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "fad1b127ca2eaf78",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Purdue Football Transfer Portal Tracker: Who’s Leaving, Who’s Returning, Who’s Coming",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDJocEVTSzZjQWxzdHd6N0NKaDU4OEZDWlZHYndsaDVNOWw4X1AzTDUzY2QzRWZOX0JTTHMyYXNBSGV1TmlDd18xeDVpeHZLaXFtdkY5ci1kTGhqR0xIcTREa2NPOFNnTnlvSDlfbHFYZHZxbVRZN28wX181Z0szMzN5Yk9WVXU5UUd4YlZERDhyQXh2RXUtQldVaktmWDk0RGZZdkxOREM?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T01:29:00.000Z",
-   "first_seen_at": "2026-12-04T01:59:37.113Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDJocEVTSzZjQWxzdHd6N0NKaDU4OEZDWlZHYndsaDVNOWw4X1AzTDUzY2QzRWZOX0JTTHMyYXNBSGV1TmlDd18xeDVpeHZLaXFtdkY5ci1kTGhqR0xIcTREa2NPOFNnTnlvSDlfbHFYZHZxbVRZN28wX181Z0szMzN5Yk9WVXU5UUd4YlZERDhyQXh2RXUtQldVaktmWDk0RGZZdkxOREM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Hammer and Rails",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWkNlTFpwYmZJQ0hSZ2tzV0wwVUxNcWgwRF91YmZCZndVdkx1OEl2SXZhX21yQkpsRGZPRXBMZGJjWlBRT1dpNVhwTW9xWlpBM2w1dDdVeEMxcDN6Q1JXMmpabHZkWFZreHEtS0d2Z0Jodm1qYXRXcWZvMERERlFCTjZrYUlXT05kZ3ZXbVhMX0FLLURtZ0NQaFl1dXgwZW9fZ3JTZXBPNU9naUdEVElKdHJHUWhZN0JISmMzZG1DcndybHB5ay1BS2RvV2Q?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a450dfc248d15374",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Volleyball: Navarrete, Kauffman plan to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0k1Z2c2dEFSR2FxYnRPU29QT0ZERndrR01DM3lHSGl4cVU0UU9HaGw2bk1yTkZKeUVtUXJpc25LV1lPc3g1ZVlGTzNjX0NYRmhieWpsMmZNeHlYamM5VkxBd1ZaV2VYM1hyc3ZFZEhZem9Rd0dQRFlHbXR3WjVNU1hfdWtQeHpLaWZlVmIxOHFXTkMxaTVZTFVGd0ZLaVNXN2xjVHlNcmlBSzZP?oc=5",
-   "outlet": "The Daily Northwestern",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T01:11:39.000Z",
-   "first_seen_at": "2026-12-04T01:39:37.035Z",
-   "sources": [
-    {
-     "outlet": "The Daily Northwestern",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0k1Z2c2dEFSR2FxYnRPU29QT0ZERndrR01DM3lHSGl4cVU0UU9HaGw2bk1yTkZKeUVtUXJpc25LV1lPc3g1ZVlGTzNjX0NYRmhieWpsMmZNeHlYamM5VkxBd1ZaV2VYM1hyc3ZFZEhZem9Rd0dQRFlHbXR3WjVNU1hfdWtQeHpLaWZlVmIxOHFXTkMxaTVZTFVGd0ZLaVNXN2xjVHlNcmlBSzZP?oc=5",
      "source": "Google News"
     }
    ]
