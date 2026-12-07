@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "786fd44519a8c8ad",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Memphis Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aZ1ctQ1FudVhNM3c0NE5OY05rWlRkbWZjbmpfeWpZSkxBXzVfZVFkM2NnUnpCeHl5eFJLUTFJemZqVTFXeVcyX3Q0X2FiNkxidVduV0FvUktGVzJmM2xubWtPOFR5d1pIUHBTV2d3U3RkV2ZOX1IwN0lRV0c?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T04:28:08.000Z",
+   "first_seen_at": "2026-12-07T10:23:04.006Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aZ1ctQ1FudVhNM3c0NE5OY05rWlRkbWZjbmpfeWpZSkxBXzVfZVFkM2NnUnpCeHl5eFJLUTFJemZqVTFXeVcyX3Q0X2FiNkxidVduV0FvUktGVzJmM2xubWtPOFR5d1pIUHBTV2d3U3RkV2ZOX1IwN0lRV0c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "9fc434a6611ffbe4",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "GigEm247 Texas A&M Transfer Portal Tracker: 2026 Roster Departures and Additions",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRExVMm5ZX1ozeHI2NlN3WGRmUjRob1BiYm5TMlF0cU9OZ2lKNDlEcDBBajAwbWxmUVR1SmctRkZ0YWg1VlFkNjYwbGN3OXRlUW11ckN2Wk4xa1YzQXM2M3h4clVFYkFvZEc4dU9nd1RXSU96bHQyOGFndUk3LXdhME0zckxWNWEyVjlkTFNjRFVMTXZPaHR0SXFsX3RuZGNGQ0lfZnlON05sNExraGhmRkJ2alFsMUcyWFlpV1BtYmY?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T17:41:00.000Z",
+   "first_seen_at": "2026-12-07T10:23:04.006Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRExVMm5ZX1ozeHI2NlN3WGRmUjRob1BiYm5TMlF0cU9OZ2lKNDlEcDBBajAwbWxmUVR1SmctRkZ0YWg1VlFkNjYwbGN3OXRlUW11ckN2Wk4xa1YzQXM2M3h4clVFYkFvZEc4dU9nd1RXSU96bHQyOGFndUk3LXdhME0zckxWNWEyVjlkTFNjRFVMTXZPaHR0SXFsX3RuZGNGQ0lfZnlON05sNExraGhmRkJ2alFsMUcyWFlpV1BtYmY?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "c47d8b25f6913de6",
    "type": "news",
    "player": "Selection Sunday",
@@ -18456,86 +18502,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "6bb10cdb95a82b93",
-   "type": "entered",
-   "player": "Bryon Washington",
-   "position": "OL",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Syracuse OL Bryon Washington reportedly plans to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkZ1NTNnWEFFS1JkQlFiME9lREhCaF9nQVBEYUZGZ2Z2cmdIaW5oRTBpZ2txOW5MdkYtQXdJWjVNMFcweUM2RHlzMG5WYlZzQlJhZ0ZIYmhTRTQ1dFhKY1dhUVhfUDRmY0dKQzNqTTRYa1BWekd2dnVrWXRPcEVHdjRQbURhY3FGbjYw?oc=5",
-   "outlet": "The Daily Orange",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T20:20:47.000Z",
-   "first_seen_at": "2026-12-03T20:49:20.271Z",
-   "sources": [
-    {
-     "outlet": "The Daily Orange",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkZ1NTNnWEFFS1JkQlFiME9lREhCaF9nQVBEYUZGZ2Z2cmdIaW5oRTBpZ2txOW5MdkYtQXdJWjVNMFcweUM2RHlzMG5WYlZzQlJhZ0ZIYmhTRTQ1dFhKY1dhUVhfUDRmY0dKQzNqTTRYa1BWekd2dnVrWXRPcEVHdjRQbURhY3FGbjYw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "6e1f9f822da8efe8",
-   "type": "entered",
-   "player": "Martel Hight",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Vanderbilt DB/WR Martel Hight plans to enter NCAA Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1d0Q3A0VG9zRzJlVDFsOTltN0EwZ1haVzhHclg1S1NUWldHaHM1bUJVX050VEVVc1dySnRFTEo4MWpmMzVCbWZjS1g1QU02X01ERHpQRk81OU9oeXpTNnFpLWk2UG1XdzBERjlzSXBGd3k1SGJkM1NDWG1QcUdMQXoyMEFwWU8zVnc2Vko3aW1nZmpEc1E?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T20:01:38.000Z",
-   "first_seen_at": "2026-12-03T20:29:20.247Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1d0Q3A0VG9zRzJlVDFsOTltN0EwZ1haVzhHclg1S1NUWldHaHM1bUJVX050VEVVc1dySnRFTEo4MWpmMzVCbWZjS1g1QU02X01ERHpQRk81OU9oeXpTNnFpLWk2UG1XdzBERjlzSXBGd3k1SGJkM1NDWG1QcUdMQXoyMEFwWU8zVnc2Vko3aW1nZmpEc1E?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaWlUeDBtTVBYeXZBeWhjN3BBSkJUZ2FQbDFXWWlNcS1zdHBfeFRYaWNVMXNHakU0MnpCN1hCQ0dDN0N5M1JDbHlxZ1FlVVhrTTZGQUdVdGIyVVdobXhKZFhPME1Ud3R2QnlHOXgyMUNHUXlYbWF5ZHNpWkNWd21XYnFMdk9CdEhRNnNRZDBIa1JFbjlXQ0NmU2F5cnFtR0tLUnVaaHVDZFZQTzlQSDJF?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMEJ3MzZ1V216ODdCbUlXY3dDQjN3RVVRa3R3X2FlRzRaSlY2TmtRb3UtaEI5Vm9VVzlzUU9rNlFtcUtaOTNDb1BYZnBYOW9zZnZIdkpfNGY4Y3o3M0VEaUdPZHZyektwNGFMcmRfMXJjQmhNOW9JNTdFbkIyTE9IV2NlcTNnNlAzWmJ5T1FrVmI1R3Q0RDJ0a1FFTQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcjg4UkFtWnBrY0NCZGNHeTluUmdJcWtKeWE5WUJwWjFmbVhFMkRuR0JZSDdMa0dlSmRVcUVVOWwtZHdCaW9wWWFySWl2OW9xRGZVN1F4S0gybkI5REJjbWtEZDd3cVNIM3hUNGVFRm05QU01ZUhMVEtWX25od3pDVm1PcmRzS2QxN2poZ3FjNjlPZjBSSktXY1VVTTl6Y2FicTN3?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVDVtamdnWkdoYk5sQ3pobU14VmNUMWpsZEQwam02b2d3Rk9oZlRDdGR3SGtPVlExd1VYMjdPenA4RUVfdVBHeWZsNTI0TWNfS1ZHZ09jRWFkRm1ZUUtoWjBnbFRFYmFKYjVvX3lxdklmUXNFdzRnLUJNcksxcTJJbW90eXdzLVUxSTVsUTlvcUhXRlI5Y3UwM1A2SDlUbGxmNGJj?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4870744",
-    "name": "Martel Hight",
-    "team": "Vanderbilt Commodores",
-    "team_short": "Vanderbilt",
-    "abbr": "VAN",
-    "color": "#000000",
-    "alt": "#cfae70",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-    "pos": "CB",
-    "jersey": "4",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870744.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4870744/martel-hight"
-   }
   }
  ]
 }
