@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "8dacbb8f712688d8",
+   "type": "news",
+   "player": "Bowling Rolls",
+   "position": "CB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Bowling Rolls an Unofficial Club-Record 1,037 at the Big Ten Championships",
+   "url": "https://www.onthebanks.com/rutgers-scarlet-knights-sports/59220/bowling-rolls-an-unofficial-club-record-1037-at-the-big-ten-championships",
+   "outlet": "onthebanks.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T17:23:17.333Z",
+   "sources": [
+    {
+     "outlet": "onthebanks.com",
+     "url": "https://www.onthebanks.com/rutgers-scarlet-knights-sports/59220/bowling-rolls-an-unofficial-club-record-1037-at-the-big-ten-championships",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "77ec7cb007a682da",
+   "type": "entered",
+   "player": "All-America DB",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "All-America DB, Unanimous DPOY Leaving Yale for Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/all-america-unanimous-dpoy-leaving-yale-for-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T17:23:17.333Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/all-america-unanimous-dpoy-leaving-yale-for-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "3d1aa63de13e2723",
    "type": "news",
    "player": "Corner Recruiting Show",
@@ -18470,76 +18516,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "0f0cf091c6c9d06c",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former 4-star Syracuse football recruit plans to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaGZ3UFdNajYyNExoYWFOTXJ6NWp6YW9NUWlSOHBHd3BUVEdIb0VMTnYtY1lNQ2NYT011bDVQU3NHQVdZYTV1R2EzbzdsSVUzSTIxZnJaZlB2NjFia1M3LWV3WXdZRFpkZmZIZ1NiNGdPUkpLYklmRnJOYTBUUEdEclhMT0xPcDVNWWRXS3BMQzNoWU1KUFB3TENZbjZ4SGRSbmZpdWdUR05DSjV5YXNOX2FtMk9NVnVXdnlHenU3NFo?oc=5",
-   "outlet": "Syracuse.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T04:05:00.000Z",
-   "first_seen_at": "2026-12-04T04:39:54.837Z",
-   "sources": [
-    {
-     "outlet": "Syracuse.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaGZ3UFdNajYyNExoYWFOTXJ6NWp6YW9NUWlSOHBHd3BUVEdIb0VMTnYtY1lNQ2NYT011bDVQU3NHQVdZYTV1R2EzbzdsSVUzSTIxZnJaZlB2NjFia1M3LWV3WXdZRFpkZmZIZ1NiNGdPUkpLYklmRnJOYTBUUEdEclhMT0xPcDVNWWRXS3BMQzNoWU1KUFB3TENZbjZ4SGRSbmZpdWdUR05DSjV5YXNOX2FtMk9NVnVXdnlHenU3NFo?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "dd764576acdbe0d4",
-   "type": "committed",
-   "player": "Jordan Hicks",
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Blue-chip CB Jordan Hicks names top five schools, plans early commitment",
-   "url": "https://247sports.com/mlb/twins/Article/cb-jordan-hicks-top-five-schools-early-commitment-293811607/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T04:29:54.843Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/mlb/twins/Article/cb-jordan-hicks-top-five-schools-early-commitment-293811607/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/mount-st-marys/article/cb-jordan-hicks-top-five-schools-early-commitment-293811607/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/article/cb-jordan-hicks-top-five-schools-early-commitment-293811607/",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5446890",
-    "name": "Jordan Hicks",
-    "team": "Virginia State Trojans",
-    "team_short": "Virginia St",
-    "abbr": "VSU",
-    "color": "#000000",
-    "alt": null,
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/330.png",
-    "pos": "LB",
-    "jersey": "19",
-    "headshot": null,
-    "url": "https://www.espn.com/college-football/player/_/id/5446890/jordan-hicks"
-   }
   }
  ]
 }
