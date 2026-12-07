@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "8ec461b4b6b79cb7",
+   "type": "news",
+   "player": "Deuce Bailey",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Coastal Carolina QB Deuce Bailey Makes Transfer Decision",
+   "url": "https://heavy.com/sports/college-football/coastal-carolina-qb-deuce-bailey-makes-transfer-decision/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T19:03:31.573Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/coastal-carolina-qb-deuce-bailey-makes-transfer-decision/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5296439",
+    "name": "Deuce Bailey",
+    "team": "Coastal Carolina Chanticleers",
+    "team_short": "Coastal",
+    "abbr": "CCU",
+    "color": "#006f71",
+    "alt": "#a27752",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+    "pos": "QB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296439.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5296439/deuce-bailey"
+   }
+  },
+  {
    "key": "f554b21cd8344d47",
    "type": "entered",
    "player": null,
@@ -18477,29 +18514,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbmNlTUhzZnlDQjhyZTZYTlZ4QmhELXBKaHhPaXpfNS0tcTB6VVphRy0yN0ZWV25VOFZabFFtVkRFdHowOE5ZZ21HSlhwRnozX0E0Z25GRVBRSEM3OHNxbk5uSlV0c0dfa3NybmJmaDZTYlB5d1dZNTJPdmFVMi1RckNRTDUwNk1Xam5yNEpKM0F5akRjUXNPNkp0UG5yYUpEYm5NWHdhbGlrWUdIWVJqSFZUMFNSLUtDclhYbzR2OENza2tSeGdMUjNhQzdNSmRhUXdPVU9KV09FaWxUSjlEMzlYaE52S0p1MDJ3?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bf57c03de6569f4f",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Illinois State football offseason updates: Corona returns, Dubose and Lord enter portal",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcEo5ZkZGNlo5ZkdIQ05oUS05cWJNN2V2aDZnQVV5QUpPZGxROElzNUlWRHRybllUQ0R3c0ZXbkNaMWNLWThueENGeGVRazVld0diOWo2enBkSy1DSFcyRmJTSV9EZWZaaXIwQ0xxbzFwc05TcFZrNERqSk5uUFZmaFpxYkp0ZmtHaHY0TEs2a3VmbFNfdmx3QVhFRGMtVXdMOU1aUkZrcW9tMjUwWG9XOGF0VVlBbFhjc1UxNG1zRTY5TThIR0VqRGUwSWdpRzJTb0duWGU4NjlCUEdaelBkeXVvT01ocmNSZ2txdWFFT3NFTjZsZmlDc25yWW9RY192TFE?oc=5",
-   "outlet": "The Vidette",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T04:19:12.000Z",
-   "first_seen_at": "2026-12-04T09:10:14.268Z",
-   "sources": [
-    {
-     "outlet": "The Vidette",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcEo5ZkZGNlo5ZkdIQ05oUS05cWJNN2V2aDZnQVV5QUpPZGxROElzNUlWRHRybllUQ0R3c0ZXbkNaMWNLWThueENGeGVRazVld0diOWo2enBkSy1DSFcyRmJTSV9EZWZaaXIwQ0xxbzFwc05TcFZrNERqSk5uUFZmaFpxYkp0ZmtHaHY0TEs2a3VmbFNfdmx3QVhFRGMtVXdMOU1aUkZrcW9tMjUwWG9XOGF0VVlBbFhjc1UxNG1zRTY5TThIR0VqRGUwSWdpRzJTb0duWGU4NjlCUEdaelBkeXVvT01ocmNSZ2txdWFFT3NFTjZsZmlDc25yWW9RY192TFE?oc=5",
      "source": "Google News"
     }
    ]
