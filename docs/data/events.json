@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "9f6cd64466a4574a",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers football offseason tracker 2026: Which players are staying, going?",
+   "url": "https://sports.yahoo.com/college-football/articles/rutgers-football-offseason-tracker-2026-111219450.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T12:43:16.536Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/rutgers-football-offseason-tracker-2026-111219450.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "c24207f913adb029",
+   "type": "visiting",
+   "player": "Cedar Intern",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Cedar Intern – Career Resources and Exploration | Rutgers University – Newark",
+   "url": "https://careers.newark.rutgers.edu/jobs/family-service-of-rhode-island-cedar-intern-2/",
+   "outlet": "careers.newark.rutgers.edu",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T12:43:16.536Z",
+   "sources": [
+    {
+     "outlet": "careers.newark.rutgers.edu",
+     "url": "https://careers.newark.rutgers.edu/jobs/family-service-of-rhode-island-cedar-intern-2/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "3c7762cd926faf90",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kentucky earns first commitment from NCAA Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYm0xcF9BaHNTb1JZTkp6YS1CSFZINHRQa2Iyd3FsLTN1cXg3LThab1htX3Z4ZFg3S0Y2X01CRWo1aW84Y0tvUGRmUk9vSHdGTmJLTXJHMlhCTWdQUmVGeWRLa3FqU2tVc055VXo2MjBNSTNiUkRWanFIcFRFUzZUYWp6YU5EaEhleFJxamFqaVR0N29tUE50S05QRThKZzdEb2xQM2xuaXJKY2JPYlRkT0FQSXZYdTNlcmU2TG9pQXlvTUpZMVA5TDBMQkM?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T23:51:15.000Z",
+   "first_seen_at": "2026-12-07T12:43:16.536Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYm0xcF9BaHNTb1JZTkp6YS1CSFZINHRQa2Iyd3FsLTN1cXg3LThab1htX3Z4ZFg3S0Y2X01CRWo1aW84Y0tvUGRmUk9vSHdGTmJLTXJHMlhCTWdQUmVGeWRLa3FqU2tVc055VXo2MjBNSTNiUkRWanFIcFRFUzZUYWp6YU5EaEhleFJxamFqaVR0N29tUE50S05QRThKZzdEb2xQM2xuaXJKY2JPYlRkT0FQSXZYdTNlcmU2TG9pQXlvTUpZMVA5TDBMQkM?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "ccc39b3140881d0a",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida International Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaU1SRVAyeFVEYURsM0pQdmczekNqYm0yWDFOM0VSZWVwaVFSX0Eyeks3TXgybDdUU3Fmd3FuZWtKQ1U1U0x6Q0FUY2lpMmx4TTRBblg3UGQ5RnlZcVdzMnJOYVVkbEF1cXlpd0JVbUR0QXFmZzdrVjNqcl9RTXVkTVJ3QWRvd1oxREhaN3JSbw?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T06:33:34.000Z",
+   "first_seen_at": "2026-12-07T12:43:16.536Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaU1SRVAyeFVEYURsM0pQdmczekNqYm0yWDFOM0VSZWVwaVFSX0Eyeks3TXgybDdUU3Fmd3FuZWtKQ1U1U0x6Q0FUY2lpMmx4TTRBblg3UGQ5RnlZcVdzMnJOYVVkbEF1cXlpd0JVbUR0QXFmZzdrVjNqcl9RTXVkTVJ3QWRvd1oxREhaN3JSbw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "1f9be1b9cf190910",
    "type": "news",
    "player": "Power Rankings",
@@ -18408,118 +18500,6 @@
      "outlet": "NerdWallet",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLXc4R0tHOE1yZXRPcHZYak45UUlYLUlqcDJRUFF2SC00TEZIRVN4TDFSZklwdW1SR3BIWTh4TVJwWXBGaUZqVGlFQWRtbEpNRW9qbHRWTlcyVWdxYWZkdWxjU1RZd3ZKOGtDX3pJd1dKMF8ydG80eXdvWUVyaU5qOFNmYXBpbnBidWFfSnNlTE95QQ?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d5c08e2a124395fe",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Vanderbilt football transfer portal tracker for 2026-27",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkkwTVZobVhUNWJzeHM3SzFIYnRabEphM3RndWNvOUpQa1ZGTVEwYndoN0tRb3N2bnZSR3kyN0E2dTNOWEdyVTVrT2dxdzg2RnhOcy05dGxqaWt2cE9sME9nd2hlQmpDQVpjWks0eGVDWmN6VmhUOVR6Sm1IS0ExY3FDTTNWc3lJeHRNMmpoMXFwYnNkZ0Jud1BZU0lLcWgxb2NySEt0MkZPekJJaFE?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T20:52:08.000Z",
-   "first_seen_at": "2026-12-03T21:39:36.791Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkkwTVZobVhUNWJzeHM3SzFIYnRabEphM3RndWNvOUpQa1ZGTVEwYndoN0tRb3N2bnZSR3kyN0E2dTNOWEdyVTVrT2dxdzg2RnhOcy05dGxqaWt2cE9sME9nd2hlQmpDQVpjWks0eGVDWmN6VmhUOVR6Sm1IS0ExY3FDTTNWc3lJeHRNMmpoMXFwYnNkZ0Jud1BZU0lLcWgxb2NySEt0MkZPekJJaFE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGN5bTBERGRQZ1pKSUhBWTJ3cDNoWDZ2MjJKa1dsbGUzdmVDYm1hOVpqdUFYOXNtWHdRRmZGMkZLUjFzM2J5UXdMNVBWbVpubF9xYnh3bnNfT3l6TzVIeGZ5ckt2cFl0WnVDazcwd0gwUEpMQUc2VjM4cmI4aF8tQUR6emtRblRRWDh3NDJlekI1Wk9UN1hUZk5SMjl2cmJQM2JWUnBUUjgyYmxqZXc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "The Tennessean",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRGU5eGs5SkV4ZXJiWGI5dEFOcU80YU9EY1Z4VGozLXY0TWF3QWdSNlhkZ29MUW43aTZtNmI5aDAxVkkyNHRhNHA1Z1p0eDg2TEwxdFZLbGRxajNfOGgzLVo2N0dibngxSUE4S05VNk5PLXhSanU0TXFGRHFES0JObldQcHZ5cThsTzBCVnZ3WXpyOWN0WTFHSVJjTVRnWi1rQUg3RHNMSXRFSlVQSnk3Wml3aEI1Z0VBTDJia1p2eExnZTdOeVgtZVdfRzRxc1VLZzNkLVpSLXVCbFk?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a9b65b4908c48628",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Son of 7-Time NFL Pro Bowler Enters Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVndreXBLRGNhQjlSeDM2Q2tja2cweExVQU5QbWo2R2lnNDZ1V3REWlV1MWFDXzRneW01OU11QV85cXY2end0ZUkxSHZrcWptd1p5dU1PYVVhby0tb2xjVW5rRTV0SEFEZ29CaFQyeUZkU3V4LVFEMTBEVU1wZU5oajRLdXdlb204V1B2Y2VOVGVyTURqLUtleklR?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:21:29.000Z",
-   "first_seen_at": "2026-12-03T21:39:36.791Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVndreXBLRGNhQjlSeDM2Q2tja2cweExVQU5QbWo2R2lnNDZ1V3REWlV1MWFDXzRneW01OU11QV85cXY2end0ZUkxSHZrcWptd1p5dU1PYVVhby0tb2xjVW5rRTV0SEFEZ29CaFQyeUZkU3V4LVFEMTBEVU1wZU5oajRLdXdlb204V1B2Y2VOVGVyTURqLUtleklR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a43a52dc6bcac206",
-   "type": "committed",
-   "player": "Spartan Tailgate Signing",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Spartan Tailgate Signing Day War Room: Michigan State enters signing day with 16 commits",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXo3X2RmSGxfRkxvZnlpN21KNGFXVDdSWnJJUHZ4X3lhVmppdjdiQkY2QzhJSUhKM0RxMW1iTDJxMFVDOF80Zy1sTXdzM1M2OFJxRFExWTRtRERRbWFYNTRwTG1vd1pKU1lsbWtuX1RMOE1sXzJTandTNXVQYXJXd0hjQ1VWQnF6OC1BS2lhMFpkUGo2aWZZcU96UTRaT3drOXdqNmduSFhZRFR3dmZVbQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T10:04:00.000Z",
-   "first_seen_at": "2026-12-03T21:39:36.791Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXo3X2RmSGxfRkxvZnlpN21KNGFXVDdSWnJJUHZ4X3lhVmppdjdiQkY2QzhJSUhKM0RxMW1iTDJxMFVDOF80Zy1sTXdzM1M2OFJxRFExWTRtRERRbWFYNTRwTG1vd1pKU1lsbWtuX1RMOE1sXzJTandTNXVQYXJXd0hjQ1VWQnF6OC1BS2lhMFpkUGo2aWZZcU96UTRaT3drOXdqNmduSFhZRFR3dmZVbQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "110a8d7a4b11716e",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Big Ten recruiting class rankings after signing day 2027",
-   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93064216007?channel=med415",
-   "outlet": "rmb.reuters.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T21:29:36.533Z",
-   "sources": [
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93064216007?channel=med415",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "newsobserver.com",
-     "url": "https://www.newsobserver.com/sports/article318383602.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "bradenton.com",
-     "url": "https://www.bradenton.com/sports/article318383602.html",
-     "source": "Perplexity Search"
     }
    ]
   }
