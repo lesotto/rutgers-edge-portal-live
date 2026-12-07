@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "1f9be1b9cf190910",
+   "type": "news",
+   "player": "Power Rankings",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Illini & The Transfer Portal: “Ex-Girlfriend” Power Rankings",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQVXhJWWtGbXpOR2xjdzVPb0NBRWp1clpjOU9QMGNsLXBQNnpjNlA3eHJPaHFmbzZRbl91MmNrYmF5eEJXUS11cWgxNm43RkE1NXdpWU92eWdZQl9IanEwcXd1M2huOG1MRGxkdExkYkhicFF3ZkY0ZjlacWR6Mm10YVNCbWU2bDYwelcweGpybEwxX1ZSbk5DMFRqRC1nYmhKN0NGTDdHLTNmd1Q4c19rUkFuVGRIZ1Fob1FQdDk5a1EtckNGOXUyZC1PYnpNMU5maVM2MUItSU5HSXZhV0pEWGZHYmpmU2lQUnNmMWdlRFdkOGFyLXRIVE0zcFJaLVNZc2Q2anM2b3dIZ0lSSm1V?oc=5",
+   "outlet": "The Champaign Room",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T10:00:00.000Z",
+   "first_seen_at": "2026-12-07T12:03:03.650Z",
+   "sources": [
+    {
+     "outlet": "The Champaign Room",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQVXhJWWtGbXpOR2xjdzVPb0NBRWp1clpjOU9QMGNsLXBQNnpjNlA3eHJPaHFmbzZRbl91MmNrYmF5eEJXUS11cWgxNm43RkE1NXdpWU92eWdZQl9IanEwcXd1M2huOG1MRGxkdExkYkhicFF3ZkY0ZjlacWR6Mm10YVNCbWU2bDYwelcweGpybEwxX1ZSbk5DMFRqRC1nYmhKN0NGTDdHLTNmd1Q4c19rUkFuVGRIZ1Fob1FQdDk5a1EtckNGOXUyZC1PYnpNMU5maVM2MUItSU5HSXZhV0pEWGZHYmpmU2lQUnNmMWdlRFdkOGFyLXRIVE0zcFJaLVNZc2Q2anM2b3dIZ0lSSm1V?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "27e4f54d5116f08b",
    "type": "entered",
    "player": null,
@@ -18497,29 +18520,6 @@
      "outlet": "bradenton.com",
      "url": "https://www.bradenton.com/sports/article318383602.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "d0a9a96e291aef4b",
-   "type": "committed",
-   "player": "Lincoln Fa'alafi",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "BREAKING: Notre Dame Lands a Commitment from Top 10 Player, No. 1-Ranked 2028 OT Lincoln Fa'alafi",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOVEzV3dRc1hnaHdHeGZ4NHkydm9JUVY0VHF1NDVDd3hndVN1b280U2ZZOVZEQWs2aEdOSjYzNHJVVDFJQnlScHI4SzVNSlBScnMtYl9xQktsM0xkTTREOWZzVWJMS3hEQjNEcENWbnBlTTJMS0VGaTFhMTRNdTBjd1htT1FGVW1aeTFlV2tKc0otVEdCS00ySlU5ZXRibXJmRml0cER2QzJvWl90aFdCbHFnTUJmWTk1a3dQdzVSR1czcENEUGpLVmhKb2ZYU1pBaWdBbGJNRFFoVmdkWXQ0TXRSakpFbkZE?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T15:52:10.000Z",
-   "first_seen_at": "2026-12-03T21:19:37.179Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOVEzV3dRc1hnaHdHeGZ4NHkydm9JUVY0VHF1NDVDd3hndVN1b280U2ZZOVZEQWs2aEdOSjYzNHJVVDFJQnlScHI4SzVNSlBScnMtYl9xQktsM0xkTTREOWZzVWJMS3hEQjNEcENWbnBlTTJMS0VGaTFhMTRNdTBjd1htT1FGVW1aeTFlV2tKc0otVEdCS00ySlU5ZXRibXJmRml0cER2QzJvWl90aFdCbHFnTUJmWTk1a3dQdzVSR1czcENEUGpLVmhKb2ZYU1pBaWdBbGJNRFFoVmdkWXQ0TXRSakpFbkZE?oc=5",
-     "source": "Google News"
     }
    ]
   }
