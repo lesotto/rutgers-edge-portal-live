@@ -1,12 +1,86 @@
 {
  "events": [
   {
+   "key": "342dfd9c69707ac9",
+   "type": "news",
+   "player": "Marcus Washington Jr",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse's Marcus Washington Jr. Plans Transfer Portal Entry",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYUVKVGpwOWhQOW91d05JM1hKNnlqVlZ4aXQ3WGlMY3lkbUNMT2pURFFPVENieEx0dUpSZkdSNG1IcGdHM19mNlpWMV84dUFyYy0teWNDbHRmaTdGeGloczZTdXl0ZnhBQzUtVWhfbHM0UFU4a0xQZ3VQYnB4ajNMUjlOcTZESkhmVjFVVy0tTDZXdnZW?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T01:15:00.000Z",
+   "first_seen_at": "2026-12-07T01:22:47.378Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYUVKVGpwOWhQOW91d05JM1hKNnlqVlZ4aXQ3WGlMY3lkbUNMT2pURFFPVENieEx0dUpSZkdSNG1IcGdHM19mNlpWMV84dUFyYy0teWNDbHRmaTdGeGloczZTdXl0ZnhBQzUtVWhfbHM0UFU4a0xQZ3VQYnB4ajNMUjlOcTZESkhmVjFVVy0tTDZXdnZW?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5081058",
+    "name": "Marcus Washington Jr.",
+    "team": "Syracuse Orange",
+    "team_short": "Syracuse",
+    "abbr": "SYR",
+    "color": "#000e54",
+    "alt": "#ff431b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+    "pos": "DB",
+    "jersey": "31",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5081058.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5081058/marcus-washington-jr"
+   }
+  },
+  {
+   "key": "932bc5ae0a5fa3a8",
+   "type": "entered",
+   "player": "Hardley Gilmore IV",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Kentucky Receiver Hardley Gilmore IV Enters Portal",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWXhJSC1rVDdSTVpiUjhEcm1LUDZjb0F1eWRleUZOZmxFbi1WNDJMY3BvMGtmSkpuSnVuV3JuUEJvSnpjMm84TXh0eTExNzUybFVrT1JRbVc5X21qWlFIcVZjZE11ZW9la0JVV3BPdDc4di1qcDJqaGMxOXdfUUh1aFJ3?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T01:14:00.000Z",
+   "first_seen_at": "2026-12-07T01:22:47.378Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWXhJSC1rVDdSTVpiUjhEcm1LUDZjb0F1eWRleUZOZmxFbi1WNDJMY3BvMGtmSkpuSnVuV3JuUEJvSnpjMm84TXh0eTExNzUybFVrT1JRbVc5X21qWlFIcVZjZE11ZW9la0JVV3BPdDc4di1qcDJqaGMxOXdfUUh1aFJ3?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141471",
+    "name": "Hardley Gilmore IV",
+    "team": "American International Yellow Jackets",
+    "team_short": "American Int'l",
+    "abbr": "AIC",
+    "color": "#000000",
+    "alt": null,
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2022.png",
+    "pos": "WR",
+    "jersey": "17",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141471.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141471/hardley-gilmore-iv"
+   }
+  },
+  {
    "key": "e1ef92f415f17174",
    "type": "entered",
    "player": "Hardley Gilmore",
    "position": "WR",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Former Kentucky wide receiver Hardley Gilmore is entering transfer portal again",
    "url": "https://www.on3.com/teams/kentucky-wildcats/news/hardley-gilmore-transfer-portal-kentucky-football/",
    "outlet": "on3.com",
@@ -20,6 +94,11 @@
      "outlet": "on3.com",
      "url": "https://www.on3.com/teams/kentucky-wildcats/news/hardley-gilmore-transfer-portal-kentucky-football/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWFVWlN5UkJpamFVci1zckNUODRyZURwaWp3aWtaU1ZSN0wxdUxFMEJOeGM4bm5tYWVSeDc0dWpyX3M3ZmFlYlRtUmVrZEtiZWtwQWxrU0JRVC00aVYybkNmemR1ci0yRWoxZ1FEdy03TnRyd0tmWDRJbXNsMEE1M3FKR2pINUQtaW5zVUk5b2NJdnJCQktVQjViSWY3TTND?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -6206,6 +6285,11 @@
      "outlet": "aggieswire.usatoday.com",
      "url": "https://aggieswire.usatoday.com/story/sports/college/aggies/football/2026/12/05/former-auburn-lb-xavier-atkins-will-enter-the-transfer-portal-texas-aggies-football/93097032007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Aggies Wire",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMl82LUtLaVFJM3d0S0RRWmp4VjYxNldla1lrLXVlY2pQMjV3bXZjWDlwSV9oYVhYdFJSajFTNjMwbE44MjV6WHlNeFNwTlFreTc4aUJsc25VMHMwcjBPd0Q1NGo0Q1RmNmpCc0lTdENNVFlhOThpWFNVTDFkWXJ0dEk3RE5xUFFMZFRPTEs2RWExOTRjQkFyTjVDaVd1UmtoT2VYYm10MW1uZGxoNkZ3OXNsSVFGZEZzTDZMUFZRZVVGSnhWZC1idkd1QndaaDBscXFuaE9GYWhjdkdwN2s0RGQxNTExRzdGemVwTTRvUlFRdng0RW9JNW9TQ0trUUtOS0Q4b19zSQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18599,71 +18683,6 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/college-football-rb-enters-transfer-180821197.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "dbebba3ddd6c6fa1",
-   "type": "entered",
-   "player": "Jeremiah Johnson",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WVU Edge Rusher Jeremiah Johnson Set to Enter the Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0R4TVVodXBVVEpSbk45RFNGcENfbjFnNENfTGlZZUpTeXFUeVQwLVBYXzFMVEh6RHIxanlBSU1FbkNNVFhEUFFicWdXekFXWmdIbXFST1VVSnlZMm1QZzRseVVmZ3p3bklpMFpsOUJXU1NkQVk0aUFPaUk5elpKZnRDdndFOW5oQ0FkUFh5Zi1iTHZBMnBmWWl6NDNlXzk3amZ4dnRpTnR4U2VxblJsR3ZkZmk?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T16:44:16.000Z",
-   "first_seen_at": "2026-12-03T18:29:20.239Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0R4TVVodXBVVEpSbk45RFNGcENfbjFnNENfTGlZZUpTeXFUeVQwLVBYXzFMVEh6RHIxanlBSU1FbkNNVFhEUFFicWdXekFXWmdIbXFST1VVSnlZMm1QZzRseVVmZ3p3bklpMFpsOUJXU1NkQVk0aUFPaUk5elpKZnRDdndFOW5oQ0FkUFh5Zi1iTHZBMnBmWWl6NDNlXzk3amZ4dnRpTnR4U2VxblJsR3ZkZmk?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/westvirginia/football/wvu-edge-rusher-jeremiah-johnson-set-to-enter-the-transfer-portal",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5384818",
-    "name": "Jeremiah Johnson",
-    "team": "West Virginia Mountaineers",
-    "team_short": "West Virginia",
-    "abbr": "WVU",
-    "color": "#eaaa00",
-    "alt": "#002855",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-    "pos": "LB",
-    "jersey": "10",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5384818.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5384818/jeremiah-johnson"
-   }
-  },
-  {
-   "key": "e33781c27930b345",
-   "type": "entered",
-   "player": "Black Insider",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Scarlet and Black Insider on X: \"BRING. CEDRIC. HOME.\" / X",
-   "url": "https://x.com/SBInsiderHQ/status/2128285690152833255",
-   "outlet": "x.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T18:29:20.239Z",
-   "sources": [
-    {
-     "outlet": "x.com",
-     "url": "https://x.com/SBInsiderHQ/status/2128285690152833255",
      "source": "Perplexity Search"
     }
    ]
