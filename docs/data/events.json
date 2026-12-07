@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "6d6da3f29c582616",
+   "type": "news",
+   "player": "Optimism Around FSU",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Optimism Around FSU Football is High in This Season of Giving",
+   "url": "https://sports.yahoo.com/college-football/articles/optimism-around-fsu-football-high-031016548.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T07:23:03.461Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/optimism-around-fsu-football-high-031016548.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "1ae005f88e515b43",
    "type": "news",
    "player": null,
@@ -18564,39 +18587,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5210723.png",
     "url": "https://www.espn.com/college-football/player/_/id/5210723/corbin-laisure"
    }
-  },
-  {
-   "key": "c04adff3a4f61d9d",
-   "type": "entered",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Auburn running back enters the transfer portal after one season on the Plains",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2pwOFYwOHJEUVlQRUt4TVVaUXpnR1k4cy1qblZRX2pEYlBSeTFHbjJpbEdtbkZHN1pxU1NhM0RQSF9mSWNPRmR6YkRzZ3J5b3hlazZ2aDBJLWxRN2NvSENJdmJTXzYwTEFEZ0JkcXlvdzByZXhiYnBrQnhKSm51M1Q0RVRiSXlzbUdUR19ld3kwOVJRLVNhckNYT2FPcnBlaFU2QjZMUzZoNjhYTUdNakRscVFUWlVUam0zUmV0MTdMQQ?oc=5",
-   "outlet": "AL.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T19:12:00.000Z",
-   "first_seen_at": "2026-12-03T19:19:20.018Z",
-   "sources": [
-    {
-     "outlet": "AL.com",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2pwOFYwOHJEUVlQRUt4TVVaUXpnR1k4cy1qblZRX2pEYlBSeTFHbjJpbEdtbkZHN1pxU1NhM0RQSF9mSWNPRmR6YkRzZ3J5b3hlazZ2aDBJLWxRN2NvSENJdmJTXzYwTEFEZ0JkcXlvdzByZXhiYnBrQnhKSm51M1Q0RVRiSXlzbUdUR19ld3kwOVJRLVNhckNYT2FPcnBlaFU2QjZMUzZoNjhYTUdNakRscVFUWlVUam0zUmV0MTdMQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "al.com",
-     "url": "https://www.al.com/auburnfootball/2026/12/auburn-running-back-enters-the-transfer-portal-after-one-season-on-the-plains.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEtnajcxbWZFSmd4ODFZVHRhaHFpa3FwMS1ORzltNG9uQkVRUXRpekE3Rk82WEhvZndXWURBX0trdHllRzg0a2ttODl5YU8yZ05TVTRtcnZObWZUTHdKOEk1VFpXLWZMbHJpNVRGS1FLZ29pRTI3akF3d0RsTHZmOW1aT1UzYS16NnQ1bzRZcTFIdjJwc0NzeUt4bXFwejhTeDRZ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
