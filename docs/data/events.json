@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "78ed98d0e8b3692d",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State's Eli Lee Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObi1Ha2pDX1U0UFh1Y25iWkdKZm82bk9PNTZaWWRTOVROWGZzX25EUGZCdHA1akhrZGZBSXVXdlpoSk1mVXZ4bFdmSHBDVlZ3R3ZfRXBtRFd6Y1JvNl9zd3BUdlQxVnM2VVlVeVg3SEw5OENBY0xyU2o2clJEMkNtR2NuanJlZw?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T15:45:00.000Z",
+   "first_seen_at": "2026-12-07T16:33:17.977Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObi1Ha2pDX1U0UFh1Y25iWkdKZm82bk9PNTZaWWRTOVROWGZzX25EUGZCdHA1akhrZGZBSXVXdlpoSk1mVXZ4bFdmSHBDVlZ3R3ZfRXBtRFd6Y1JvNl9zd3BUdlQxVnM2VVlVeVg3SEw5OENBY0xyU2o2clJEMkNtR2NuanJlZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "54597f39a5553c90",
+   "type": "entered",
+   "player": "Ryon Sayeri",
+   "position": "K/P",
+   "osu": false,
+   "confidence": "reported",
+   "title": "USC Kicker Ryon Sayeri Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTUzYVNJa29pT3owVmNPaHllRTV0UmhPZ2JPbkFRRGRNQUp3N0ZfcXFPZEtZbjlnSkl5emxKVlR1VmRnUm02b3ZLeERENnFmNHNTbFI5aUlVVEh6UkxxaWJQdFQ1eVU0Q3hmRU5mRXlpREFEcVlsNWZidTRiWGstY2NLT21XTDZUQWYxSEdvS0JZcVlLZTZOazlYVQ?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T15:37:00.000Z",
+   "first_seen_at": "2026-12-07T16:33:17.977Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTUzYVNJa29pT3owVmNPaHllRTV0UmhPZ2JPbkFRRGRNQUp3N0ZfcXFPZEtZbjlnSkl5emxKVlR1VmRnUm02b3ZLeERENnFmNHNTbFI5aUlVVEh6UkxxaWJQdFQ1eVU0Q3hmRU5mRXlpREFEcVlsNWZidTRiWGstY2NLT21XTDZUQWYxSEdvS0JZcVlLZTZOazlYVQ?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5221037",
+    "name": "Ryon Sayeri",
+    "team": "USC Trojans",
+    "team_short": "USC",
+    "abbr": "USC",
+    "color": "#9d2235",
+    "alt": "#ffc72c",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+    "pos": "P",
+    "jersey": "48",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5221037.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5221037/ryon-sayeri"
+   }
+  },
+  {
    "key": "c5ae10add70fc1cb",
    "type": "news",
    "player": null,
@@ -103,7 +163,7 @@
    "player": "Garrick Ponder",
    "position": "EDGE",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Baylor EDGE Rusher Garrick Ponder Enters Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVl6NnlSRWQydng0b3pac2F1clZQdGI0N2QzMDZTNEE0bnJQY1ZtT1Uxdl9QLUpCSTlTU2Q0QnJMb1VscU8zTTBpakFfeDhNX1VkdHd2bEdKUVMyVTg1RWFaMHlFbHJ0aDlCWU9rTXI1Y2w0NFBkTXMtLVJPa2llbk1yWGZKSllabVZVaHFB?oc=5",
    "outlet": "SicEm365",
@@ -116,6 +176,11 @@
     {
      "outlet": "SicEm365",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVl6NnlSRWQydng0b3pac2F1clZQdGI0N2QzMDZTNEE0bnJQY1ZtT1Uxdl9QLUpCSTlTU2Q0QnJMb1VscU8zTTBpakFfeDhNX1VkdHd2bEdKUVMyVTg1RWFaMHlFbHJ0aDlCWU9rTXI1Y2w0NFBkTXMtLVJPa2llbk1yWGZKSllabVZVaHFB?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Heartland College Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWm50V1pFM0twLXliUm9YTkhydlVmYnVub0xhVnFYSHVPdjFIZVZYVDkyWWtvZkY2cHRRaEF6anZvNEZ3cThRbkJjT25QVFVNTE1pbTJGOF9vNHJjQmtEUm0wOFNSZzhIS0pTSWRuUVRUZTh6WEdyWTVxYVdLWmE3ZW9iV2ZoVTB1R0FvNm9kcEVUbW1jNEFGUng0NA?oc=5",
      "source": "Google News"
     }
    ],
@@ -409,6 +474,11 @@
      "outlet": "Charlotte Observer",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82Tk9fS0ptdThaNm1EWDFJdWx4VkNpYUNMdkU5OHItWl9iSnVicU9RTXlvLW5JOEdJNXhYdE93dkEtTExpNWNWcF92U2czQXhJMzN0TEdhNjFjc09GWWJyX1N6Wmp2bVZHbi1vU0ZfNA?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Spartans Wire",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd21xNUN3NndsSktXbFoza01DaUVMOXVwVEJKTFhFMlUyVkxCWWFIOWhPeV96dnNOdXpaLVFtRWhJNUQ1QU5KTGt6aXF2YmVYTm82ZUVSb1ZzZkh5emxPVVl0RWc2ZzZGNGg4SWhRekFsY25vSHA3Y0xrTHZDakZBYWRrVlFkb2RZZFo0aGwzaGV1VlA3bWkwLUZyOGU3V20xUGtzQWxjVnYzcm5VNXhmX093SHpIOVd5eWNjMl9OaDFsOWFQZUx2LUh4WE84OWk2VWhmMmhRQUdEY2xwcUVYMjRJLVJUX2VK?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -527,6 +597,11 @@
     {
      "outlet": "San Luis Obispo Tribune",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81NVluUG90d2hFX1MyMlo2d0xGSHZpNWliMVpMbHJHV2ljdlJUd1NFeVhJWkhyNWxPblNqY1RfNEFZc0dkMVJXWjNKZ1JUVnpQWm1MZmpkMUgwcU5pZmlDWHZqWkZDS3BBemc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Sacramento Bee",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GbzNKcndLMG9aYnBDVFQyeHFfUnJkaGFRd3UzQXVDcXY4WFNrZjZGb0xZZkZpdFNYOWVXUEkwXzVZckdWaU8xY3loUU15QjF3YWhMUXlVdG5vOGs4LWUwZg?oc=5",
      "source": "Google News"
     }
    ],
@@ -14478,6 +14553,11 @@
      "outlet": "yardbarker.com",
      "url": "https://www.yardbarker.com/college_football/players/eli_lee/937138",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Akron Beacon Journal",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQjJwcjBCcmFmMldldl9zTGFPMUhRdFRiOTRrc1ZhbldydW9LLUoxZ0YtalR2SmhkTTU0eGl5ZGhZSEQtQUJmRDJ1Vy1QeXdHZ0RjRHpJQ21DRHhPVy1BRHdTMElMdUktQlJtdXdTTVdwY0t6ZDMtcDJocjc2c2NMQ2dXYmcwLWZQS0F5WGU5dHJPblpoTVQzU01CUVRHaW5EV2djWVlxTEYtRlBBVjNUX1A3VmU3eGJQUjkydERsU21jcF9HZ2c?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18433,52 +18513,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR2gzcTVMNHBGUmpiMnBhbzc4VnY3UnprcXFmYnRQNTU0UXpSR0RIZzdORFZFd0JMcVViVUNZbWlpZzVPdlRYN29MTnVuV2x6QkpLeG96ZE9takRUX05vdFJnOE1vLUNMU2dORjVPakpxcUJ2Ynd2UnkzbHNxZWs2bHJGZzQ1NlQtMkEwUlYzRk1sd0l2X2tQdDdlYlNXN2RvbVhqRXNqZERUY2hTbmgzc1ZiU0F0dGNmakdPZGhnNHB6X0RETEVQY3MxRVc0bzRneUptQmx6WEdzRFkyMTlhcQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "5cce9fc1d05212fe",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "EIU starting QB one of 9 to enter football transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOWFFN1NfX0h6bWtoNE5RVmw0V0RUOE5vOHg2V0I0aVNEZHMyZlB0UWFGRk1PSHRIZ3k5U1B1dktHRzdJWlhSdWRSZC1pTUR5RlJIVU5JYWRlWWJUVnZ2UjJxYlU0WEFvelM4NkFRRC11WWlhaEROTWRtOTdRTjYtdFFfdklYOG1sdnJoTkFRX0lhVGFvaFpOcWg0dXhscXAyeUtyM01n?oc=5",
-   "outlet": "The Daily Eastern News",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T20:31:57.000Z",
-   "first_seen_at": "2026-12-04T02:39:37.231Z",
-   "sources": [
-    {
-     "outlet": "The Daily Eastern News",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOWFFN1NfX0h6bWtoNE5RVmw0V0RUOE5vOHg2V0I0aVNEZHMyZlB0UWFGRk1PSHRIZ3k5U1B1dktHRzdJWlhSdWRSZC1pTUR5RlJIVU5JYWRlWWJUVnZ2UjJxYlU0WEFvelM4NkFRRC11WWlhaEROTWRtOTdRTjYtdFFfdklYOG1sdnJoTkFRX0lhVGFvaFpOcWg0dXhscXAyeUtyM01n?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "b58345864a913426",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ross Enters Transfer Portal After Mississippi State Stint",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWWhRN3lwUWtXVFcxU2t6YmhPLWVZY0R3WjFuQk5NeUlhR0JjQ1NWZ3JPcGY3QXpoenRLZUZWaWtiYy1EX2RyR0VsakZsT0ttb2RKN3JUTVJVSGk1OFlwNE5KUy1UWVlXQXJnM1cxUHBtZnNSeW9fdTRtbnNkN184Nm1UUmtQbjA5d1l6THdDakRBSXZIRkdka0dYblE3akx0U0s4?oc=5",
-   "outlet": "Wisevoter",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T02:09:21.000Z",
-   "first_seen_at": "2026-12-04T02:19:36.769Z",
-   "sources": [
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWWhRN3lwUWtXVFcxU2t6YmhPLWVZY0R3WjFuQk5NeUlhR0JjQ1NWZ3JPcGY3QXpoenRLZUZWaWtiYy1EX2RyR0VsakZsT0ttb2RKN3JUTVJVSGk1OFlwNE5KUy1UWVlXQXJnM1cxUHBtZnNSeW9fdTRtbnNkN184Nm1UUmtQbjA5d1l6THdDakRBSXZIRkdka0dYblE3akx0U0s4?oc=5",
      "source": "Google News"
     }
    ]
