@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "e646928352da830d",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "MSU football defensive back to reportedly enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjJUMkh6bWlwWUUwS1pkbTNqVzR2Qk1LWWMtZDVrOXRNY0xMal9ZS0ZKaUJPMW5lanU1d2l2MDdRWWVWdGJmMGwxMndxUThTUEt2VG9ma0UtS056LTg4MEVKeENZRGxjTDdnQjYxOW5hd0ZnNWx1VWFCMS01MWNDbjZRZ1dUOVFMbUFGM0pKREVsV0hLTHVXLTRnd0dFWFZ6SzZPMk1NRQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T14:38:12.000Z",
+   "first_seen_at": "2026-12-07T15:03:17.486Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjJUMkh6bWlwWUUwS1pkbTNqVzR2Qk1LWWMtZDVrOXRNY0xMal9ZS0ZKaUJPMW5lanU1d2l2MDdRWWVWdGJmMGwxMndxUThTUEt2VG9ma0UtS056LTg4MEVKeENZRGxjTDdnQjYxOW5hd0ZnNWx1VWFCMS01MWNDbjZRZ1dUOVFMbUFGM0pKREVsV0hLTHVXLTRnd0dFWFZ6SzZPMk1NRQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "7f65ced74ec2258c",
+   "type": "committed",
+   "player": "Ace Herman-Dawson",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Commitment Impact - OL Ace Herman-Dawson",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS2pMLXRUWjBGZlBhWVlBbHpHdUxiQnBBRGRwenhkR01VQnNqT1BlZjlOSF9kRWNaSnI4TDZkOHBYWUh1UE1XMXM5QUc2ZFRYSGdzMm4tVkxvSHl6d2lMVVJVZG1raExkT0hKSk5iNVI5MGFELVVLc205b1RhRzdZU0VpclVfRlVkZG8yTjdlM1ZUM0hHS0sxZDd3TmtEcVRUc1VqRHhJV3pxdzBjZkk1Tms1TFRQa2REYW1jblRCZ1lQd1oxdVFraENVbmpIclNRQm9j?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T14:26:27.000Z",
+   "first_seen_at": "2026-12-07T15:03:17.486Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS2pMLXRUWjBGZlBhWVlBbHpHdUxiQnBBRGRwenhkR01VQnNqT1BlZjlOSF9kRWNaSnI4TDZkOHBYWUh1UE1XMXM5QUc2ZFRYSGdzMm4tVkxvSHl6d2lMVVJVZG1raExkT0hKSk5iNVI5MGFELVVLc205b1RhRzdZU0VpclVfRlVkZG8yTjdlM1ZUM0hHS0sxZDd3TmtEcVRUc1VqRHhJV3pxdzBjZkk1Tms1TFRQa2REYW1jblRCZ1lQd1oxdVFraENVbmpIclNRQm9j?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ac7385109871c18f",
    "type": "entered",
    "player": "JUST IN",
@@ -52,6 +98,21 @@
     {
      "outlet": "wolverineswire.usatoday.com",
      "url": "https://wolverineswire.usatoday.com/story/sports/college/wolverines/football/2026/12/07/michigan-football-transfer-portal-cornerback-joziah-edmond-to-leave/93127381007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVNLa2dsaWRBUWhtS1BSS3A0cVE1a0VNNnhaR1pCd21PV0ZuM0RPRnFOUC1sNTNvOUhXLVZ2TTBsTzlqYm1Nb29ua2hTdWRLck5BQ2wyNF9LeV83SWFyT05XRHdKU3hMZkczOXhIOVhhUzQ3cnN6bTlJc2hCS3dzZGhxaGhJMWN1S3V6RHF4ZGVKRWNMTkMyUnpR?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXZ1ZEEtdzd0X1duZnAwOTk0OVJ5a01wYmQ4S2YxbV85Yjlkcy0ybGpfRGhEVEFzWmgtaG9ZbWowSm9RZkEzYkUzbEhIMGo5UjFQZXpJS1YxX21NSUNvSkFrUUszT1JoOGsxODVpbzlMTldnVUlmTFdiNW5naEF3bWJaX1F6TFBfTUdoWXZ4SXRlMnpJSW5aTEZmUjlfdmE2Qmc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-defensive-back-joziah-edmond-to-enter-transfer-portal/",
      "source": "Perplexity Search"
     }
    ],
@@ -18421,57 +18482,6 @@
      "outlet": "New York Post",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSkR2ZmYwNzVrUm1rWjRJcFVlNVA2cmdtQmxMTldyQ3QzbGxnaWZ0TWViU21hS3dpakRSNThwMUZ4UnAwRW14VUxYeGNkZTd2WmtmM3BoSmc0S1h1eU0wUDc2VE51MS1Cd3ZhT2lyYUJ1VmdzU1B1QmFxQTZ3SXZpUF9MNXR6TFRkdTh4T0g2bmhzSFJTQWlUbTZHeVNKaVNIeVEzMVdUdFpsVXZiSWJuUlRrbHVCbWgzenRKYUNETDVrTzAt?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "0f0845d8e9f32805",
-   "type": "news",
-   "player": "Isaac Trotter",
-   "position": "QB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Illini Inquirer Podcast Ep. 1279 | Isaac Trotter previews No. 4 Illinois vs. No. 16 UConn",
-   "url": "https://247sports.com/college/illinois/article/illini-inquirer-podcast-illinois-fighting-illini-basketball-uconn-preview-isaac-trotter-david-mirkovic-293836826/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T23:49:37.225Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/illinois/article/illini-inquirer-podcast-illinois-fighting-illini-basketball-uconn-preview-isaac-trotter-david-mirkovic-293836826/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "21377b471b87ecde",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Arizona 'going to keep our ears and eyes open' for a QB in the transfer portal",
-   "url": "https://tucson.com/sports/arizonawildcats/football/arizona-going-to-keep-our-ears-and-eyes-open-for/article_21e5faee-181e-4271-a49b-6acd0da48cfb.html",
-   "outlet": "tucson.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T23:49:37.225Z",
-   "sources": [
-    {
-     "outlet": "tucson.com",
-     "url": "https://tucson.com/sports/arizonawildcats/football/arizona-going-to-keep-our-ears-and-eyes-open-for/article_21e5faee-181e-4271-a49b-6acd0da48cfb.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "tucson.com",
-     "url": "https://tucson.com/sports/arizonawildcats/football/article_21e5faee-181e-4271-a49b-6acd0da48cfb.html",
-     "source": "Perplexity Search"
     }
    ]
   }
