@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "ed71de022c576373",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers in the transfer portal: Assessing the quarterback position",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlR5VlNZT0NHZlJhMGRfeWw2NzhESlFqcTZKa0NReGVkRTZEMElKdVFaalROZFQ5LXhLbU1OUWZlMGFEVENmd2dkUTRTNkQ0XzhubldFQ3RCVlA1dGMtS2pGb2g3ZE1YdThqV0t3eGlKRV9qVG5WWl9ibFc1N0k0alZXZFRwSWVEVE9kQWk0ai1yZ2ZEamdZVE4wWDVZOWZuVnJtd29NSXkzNzhzOXRORHNXcGpURThldEt4d25Ccw?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:23:00.000Z",
+   "first_seen_at": "2026-12-07T17:33:17.679Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlR5VlNZT0NHZlJhMGRfeWw2NzhESlFqcTZKa0NReGVkRTZEMElKdVFaalROZFQ5LXhLbU1OUWZlMGFEVENmd2dkUTRTNkQ0XzhubldFQ3RCVlA1dGMtS2pGb2g3ZE1YdThqV0t3eGlKRV9qVG5WWl9ibFc1N0k0alZXZFRwSWVEVE9kQWk0ai1yZ2ZEamdZVE4wWDVZOWZuVnJtd29NSXkzNzhzOXRORHNXcGpURThldEt4d25Ccw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "8dacbb8f712688d8",
    "type": "news",
    "player": "Bowling Rolls",
@@ -18493,29 +18516,6 @@
     "headshot": null,
     "url": "https://www.espn.com/college-football/player/_/id/5441652/nolan-chambers"
    }
-  },
-  {
-   "key": "03b1ed5ccef4ad09",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Chattanooga Adds Five Recruits as Wright Reopens Transfer Door",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03WkZHTlRQUjR0S29vTmtoeDl6ZVMyRUdwNENNQlVEb042eUZhQTJXZmkwTi0xYk9NVWVNM0RCZzNEUWR5dlFUZHBNbFFvSFhwY2NYTGsxMmp5YVcxcXFyMDd6bVNNS1ZiV1ZKV2xFOHIxT0FIRWpjLXJQMA?oc=5",
-   "outlet": "Demokratis.co.id",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T04:06:34.000Z",
-   "first_seen_at": "2026-12-04T04:39:54.837Z",
-   "sources": [
-    {
-     "outlet": "Demokratis.co.id",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03WkZHTlRQUjR0S29vTmtoeDl6ZVMyRUdwNENNQlVEb042eUZhQTJXZmkwTi0xYk9NVWVNM0RCZzNEUWR5dlFUZHBNbFFvSFhwY2NYTGsxMmp5YVcxcXFyMDd6bVNNS1ZiV1ZKV2xFOHIxT0FIRWpjLXJQMA?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
