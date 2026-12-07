@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "dbb909815f9f83f3",
+   "type": "entered",
+   "player": "Akron Zips",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Akron Zips football transfer portal tracker. Updates on who's in and out",
+   "url": "https://www.beaconjournal.com/story/sports/college/zips/2026/12/07/akron-football-transfer-portal-news-updates/93099491007/",
+   "outlet": "beaconjournal.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T11:23:03.943Z",
+   "sources": [
+    {
+     "outlet": "beaconjournal.com",
+     "url": "https://www.beaconjournal.com/story/sports/college/zips/2026/12/07/akron-football-transfer-portal-news-updates/93099491007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "96966b4eefd133bc",
    "type": "entered",
    "player": "Illini Inquirer AM",
@@ -18476,29 +18499,6 @@
     {
      "outlet": "scarletknights.com",
      "url": "https://scarletknights.com/news/2026/12/3/womens-basketball-opens-big-ten-play-against-no-19-19-ohio-state",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "6d76df7876e4cb5c",
-   "type": "news",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse 616-Yard RB Leaving for Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/syracuse-616-yard-rb-leaving-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T20:59:36.604Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/syracuse-616-yard-rb-leaving-transfer-portal/",
      "source": "Perplexity Search"
     }
    ]
