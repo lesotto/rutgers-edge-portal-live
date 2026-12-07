@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "e1ef92f415f17174",
+   "type": "entered",
+   "player": "Hardley Gilmore",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Kentucky wide receiver Hardley Gilmore is entering transfer portal again",
+   "url": "https://www.on3.com/teams/kentucky-wildcats/news/hardley-gilmore-transfer-portal-kentucky-football/",
+   "outlet": "on3.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T01:12:47.747Z",
+   "sources": [
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/teams/kentucky-wildcats/news/hardley-gilmore-transfer-portal-kentucky-football/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141471",
+    "name": "Hardley Gilmore IV",
+    "team": "American International Yellow Jackets",
+    "team_short": "American Int'l",
+    "abbr": "AIC",
+    "color": "#000000",
+    "alt": null,
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2022.png",
+    "pos": "WR",
+    "jersey": "17",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141471.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141471/hardley-gilmore-iv"
+   }
+  },
+  {
+   "key": "7458c24cb3969c58",
+   "type": "committed",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ben Murawski Accepts Invite to the Senior Bowl",
+   "url": "https://roundtable.io/sports/ncaa/michigan-state/football/ben-murawski-accepts-invite-to-the-senior-bowl",
+   "outlet": "roundtable.io",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T01:12:47.747Z",
+   "sources": [
+    {
+     "outlet": "roundtable.io",
+     "url": "https://roundtable.io/sports/ncaa/michigan-state/football/ben-murawski-accepts-invite-to-the-senior-bowl",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "3cfc0941bf224ac4",
    "type": "news",
    "player": "West Virginia Mountaineers",
@@ -18604,52 +18664,6 @@
     {
      "outlet": "x.com",
      "url": "https://x.com/SBInsiderHQ/status/2128285690152833255",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "49fd3e03888231dd",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "PODCAST: What did we learn about Penn State's transfer portal class this season? (LIVE at 2 pm)",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2F3YXc4M1J4R1EwcGRIVUVPUlV3YVRBWVF4VkZtVGlkNEUzX3RoNk85d2FJQWliM08ycmlMbzZLV3U2QU4zakdXMXlMNWluWEh0eEtpOC12bEhiUGQ0TUVINmV0UE14a1FQRVVkUzVkMzdzdnpNRWN3eEhEcGpGZlZyRTNRZ1ZfenRSeVhJenpBTW5Ec0lpUXhxWWtvUzVyc1VvbGhEUFc3OWFacmNMOVZ1Q25VQ1ppYnc?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:11:21.000Z",
-   "first_seen_at": "2026-12-03T18:19:19.475Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2F3YXc4M1J4R1EwcGRIVUVPUlV3YVRBWVF4VkZtVGlkNEUzX3RoNk85d2FJQWliM08ycmlMbzZLV3U2QU4zakdXMXlMNWluWEh0eEtpOC12bEhiUGQ0TUVINmV0UE14a1FQRVVkUzVkMzdzdnpNRWN3eEhEcGpGZlZyRTNRZ1ZfenRSeVhJenpBTW5Ec0lpUXhxWWtvUzVyc1VvbGhEUFc3OWFacmNMOVZ1Q25VQ1ppYnc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c9a94a07e848778b",
-   "type": "entered",
-   "player": null,
-   "position": "S",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Starting safety Davis headed for portal, per reports",
-   "url": "https://www2.kusports.com/sports/college/football/2026/dec/03/starting-safety-davis-headed-for-portal-per-reports/",
-   "outlet": "www2.kusports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T18:19:19.475Z",
-   "sources": [
-    {
-     "outlet": "www2.kusports.com",
-     "url": "https://www2.kusports.com/sports/college/football/2026/dec/03/starting-safety-davis-headed-for-portal-per-reports/",
      "source": "Perplexity Search"
     }
    ]
