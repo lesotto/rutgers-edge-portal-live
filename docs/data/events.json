@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "abc39a7fa521ba0e",
+   "type": "rumor",
+   "player": "Wins This",
+   "position": null,
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Rutgers Fans Predict Men's Basketball to Reach at Least 16 Wins This Season",
+   "url": "https://www.onthebanks.com/rutgers-mens-basketball/59215/rutgers-fans-predict-mens-basketball-to-reach-at-least-16-wins-this-season",
+   "outlet": "onthebanks.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T03:22:48.034Z",
+   "sources": [
+    {
+     "outlet": "onthebanks.com",
+     "url": "https://www.onthebanks.com/rutgers-mens-basketball/59215/rutgers-fans-predict-mens-basketball-to-reach-at-least-16-wins-this-season",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "aba0bf91f37b7ef0",
    "type": "news",
    "player": null,
@@ -57,7 +80,7 @@
    "player": "New Mexico",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "New Mexico State’s 45-TD QB Leaving for Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMHpqQVhKSTc4TVNoODkxc0d1ZW9CSUxlV1dkbDZOdENkSWZOYVF4NllYTWE4dmtMNjd2TTQzUDJ3c2ZGcXhremdBQmY5NTlVMUZheXVzR3l5YmpEYkVqZVY0TzlmNVJUV1p1TDgxdjlpU2ZmSG5RaDJDVGpxczNDTWNvUU03U1lxWTkxYUpLd1Y?oc=5",
    "outlet": "Yahoo Sports",
@@ -70,6 +93,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMHpqQVhKSTc4TVNoODkxc0d1ZW9CSUxlV1dkbDZOdENkSWZOYVF4NllYTWE4dmtMNjd2TTQzUDJ3c2ZGcXhremdBQmY5NTlVMUZheXVzR3l5YmpEYkVqZVY0TzlmNVJUV1p1TDgxdjlpU2ZmSG5RaDJDVGpxczNDTWNvUU03U1lxWTkxYUpLd1Y?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "SuperWest Sports",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdWNMQldscDhRa294WVVSaWZFU2MzX1JyYnRjaEw1N2hwYzdIdzZFVm5EZDZRaWR1Vm03Z0ZUWVZiVWdHYUVXeUJfUjhnblZkQ1h5WXpuTmdyVGZFYjhSdmZSNEZNRFgtWEVwanFYVV9KVVBUdlFobWpkdlJCb2R6SjRvd0VwTDVITm93?oc=5",
      "source": "Google News"
     }
    ]
@@ -18611,29 +18639,6 @@
      "outlet": "on3.com",
      "url": "https://www.on3.com/sites/aggie-yell/news/texas-am-aggies-reserve-defensive-lineman-kendall-jackson-expected-to-enter-transfer-portal/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "e2f6c25721183d81",
-   "type": "committed",
-   "player": "Walden Jr. Signing",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Conflicting Reports Emerge on Oregon Ducks Commit Tae Walden Jr.’s Signing",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0o5Y3hDTERSVjlraVVxY1JuUGdjczdxeGhJT3JrZDZWelo0UVVaekhTeUJ6VzVBclczRnp1eUlSQVl2dHhtdkhFZTIxMGRRX0VqVEJ0ZkpuenFibDNOdWh3RWxGY3FyelhZRDJ5SHBFX1VhbENhckFEb0dhaHAtbDNBU2NUOGVlWWhhSDJXOTJneE1FS2ZXeHVuUFA2ZGl0Qy1KUkR3YzRvNkMzQWhjTw?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T17:43:00.000Z",
-   "first_seen_at": "2026-12-03T18:59:19.702Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0o5Y3hDTERSVjlraVVxY1JuUGdjczdxeGhJT3JrZDZWelo0UVVaekhTeUJ6VzVBclczRnp1eUlSQVl2dHhtdkhFZTIxMGRRX0VqVEJ0ZkpuenFibDNOdWh3RWxGY3FyelhZRDJ5SHBFX1VhbENhckFEb0dhaHAtbDNBU2NUOGVlWWhhSDJXOTJneE1FS2ZXeHVuUFA2ZGl0Qy1KUkR3YzRvNkMzQWhjTw?oc=5",
-     "source": "Google News"
     }
    ]
   }
