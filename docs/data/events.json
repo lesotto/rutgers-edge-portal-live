@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "4b34ae9e1823586f",
+   "type": "news",
+   "player": "Tony Petitti",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Tony Petitti calls out CFP committee for 'disrespectful' treatment of Indiana, Big Ten",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZVdtbzN2cXlZUzkzbEhoMmN2MzNxUGpMLVVIMlJkZE4zOFJUekE5WUtLQkVjN0E1QzRBM3F1eGQ5Nk1icEI1UklaellZenhWSFRXUXZyWURpbjdjdk90dnVoU0dSSHV5XzFsMFJENk56YVBrMWNlOENMV1V3WTV2ZTBRa0VRMUF5RnE0TnNoaGJudkNseDRvMjRseXZNdnFrN2dUOTdOTm1Ea1FkZV83UC1yemNWdEJwNkY1eDhlVzI?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T18:33:25.000Z",
+   "first_seen_at": "2026-12-07T21:23:31.553Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZVdtbzN2cXlZUzkzbEhoMmN2MzNxUGpMLVVIMlJkZE4zOFJUekE5WUtLQkVjN0E1QzRBM3F1eGQ5Nk1icEI1UklaellZenhWSFRXUXZyWURpbjdjdk90dnVoU0dSSHV5XzFsMFJENk56YVBrMWNlOENMV1V3WTV2ZTBRa0VRMUF5RnE0TnNoaGJudkNseDRvMjRseXZNdnFrN2dUOTdOTm1Ea1FkZV83UC1yemNWdEJwNkY1eDhlVzI?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c4ba18e4800e084b",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse football transfer portal tracker",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1RJUUotdHR2c3hrNHpUVHR1dGZGOUphaEY0RHNGSWZvaHRtTEhtQ1E3UzJ4cElUMGlPemVmNk1zYWlBWGhiLUd4X2RTVFl2SElQTjVzRjcyYzAyRHRSYnZfNnNEVDRFazV5S3FENUN3QnNwVWg4YVJZbHN6cGpuVjJSX2RVTVpveFE?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T01:47:29.000Z",
+   "first_seen_at": "2026-12-07T21:23:31.553Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1RJUUotdHR2c3hrNHpUVHR1dGZGOUphaEY0RHNGSWZvaHRtTEhtQ1E3UzJ4cElUMGlPemVmNk1zYWlBWGhiLUd4X2RTVFl2SElQTjVzRjcyYzAyRHRSYnZfNnNEVDRFazV5S3FENUN3QnNwVWg4YVJZbHN6cGpuVjJSX2RVTVpveFE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "5990790408cbf9f7",
    "type": "entered",
    "player": null,
@@ -43,6 +89,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcVBNSkhoalJlN2FjN0xrbkJJbWkzRkVtcGZEaW80blNRaE94aFJKaURQcW9TbG9TaS04ZVh1UEU4M1dvMUZhdmEyVEFLSGVpQ1JiYmdvZ2M0NGNZMDkyWEJrd3hZVVoxZHk0U09GRnh5ajF1QWZqUW9VRjdJV1dvaGllYk0yaTU0TjViaFBQQ2lEZ3lIdEF0djJ4T2YxRzExMkdDNFNmU1o3c09DVFZvdnQyZzJ4dmk0N3NMczNKNGo3VDlydFE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/wisconsin/football/former-wisconsin-wr-commit-enters-transfer-portal-could-the-badgers-be-interested",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -117,6 +168,11 @@
      "outlet": "Roll Tide Wire",
      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcHMzaF81aUNVeEduZmZUOWRrMExpcDFFOG13c2hnV205U3NBZ0NmYzlFLS16dUxxZVhxeGJFNW1DZUU4UmM0eUxMd1I1MTViQng2MmlTZEVBTXlZN3ZId05WX2paMjBzUW9oNG5WTG8tamJxNl81QzI2aHA0eHk0a1ZHcE9zNS1wcmRVczh6NldyT2dfSThBZ2VWYk9PY0lldzFndEJRWHhyM0xzVVliZG1nTzk3NnQ5aVBoSHpWTlhHWG1yMW9TR0QzbVAwWkhYWktGZjN0cmFoS1MzX29QcEwyTjJZS2c?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "rolltidewire.usatoday.com",
+     "url": "https://rolltidewire.usatoday.com/story/sports/college/crimson-tide/football/2026/12/07/transfer-portal-alabama-football-austin-mack-enters/93134047007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -280,6 +336,16 @@
      "outlet": "ESPN",
      "url": "https://www.espn.com/college-football/story/_/id/50716588/alabama-backup-qb-austin-mack-enter-transfer-portal",
      "source": "ESPN News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/alabama-quarterback-austin-mack-enter-transfer-portal-294068347/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "tuscaloosanews.com",
+     "url": "https://www.tuscaloosanews.com/story/sports/college/football/2026/12/07/austin-mack-transfer-portal-alabama-football/93098089007/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -15341,6 +15407,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeS1tMk90UDZGVmg4UnFPTWotZWVHeHV6TjFiS05aVjk5bUlSaWF3bG1wQ2RlY2U0U3RSNEI1a0dpaUxhVzhuUGpMUU5kcGUtT2RaWjBQTk1tQ0U4bzBnd3lVejdjWENhWlBqTjBPb2ZfakNlUE95cl9rOWZaVlN2ODNwNWNyWDZJeE5oLXA1amxZeFAtYkFvZzdydGVOb0k?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "@wandnews.bsky.social",
+     "url": "https://bsky.app/profile/wandnews.bsky.social/post/3n44aw466ka2g",
+     "source": "Bluesky"
     }
    ],
    "pinfo": {
@@ -18425,57 +18496,6 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa1Y5c2xpYmVUbGs1R3BOXzU3WkZGWXc1c3RIUjBGYWdRZ0R5dkpHTXVWSU9JSjExeFdOMUxjeUFpNVV1VTNpUW9wQXF2ODVmalBlbDEzMk96amZ5d29YX0F0ZGFfSUVSSE1vTEkya1diSUllTEU0Y0l5OHIyS2wwRmZ2OTlTdk03U0pmSUI5alFZQmR5LTBoNlZGTzN1ZlhCSzRRMDJfZjRUenhNOTlvSUtWREhUeFZHR0N3a1hMVW1CSmZIdUc4WHJ6NC02dw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "993951453fe39573",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Florida State QB Leaving for Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/florida-state-seminoles/florida-state-qb-leaving-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T17:10:30.896Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/florida-state-seminoles/florida-state-qb-leaving-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2lSSWI3bWFRU1l6aFhQdGw3RlJTRUNOemlNUWdDUlpIUDc5amJWd21pUnNBNTZQVUhqa3pfRnpDMmdDNFpjTUVUSm9nVFRvMnN3eTlCMWF6NEZhVGpmeElmMXJFemxuS05ncVlUcVo1N25LV1d5V05JNl9wNjN3OEhTNDlkNXdYVFVCNzFaSmprNlUtNVl0cW4wTGF3QkNi?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "11c864cdfde90302",
-   "type": "committed",
-   "player": "Johnny Hamilton III",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Boston College lands late commitment from '27 Texas QB Johnny Hamilton III",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNEpVWGlYR3hMcDZyeDNXVm81eExpcnJMMk1UZ2VKMjVLZm5Jd1UxRjZpMm9jd3k3by1vakR5ZGNmLTkzcVNucHo1amowbTJfR0RndXZzNnAyWmhuSUcyUmd5LVAyWFduaGNmcWlQbUdoOWdSTW5sa0NaSFFxb3JiNkJEbV9ROVZfQnFZeEVJY3U5b1gtZHRwdU9YbHRTWG1nR2lBZ2R2ekxvNEYxUml4dlU2YUU2NU9Xdk55TkVvUDh3dlFBZlZoZDdNeHR0MWloQVNn?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T08:19:40.000Z",
-   "first_seen_at": "2026-12-04T17:00:30.372Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNEpVWGlYR3hMcDZyeDNXVm81eExpcnJMMk1UZ2VKMjVLZm5Jd1UxRjZpMm9jd3k3by1vakR5ZGNmLTkzcVNucHo1amowbTJfR0RndXZzNnAyWmhuSUcyUmd5LVAyWFduaGNmcWlQbUdoOWdSTW5sa0NaSFFxb3JiNkJEbV9ROVZfQnFZeEVJY3U5b1gtZHRwdU9YbHRTWG1nR2lBZ2R2ekxvNEYxUml4dlU2YUU2NU9Xdk55TkVvUDh3dlFBZlZoZDdNeHR0MWloQVNn?oc=5",
      "source": "Google News"
     }
    ]
