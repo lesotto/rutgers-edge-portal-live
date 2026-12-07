@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "171dc87d90e4c89b",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Ohio State football commit has made it known he’s going to be entering the transfer portal following his freshman season",
+   "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ex-ohio-state-commit-transfer-portal-decision-acc-news/",
+   "outlet": "atozsports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T18:23:31.853Z",
+   "sources": [
+    {
+     "outlet": "atozsports.com",
+     "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ex-ohio-state-commit-transfer-portal-decision-acc-news/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "943a21edfbcb9bae",
    "type": "entered",
    "player": null,
@@ -126,6 +149,16 @@
     {
      "outlet": "hattiesburgamerican.com",
      "url": "https://www.hattiesburgamerican.com/story/sports/college/southern-miss/football/2026/12/07/southern-miss-football-running-back-steven-robinson-transfer-portal/93129366007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETMS93129366007?channel=cti574",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/southern-miss-football-starting-running-171316769.html",
      "source": "Perplexity Search"
     }
    ],
@@ -1526,6 +1559,11 @@
     {
      "outlet": "cincinnati.com",
      "url": "https://www.cincinnati.com/story/sports/college/zips/2026/12/07/akron-football-transfer-portal-news-updates/93099491007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "rgj.com",
+     "url": "https://www.rgj.com/story/sports/college/zips/2026/12/07/akron-football-transfer-portal-news-updates/93099491007/",
      "source": "Perplexity Search"
     }
    ]
@@ -18461,29 +18499,6 @@
     {
      "outlet": "Saturday Down South",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNekw5ckJydVRvbDdGSG4wODJ2QktvMzNBSGkybV8zTTVzRm9kazhVTXBWc3Y2Mk1YaDhHbk9md2dsN2NLWkM5QzBZRUwtTlVJdEtNQ0FTLXgtcnloWk5jRWZoamU1NHZSNnJOTVA4S2o3Um5yX0tkckZaSGVab2lWTWtqWVdqZERfNkVUVUVZRklYcWxRVXhqM19QeXlscUZRVmk0UGY1bEJYaEFqRDNhR3RDdmhHeTdTR2cyc2ZHSjg3WEp0eWhRSzgyLUJDbXEwa3R2amd6XzQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "14f0878408f334b7",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Wright eases hard-line stance on UTC players who enter transfer portal, opens door for return",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHRpdms4V0Nnb1dSQmlNUEhCOUhHblBzRURhTFA0allxQ0I4Y1c1WWozdlI2SWNqMmUwVzY0SU1KRThxOVh5S1FVN2RpMkxiRHJNeThERUVFQ0xJMnVNR1Bzd2FSQVJKNGRiTC02M3ZrTDZSVTlTY0txTnpOeFl3NHhIUUpQXy1yc2ZZWDEyZE9MeUJaZUZRQV9oQ2xKV3h0U0RBTG5ST3hvRllVS3FuSzhIaHExcDQ2WmxrTHlGRjE5QlZoX2VNWUJZTnRnZ2xaSEoyVktDYmo?oc=5",
-   "outlet": "Chattanooga Times Free Press",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T23:00:00.000Z",
-   "first_seen_at": "2026-12-04T05:49:54.391Z",
-   "sources": [
-    {
-     "outlet": "Chattanooga Times Free Press",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHRpdms4V0Nnb1dSQmlNUEhCOUhHblBzRURhTFA0allxQ0I4Y1c1WWozdlI2SWNqMmUwVzY0SU1KRThxOVh5S1FVN2RpMkxiRHJNeThERUVFQ0xJMnVNR1Bzd2FSQVJKNGRiTC02M3ZrTDZSVTlTY0txTnpOeFl3NHhIUUpQXy1yc2ZZWDEyZE9MeUJaZUZRQV9oQ2xKV3h0U0RBTG5ST3hvRllVS3FuSzhIaHExcDQ2WmxrTHlGRjE5QlZoX2VNWUJZTnRnZ2xaSEoyVktDYmo?oc=5",
      "source": "Google News"
     }
    ]
