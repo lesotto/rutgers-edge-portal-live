@@ -1,12 +1,72 @@
 {
  "events": [
   {
-   "key": "aa5e0b1be2a470f7",
+   "key": "304b2ed281d1b9d6",
    "type": "news",
    "player": null,
    "position": null,
    "osu": false,
    "confidence": "reported",
+   "title": "Colorado State Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX296N1dhVkVNM0xHNkYzZlFmNTY2T042SmdTX0t5UGtjVDkzWEhtREIwdzNFMFhzU3Q5aEdlTVQ4eHl5MXVqLVhxc21vOGtDRlJNNld6UExRLWFjWGpPNUJ2TFE2anBpRHdlM0o1M2dfNUFkVE9WVEVxNVJvX0F6ZUJyaGNldw?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T02:57:54.000Z",
+   "first_seen_at": "2026-12-07T15:33:18.219Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX296N1dhVkVNM0xHNkYzZlFmNTY2T042SmdTX0t5UGtjVDkzWEhtREIwdzNFMFhzU3Q5aEdlTVQ4eHl5MXVqLVhxc21vOGtDRlJNNld6UExRLWFjWGpPNUJ2TFE2anBpRHdlM0o1M2dfNUFkVE9WVEVxNVJvX0F6ZUJyaGNldw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "17cdfe90406e13d1",
+   "type": "entered",
+   "player": "Leo Hannan",
+   "position": "QB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Michigan State redshirt freshman QB Leo Hannan plans to enter the transfer portal after two seasons in East Lansing. https://detroitsportsnation.com/michigan-state-football-leo-hannan-transfer-portal/",
+   "url": "https://bsky.app/profile/grimaldi.tv/post/3n3v4xgltub2d",
+   "outlet": "@grimaldi.tv",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T01:15:29.757710+00:00",
+   "first_seen_at": "2026-12-07T15:33:18.219Z",
+   "sources": [
+    {
+     "outlet": "@grimaldi.tv",
+     "url": "https://bsky.app/profile/grimaldi.tv/post/3n3v4xgltub2d",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5164308",
+    "name": "Leo Hannan",
+    "team": "Michigan State Spartans",
+    "team_short": "Michigan St",
+    "abbr": "MSU",
+    "color": "#173f35",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+    "pos": "QB",
+    "jersey": "15",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5164308.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5164308/leo-hannan"
+   }
+  },
+  {
+   "key": "aa5e0b1be2a470f7",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "confirmed",
    "title": "USC Trojans Transfer Portal Tracker as First Players Leave Program",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOGNRd2hOOUdnSWFXM3NUbFFuSkRCLTZJLXRsZV91VlE0U1dYY2MxRHBpZEVhZDd5QTJXVUQ2VXAyN0RKd25adjdnVTQwbkNZZi1sMG12SzE4WFp1RzVjSllELUhxYXhYQUtNU00zTjhnVVFManBSaXFXMnY4Sno0OFFrSkVxa1pJTlp6Vy1YQU1DSU1DODB1dlRwMFBsMVZYa056bVJSMGx3dUdmU3loMXpMblhvUQ?oc=5",
    "outlet": "Sports Illustrated",
@@ -20,6 +80,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOGNRd2hOOUdnSWFXM3NUbFFuSkRCLTZJLXRsZV91VlE0U1dYY2MxRHBpZEVhZDd5QTJXVUQ2VXAyN0RKd25adjdnVTQwbkNZZi1sMG12SzE4WFp1RzVjSllELUhxYXhYQUtNU00zTjhnVVFManBSaXFXMnY4Sno0OFFrSkVxa1pJTlp6Vy1YQU1DSU1DODB1dlRwMFBsMVZYa056bVJSMGx3dUdmU3loMXpMblhvUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/usc/football/usc-trojans-transfer-portal-tracker-first-players-leave-program-ryon-sayeri",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -43,6 +108,11 @@
      "outlet": "heavy.com",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2JNcGxub1NiZnFDOE1hNllNRDgxVl93bHhYT1d5ZlllTlAzWFhsbmQwbFYwX2FWUXR4R2lvUFJaUmZtNWl1U19XMVh2Rl9vN1RTdnR3TUFpUEhPRWdObm11NVpSUHNOUGI2SHBySVp5a0lfaUtSN2xmTUtvVnMtZndWTVBmR2cwalBhcldYc09UQVpSMW1HZk9pNHZXNzNYRlNSOGhQblFNYXJscXFHdVRkTnYwVGFaZUFJ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/michigan-wolverines/michigan-cb-ex-purdue-commit-leaving-for-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -3604,6 +3674,11 @@
     {
      "outlet": "x.com",
      "url": "https://www.x.com/CollegeFL",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "x.com",
+     "url": "https://www.x.com/CollegeFL/header_photo",
      "source": "Perplexity Search"
     }
    ]
@@ -18420,67 +18495,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXNSakZWTDU5UGU3SUhPRDJoWGNzdDJlZU5teGlON2dyWmpEdTNJSnVKYktvRnk2RUdqM2NOYU9pRWx2NkZiWXBiM2hHV1hoUUVsbloyTUhBVHFqeXo0aE1VeVpkcFQ2Yi1BOXQza1d5QkZUdF9WX1ZxRGExZlV2WGlpWS1NU0M5OUlPelVpYndUcG04RWF6RlV6VmtBQXFTajBPX2pUUQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "2f3980ad56ebbf1b",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Southern University football stars to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORW9ZYmF6UnFiNXZXeXhCWkZmX2ViSXY0dEJPTjRFQXBOUzlhZkFwQjkycGZpcHBOZ1o5QVRuX0dubU9OY2ZxYlJaSkFDUzdwSHkyMUNsXy1QMllUdTZwaXo1WlFzWEZQT1ZrbnIzRlZaTE5rVWVJdV9hQ2pCTllaQThfeW1RN0Vkd1BHNnBUS1hIYnMyQWd5WA?oc=5",
-   "outlet": "WBRZ",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:48:02.000Z",
-   "first_seen_at": "2026-12-04T01:09:36.508Z",
-   "sources": [
-    {
-     "outlet": "WBRZ",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORW9ZYmF6UnFiNXZXeXhCWkZmX2ViSXY0dEJPTjRFQXBOUzlhZkFwQjkycGZpcHBOZ1o5QVRuX0dubU9OY2ZxYlJaSkFDUzdwSHkyMUNsXy1QMllUdTZwaXo1WlFzWEZQT1ZrbnIzRlZaTE5rVWVJdV9hQ2pCTllaQThfeW1RN0Vkd1BHNnBUS1hIYnMyQWd5WA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "WBRZ",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTQ1T2pUWkF6QklBNnRMNUpPTzZQLWQ4QTVJb1JhUHpUam1FVU01azdJZVNmUXRPTTZfdUJtV2V2MnNXVGJSUU1LTjNfeVp1OE1yUjRzM2swNFFYdVlJQUZiVC1TbkQ4MjdYbS1xNGJwSGFHMU9Bb1pid2ZlbktxSGFnenVpeFlHaG9mbHF6aE4?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "WBRZ",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZkh4anp6WDFLdzR0emlYYXFnTk5mWl9MMTlKUDBJaDc5YW54UHV0bXpWM21IQnVMd3YtYmNSRE9lc2lrOFZEUkExNmdoVXR3T2V5dmpZTl8yT1BmV1MtZWp6M1U1V0hMWi11NGFRRU9yUlFRR01HcVVUWktGc0lFODFMd1VtUzVub1F4dXhwbkE?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ce8ecd14b396c678",
-   "type": "entered",
-   "player": null,
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Mississippi State OT, class of 2026 signing, to enter transfer portal",
-   "url": "https://www.saturdaydownsouth.com/news/college-football/mississippi-state-ot-class-of-2026-signing-to-enter-transfer-portal/",
-   "outlet": "saturdaydownsouth.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T00:39:36.378Z",
-   "sources": [
-    {
-     "outlet": "saturdaydownsouth.com",
-     "url": "https://www.saturdaydownsouth.com/news/college-football/mississippi-state-ot-class-of-2026-signing-to-enter-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Saturday Down South",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbHRrSzNDZnFSQ1U1c3NxLXVmLWVvbEhvUnltTFRpZTBveXF1Um5rdDI3NThBbVY3WWljNVdpWlptNXo0MGJiaWZScWVMZG5uYTdxTDR4OVJDOUNXeXZQSDhmYzRsbENZUXdfeExpS3pWakY5b1pXRVN1UWRxckUzeFFDNXNsdUNlOC1CZ1FmcEY5c3hCelVONThyZHNRQzBQdzlFcUlVV2cwUEEzaF9ITnFqSkNmYVNYczhGSTB5UldLdw?oc=5",
      "source": "Google News"
     }
    ]
