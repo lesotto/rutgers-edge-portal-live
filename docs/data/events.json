@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "a6c8c3a32246c294",
+   "type": "rumor",
+   "player": "Tailgate Talk SEC",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "TRANSFER PORTAL LATEST | Under the Radar Names | Could Alabama Have A Ton of Entrants? | Tailgate Talk SEC",
+   "url": "https://rss.com/podcasts/tailgate-talk-sec/3389776",
+   "outlet": "rss.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T11:03:03.436Z",
+   "sources": [
+    {
+     "outlet": "rss.com",
+     "url": "https://rss.com/podcasts/tailgate-talk-sec/3389776",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "786fd44519a8c8ad",
    "type": "news",
    "player": null,
@@ -18477,29 +18500,6 @@
      "outlet": "si.com",
      "url": "https://www.si.com/college/tamu/football/texas-am-loses-another-defender-to-transfer-portal",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "f563bdea73ff1cf6",
-   "type": "news",
-   "player": null,
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse offensive lineman to become third Class of 2025 player to transfer (report)",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2R2czM0SmNXUEl1WS1zMVhyM2FEM1E0Y0JMYjJ3cWFCX2JsRzYzYnlVYzhtMjJRV1BOUlFJcEFPZmx1N3BRSWE1NVlYSVVMdFN3dlN0X2hWaVhnTnZDdGREY0RfeHNFejNCSUlpSnZiQVcxMWRxUl82czJ4SDlXcGFWa29RR245clFTTmdRWXdNaXM0c2h6SEtETm9NdHZzd3ZoclFTblVvNnBYVEdYX0d6SjBVRXd0UmJhbE4zdUd6azNnWlBIVjVWQjdGYkFOVXBfT1cyZw?oc=5",
-   "outlet": "Syracuse.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T20:24:00.000Z",
-   "first_seen_at": "2026-12-03T20:49:20.271Z",
-   "sources": [
-    {
-     "outlet": "Syracuse.com",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2R2czM0SmNXUEl1WS1zMVhyM2FEM1E0Y0JMYjJ3cWFCX2JsRzYzYnlVYzhtMjJRV1BOUlFJcEFPZmx1N3BRSWE1NVlYSVVMdFN3dlN0X2hWaVhnTnZDdGREY0RfeHNFejNCSUlpSnZiQVcxMWRxUl82czJ4SDlXcGFWa29RR245clFTTmdRWXdNaXM0c2h6SEtETm9NdHZzd3ZoclFTblVvNnBYVEdYX0d6SjBVRXd0UmJhbE4zdUd6azNnWlBIVjVWQjdGYkFOVXBfT1cyZw?oc=5",
-     "source": "Google News"
     }
    ]
   }
