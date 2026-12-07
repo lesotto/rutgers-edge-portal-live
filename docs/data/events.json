@@ -1,6 +1,103 @@
 {
  "events": [
   {
+   "key": "70c86567f426bf95",
+   "type": "entered",
+   "player": "Malachi Hosley",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Jackets' RB Malachi Hosley intends to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcThIdnkwc0ZzOUhBYlBGUEEwV2JsZjdlRmhEYVVGYkNNUi1LRDZ0NTd6MDNOWkhYS000dnpTUzdHa0hGWlpDZngzWklVZ0lVVVZZMDFaM0Z3WmR1X0s1aHZoaDJ0Z3poOXlTaEpmQXJzaTZIRTF3SEdHR3J6Sm5NUVhwVGVoRVppSHlnMkVrcUhXenlkb243cmRJSnktanhQRTVyVw?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:24:30.000Z",
+   "first_seen_at": "2026-12-07T17:43:18.031Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcThIdnkwc0ZzOUhBYlBGUEEwV2JsZjdlRmhEYVVGYkNNUi1LRDZ0NTd6MDNOWkhYS000dnpTUzdHa0hGWlpDZngzWklVZ0lVVVZZMDFaM0Z3WmR1X0s1aHZoaDJ0Z3poOXlTaEpmQXJzaTZIRTF3SEdHR3J6Sm5NUVhwVGVoRVppSHlnMkVrcUhXenlkb243cmRJSnktanhQRTVyVw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5155366",
+    "name": "Malachi Hosley",
+    "team": "Georgia Tech Yellow Jackets",
+    "team_short": "Georgia Tech",
+    "abbr": "GT",
+    "color": "#b3a369",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+    "pos": "RB",
+    "jersey": "0",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5155366.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5155366/malachi-hosley"
+   }
+  },
+  {
+   "key": "cf10ae78a502af51",
+   "type": "entered",
+   "player": "Steven Robinson",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Southern Miss football starting running back Steven Robinson to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR28zdzhYTk1oNG9TZWc5S3B4Q0JUbkwwYjRLd2RfRlhiRjUtYjBPa2pfVzhSSExtQnRBSFpUWTVlUTU4c2d4NnJyNlBZeW1XVUU4LWZJVk5Yc3NDRlRxYy1HRGpGVnREOHBsMnpZSWJpRUpuV1lZMFBRRUliUlk2aG5tZW5Jc2RUNWRJQ1F5eFBsaVlxYW5MUjB0TkhVak9tTTVPLVFmZWd6SElhSTRWRk5pUUVYUGV2eVl1MjQ2REdpSjU0RVQycXBWYXZ3cW9FRl9mZ2ZCZHc2b09yc05Pc0VOOGNWYXRFNTRzMUxOX0FjOXY1LTRmRnhXb3R0c3ZC?oc=5",
+   "outlet": "Hattiesburg American",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:13:00.000Z",
+   "first_seen_at": "2026-12-07T17:43:18.031Z",
+   "sources": [
+    {
+     "outlet": "Hattiesburg American",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR28zdzhYTk1oNG9TZWc5S3B4Q0JUbkwwYjRLd2RfRlhiRjUtYjBPa2pfVzhSSExtQnRBSFpUWTVlUTU4c2d4NnJyNlBZeW1XVUU4LWZJVk5Yc3NDRlRxYy1HRGpGVnREOHBsMnpZSWJpRUpuV1lZMFBRRUliUlk2aG5tZW5Jc2RUNWRJQ1F5eFBsaVlxYW5MUjB0TkhVak9tTTVPLVFmZWd6SElhSTRWRk5pUUVYUGV2eVl1MjQ2REdpSjU0RVQycXBWYXZ3cW9FRl9mZ2ZCZHc2b09yc05Pc0VOOGNWYXRFNTRzMUxOX0FjOXY1LTRmRnhXb3R0c3ZC?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5394596",
+    "name": "Steven Robinson",
+    "team": "Southern Miss Golden Eagles",
+    "team_short": "Southern Miss",
+    "abbr": "USM",
+    "color": "#ffc72c",
+    "alt": "#231f20",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png",
+    "pos": "RB",
+    "jersey": "14",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5394596.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5394596/steven-robinson"
+   }
+  },
+  {
+   "key": "7aecdb461723b2a3",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "West Virginia's Isaiah Patterson Eyes Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0pfRWRjRnd1NGc3ZThjZmlGZlN5Z2ZHN2pYZ29PZ04zMjVWUFFzQ3RrdnZQUk1yWEh0ak1jcGg1VkFZVFhFU2c0Ry1obWx3VmtLd2NnVGRYbE44QTJSb3JjTFNSd1lPU3BrR3dNYmhmYWx3bW4xeUg3WDBTZ3lqaW5nMHVaUV9Dc09oaklaUHBPS3BfRXBjeTEzc3Y2WmMxTW8xcQ?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:01:00.000Z",
+   "first_seen_at": "2026-12-07T17:43:18.031Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0pfRWRjRnd1NGc3ZThjZmlGZlN5Z2ZHN2pYZ29PZ04zMjVWUFFzQ3RrdnZQUk1yWEh0ak1jcGg1VkFZVFhFU2c0Ry1obWx3VmtLd2NnVGRYbE44QTJSb3JjTFNSd1lPU3BrR3dNYmhmYWx3bW4xeUg3WDBTZ3lqaW5nMHVaUV9Dc09oaklaUHBPS3BfRXBjeTEzc3Y2WmMxTW8xcQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ed71de022c576373",
    "type": "entered",
    "player": null,
@@ -144,7 +241,7 @@
    "player": "Winston Berglund",
    "position": "LB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Purdue linebacker Winston Berglund plans to enter NCAA transfer portal",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOajhBSkp3REt2aFBubUo4SktWRk40S0w2Ump3OHlaRjJlLWN5bE9nejdHc2R2TDdlZHVNTXpsa2ptdTlYZ2ZuN1l2eVlfcjdnaG9MblBDUEVwQ1NXTmVtVy1XcXhMT2Zna1RuRGRhTnJkZzZqVnJTeDZuTjZWZEdPMklkM1REUlZPdkp3aXNnUUdLUHN4NmE4U0NUeEZXMEpuRWIwZHVjOHVsVEtFTGVGdndR?oc=5",
    "outlet": "On3",
@@ -157,6 +254,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOajhBSkp3REt2aFBubUo4SktWRk40S0w2Ump3OHlaRjJlLWN5bE9nejdHc2R2TDdlZHVNTXpsa2ptdTlYZ2ZuN1l2eVlfcjdnaG9MblBDUEVwQ1NXTmVtVy1XcXhMT2Zna1RuRGRhTnJkZzZqVnJTeDZuTjZWZEdPMklkM1REUlZPdkp3aXNnUUdLUHN4NmE4U0NUeEZXMEpuRWIwZHVjOHVsVEtFTGVGdndR?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckRfU2JfTnFuSTdWV0NsOGpiNmhUMFRVY1hJZGFqSDhuUVhSX0wyNVpiVnZUVG9xNXFZeTRhWmdXRi1ISWZUUkM1YjJrSHZOcUIzbzNtYnJWeEZ2UFdHMGI5akM2YzdsdG5YWWhEVDBkN2llbzBKUXpxVUxFSUVjQ3RrNWRzTHM4QWdFVWtoRUQwWjI4akl6YnFuRnZZNHktRTd4MGRFdl94dw?oc=5",
      "source": "Google News"
     }
    ],
@@ -218,7 +320,7 @@
    "player": "Noah Carter",
    "position": "EDGE",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Noah Carter Plans to Enter Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3JXbDV2MDlCUTFhbE5INjRKOUNZdVg3WmVxZ0U4MDh5N1BoSmItazduQlUxOU9vTDh0ZDhpSmFOa0c2d01nN1dMcF8tZ2VFV3dSaW9PMUJfcDRmamV4MndJVWtBUTlLdjR1Q2RtT25PRXJqVi1aUnM3QVA5UFU4ZQ?oc=5",
    "outlet": "Wisevoter",
@@ -231,6 +333,11 @@
     {
      "outlet": "Wisevoter",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3JXbDV2MDlCUTFhbE5INjRKOUNZdVg3WmVxZ0U4MDh5N1BoSmItazduQlUxOU9vTDh0ZDhpSmFOa0c2d01nN1dMcF8tZ2VFV3dSaW9PMUJfcDRmamV4MndJVWtBUTlLdjR1Q2RtT25PRXJqVi1aUnM3QVA5UFU4ZQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLXF2VFR2WkxPSzRNTDZYNVlDdi14Z0RDbXVsUGxJN3huZ0RxSEhrTVk0QUh0WVBYdm5hRzdfalRQQzU2NGJOR1hYSlBrZm41Tk9SOWFOcUdqdDJXQmMwaVlGeXpmcmxjRktvZHJFVl9ibVlHb2dDajJQaEZEWnRjbGtNS3M3MDdwWThYYXF4dll4N09waEUyMGYxaw?oc=5",
      "source": "Google News"
     }
    ],
@@ -453,6 +560,11 @@
     {
      "outlet": "Heartland College Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWm50V1pFM0twLXliUm9YTkhydlVmYnVub0xhVnFYSHVPdjFIZVZYVDkyWWtvZkY2cHRRaEF6anZvNEZ3cThRbkJjT25QVFVNTE1pbTJGOF9vNHJjQmtEUm0wOFNSZzhIS0pTSWRuUVRUZTh6WEdyWTVxYVdLWmE3ZW9iV2ZoVTB1R0FvNm9kcEVUbW1jNEFGUng0NA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbHpKWUZ4NEdiRzkyNjZTdDJIVDktY0VtbkN6T2xSbWdOb29sSU82cVBESjhPSmxEak50WGNseGlqclM5djliV1ctNGktZVRQZUlEUnZZcTZUMmJWSExFSENQcHJkT0JHU2RKQlU5UWZqYi13UWhRWlllZE1zX1J0Z183UmZqM2s3SkhtY1RFNnU?oc=5",
      "source": "Google News"
     }
    ],
@@ -4111,6 +4223,16 @@
     {
      "outlet": "Raleigh News & Observer",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yZUZPckhlb2hjZnViRHhsNko5QWRHSS1yb1k3UzhRSVI5b01RWXBkYVlBdjJaQXBaNGhTbGZCSnRRU0N1bm9ic0ZHWGVlMlFEblVpTzZ3VTlkbm53c1RXYTVDMlZzT3Yx?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Tacoma News Tribune",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsVFF6N1N3bzR6d3QzbkRHbWNNemRtaE1Ld2xrX2hCTVFSQjlsRVRHOGlKQ2Y0aTY4aWRrcUE0cmxuYXVmVEZYRXVhV195Vk5xUUFrU3ViV3Z6UGdCTXFNbmUwMW1fa0dnNzFj?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Bradenton Herald",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiWHk5T2g5N1dXUEY2MG9heTVUNWpTU2d4a3NSellXWE1paFJ0RkpxVElrbmZSQTJmMmY5WDVDYUs2OTRtYUJOcXRMcjBuZENWMDFNVnRaZFg3eXNKNkpBZzBQWUQ?oc=5",
      "source": "Google News"
     }
    ]
@@ -18340,182 +18462,6 @@
      "source": "Perplexity Search"
     }
    ]
-  },
-  {
-   "key": "42fc0cb873e35f31",
-   "type": "entered",
-   "player": "Amare Gough",
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Amare' Gough News: Entering transfer portal",
-   "url": "https://www.rotowire.com/cfootball/headlines/amare-gough-news-entering-transfer-portal-242636",
-   "outlet": "rotowire.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T04:59:54.540Z",
-   "sources": [
-    {
-     "outlet": "rotowire.com",
-     "url": "https://www.rotowire.com/cfootball/headlines/amare-gough-news-entering-transfer-portal-242636",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5276571",
-    "name": "Amare' Gough",
-    "team": "Syracuse Orange",
-    "team_short": "Syracuse",
-    "abbr": "SYR",
-    "color": "#000e54",
-    "alt": "#ff431b",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
-    "pos": "WR",
-    "jersey": "15",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5276571.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5276571/amare-gough"
-   }
-  },
-  {
-   "key": "a1ad90a6c8733143",
-   "type": "entered",
-   "player": "Colin Simmons",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Texas DE Colin Simmons Has Strong Message After Transfer Portal Decision",
-   "url": "https://trending.thespun.com/college-football/texas-de-colin-simmons-has-strong-message-after-transfer-portal-decision",
-   "outlet": "trending.thespun.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T04:49:54.722Z",
-   "sources": [
-    {
-     "outlet": "trending.thespun.com",
-     "url": "https://trending.thespun.com/college-football/texas-de-colin-simmons-has-strong-message-after-transfer-portal-decision",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "yardbarker.com",
-     "url": "https://www.yardbarker.com/college_football/articles/texas_de_colin_simmons_has_strong_message_after_transfer_portal_decision/s1_17615_44661407",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5079689",
-    "name": "Colin Simmons",
-    "team": "Texas Longhorns",
-    "team_short": "Texas",
-    "abbr": "TEX",
-    "color": "#af5c37",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-    "pos": "EDGE",
-    "jersey": "1",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079689.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5079689/colin-simmons"
-   }
-  },
-  {
-   "key": "e422a0b3c138d778",
-   "type": "entered",
-   "player": "Nolan Chambers",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Veteran Alcorn State WR Nolan Chambers entering transfer portal",
-   "url": "https://247sports.com/college/florida-state/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T04:49:54.722Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida-state/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/nfl/chicago-bears/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUy1XbEUwRXY5aU9sTENSWTQ0c2JDZnhERjBGWE9TVlAwb2h5TXZ2YWNHZzdsM2Z5QzIwTlNKUkJQcENLOEVZUEsxWGx4QTMtNklFdlRaVkhEUkdZUVJCdnRHYUFKcHZTQ0ZreTFqZlYtLXMtcW5kSi1Dc3R0LXdRRkkxVHRmMXlKU0REckc0YmM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/wichita-state/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/drexel/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/mississippi-state/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/baylor/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/missouri/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/virginia/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/missouri/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/west-virginia/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/kansas/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/usc/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5441652",
-    "name": "Nolan Chambers",
-    "team": "Alcorn State Braves",
-    "team_short": "Alcorn St",
-    "abbr": "ALCN",
-    "color": "#4b0058",
-    "alt": "#46166a",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
-    "pos": "WR",
-    "jersey": "17",
-    "headshot": null,
-    "url": "https://www.espn.com/college-football/player/_/id/5441652/nolan-chambers"
-   }
   }
  ]
 }
