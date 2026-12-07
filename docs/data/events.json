@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "3d1aa63de13e2723",
+   "type": "news",
+   "player": "Corner Recruiting Show",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "The Corner Recruiting Show: Auburn signs top-15 class | Auburn Live Show",
+   "url": "https://podcasts.apple.com/podcast/id1579096216?i=1000806189022",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T17:13:17.515Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/podcast/id1579096216?i=1000806189022",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "d47a0aaf7e327968",
    "type": "entered",
    "player": null,
@@ -1217,6 +1240,11 @@
     {
      "outlet": "knoxnews.com",
      "url": "https://www.knoxnews.com/story/sports/college/zips/2026/12/07/akron-football-transfer-portal-news-updates/93099491007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "cincinnati.com",
+     "url": "https://www.cincinnati.com/story/sports/college/zips/2026/12/07/akron-football-transfer-portal-news-updates/93099491007/",
      "source": "Perplexity Search"
     }
    ]
@@ -18512,29 +18540,6 @@
     "headshot": null,
     "url": "https://www.espn.com/college-football/player/_/id/5446890/jordan-hicks"
    }
-  },
-  {
-   "key": "e062383c71f5e725",
-   "type": "committed",
-   "player": "Early Signing Period",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "The 2027 Early Signing Period: The Dates, What a Signature Means Now and Where the Classes Stand | Yardbarker",
-   "url": "https://www.yardbarker.com/nfl/articles/the_2027_early_signing_period_the_dates_what_a_signature_means_now_and_where_the_classes_stand/s1_17668_44660005",
-   "outlet": "yardbarker.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T04:29:54.843Z",
-   "sources": [
-    {
-     "outlet": "yardbarker.com",
-     "url": "https://www.yardbarker.com/nfl/articles/the_2027_early_signing_period_the_dates_what_a_signature_means_now_and_where_the_classes_stand/s1_17668_44660005",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
