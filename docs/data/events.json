@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "1ae005f88e515b43",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Illinois loses 4 players to transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNGlGa28yQWVpbjdVRDBMcDNtRWNILThSbUdPRGVod3NIRzhMbEgxZDBIdEZzY0c1cEpVTVlKeE9mRFZFX2I2RU5UeTlpTGJZN3hoUWZodW1oSVZHMzNrQ1lVTTdlOUZsRG83QS1Wd1R5S2Q3Szc4b1hPalNMWHVBUEVjVmJ6Zm1BR2l2UjBaUjh1VlRJSjJhZWNlcjJmRGZjcjRMbWZTcmM2YVExQjh0ci1YNVNXRUQ3S1FZ?oc=5",
+   "outlet": "The Daily Illini",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T05:42:30.000Z",
+   "first_seen_at": "2026-12-07T06:12:48.192Z",
+   "sources": [
+    {
+     "outlet": "The Daily Illini",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNGlGa28yQWVpbjdVRDBMcDNtRWNILThSbUdPRGVod3NIRzhMbEgxZDBIdEZzY0c1cEpVTVlKeE9mRFZFX2I2RU5UeTlpTGJZN3hoUWZodW1oSVZHMzNrQ1lVTTdlOUZsRG83QS1Wd1R5S2Q3Szc4b1hPalNMWHVBUEVjVmJ6Zm1BR2l2UjBaUjh1VlRJSjJhZWNlcjJmRGZjcjRMbWZTcmM2YVExQjh0ci1YNVNXRUQ3S1FZ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "db25d89a5da8b4fc",
    "type": "entered",
    "player": null,
@@ -18561,29 +18584,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEtnajcxbWZFSmd4ODFZVHRhaHFpa3FwMS1ORzltNG9uQkVRUXRpekE3Rk82WEhvZndXWURBX0trdHllRzg0a2ttODl5YU8yZ05TVTRtcnZObWZUTHdKOEk1VFpXLWZMbHJpNVRGS1FLZ29pRTI3akF3d0RsTHZmOW1aT1UzYS16NnQ1bzRZcTFIdjJwc0NzeUt4bXFwejhTeDRZ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "5d73a3d57b58a4b2",
-   "type": "entered",
-   "player": "Boobie Johnson",
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse WR Boobie Johnson will enter name into transfer portal (report)",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOEFrM3VROUEzc0RDdzFVVzR6a09ybUViWjZ1U0hpOUF6dlZ5Rm44X2w4Ul96MEJ6RkJUbW5MWUFnSTR5V0hsaHBNRlZCMGpDUGZ1dXRDdXBLSUlIWFFmc0RCOVBxM3l0ZHpqNF9wbVFESXpPQURLWkNHMktNOHdGRFkwLW5IVU5Ta29DT1N5a1NHZDRUUnBlRjV4Tmd1ZkdBbFR6UmhvYlllZVk4dDJDVVhvVmdoaktra2JhUHZ3ZFA?oc=5",
-   "outlet": "Syracuse.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T19:08:00.000Z",
-   "first_seen_at": "2026-12-03T19:19:20.018Z",
-   "sources": [
-    {
-     "outlet": "Syracuse.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOEFrM3VROUEzc0RDdzFVVzR6a09ybUViWjZ1U0hpOUF6dlZ5Rm44X2w4Ul96MEJ6RkJUbW5MWUFnSTR5V0hsaHBNRlZCMGpDUGZ1dXRDdXBLSUlIWFFmc0RCOVBxM3l0ZHpqNF9wbVFESXpPQURLWkNHMktNOHdGRFkwLW5IVU5Ta29DT1N5a1NHZDRUUnBlRjV4Tmd1ZkdBbFR6UmhvYlllZVk4dDJDVVhvVmdoaktra2JhUHZ3ZFA?oc=5",
      "source": "Google News"
     }
    ]
