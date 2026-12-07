@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "d47a0aaf7e327968",
+   "type": "entered",
+   "player": null,
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Baylor’s All-Big 12 Sack Leader Leaving for Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/baylor-garrick-ponder-transfer-portal-all-big-12/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T17:03:17.955Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/baylor-garrick-ponder-transfer-portal-all-big-12/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "1ebc6b3ae74fee9c",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Who's next for Maryland basketball in the transfer portal, how many spots remain and who's the wildcard?",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR3ZwWll2WWxnNFVhaUxtaUZlWktmM3AtMTNZWU10SVN0aHI1Vy15eXNxbGltU1QzQmVmTFVDNUFrNzVGZ0dGLWZneVNOZWQ4MG1HdTgxVU1lbm13STJ4bnRhNlQzWnFBYmtOMVM3N2syRHltZS1jd0VZakZnUUNpX3Rxa1ZxZjRacnY3VXdVemdwa1JKRHYtU24wVlNZeTlnWG91UldlMUpvZzVqYnNHWXZ6X0wtSmx3Tkxhd2l1cF9LOTBIMEVBMGdnT1VVRkdDQlhNQ2NKTWo1cW9naVpuc0xYRkhtd2p3SzBVTnNXZ0dTUQ?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T21:43:19.000Z",
+   "first_seen_at": "2026-12-07T17:03:17.955Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR3ZwWll2WWxnNFVhaUxtaUZlWktmM3AtMTNZWU10SVN0aHI1Vy15eXNxbGltU1QzQmVmTFVDNUFrNzVGZ0dGLWZneVNOZWQ4MG1HdTgxVU1lbm13STJ4bnRhNlQzWnFBYmtOMVM3N2syRHltZS1jd0VZakZnUUNpX3Rxa1ZxZjRacnY3VXdVemdwa1JKRHYtU24wVlNZeTlnWG91UldlMUpvZzVqYnNHWXZ6X0wtSmx3Tkxhd2l1cF9LOTBIMEVBMGdnT1VVRkdDQlhNQ2NKTWo1cW9naVpuc0xYRkhtd2p3SzBVTnNXZ0dTUQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "9cd53ca8dd66057f",
    "type": "entered",
    "player": "Winston Berglund",
@@ -3540,6 +3586,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdm1Qc0k2QlFmSUhNcDk1ZGI4M3N5ZXRQX0h5akRFNElTU0Q0OGlydUwyU3U3eUp6TjRBYkJNZHNucFhiUFlfMk5oaUNnSmlWalJDTTBWYkZDZXVKY2lHemMzU0tsUTZRUkROeUxpVTc1Z2lYR1lRak9XaVNOa0NQNEQ2elNXRk1aTVkxcWJJUlhKX0l2bDMySFZIRXB0cnVP?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "pnj.com",
+     "url": "https://www.pnj.com/story/sports/college/ucf/2026/12/06/ucf-football-transfer-portal-tracker-departures-commitments/93043554007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18481,62 +18532,6 @@
     {
      "outlet": "yardbarker.com",
      "url": "https://www.yardbarker.com/nfl/articles/the_2027_early_signing_period_the_dates_what_a_signature_means_now_and_where_the_classes_stand/s1_17668_44660005",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "311d65e433e21214",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Michigan State football QB to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQakZpMVdBYmRzUkNDbWtRLXU2MWNqWm1LTllGZzVNS1hTQ2Y4a2JtaEluQTlrQVVBdFJSRkZEX3NobGJSR0FNSXkzU1NVd01QMEg1ZlRKcTZxQ0g3M0hydVFyVmwxU0RjUFZqUEJYc21CWUxsMDVEZXlKVm5lakZUQ1psMEp2Wm9Ob092eG05V1Jrc0xjc2hENENtWTRHX2g5Q0c2VncxZHJ2SjRyQ3ZhZ2ZabndBd3N1cWxLaDJVX2xPOU5aeGEyQXhiaWYtN1ZqVkFEWXRGWXlaRzhKUkJj?oc=5",
-   "outlet": "Spartans Wire",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T03:09:00.000Z",
-   "first_seen_at": "2026-12-04T03:49:54.469Z",
-   "sources": [
-    {
-     "outlet": "Spartans Wire",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQakZpMVdBYmRzUkNDbWtRLXU2MWNqWm1LTllGZzVNS1hTQ2Y4a2JtaEluQTlrQVVBdFJSRkZEX3NobGJSR0FNSXkzU1NVd01QMEg1ZlRKcTZxQ0g3M0hydVFyVmwxU0RjUFZqUEJYc21CWUxsMDVEZXlKVm5lakZUQ1psMEp2Wm9Ob092eG05V1Jrc0xjc2hENENtWTRHX2g5Q0c2VncxZHJ2SjRyQ3ZhZ2ZabndBd3N1cWxLaDJVX2xPOU5aeGEyQXhiaWYtN1ZqVkFEWXRGWXlaRzhKUkJj?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Columbus Ledger-Enquirer",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RRXdLNHBMWWZzSlMxTWIzclMzSmctbV9veUpSWk0wblI1NmdnQ0twcEdyR29SSHNTUWlobVpRZU54V3UxM0ZpZVV6U1llR2xGMTNiS2dKcmpEdTZDLUhsdkphLUN3ZWZoNEdxUA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "e3b18051f87982cc",
-   "type": "entered",
-   "player": null,
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Mississippi State Freshman Offensive Lineman Plans to Enter the Transfer Portal",
-   "url": "https://www.secrant.com/mississippi-st-sports/mississippi-state-freshman-offensive-lineman-plans-to-enter-the-transfer-portal/125988704/",
-   "outlet": "secrant.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T03:49:54.469Z",
-   "sources": [
-    {
-     "outlet": "secrant.com",
-     "url": "https://www.secrant.com/mississippi-st-sports/mississippi-state-freshman-offensive-lineman-plans-to-enter-the-transfer-portal/125988704/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "tigerdroppings.com",
-     "url": "https://www.tigerdroppings.com/mississippi-st-sports/mississippi-state-freshman-offensive-lineman-plans-to-enter-the-transfer-portal/125988704/",
      "source": "Perplexity Search"
     }
    ]
