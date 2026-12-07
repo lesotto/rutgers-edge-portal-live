@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "5210c5c1e0841181",
+   "type": "entered",
+   "player": "AJ Hill",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "QB AJ Hill to transfer from Arkansas after limited snaps in only season",
+   "url": "https://www.espn.com/college-football/story/_/id/50716765/qb-aj-hill-transfer-arkansas",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T21:31:57.000Z",
+   "first_seen_at": "2026-12-07T21:33:31.762Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50716765/qb-aj-hill-transfer-arkansas",
+     "source": "ESPN News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141473",
+    "name": "AJ Hill",
+    "team": "Arkansas Razorbacks",
+    "team_short": "Arkansas",
+    "abbr": "ARK",
+    "color": "#a32136",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
+    "pos": "QB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141473.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141473/aj-hill"
+   }
+  },
+  {
+   "key": "c8cc1784f38d3e8a",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "TRANSFER PORTAL TRACKER: Who is coming and going for Illinois football",
+   "url": "https://www.wandtv.com/2026/12/07/transfer-portal-tracker-who-is-coming-going-illinois-football/",
+   "outlet": "wandtv.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T21:33:31.762Z",
+   "sources": [
+    {
+     "outlet": "wandtv.com",
+     "url": "https://www.wandtv.com/2026/12/07/transfer-portal-tracker-who-is-coming-going-illinois-football/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "4b34ae9e1823586f",
    "type": "news",
    "player": "Tony Petitti",
@@ -103,7 +163,7 @@
    "player": "Geo McKnight",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Top247 DB Geo McKnight sets six finalists, commitment on CBS Sports College Football YouTube channel",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZDV6SndJamEzeWowb2ZyV28tWWxPdEV4WFEzQ1NCZFQ0UEVMc2I5Mk5saTM3T0d5Y0dZOXdqRXUyRkpScjg2MTNSMEZuUVdwYTR3TDBtVVh3TW51UDhETGlQaFlDTkZxNmdBdUpYbEI4YmxBamM0U3RmZjFocUJRZXdjMlZXb0NQQm1tR2V2WjBNa1RiTGFCWDU0b0lhZi1FVm4tXy13WUZMUDAxNWFITEUzMjV5TVpTM0tXam1iRVhyLVlhMTBhZl91MEQ2YWFSODg0?oc=5",
    "outlet": "247Sports",
@@ -122,6 +182,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUnFKdjFSS1VRSEhrYUMyRHdxd2NyLTI4M1F3d0wxOWgzLTNfQXJtX3pnbzJZY2lxUTYzYnBLNkdnaER3WUFQcHdRRU1aTkE0cFdvWUNwTWs3dTU5VWFqV0VsbFR5aEF1Rm84UnpoQU90NU5qRmhHNkNuc0RXVGRDYzFLSGszTlRsdjIzVl9jd3d5bEF2MGRKUzJHT2dRZThUdFV2SjNiMmFZWENrVUdrSzI3S2wxd0IxaWJOZWl2T0lwRnVYb2F3YUZtajh6MDg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/alabama/article/geo-mcknight-finalists-commitment-cbs-sports-college-football-youtube-channel-294067491/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -131,7 +196,7 @@
    "player": "Amid Kalen",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Alabama QB Suddenly Enters Transfer Portal Amid Kalen DeBoer Michigan Rumors",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd040MlN3NklyRnc4cFpYS2R1aGt3a2p2bTNZM3BvLVd6eUhiNnVyS3V1QzY5VXJ6c3d6S1RGOGVfOE5QcGV6WDdiWWNlMkl4RnJSeUZHR05hZVc4bzk5R3BJSWlCeFFKal9ERWNNRTRTRGRSRHg5NG1EZWZVeWpmTDZ0T2FhWHdqeEladEYzUVdCVTZ0SFRMTnRVQWpWd2Y3XzZoRVhuMENzVU9qcE1uLXlNVTQzWWtKQ2xxb1FCcFd3UnZtdVhBYVotNmtqeVh1OFVnM19nTQ?oc=5",
    "outlet": "Heavy.com",
@@ -145,6 +210,11 @@
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd040MlN3NklyRnc4cFpYS2R1aGt3a2p2bTNZM3BvLVd6eUhiNnVyS3V1QzY5VXJ6c3d6S1RGOGVfOE5QcGV6WDdiWWNlMkl4RnJSeUZHR05hZVc4bzk5R3BJSWlCeFFKal9ERWNNRTRTRGRSRHg5NG1EZWZVeWpmTDZ0T2FhWHdqeEladEYzUVdCVTZ0SFRMTnRVQWpWd2Y3XzZoRVhuMENzVU9qcE1uLXlNVTQzWWtKQ2xxb1FCcFd3UnZtdVhBYVotNmtqeVh1OFVnM19nTQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/alabama-qb-suddenly-enters-transfer-portal-amid-kalen-deboer-michigan-rumors/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -346,6 +416,21 @@
      "outlet": "tuscaloosanews.com",
      "url": "https://www.tuscaloosanews.com/story/sports/college/football/2026/12/07/austin-mack-transfer-portal-alabama-football/93098089007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Saturday Down South",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUVrYXh1ei1iZ05BVEpacllteUlFeWVxLWxMdlpXLXY3OURia0pCNDBlRjFLWFVRRUZCMWJfRm1uaEFkVFZsVWZvYkxJRUZ1XzRCbDQyeWE3OEFlNXZRWnJpX1VSQ08xZVRDM3J5SXl4d1RPdFppem9xVHhmQ0Q4cXhxSFBlOUtUQ0xLSUQtX0FDVW96NjFGa1ZCWGFnbnVKb2xmeTdJRkFxRkpYekROeXlwdFBiQQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/alabama/article/alabama-quarterback-austin-mack-enter-transfer-portal-294068347/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "@grimaldi.tv",
+     "url": "https://bsky.app/profile/grimaldi.tv/post/3n44bggtrlq2l",
+     "source": "Bluesky"
     }
    ],
    "pinfo": {
@@ -1335,7 +1420,7 @@
    "player": null,
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "All-ACC Running Back Entering Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQjhkQkxIRkJETnR1Q0xSS1E0ZGpCRXVkbGlFSWtIOGVUSjBvXzlCcmVYendlak42XzJUakNCYXllU0wxMG1GQURMb0hXbWVxUHhucUdteHFPV1NVd01QOV9nUHBVSVVNa29QaHNiX1dFTTJfLXlPcndkRzljczdSUHJ0bENZOGJTUU9jWWJGX2k5dw?oc=5",
    "outlet": "Heavy.com",
@@ -1348,6 +1433,11 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQjhkQkxIRkJETnR1Q0xSS1E0ZGpCRXVkbGlFSWtIOGVUSjBvXzlCcmVYendlak42XzJUakNCYXllU0wxMG1GQURMb0hXbWVxUHhucUdteHFPV1NVd01QOV9nUHBVSVVNa29QaHNiX1dFTTJfLXlPcndkRzljczdSUHJ0bENZOGJTUU9jWWJGX2k5dw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZmw4NC1Kb2pqLWE5anZuUFNuckViUjZPY2ZnVFNQckQ4dWFqdzVoeDBoZ0Z6aFN5bTg1a0dIdFF2M0FRb1QwdGdEVlM4NmNrVHQ5M2tzOTZtb2dZR2pibFFLYWxiVkh0ZHRsdFdjaWFiVWdyUW1aSjFWcUh4Z2t1V0M4c29jNlJBMC1hUTBYbkFtS0otS2hYaXlUS243TEZCbEE?oc=5",
      "source": "Google News"
     }
    ]
@@ -2505,6 +2595,11 @@
     {
      "outlet": "AOL.com",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV19aOU4zQmktYzgzZXdreUVMUTdvMmFaOThIZXF2OTdjemxsRktkSmdaZ3JQeDJiTlhMZjFaQWtOanZ2bnNtcHVaQmRROUx2Vk1KY0ZJRjZWc016aXRtc3ZtUHJKRDdJeFZpdm1zZVgzbFY1R3l6SEpQRW9YUUtyM05DRUc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Tri-City Herald",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UTERYNFU2ZnhqaE43ME03Z25RU25IUzY2ZEozWkd6ZUhYVDFlX3U3RGh6bmpTenk1MTAwWTRaa0ZGZWV2b1dRR25TNWR5VlRtUkFId3lkd2tEY3V2Vnl0cG1uUENoZ09WR1lv?oc=5",
      "source": "Google News"
     }
    ],
@@ -18431,71 +18526,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeS1iNlRfTXVxNGwtRTBTV1pMUjBYYjNIX2NYZkNqdEZDM1k5aDVNdjhXYzNnYUplbUlweHF0WklTd0lkN1ZyZk1fck1VMC03ZW13dUhGYjBDX1pSUTV3UkJHYTlQTnlWam9XaG9iN0FIWG51dEZpNzlSQTNSQ1BoWDJ0N1dpZjRfQ0U4VnFNeEFHV3J5UjBkc3ZCMUZoYTY2bHc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "2aa06e4551b9c972",
-   "type": "entered",
-   "player": "Jimmy Gregg",
-   "position": "K/P",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse starting punter Jimmy Gregg to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSkhLMlpTWG8wMF9fQVYtMnJuY0t1N0FtVVdRNUlwaUxpM0VkaUFkOHFXUF8yZjc2QVVvYlJBNHZCdE9vcVEydFdRam1qTWUtTVBmNFplR1gyU0JvU0V0eDNtNVpYTG9Oa21HdkRacDNsdmxOS1ZFdWd2QnpHR2VNeXp2bEI?oc=5",
-   "outlet": "The Daily Orange",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T16:13:51.000Z",
-   "first_seen_at": "2026-12-04T17:20:30.780Z",
-   "sources": [
-    {
-     "outlet": "The Daily Orange",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSkhLMlpTWG8wMF9fQVYtMnJuY0t1N0FtVVdRNUlwaUxpM0VkaUFkOHFXUF8yZjc2QVVvYlJBNHZCdE9vcVEydFdRam1qTWUtTVBmNFplR1gyU0JvU0V0eDNtNVpYTG9Oa21HdkRacDNsdmxOS1ZFdWd2QnpHR2VNeXp2bEI?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5290980",
-    "name": "Jimmy Gregg",
-    "team": "Syracuse Orange",
-    "team_short": "Syracuse",
-    "abbr": "SYR",
-    "color": "#000e54",
-    "alt": "#ff431b",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
-    "pos": "P",
-    "jersey": "41",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5290980.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5290980/jimmy-gregg"
-   }
-  },
-  {
-   "key": "151ba5bdc89e1a55",
-   "type": "entered",
-   "player": "Freshman All-American",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former Penn State LB, Freshman All-American Enters Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmVFRTJpXzBXV3R2MzhYNU0tNm5UQ0V5eGprQXlsbkM0U1Z5WVBwWmd2WTBSLWswVmZCQzQ2Qm5pVld2enY4S2QyTW01QTJ3eVlnNEdVZEIwLWZvZU1MVU9SWUlUdHhyNUoxR1VNNGZDOVVoczBNX1lfSENfcVZPYlM3bVVVbFEzUG85WElzUUxLUm5NV3k1Ym56Yw?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T16:02:08.000Z",
-   "first_seen_at": "2026-12-04T17:20:30.780Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmVFRTJpXzBXV3R2MzhYNU0tNm5UQ0V5eGprQXlsbkM0U1Z5WVBwWmd2WTBSLWswVmZCQzQ2Qm5pVld2enY4S2QyTW01QTJ3eVlnNEdVZEIwLWZvZU1MVU9SWUlUdHhyNUoxR1VNNGZDOVVoczBNX1lfSENfcVZPYlM3bVVVbFEzUG85WElzUUxLUm5NV3k1Ym56Yw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa1Y5c2xpYmVUbGs1R3BOXzU3WkZGWXc1c3RIUjBGYWdRZ0R5dkpHTXVWSU9JSjExeFdOMUxjeUFpNVV1VTNpUW9wQXF2ODVmalBlbDEzMk96amZ5d29YX0F0ZGFfSUVSSE1vTEkya1diSUllTEU0Y0l5OHIyS2wwRmZ2OTlTdk03U0pmSUI5alFZQmR5LTBoNlZGTzN1ZlhCSzRRMDJfZjRUenhNOTlvSUtWREhUeFZHR0N3a1hMVW1CSmZIdUc4WHJ6NC02dw?oc=5",
      "source": "Google News"
     }
    ]
