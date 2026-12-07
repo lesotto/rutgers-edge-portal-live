@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "5b2dcd017bffd0e1",
+   "type": "visiting",
+   "player": "Tech Matters",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Tech Matters e newsletter November 2026",
+   "url": "https://it.rutgers.edu/it-communications/wp-content/uploads/sites/27/2026/11/Rutgers-Tech-Matters-e-newsletter-November-2026.pdf",
+   "outlet": "it.rutgers.edu",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T08:43:03.607Z",
+   "sources": [
+    {
+     "outlet": "it.rutgers.edu",
+     "url": "https://it.rutgers.edu/it-communications/wp-content/uploads/sites/27/2026/11/Rutgers-Tech-Matters-e-newsletter-November-2026.pdf",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "655376cc225c0a2b",
    "type": "news",
    "player": null,
@@ -1352,6 +1375,11 @@
     {
      "outlet": "懂球帝",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41dXhVZHU3YVZHU2tTblBDaGQtS2hwN0xGekhvN0Ywc3paekUxWkFLWWxfSkRTTVF4ZXllcmF5VUxUdEpoVDFvQ3NoUVVDTzg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYVR3cG9TcVpxSnp1RE53VC1OcFBMVklCck1IcFdCTkduV3lmakhlU3U2dEVYQkVRN204eU54RGlfMmtyRnVTcWRmVkFKc3VsaVREbUw3ci1HVjFnS2NNOXNCNFZVSS1XZi1aRGpyenVzUk9ScWJlMkdwQ3NtMGZ1SjA0cU9EcFlMdV9PLUV5RGstaUViUXZfUDB0RE9IWUEyaWV6VUtzclRNT28?oc=5",
      "source": "Google News"
     }
    ],
@@ -18522,34 +18550,6 @@
     {
      "outlet": "Inside the Loud House",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEt0dkFYZEFyWnUzb3Q0bGVMdFlqaDEwUUdsRTdpTUU3aVhWeGVqeTdaekIyRDUzVklyOGhPRGZRWUNpTEl3SFVIdDJJTTg2TU9LWXVyaEo1cTFiTGp1d3p6elpVSDVGWGZMcldUb3k2dVl1QndxNEEya2dGWk00LUtHVlhqa1VBLWExT3JmRjRoamZRRUpSVElkaFU0NTZ0cXNDQmYzaHZsNDBqM1ItWkR5a3VaLXkzUXRnRlhNMGstaDRqWjN2ag?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "f8d1389f7603ab19",
-   "type": "news",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Auburn 2305-Yard RB Leaving for Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/auburn-2305-yard-rb-leaving-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T19:29:19.704Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/auburn-2305-yard-rb-leaving-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGxiOFRyckFzT1lQbXdrNnpkZUZ5R0Y5VXdURFUtS3dWNkhITnU3UFBMVW1JVVIwM1dsM2l6UWFRclV2eVRVNVNRS19hZEtBQlU0Q1BLd1Yydm52NnFyZmRpWlRlRnRmbWFZLVR5MUIzVWplVDRycXYyakZWMjRfZjVnVW9aTW42dnY2LTRVRQ?oc=5",
      "source": "Google News"
     }
    ]
