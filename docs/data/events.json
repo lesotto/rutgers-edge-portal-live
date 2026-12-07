@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "d570ae6a55c38ffa",
+   "type": "news",
+   "player": "Jo'Ziah Edmond",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan CB Jo'Ziah Edmond hits the Transfer Portal after whiffing on punch vs. Ohio State",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2dSNjJFYklpaDV6bl9HQXI2RFI3R2EyUm82VGVVMHQ3S2t6VGUyUWFLOWdrVlRDNlR5c2t5NVl3TEE1dW5VLVBORmgzQXFKQkN1aGpFWC1sc2xhSUpReGxuYUxuLWFlbHZ5c1diMzVQcjIxX29teFA2RnNxREdxaTA1czJMOFJ0UVFDdk5lelBkVEF5cVpjcUlhQ29qT2EwTGFscUlIWFMyYWY1NXpDUENHbXZ4dWM?oc=5",
+   "outlet": "Scarlet and Game",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:37:13.000Z",
+   "first_seen_at": "2026-12-07T17:53:17.921Z",
+   "sources": [
+    {
+     "outlet": "Scarlet and Game",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2dSNjJFYklpaDV6bl9HQXI2RFI3R2EyUm82VGVVMHQ3S2t6VGUyUWFLOWdrVlRDNlR5c2t5NVl3TEE1dW5VLVBORmgzQXFKQkN1aGpFWC1sc2xhSUpReGxuYUxuLWFlbHZ5c1diMzVQcjIxX29teFA2RnNxREdxaTA1czJMOFJ0UVFDdk5lelBkVEF5cVpjcUlhQ29qT2EwTGFscUlIWFMyYWY1NXpDUENHbXZ4dWM?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5084045",
+    "name": "Jo'Ziah Edmond",
+    "team": "Michigan Wolverines",
+    "team_short": "Michigan",
+    "abbr": "MICH",
+    "color": "#00274c",
+    "alt": "#ffcb05",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "pos": "CB",
+    "jersey": "16",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5084045.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5084045/joziah-edmond"
+   }
+  },
+  {
    "key": "70c86567f426bf95",
    "type": "entered",
    "player": "Malachi Hosley",
@@ -103,7 +140,7 @@
    "player": null,
    "position": "QB",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Rutgers in the transfer portal: Assessing the quarterback position",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlR5VlNZT0NHZlJhMGRfeWw2NzhESlFqcTZKa0NReGVkRTZEMElKdVFaalROZFQ5LXhLbU1OUWZlMGFEVENmd2dkUTRTNkQ0XzhubldFQ3RCVlA1dGMtS2pGb2g3ZE1YdThqV0t3eGlKRV9qVG5WWl9ibFc1N0k0alZXZFRwSWVEVE9kQWk0ai1yZ2ZEamdZVE4wWDVZOWZuVnJtd29NSXkzNzhzOXRORHNXcGpURThldEt4d25Ccw?oc=5",
    "outlet": "247Sports",
@@ -117,6 +154,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlR5VlNZT0NHZlJhMGRfeWw2NzhESlFqcTZKa0NReGVkRTZEMElKdVFaalROZFQ5LXhLbU1OUWZlMGFEVENmd2dkUTRTNkQ0XzhubldFQ3RCVlA1dGMtS2pGb2g3ZE1YdThqV0t3eGlKRV9qVG5WWl9ibFc1N0k0alZXZFRwSWVEVE9kQWk0ai1yZ2ZEamdZVE4wWDVZOWZuVnJtd29NSXkzNzhzOXRORHNXcGpURThldEt4d25Ccw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/rutgers-in-the-transfer-portal-assessing-the-quarterback-position-294057956/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18419,49 +18461,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296624.png",
     "url": "https://www.espn.com/college-football/player/_/id/5296624/esaia-bogar"
    }
-  },
-  {
-   "key": "638f2aa4cd1f34ee",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Wyoming’s Sack Leader Entering NCAA Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcGJKNWNQdEhydk9iRktCQkJRc3E0VUpIZHZqenVWWXlsZUdmM0NuQ1AtM1l1aWN2dnM0R0FLYTJJeVhEbGg2N3hTQkl5YlFIcy1QUFhWUGxzTk9jeGUyOUIxczVHU005LUQydHlNNHFUUkZlMHhr?oc=5",
-   "outlet": "7220 Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T04:42:28.000Z",
-   "first_seen_at": "2026-12-04T04:59:54.540Z",
-   "sources": [
-    {
-     "outlet": "7220 Sports",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcGJKNWNQdEhydk9iRktCQkJRc3E0VUpIZHZqenVWWXlsZUdmM0NuQ1AtM1l1aWN2dnM0R0FLYTJJeVhEbGg2N3hTQkl5YlFIcy1QUFhWUGxzTk9jeGUyOUIxczVHU005LUQydHlNNHFUUkZlMHhr?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "7220sports.com",
-     "url": "https://7220sports.com/esaia-bogar-wyoming-football-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "KGAB",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPbGxYU1p2NHVKUHgwTnRtUC0wWlFyOE5nSkYtdHRmVndDTG9kYUE2cUtPVDdwWTFFbi1HSTBhU3hPMzNUYVdlTkZUUnR4elZEREJiRGlmWWU2R1MtZEpXZDJIak02S3RQcjI2UzZwaEdKeDFiOVRHZHRicHpPdw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "laramielive.com",
-     "url": "https://laramielive.com/ixp/1004/p/esaia-bogar-wyoming-football-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "y95country.com",
-     "url": "https://y95country.com/ixp/1004/p/esaia-bogar-wyoming-football-transfer-portal/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
