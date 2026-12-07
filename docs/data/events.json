@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "d77677d362054679",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Vanderbilt Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd0FKSm90Sy1BMHVINElQSU5xVC13TlZybmZZcFE5MUNTdEx2OHVRT18wRU9VZ3ZEemViMEwzaDVaQjMzSHg5aG52Q0x1TmlUR0FMbENVdV9Vc0FzTkplVE5oQ3pEREhzYzU3a0M4TGF3ZkNYR040S2JYYWpDWE5nQQ?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T01:33:50.000Z",
+   "first_seen_at": "2026-12-07T04:02:48.015Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd0FKSm90Sy1BMHVINElQSU5xVC13TlZybmZZcFE5MUNTdEx2OHVRT18wRU9VZ3ZEemViMEwzaDVaQjMzSHg5aG52Q0x1TmlUR0FMbENVdV9Vc0FzTkplVE5oQ3pEREhzYzU3a0M4TGF3ZkNYR040S2JYYWpDWE5nQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "f448065652b889df",
    "type": "news",
    "player": "Drake Lindsey",
@@ -1028,6 +1051,11 @@
     {
      "outlet": "Maize n Brew",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSnZaaEZ4WWg2b2ZsR3RsQ0M0UWREVTRIRGNRWkN1STlYcGRMUkw5MTNtYzdiSm9ZdXVUTVRCanU2YXFwZWZqWUJnd0RFZUpfOHUycUQ2N3dMQ0VOX0hPdkJwckNCV3ZjajkwdjR6b2pDNFk5OVdEQU4zSlo3U2V0ZnN2QWhUbHprVWZBc2R2SGpfVEIzUXZhZWd3VGowZG9nelBTVkVnNkt2RTVSbFYtbkNseEs0U00?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGkzSEtsQWRsUmhlX21LUVJhT1ZuVHB4b3NTbjdBYkZZdDVaQjZCTlpvMVlHNUFuNmx5UW90WE9WVXZjOHRMcXY2UnFOODdwRFEtUkE1WDBRZlNfdldMNS1yM1NIbkRSRWFUVmdOMV82VEFFNnJ6YkNrUTRFRDVpLUktaW8?oc=5",
      "source": "Google News"
     }
    ],
@@ -18629,29 +18657,6 @@
     {
      "outlet": "on3.com",
      "url": "https://www.on3.com/sites/the-knight-report/news/the-knight-report-ask-the-experts-chat-december-3rd-edition/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "bc48f7bbafbe3d11",
-   "type": "entered",
-   "player": "Women Basketball",
-   "position": "OL",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Women's Basketball Opens Big Ten Play Against No. 19/19 Ohio State - Rutgers University Athletics",
-   "url": "https://scarletknights.com/news/2026/12/3/womens-basketball-opens-big-ten-play-against-no-19-19-ohio-state",
-   "outlet": "scarletknights.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T19:09:19.499Z",
-   "sources": [
-    {
-     "outlet": "scarletknights.com",
-     "url": "https://scarletknights.com/news/2026/12/3/womens-basketball-opens-big-ten-play-against-no-19-19-ohio-state",
      "source": "Perplexity Search"
     }
    ]
