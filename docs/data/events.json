@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "c485684e3e3f1977",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Finebaum questions if DeBoer's commitment to Alabama is 'credible'",
+   "url": "https://www.espn.com/video/clip/_/id/50717916/finebaum-questions-deboer-commitment-alabama-credible",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:59:39.000Z",
+   "first_seen_at": "2026-12-08T01:12:19.173Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/video/clip/_/id/50717916/finebaum-questions-deboer-commitment-alabama-credible",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
+   "key": "4f1b02af385194a0",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Miami Defender, Ex-Louisville Commit Enters Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/miami-hurricanes/miami-defender-ex-louisville-commit-enters-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T01:12:19.173Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/miami-hurricanes/miami-defender-ex-louisville-commit-enters-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "f1ad77ccf4140d48",
+   "type": "news",
+   "player": "Colin Cowherd",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Colin Cowherd questions CFP committee for giving Indiana, Curt Cignetti first-round road game",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcWdsRDVSd25nLVJ5VVR3ME4ya2VwaDF4cW9vYkpjeVZPeEgxUXJ4b2xzN051VDAzdk94QUtlYW9ZaF8xS09jX1pnaEc5QXNyekpiRmlhejVMZ3lnUEtyNFkyMEFpckdMcDY4TFFqei1uSzl3SGpxdDIyc0JxaG05eE9iRHd2SEZHRmRSMHdwMDZRV2ZJSmhhWGdnT21QM0dPcU9xVDV4OThSSEFja1VLd1gzQXdEQXV0emc?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T20:01:00.000Z",
+   "first_seen_at": "2026-12-08T01:12:19.173Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcWdsRDVSd25nLVJ5VVR3ME4ya2VwaDF4cW9vYkpjeVZPeEgxUXJ4b2xzN051VDAzdk94QUtlYW9ZaF8xS09jX1pnaEc5QXNyekpiRmlhejVMZ3lnUEtyNFkyMEFpckdMcDY4TFFqei1uSzl3SGpxdDIyc0JxaG05eE9iRHd2SEZHRmRSMHdwMDZRV2ZJSmhhWGdnT21QM0dPcU9xVDV4OThSSEFja1VLd1gzQXdEQXV0emc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "0ccbf0962b50d300",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kalen DeBoer releases statement affirming he is 'fully committed' to Alabama",
+   "url": "https://247sports.com/article/kalen-deboer-releases-statement-affirming-he-is-fully-committed-to-alabama-294078391/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T01:12:19.173Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/kalen-deboer-releases-statement-affirming-he-is-fully-committed-to-alabama-294078391/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "fe95e513bf961872",
    "type": "entered",
    "player": null,
@@ -29,7 +121,7 @@
    "player": null,
    "position": "OL",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Florida State OT to enter the transfer portal",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd3ZoTU51aGYzMGE1dDhkckdiTTRTNWxWdnhMUkNURVVZNEJaYWxQOS1pcEdJZ0tFZDBaVC1MQjFFX0l0UTFLcktTUDJkLW9LelBVV0FsWHp0Z0I0N20wV3BvYjFXb0N6UXBBWnNHcUlsOEZQQmpGcXNyeVM3amF6LUVPU01ZdmlNck9GdkpqT1FDSGdoQ2hOSmw5QlpzU2Y3Ri1iQ0JxWmV0eXZXYlRyRENaVFpHVUJJTWRUTV9MNjRMSFc3V1JZSDFwbnBXQjN3?oc=5",
    "outlet": "FSU Wire",
@@ -43,6 +135,11 @@
      "outlet": "FSU Wire",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd3ZoTU51aGYzMGE1dDhkckdiTTRTNWxWdnhMUkNURVVZNEJaYWxQOS1pcEdJZ0tFZDBaVC1MQjFFX0l0UTFLcktTUDJkLW9LelBVV0FsWHp0Z0I0N20wV3BvYjFXb0N6UXBBWnNHcUlsOEZQQmpGcXNyeVM3amF6LUVPU01ZdmlNck9GdkpqT1FDSGdoQ2hOSmw5QlpzU2Y3Ri1iQ0JxWmV0eXZXYlRyRENaVFpHVUJJTWRUTV9MNjRMSFc3V1JZSDFwbnBXQjN3?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "fsuwire.usatoday.com",
+     "url": "https://fsuwire.usatoday.com/story/sports/college/fsu/football/2026/12/07/fsu-football-chastan-brown-enter-transfer-portal/93136394007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -75,7 +172,7 @@
    "player": "Kaiden Hall",
    "position": "S",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Florida safety Kaiden Hall plans to enter NCAA Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1ZxTF9wVjZncjRTU2l4R0VpVGZLVjhrRl9lWjFZSjJSN0FkZlpoeF9Qbk1ONWl0LUhzcFRVc0lUNnJ3OVI2aTQxR3hrNkJObjBfZmtPYU1zd0pVZUlnWTI5bklyYVpGUTl6Y0xPdGkxcGcxV0VEWEl5VlVYc3ZuUUljenJZUWthTFRFUFFGN0tOQQ?oc=5",
    "outlet": "On3",
@@ -89,6 +186,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1ZxTF9wVjZncjRTU2l4R0VpVGZLVjhrRl9lWjFZSjJSN0FkZlpoeF9Qbk1ONWl0LUhzcFRVc0lUNnJ3OVI2aTQxR3hrNkJObjBfZmtPYU1zd0pVZUlnWTI5bklyYVpGUTl6Y0xPdGkxcGcxV0VEWEl5VlVYc3ZuUUljenJZUWthTFRFUFFGN0tOQQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/florida/article/florida-football-gators-kaiden-hall-plans-enter-transfer-portal-294077839/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -796,7 +898,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Alabama QB Makes Shocking Decision to Leave Crimson Tide",
    "url": "https://sports.yahoo.com/college-football/articles/alabama-qb-makes-shocking-decision-204131713.html",
    "outlet": "sports.yahoo.com",
@@ -809,6 +911,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/alabama-qb-makes-shocking-decision-204131713.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "yahoo.com",
+     "url": "https://www.yahoo.com/sports/college-football/articles/alabama-qb-makes-shocking-decision-204131713.html",
      "source": "Perplexity Search"
     }
    ]
@@ -1076,6 +1183,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNjJJN3hlUVhRcm8xRm5LTFpyeXlXZmhtNmx1MTdMU21OWEI4OHh1S3kwYi1MT29pUGIzbkI0aVZwX2w5SmJ0YUczZFdGaXBtU2VWWWRZZ1Rjd25YU09rVmV4SThoNF94aWIxQnl1ZDZfUVh2QW1sS3BoY2FPWGIxMXJrak5ZUkdNcXJzaWk2RWJaWnlkaEZEOWwzYjlZbEJaeHlnMTljejZqRUR3aUNWT0MyelphVEFrSFFUb0dJNEdMR2g2YU8xUl9NbmlFaDQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ohio-state/article/geo-mcknight-finalists-commitment-cbs-sports-college-football-youtube-channel-294067491/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1136,6 +1248,11 @@
     {
      "outlet": "pressconnects.com",
      "url": "https://www.pressconnects.com/story/sports/college/crimson-tide/football/2026/12/07/transfer-portal-alabama-football-austin-mack-enters/93134047007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "courierpress.com",
+     "url": "https://www.courierpress.com/story/sports/college/crimson-tide/football/2026/12/07/transfer-portal-alabama-football-austin-mack-enters/93134047007/",
      "source": "Perplexity Search"
     }
    ]
@@ -1385,6 +1502,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjlhaHEyZ3Nhck5peDFUQ1ZFcUo5ZWhpSFNKVUhlM0RUWXFJVTZkX1ZpcDNLel9URWNXODhZMjNHTGZBSjdOZ3hUN1A1a0NLMDZfV2NkMnVDcC1EZXVuR1I2TmJ0bEhKSmVqUXFnZ1hPRk5xMlhVbFlFdVN2bmVaRkwwWllNU3JFQXpFQk0zaGZ1TGxoN1FfeHJLXzF1YkU4U18xcHJ4YmJCOUdUdzViTnp5endUVWNudFE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "hawkcentral.com",
+     "url": "https://www.hawkcentral.com/story/sports/college/football/2026/12/07/austin-mack-transfer-portal-alabama-football/93098089007/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18332,132 +18454,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5294656.png",
     "url": "https://www.espn.com/college-football/player/_/id/5294656/saquon-miles"
    }
-  },
-  {
-   "key": "935cd22b7d5a08e0",
-   "type": "entered",
-   "player": "AJ Ia",
-   "position": "TE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "After Promising Recruitment, Arizona State Tight End AJ Ia Plans To Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVGIyVWQ1ZVZMU1pQbk5YWF9EeDNhRnAyNC1FNmlrS2tvZ05BVVpXRHl6S0RyV3ZZSFNoeGFHakk1OU9Fa1NYZEpSVlNuMFhZV2NHS3JfZk95RUFOS21rQThLRUppRjdMLTZ2azllS0cwUzhuYklqS1E1dzBRWTZJWTNWTFp0dTU2alU4QV9jSWJKeDZLM2M2MjFuQ0kxU3V6R0JzSlRmUDBSeDJ1dlF5RnpwOVlPa0dWdi1abUEwZElOdzVuRDVVRWZTY1BPUmtFeG4wLXRCN1h1eHRFalRpWnZWWkI?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T18:09:37.000Z",
-   "first_seen_at": "2026-12-04T20:00:30.745Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVGIyVWQ1ZVZMU1pQbk5YWF9EeDNhRnAyNC1FNmlrS2tvZ05BVVpXRHl6S0RyV3ZZSFNoeGFHakk1OU9Fa1NYZEpSVlNuMFhZV2NHS3JfZk95RUFOS21rQThLRUppRjdMLTZ2azllS0cwUzhuYklqS1E1dzBRWTZJWTNWTFp0dTU2alU4QV9jSWJKeDZLM2M2MjFuQ0kxU3V6R0JzSlRmUDBSeDJ1dlF5RnpwOVlPa0dWdi1abUEwZElOdzVuRDVVRWZTY1BPUmtFeG4wLXRCN1h1eHRFalRpWnZWWkI?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/promising-recruitment-arizona-state-tight-180938150.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY2FKWU5ZT0NJeXdlb0JHNWlvQjlvY3ZxaTFvWUVoUThDWDY4YmN2NVJ6RWo4UFAxalJlcldIeGZTVUtCLW04VC1WRE1uMHR6NWtBcGhzSkstMVZiNEFwZjlLRmNEOGtMVjJtMEh5TUdrTXFwQ0lVRTBDNFZ3Y2l5eVFTMWVlMHBfWXRDdnJEbnFoMkFTMTctcG03SDBhN1VQLVdmdjRpcXBUVVE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRDRLekw5S0IzTkdPWjJOU2piWmh4dHcyTmF1QlZpTlY2azhtN3NCa2VCSmZaYloyUm5NYWlJOU9rWl9TSjZIV0NwbWxQWXZlNWdFc3pGbDJvWWYwUnkyVzcyeGhhYk1kU203WGxFTWZJT0NFamNUWHFHbXpGNk1pNmEzMlpxR3FFLVZOY1NuUEJiUFpiWFZTWg?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141480",
-    "name": "AJ Ia",
-    "team": "Arizona State Sun Devils",
-    "team_short": "Arizona St",
-    "abbr": "ASU",
-    "color": "#ffc627",
-    "alt": "#8c1d40",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-    "pos": "TE",
-    "jersey": "0",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141480.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141480/aj-ia"
-   }
-  },
-  {
-   "key": "dfc1947e600c216a",
-   "type": "news",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Kyle Whittingham's Michigan Suffers Tough Transfer Portal Blow on Friday",
-   "url": "https://www.essentiallysports.com/ncaa-college-football-news-kyle-whittinghams-michigan-suffers-tough-transfer-portal-blow-on-friday-andrew-marsh-jamar-browder/",
-   "outlet": "essentiallysports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T19:50:31.105Z",
-   "sources": [
-    {
-     "outlet": "essentiallysports.com",
-     "url": "https://www.essentiallysports.com/ncaa-college-football-news-kyle-whittinghams-michigan-suffers-tough-transfer-portal-blow-on-friday-andrew-marsh-jamar-browder/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcW1aVURiMDhUMVFjbTlOdXNpTHUwOUlCQWlPejdBdGZYOFpLOHJWX3VyUDJYd1FRNll0Wmo3VkQwaGM3dUhYc3k1dE1ic1ZYMzYtRUVWbnB0ak9fZWJWM2dTd20wdC03bkR2OFRwOVFlLWNnSWI2LW9TbGhzRklNWHZhbW1vWV9LLWg4cXJzXy12dFItdndVVzQzeWswYVlIZUhoaHdmZlRYSzVVTDlUeFVZbWx0V01LNEV5Vms3YVdsdjJMbDdsaU1HV0NxWTVTcEd5QUJ2Ylo?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "e66f92785464d875",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "NCAA launches transfer outcomes dashboard to help student-athletes make informed decisions",
-   "url": "https://www.ncaa.org/?p=24032",
-   "outlet": "ncaa.org",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T19:50:31.105Z",
-   "sources": [
-    {
-     "outlet": "ncaa.org",
-     "url": "https://www.ncaa.org/?p=24032",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "8bba9b02e68a6ae7",
-   "type": "committed",
-   "player": "Quick Offseason Thoughts",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Quick Offseason Thoughts and post-NSD Mailbag",
-   "url": "https://247sports.com/college/wisconsin/article/quick-offseason-thoughts-and-post-nsd-mailbag-293880671/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T19:50:31.105Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/wisconsin/article/quick-offseason-thoughts-and-post-nsd-mailbag-293880671/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
