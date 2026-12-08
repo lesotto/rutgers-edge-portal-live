@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "9f67591893020141",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Oklahoma Transfer Portal Tracker: Analyzing Every Player Coming in and out of Norman",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVjk4LXB5YzJES0dmS0FCRmtsT2lLM0FXXzJjN0x4S2lIMTBFZ2I0U2pIemZRWFUtTUNfVGF4TlZxS2tsc3h6M1RSWmVjcWlLYWI4UkpneXRTanluaEt3M0tXUGptcWdFVkFOdWVRLUd0ZDZwWnJJelZNS2VZMU1XUkl4dFBVVzdzM2NpbUVULVp6MmRzRUIxNHltYmxxZDJ6dEdvNzV1alk2TmZJSDA4d2xhc1dnMzV3eFp0SXF3Y1hKMXVXMUNEbzN2R01ONTU4cGw2My1PaW8?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T12:00:04.000Z",
+   "first_seen_at": "2026-12-08T14:22:50.891Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVjk4LXB5YzJES0dmS0FCRmtsT2lLM0FXXzJjN0x4S2lIMTBFZ2I0U2pIemZRWFUtTUNfVGF4TlZxS2tsc3h6M1RSWmVjcWlLYWI4UkpneXRTanluaEt3M0tXUGptcWdFVkFOdWVRLUd0ZDZwWnJJelZNS2VZMU1XUkl4dFBVVzdzM2NpbUVULVp6MmRzRUIxNHltYmxxZDJ6dEdvNzV1alk2TmZJSDA4d2xhc1dnMzV3eFp0SXF3Y1hKMXVXMUNEbzN2R01ONTU4cGw2My1PaW8?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "f108c1baab65cb0e",
    "type": "news",
    "player": null,
@@ -4712,6 +4735,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/indiana/article/alabama-quarterback-austin-mack-enter-transfer-portal-294068347/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YNFdSMHktZmNLeENXQnduMVUwUFhFRTFJeWt5WDhva3NwSUY3M1dWWWYwcmdSQ0paWVJTZHk0blBfcllKQ24xTEFDSVc4dnc?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18678,29 +18706,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296359.png",
     "url": "https://www.espn.com/college-football/player/_/id/5296359/ej-smith"
    }
-  },
-  {
-   "key": "fddcef6d83893d67",
-   "type": "committed",
-   "player": "Heats Up",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Texas Adds 2027 Commit as 2028 Recruits Trend and Portal Heats Up",
-   "url": "https://www.headlinesplus.com/story/texas-adds-2027-commit-as-2028-recruits-trend-and-portal-heats-up",
-   "outlet": "headlinesplus.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T03:50:58.807Z",
-   "sources": [
-    {
-     "outlet": "headlinesplus.com",
-     "url": "https://www.headlinesplus.com/story/texas-adds-2027-commit-as-2028-recruits-trend-and-portal-heats-up",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
