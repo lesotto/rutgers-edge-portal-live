@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "52367ecd49b88725",
+   "type": "news",
+   "player": "Yale Abu Kamara",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Yale's Abu Kamara Plans Transfer Portal Entry",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQREdZMURhNXhja1BiNmpfUm5CNmdkLUZxcDNIVklzOXFTZ1gzMG5WQlhBY2gtWmVuVmhRbDhIbmhidnpzNHVIOHBCRDZOVHNYX25PdVVVNlNpSFNkVEJlbGZMS2daTWlOMTVTMGJYRG9aX04tRWR5NkkwZDMyMUhmNy1GOFEyVUtIMm10TjU3RQ?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:17:00.000Z",
+   "first_seen_at": "2026-12-08T02:52:18.655Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQREdZMURhNXhja1BiNmpfUm5CNmdkLUZxcDNIVklzOXFTZ1gzMG5WQlhBY2gtWmVuVmhRbDhIbmhidnpzNHVIOHBCRDZOVHNYX25PdVVVNlNpSFNkVEJlbGZMS2daTWlOMTVTMGJYRG9aX04tRWR5NkkwZDMyMUhmNy1GOFEyVUtIMm10TjU3RQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "025dcd2c9602f054",
    "type": "entered",
    "player": null,
@@ -18412,29 +18435,6 @@
     {
      "outlet": "Syracuse.com",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMFU2U1ZsRmpnQjNvUTdoVWp6azBFR3h1aTBNUHNoS19pNEZqbVd1ZlR4SlNyaV9MeDFoSTFERU9PMlVSZS1HQkV3ZG0tRjRWZzFCUFZJWnJCNTQzQzVhLWYxSUdNMlJibGdtZnVJbVZkX3VCWjdfUngzbThMUlg2dm9QWlltV215Zm02UWtsTGFIQTJTUjRaVEFrQTdkcDdxS3ByRTFrbEdGWWt3QUVSTVJ0WEV0OWM?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ef3e716c4bab13c0",
-   "type": "rumor",
-   "player": "Derail Michigan",
-   "position": "WR",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "New Indecent Exposure Allegations Could Derail Michigan Wide Receiver's Transfer Portal Strategy",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM2NuNW9Sd256ZnlLSDZFSlEyS1hhU0lCamh5eG1NLThucnNvUEJscmtqV0tNQnQxbUY2SERMU3hVZkZLcGstZnFIeEFyQlREZzVmb0R3MXVhOEtKUzRZdENhQTU1TnF6UFFvVTVJQXhKYkU1Z0VYT2lqTWxia3lBSkpnNjhEaVljSHVTdk9iYkNDQzItMENZMmFyQS1zYWEzaTQ0YVU3ZWcxMWF4djBiU0VLdG5mdUpNS2R6X1U4RQ?oc=5",
-   "outlet": "BroBible",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T18:57:31.000Z",
-   "first_seen_at": "2026-12-04T20:50:47.244Z",
-   "sources": [
-    {
-     "outlet": "BroBible",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM2NuNW9Sd256ZnlLSDZFSlEyS1hhU0lCamh5eG1NLThucnNvUEJscmtqV0tNQnQxbUY2SERMU3hVZkZLcGstZnFIeEFyQlREZzVmb0R3MXVhOEtKUzRZdENhQTU1TnF6UFFvVTVJQXhKYkU1Z0VYT2lqTWxia3lBSkpnNjhEaVljSHVTdk9iYkNDQzItMENZMmFyQS1zYWEzaTQ0YVU3ZWcxMWF4djBiU0VLdG5mdUpNS2R6X1U4RQ?oc=5",
      "source": "Google News"
     }
    ]
