@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "755c6cfc5247913d",
+   "type": "news",
+   "player": "Michael Clayton II",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Illinois football losing Michael Clayton II to the transfer portal confirms path for 2027",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMFZZdU93NUpudjJrYXV6SWh3dzI2SGtVMTFNQmdoMGtQTENKWlRadHFjNU1DeTNyaUo2OXV3RmNMRldhSVlEWHctejRLZjRjSnhFbWNNS2QxM0tlakxRb0lEM0Q2Q3RCbFk0d3JrMUZMVVoxdDhYYTRGdWhoQkE4bk5UOXB3RG5fcHg2cE1xRlRPWWt5bnFDWkpEa29kbzZwNXpQRW44MTNQVmJEOFZZdHhlRzZVdw?oc=5",
+   "outlet": "Writing Illini",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T01:50:00.000Z",
+   "first_seen_at": "2026-12-08T02:12:18.667Z",
+   "sources": [
+    {
+     "outlet": "Writing Illini",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMFZZdU93NUpudjJrYXV6SWh3dzI2SGtVMTFNQmdoMGtQTENKWlRadHFjNU1DeTNyaUo2OXV3RmNMRldhSVlEWHctejRLZjRjSnhFbWNNS2QxM0tlakxRb0lEM0Q2Q3RCbFk0d3JrMUZMVVoxdDhYYTRGdWhoQkE4bk5UOXB3RG5fcHg2cE1xRlRPWWt5bnFDWkpEa29kbzZwNXpQRW44MTNQVmJEOFZZdHhlRzZVdw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5198286",
+    "name": "Michael Clayton II",
+    "team": "Illinois Fighting Illini",
+    "team_short": "Illinois",
+    "abbr": "ILL",
+    "color": "#ff5f05",
+    "alt": "#13294b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+    "pos": "QB",
+    "jersey": "7",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5198286.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5198286/michael-clayton-ii"
+   }
+  },
+  {
    "key": "dcbf1304584e425b",
    "type": "withdrew",
    "player": "Short-Term Rental Proposal",
@@ -15622,6 +15659,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWHZ0NmV0YVo1RWZsRHYyQm1ueUJxdVRzQ0tvX3ZBVU9oQjI1Y1BPMEVUbjdiNlBpTkhVVVJWTTBuWm1nY1phZ1FtRmREV0M2LVZwWHQyYjEwaUFmbkh4Njg0cDNUQXBmaEtYS3JHTHFfM2RJTFRXTkZ3YjBRQ1pUdl9YWklEcHBlc2VzMnVvdmlxTDdNN1p6MW94bmE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORXpYMms0dVA0bnpYek43WEU4STByNHZoUnItSld4bzFyaWc4dXJaNHcxUEFvTlg1QlQ5ZDEtcEN1QlpOXy04eGtESjFFQzNjY202ODF0QUtjZVFpcDJhNDNEdVBCTnlQV2p3aTJPSjd1Mi0zOEc1SGpOaWZReU1wWWRQN3FLOEctMmpZTjlKWUNwRzhHSHoyRHVXVm9JX0dCZ3J5RQ?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18388,74 +18430,6 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYTkxejhrUUlxMkxSV040aUFtWHlleTNGRkhTanBLWjdXNTlsZThmclJZNVVfZlUwNXByWDM1UDhuSXE1NG5KRV9RT2lqbHB4WkN3MnFjc25kVG5iV3FWRUNUdmVkRDhIRnNTY0duNlE0X3Z6RzNWNUE5VXhmb2w5S1F5VXpJTVpjYXdJU002YTJxOE1wcC1iTzFFSk82Wm9ROFlBdA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "025dcd2c9602f054",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "College football transfer portal 2027: Top 10 available players set to enter when January window opens",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOci00QVJMSHFUVlo5c2dqYzJYXzVFRTU2NHNqVTJMNEc2a1BJLU5oQ20yTGJDNDJTUG82Mzdqb2RHWW1mZHRUOFRMRXRjUTFud1VMZzZfY2d2aU52SXB4bkFGV1djV0MxZlRGa1A2dUJ2T2REZ0dVRnF2OUViRzZOVy1leGFXeV9IbVE5d0Q4Nm9lMXFobnd4cmJzcW84ZkxmWkpOU0lEaU5KTTMyQS11ZA?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T17:07:48.000Z",
-   "first_seen_at": "2026-12-04T20:50:47.244Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOci00QVJMSHFUVlo5c2dqYzJYXzVFRTU2NHNqVTJMNEc2a1BJLU5oQ20yTGJDNDJTUG82Mzdqb2RHWW1mZHRUOFRMRXRjUTFud1VMZzZfY2d2aU52SXB4bkFGV1djV0MxZlRGa1A2dUJ2T2REZ0dVRnF2OUViRzZOVy1leGFXeV9IbVE5d0Q4Nm9lMXFobnd4cmJzcW84ZkxmWkpOU0lEaU5KTTMyQS11ZA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida-international/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/indiana/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRFlxR21xYmZTbV85YkJQZWpONXZab3ZuMy01eEtTMEFLWnhOMnVyQWJkYmVvQ0YwdzZqUTdEQVlNRURLQmx4Nk1RdEZxYW9XcEZWbV9RTVJxVVVaRThxd0dGV0dIaWNibmVBLVFOb1V0cUFCMjBac2RlOEVNX3k5Um91cDlCT1FvY3NNUm9NMEptNlM4cGYtVFBCdDBmN3N0anRyQVpiYjlzNW52MGRlRmZHWno1YmE2aEF2bU1BVzVhUzFvTVRsag?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/jackson-state/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/cofc/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida-international/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/oregon-state/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/coastal-carolina/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRW44VE9xUlFXM0RONzdNMXliTDEwMndSTDJBRExpUGowYlR1cEFsWkxEOGN2WmFhNjRoMzZIOFowaWxGYk5NOGk5TjFiSjlELUItWDBCbG1LbGhTWloyVHViYVFRY2VHRU03d3A5REZ3azhhZnJDT3E0WmZCZnNfblFYbDd2N2hBcW5pOFBwbVQ1RWNmNzZnX3FpeWZsMTVQekEyX0FjNG5xUU1zSTVmUjJLT1BBaExSTmN3SDZ6OEhqeWxBQ2Jj?oc=5",
      "source": "Google News"
     }
    ]
