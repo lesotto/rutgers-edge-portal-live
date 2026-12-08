@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "dcbf1304584e425b",
+   "type": "withdrew",
+   "player": "Short-Term Rental Proposal",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "New Haven Alders Withdraw Short-Term Rental Proposal",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNTIxRllVUUdJdlpOVnFtNWRYcXl2QWo2R1R6SFRRMzVUS0lwakhnVzU1MXZqWWhQT055eGxYS3R4UGMtVE8tSlVuMlFnYWtoU1ZVaDdtbTNfdUkzYktkYTBtN09BU1dkNDFqNGRnQUQ0WENvV3ByWXFkajRKNEREbzA3Q1ZBUk1uVGRpR0NvMzVsNmZpZEh1NldfT0J3c3FJWFFV?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T01:36:00.000Z",
+   "first_seen_at": "2026-12-08T02:02:18.708Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNTIxRllVUUdJdlpOVnFtNWRYcXl2QWo2R1R6SFRRMzVUS0lwakhnVzU1MXZqWWhQT055eGxYS3R4UGMtVE8tSlVuMlFnYWtoU1ZVaDdtbTNfdUkzYktkYTBtN09BU1dkNDFqNGRnQUQ0WENvV3ByWXFkajRKNEREbzA3Q1ZBUk1uVGRpR0NvMzVsNmZpZEh1NldfT0J3c3FJWFFV?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b0f5b2495c4ad123",
+   "type": "news",
+   "player": "DI Men Grad",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "DI Men's Grad Transfer Portal Tracker for 2028",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWlaWXpRanlFdS10cDA1TTdlSEhsb2tidl9ZZWVzUFFCXzVzc2oteTRyb0M3MHBOejJURmF5WDBYNDYyYXJrVjFqSU16aW51RUlmeG9UOWZKaWY2eVZCWFJvRVc5NmZxT1VDc3NBaU5tYnBOZ3RSczQ5dnE3QXpMOTFpSG5jREE3UEx3a1QyMDBCRUpWcEhVWncxa2FyNXB5ZUl3SzlUM2dtTmZ4bU1BSGg5YVJTVHhjekVXMFJn?oc=5",
+   "outlet": "Inside Lacrosse",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T13:30:00.000Z",
+   "first_seen_at": "2026-12-08T02:02:18.708Z",
+   "sources": [
+    {
+     "outlet": "Inside Lacrosse",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWlaWXpRanlFdS10cDA1TTdlSEhsb2tidl9ZZWVzUFFCXzVzc2oteTRyb0M3MHBOejJURmF5WDBYNDYyYXJrVjFqSU16aW51RUlmeG9UOWZKaWY2eVZCWFJvRVc5NmZxT1VDc3NBaU5tYnBOZ3RSczQ5dnE3QXpMOTFpSG5jREE3UEx3a1QyMDBCRUpWcEhVWncxa2FyNXB5ZUl3SzlUM2dtTmZ4bU1BSGg5YVJTVHhjekVXMFJn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "80d52d74286ee6ae",
    "type": "entered",
    "player": "More Syracuse",
@@ -195,7 +241,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "FSU Football Loses Former Blue-Chip Recruit To Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOTJUdDFLMWd1YTk0UUZDa0pfeG1fajgyaHNzbnBQcDRSN1k1czl1eXV1czR4S2ZTZ203RC1xVmp3YkcydHFhZnZXTkFNS3NuR3F0eGF2QklJTWtuaEYzTVl4T1F1OF9LdXl5V1FLMlFTS0ZXNlc5SjcyVjEzdGNMTVJnQlJpTDFrVDVyMTJPS0hLUmF4MWNrQW5hZWx1ZjJ3YlgtOTZtaUxXXzBMVVcwWXd5R1JWLXZJOFdQNVJUNHRuZm9DVGRTODNoWDh1UmZkRUxDRzktZldLQThpdDdJ?oc=5",
    "outlet": "Sports Illustrated",
@@ -209,6 +255,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOTJUdDFLMWd1YTk0UUZDa0pfeG1fajgyaHNzbnBQcDRSN1k1czl1eXV1czR4S2ZTZ203RC1xVmp3YkcydHFhZnZXTkFNS3NuR3F0eGF2QklJTWtuaEYzTVl4T1F1OF9LdXl5V1FLMlFTS0ZXNlc5SjcyVjEzdGNMTVJnQlJpTDFrVDVyMTJPS0hLUmF4MWNrQW5hZWx1ZjJ3YlgtOTZtaUxXXzBMVVcwWXd5R1JWLXZJOFdQNVJUNHRuZm9DVGRTODNoWDh1UmZkRUxDRzktZldLQThpdDdJ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "centredaily.com",
+     "url": "https://www.centredaily.com/sports/college/article318445213.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -3205,6 +3256,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa29nY3lxX3dmRWxCV08zRUlodVk1ZU54emVCZFZyaGtnRld1UDl5enhkalY1Z3RueUFBM1BRSzFGQ3lnRk00MjJORVh2Y2VXc0hEQ1pGUU1tLWQ3MUliZVhSM1Q0OEtBZ1BqZUlmMFBzQTYwV2JLZDRXaGFvNXFxajJFZmNzLUozQ3B0Y1IxV0JfbHhLVUxF?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVTRKQl9EMDYxdHZ1eEt5eXVoTkQtYm1rRGpKcDhvN2hIaHBJVnJMbU14cVFhTmZrNjJPenp2WW1MOGZEQXRwSzFNNlpyOHhDdXV6a2NQVWNwZnhlTjVMc2dVVkFCSTk3NWs5cXFWcXMxVTV3ZGJrWXRaeG5lUWU5WEhoZ21Ua1hGVm16MEplcWxnaEZJTnF3aHZpaEthSVN5TElUenhMeFd2V1RjZEV5SXk5eWw5clhoWkVQMC13MDV4amt0?oc=5",
      "source": "Google News"
     }
    ],
@@ -18400,62 +18456,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRW44VE9xUlFXM0RONzdNMXliTDEwMndSTDJBRExpUGowYlR1cEFsWkxEOGN2WmFhNjRoMzZIOFowaWxGYk5NOGk5TjFiSjlELUItWDBCbG1LbGhTWloyVHViYVFRY2VHRU03d3A5REZ3azhhZnJDT3E0WmZCZnNfblFYbDd2N2hBcW5pOFBwbVQ1RWNmNzZnX3FpeWZsMTVQekEyX0FjNG5xUU1zSTVmUjJLT1BBaExSTmN3SDZ6OEhqeWxBQ2Jj?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "4630177cea6ad8bb",
-   "type": "withdrew",
-   "player": "NFL Draft",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ohio State withdraws from bowl consideration, citing injuries, NFL Draft and portal",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaklsTXhJZTdSR0ZWRDhPX0pBUmg5Z1NfWGd6TjJaclR2b2pUZWpDSFpKeG5GR2JPZTR1bV85LUxObVVqX2ZRdnJqVmVQUGNlX3pkVUdPbVJEeUtzQzVIa2NPaDJpTFBIYmE3b0FXSjcxMTBfY3NrMUZQcHZ6YnlnWlM4Z2xVdFVwSXc?oc=5",
-   "outlet": "The New York Times",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T20:30:49.000Z",
-   "first_seen_at": "2026-12-04T20:40:46.412Z",
-   "sources": [
-    {
-     "outlet": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaklsTXhJZTdSR0ZWRDhPX0pBUmg5Z1NfWGd6TjJaclR2b2pUZWpDSFpKeG5GR2JPZTR1bV85LUxObVVqX2ZRdnJqVmVQUGNlX3pkVUdPbVJEeUtzQzVIa2NPaDJpTFBIYmE3b0FXSjcxMTBfY3NrMUZQcHZ6YnlnWlM4Z2xVdFVwSXc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "cd08c3b0d6b475e0",
-   "type": "withdrew",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Ohio State football withdraws from bowl consideration",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaV9iZWRid2dqUThad3lCUE5uLWdqUDIzRG14eE4xQjdiU0IyYWJKdzkxUTBwaURqcTlfcGtQSmFIV2hnck1XSFE5WHhtcWZBQUFJZjMzT1F1LXBUN18wc3E2bEVGZWtyV1VEWTF6T25RMU15YXlyUUVkNXViLXZmTmoweE9lMnNPU1c1Z3Y2RVVmMUpzR085d2tENlZDMjBpS3VZd2hvcVdoLW9HS3hQTWpWbDdGMWtVVVpHaDlIRTV1cjR2V0F4aVJ3?oc=5",
-   "outlet": "The Columbus Dispatch",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T20:24:00.000Z",
-   "first_seen_at": "2026-12-04T20:40:46.412Z",
-   "sources": [
-    {
-     "outlet": "The Columbus Dispatch",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaV9iZWRid2dqUThad3lCUE5uLWdqUDIzRG14eE4xQjdiU0IyYWJKdzkxUTBwaURqcTlfcGtQSmFIV2hnck1XSFE5WHhtcWZBQUFJZjMzT1F1LXBUN18wc3E2bEVGZWtyV1VEWTF6T25RMU15YXlyUUVkNXViLXZmTmoweE9lMnNPU1c1Z3Y2RVVmMUpzR085d2tENlZDMjBpS3VZd2hvcVdoLW9HS3hQTWpWbDdGMWtVVVpHaDlIRTV1cjR2V0F4aVJ3?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Merced Sun-Star",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kRklqd1ZJeEwyT3c3LWV1SzZ0NVFSajNER3BpaFRLRWRqcjhlS3lydHdfdEJqYkRjN3JrZGYtWnlMVWllQnhIRW1QSzdYVmN1R1lNTEdqZ1RjTUtBbFpSUTBVYW1iQjQ2dWc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "The Detroit News",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU9EMnVXeXJkRGZ2U3ltcmMtaklJTjZBTlRZZjVGNnhwazJVeGlvUU42Y0pyY2RycmdPbWhyZ3huVDVvUlREMG1PdElIc1I5aTF1MzIzRDdFcnlJVHN0eUZVUnpodTRpS3BUcnBHVFdGNGh0bGhNNDBDY19JRjZKajNDbExrbE5hN25jUVJGX2NrVGI1WFE1OHZISnVLX2dFckZ3cWdyWGpGN3hBb25tTHNYNlZoVHAzaTMwajZ0OEJMTENJVnI1S1V3TTZhNXg3VUhnYw?oc=5",
      "source": "Google News"
     }
    ]
