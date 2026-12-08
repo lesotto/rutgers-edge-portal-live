@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "ab9c7407f5937b9d",
+   "type": "news",
+   "player": "Kyla Dawn",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kyla Dawn headlines three Texas soccer transfer portal additions",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYTkxUDctVUd5XzNMcEVYSDhVSWIyLUZYV2NuRHVpNzVXNk5pUk1MZi1BSi1Pd1hZUVVSdEhRSGxKQnFxZ19xU1pRRm1CbHZxaVZjWkZ3VWJOVVVHRTRuRFJndzhsUjZwR0lQOTBZbjhmTU1PVmhpNlJBUW9LakNfWTJiRHh6NUpuY0ZtMDFJeDhhamtnb1JTQVpaaw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T13:15:00.000Z",
+   "first_seen_at": "2026-12-08T13:32:49.430Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYTkxUDctVUd5XzNMcEVYSDhVSWIyLUZYV2NuRHVpNzVXNk5pUk1MZi1BSi1Pd1hZUVVSdEhRSGxKQnFxZ19xU1pRRm1CbHZxaVZjWkZ3VWJOVVVHRTRuRFJndzhsUjZwR0lQOTBZbjhmTU1PVmhpNlJBUW9LakNfWTJiRHh6NUpuY0ZtMDFJeDhhamtnb1JTQVpaaw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d5523582c8476700",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Texas A&M's potential next starting QB has entered the portal",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnU4Q090MHJWN0o2Q216b1VqbW5pQU8yMVF2RXZmRFlaRUxQQ1l6d0U2ZmtHRU1yNklpWTEzcjNZSnczOFM5cjd0VVZ1d2ZTME1MNk5ZUkNJOHUwNmdTS3BOZk96YlF4aVhZWWZZR3pOY2Y4ZzBYSGU4RGFVbjlZdlZpeEY4QUZhU0RwTDl6by1ib01WRlY3NXpYY05fcWs?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T10:39:04.000Z",
+   "first_seen_at": "2026-12-08T13:32:49.430Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnU4Q090MHJWN0o2Q216b1VqbW5pQU8yMVF2RXZmRFlaRUxQQ1l6d0U2ZmtHRU1yNklpWTEzcjNZSnczOFM5cjd0VVZ1d2ZTME1MNk5ZUkNJOHUwNmdTS3BOZk96YlF4aVhZWWZZR3pOY2Y4ZzBYSGU4RGFVbjlZdlZpeEY4QUZhU0RwTDl6by1ib01WRlY3NXpYY05fcWs?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "40d16b31783f6e39",
    "type": "news",
    "player": null,
@@ -3477,6 +3523,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWUFCTXpfaGZqU3ZQZGFJejh2eEFxcWZzaXZmT2MtdHNmU0pKZGFmOUhqM3NKMEN6MWxaaDJQd29WMVpvMmVOM3JCSWJnek5pVWtxQ0RteTNhNndfTmd3cHJJRnJpUl9lSnJSME1FS3E0c000dnh2alZ1U0sxWjVyQmZDTnZBTmVLV3ZDTy1VYWxOTFZieTkwMzFJNWR3LUZpdkdhLVl3VjJYQjhoZkdzUjdKbTE1UnVCUEo5Z1lWdTctaTRHd25nTzhNeXlJUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRmYxWXRNUTFhbjQ2ZUZQcjU1dTFkV0R1cmFKNkJEOUtFd3duRndyRXhibDFOUGNsTnhnc1Y2Y01qemNGTXdEaElYTjdWYXlhUm02QWJsUG9NRllpNFByVXJuSGUtQnAzWkZNNzFTby1pdDJwY0hpVGlXWEZza1hYNk1DekQxN2JxM3dseF8wbWxkZG5RYnEyZ0VBVmNyQUs4OFFmTDVrNmQ2VGtEclJoR2pPUzdVVTd4ZnRPUzlB?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -4516,6 +4567,16 @@
     {
      "outlet": "tcpalm.com",
      "url": "https://www.tcpalm.com/story/sports/college/football/2026/12/07/austin-mack-transfer-portal-alabama-football/93098089007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIa3BEbGRpNHpBajNlZ08wdjFrQWROc1pWNXJqN3FUZUNjeTdjbUc2TFI1NVBRaHRlZDF6V1R4bzdYVmF1di0tSENZRXpKaVU?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/indiana/article/alabama-quarterback-austin-mack-enter-transfer-portal-294068347/",
      "source": "Perplexity Search"
     }
    ],
@@ -18665,52 +18726,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5075539.png",
     "url": "https://www.espn.com/college-football/player/_/id/5075539/nick-oliveira"
    }
-  },
-  {
-   "key": "f4f864afaaad182b",
-   "type": "rumor",
-   "player": "Start New",
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Ohio State Bowl Game Withdrawal Could Start New Sad Trend",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDI0RTV0QTY1ZnJCZDJtNzdZbWZIWGNvWngwYmxZcDU3emVNNV9DM3FlMURQZ2xUT01pM0NEQTVZMm55YnhONnVPZ29RTjIxeHM0V2VSWWIydFFMa3NpLWJnTTNiTEdqR0pCQzRTWHluZXhuVnI3c1VVRUh4SXJYUHByZ2lsM0REMXBnZHNYai0tVG9kTzRWN2R1bHlyQQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T02:30:00.000Z",
-   "first_seen_at": "2026-12-05T02:50:58.662Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDI0RTV0QTY1ZnJCZDJtNzdZbWZIWGNvWngwYmxZcDU3emVNNV9DM3FlMURQZ2xUT01pM0NEQTVZMm55YnhONnVPZ29RTjIxeHM0V2VSWWIydFFMa3NpLWJnTTNiTEdqR0pCQzRTWHluZXhuVnI3c1VVRUh4SXJYUHByZ2lsM0REMXBnZHNYai0tVG9kTzRWN2R1bHlyQQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "684ab26cc17ec81a",
-   "type": "withdrew",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ohio State Withdraws From Bowl Consideration, Citing Player Health and Roster Concerns",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUFkxSU5IaTN3REhlX2lwcFlNRF9WaXhLaWNVSnhLekxFUzJTMkx1NmJwNHpnakMteUN0bVVwYjNrOWhyRHBydkVudVB1MXA4UWRtRWpJSUZyYUpSWHlRWFFTZmhOSmhnY2N0dkNyUHhoUmFMNjBtazM4dmUxcU40VHZFTHQxNXZMdXgwR3BTMF9zSDNuOVZTa1Q2TERZamJ1WHRwSE5Bam91SlE3OUFFSGlR?oc=5",
-   "outlet": "SSBCrack",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T20:48:33.000Z",
-   "first_seen_at": "2026-12-05T02:50:58.662Z",
-   "sources": [
-    {
-     "outlet": "SSBCrack",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUFkxSU5IaTN3REhlX2lwcFlNRF9WaXhLaWNVSnhLekxFUzJTMkx1NmJwNHpnakMteUN0bVVwYjNrOWhyRHBydkVudVB1MXA4UWRtRWpJSUZyYUpSWHlRWFFTZmhOSmhnY2N0dkNyUHhoUmFMNjBtazM4dmUxcU40VHZFTHQxNXZMdXgwR3BTMF9zSDNuOVZTa1Q2TERZamJ1WHRwSE5Bam91SlE3OUFFSGlR?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
