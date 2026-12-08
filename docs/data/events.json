@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "5c239406180de426",
+   "type": "news",
+   "player": "Playoffs Here",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Playoffs Here, Portal Coming Soon ... Evaluating Miami Hurricanes’ 2027 Transfer Portal Needs On Offense",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTXg3ckZoM2ZiVHlWUzFtMFpSMjJ5UlpwVGM2Zm1yQjJqZVVNSDdLbmRBS19xMVExY296Y2syanlRV3dILTNRckJKdmdZNDRXeE1Da0JHNDZDTjhYbkJ3Q0hVdXVvelpuZTBzXzZjUmtZQVQxTFNiUnJCOXd4c0FUOHg1WlhfNHRZOGZWYzNENjd5ejJXakVIcmdHWVRqSUVidjR2RGRnbURPQWNiSVhPRFJEeFNIRXJ5VEU2d19aS3dkTGlLcDB2LUp6RkZpb1RNQkphYUpwLXlhZUwxQVZiTw?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T11:16:34.000Z",
+   "first_seen_at": "2026-12-08T12:02:33.297Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTXg3ckZoM2ZiVHlWUzFtMFpSMjJ5UlpwVGM2Zm1yQjJqZVVNSDdLbmRBS19xMVExY296Y2syanlRV3dILTNRckJKdmdZNDRXeE1Da0JHNDZDTjhYbkJ3Q0hVdXVvelpuZTBzXzZjUmtZQVQxTFNiUnJCOXd4c0FUOHg1WlhfNHRZOGZWYzNENjd5ejJXakVIcmdHWVRqSUVidjR2RGRnbURPQWNiSVhPRFJEeFNIRXJ5VEU2d19aS3dkTGlLcDB2LUp6RkZpb1RNQkphYUpwLXlhZUwxQVZiTw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "3bde2a00dd496c07",
+   "type": "entered",
+   "player": "Wyatt Brown",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "BREAKING: West Virginia Quarterback Wyatt Brown Plans to Enter Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYldkWXVaVjlGV2xWbDZPZVRIU3RhWlBoQmJhby14Rjc5MnZtdzZaQnpPLS1Ocm1PTVZ3Wmx6VW1fQlByWWQ5ZnFvZGh1S0M0NDNfZkdaWjVleVFtYVlBaGdNSHVvbDBYWDh2YVVfZGhGVzdZVkcxZnBGSEsxcW5pZTBmTWIwY2U4RG1jTTk4cWxJZldFaEVFcjhaR0ZKMHdrQlNEdDZpVQ?oc=5",
+   "outlet": "The Voice Of Motown",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T22:25:12.000Z",
+   "first_seen_at": "2026-12-08T12:02:33.297Z",
+   "sources": [
+    {
+     "outlet": "The Voice Of Motown",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYldkWXVaVjlGV2xWbDZPZVRIU3RhWlBoQmJhby14Rjc5MnZtdzZaQnpPLS1Ocm1PTVZ3Wmx6VW1fQlByWWQ5ZnFvZGh1S0M0NDNfZkdaWjVleVFtYVlBaGdNSHVvbDBYWDh2YVVfZGhGVzdZVkcxZnBGSEsxcW5pZTBmTWIwY2U4RG1jTTk4cWxJZldFaEVFcjhaR0ZKMHdrQlNEdDZpVQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "fcc6d33b098d2263",
    "type": "committed",
    "player": "Jermaine Cobbins",
@@ -18686,107 +18732,6 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/ryan-day-suffers-transfer-portal-225517833.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "2116919e5c4cb681",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "NCAA creates new dashboard to help athletes make more informed transfer portal choices",
-   "url": "https://www.wcnc.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
-   "outlet": "wcnc.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T02:10:58.735Z",
-   "sources": [
-    {
-     "outlet": "wcnc.com",
-     "url": "https://www.wcnc.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "wfaa.com",
-     "url": "https://www.wfaa.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "whas11.com",
-     "url": "https://www.whas11.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "kgw.com",
-     "url": "https://www.kgw.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "kens5.com",
-     "url": "https://www.kens5.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "king5.com",
-     "url": "https://www.king5.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "12news.com",
-     "url": "https://www.12news.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "wzzm13.com",
-     "url": "https://www.wzzm13.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "9news.com",
-     "url": "https://www.9news.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "7d04194b266e87a5",
-   "type": "news",
-   "player": "Great Person",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Arizona State Losing ‘Great Person and Player’ to Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-losing-great-person-player-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:50:46.699Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-losing-great-person-player-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS09pZU5MQUd4LWZRWTk0YURmYXVza09keVdCTVNHT3pjN3ozeVZ0ZUtyemJ0QmJZSTd2MENVakZURm5zcFNIRTZPbFVSWGRJZG14dDRGNkJXWkFrdHBGRXJIRHFSY2YxZHZQRjgwZy1DeFFhZnM3bTBTM05Sb2swa3B6OEJCVXV4YWszUEwyUzBXWV9DZjF3NU12YkUzSG5E?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/arizona-state-losing-great-person-040736661.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkJSRFVrWEpQR05rcTZoZkVQT0ZNaUVPWWlGR2llUEJJZVYxZXBLQ25NTEV4RVNUSnZWLXZva1RuTV9yUVl2bkZtTHRKQk1zYkdzVC01eXB5QTJXM0xsWWd2dzI5bXREaTZyazRZUHRuVnZRbVluRkxUUjJ4OUt2MjVLTkt0NnN4S1NDUjRlbXg5WmI3T19IRVhkNms1V08wLUhQbEN0R2k5RE9SdWk2RUI4MlU2eVU5TmE3RlJsZDlmZw?oc=5",
-     "source": "Google News"
     }
    ]
   }
