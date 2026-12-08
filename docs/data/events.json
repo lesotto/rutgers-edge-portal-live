@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "cd118cce2f11fdbd",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State football just had a 2026 starter make it clear he’s going to the transfer portal once it opens",
+   "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ohio-state-football-just-had-a-2026-starter-make-it-clear-hes-going-to-the-transfer-portal-once-it-opens/",
+   "outlet": "atozsports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T18:32:50.455Z",
+   "sources": [
+    {
+     "outlet": "atozsports.com",
+     "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ohio-state-football-just-had-a-2026-starter-make-it-clear-hes-going-to-the-transfer-portal-once-it-opens/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "693b50d5e517bbfa",
    "type": "news",
    "player": null,
@@ -18701,43 +18724,6 @@
     "jersey": "21",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5109274.png",
     "url": "https://www.espn.com/college-football/player/_/id/5109274/dre-kirkpatrick-jr"
-   }
-  },
-  {
-   "key": "af754e309e0e71a8",
-   "type": "entered",
-   "player": "Xavier Atkins",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "LB Xavier Atkins (Auburn) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Auburn",
-   "to": null,
-   "published_at": "2026-10-20T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T09:01:10.933Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5079309",
-    "name": "Xavier Atkins",
-    "team": "Auburn Tigers",
-    "team_short": "Auburn",
-    "abbr": "AUB",
-    "color": "#002b5c",
-    "alt": "#f26522",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-    "pos": "LB",
-    "jersey": "17",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079309.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5079309/xavier-atkins"
    }
   }
  ]
