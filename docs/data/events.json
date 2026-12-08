@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "5eb8a3ea43469749",
+   "type": "entered",
+   "player": null,
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State football running back enters NCAA transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6aXF4cDRaSXpDeTM1YTNvMkxMY05FU2w1cVFKclpRUXNrbTBLU2lkbHVIYWNyd2ZHY2hXT25kSm1RVmktZ3daMmUxbE5DWUJra3YzVERiZTQ1dV9RSUlhRTRNN3lzSi1mck9r?oc=5",
+   "outlet": "Tri-City Herald",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T17:28:00.000Z",
+   "first_seen_at": "2026-12-08T18:12:50.411Z",
+   "sources": [
+    {
+     "outlet": "Tri-City Herald",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6aXF4cDRaSXpDeTM1YTNvMkxMY05FU2w1cVFKclpRUXNrbTBLU2lkbHVIYWNyd2ZHY2hXT25kSm1RVmktZ3daMmUxbE5DWUJra3YzVERiZTQ1dV9RSUlhRTRNN3lzSi1mck9r?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a2c6111f3e750423",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Gophers football transfer portal tracker: Arrivals, departures and latest rumors",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNEhka2VHZ3pHZHN6Z3otZy1EaG1TdkpPM3F6cmtqeFlacFpvaWxiNVdpX193RW50dWJYNUNFNXJnSkpDeWR3dnpmaWhoRUdISkM1YndXbTRwQzVvX011THZWOXBMUFFiU2Fnd0NZTWxRX3FKbzRLTmNfTEY3RlQzdmpSTC1hRTV3ZXJRVzVnVS1PczRKb3VWaGw3SElodW96Wnd0RHdtcmYzSmhBSFktVVN3cGI4RXBwWWlLQWQwMA?oc=5",
+   "outlet": "Bring Me The News",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T23:02:06.000Z",
+   "first_seen_at": "2026-12-08T18:12:50.411Z",
+   "sources": [
+    {
+     "outlet": "Bring Me The News",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNEhka2VHZ3pHZHN6Z3otZy1EaG1TdkpPM3F6cmtqeFlacFpvaWxiNVdpX193RW50dWJYNUNFNXJnSkpDeWR3dnpmaWhoRUdISkM1YndXbTRwQzVvX011THZWOXBMUFFiU2Fnd0NZTWxRX3FKbzRLTmNfTEY3RlQzdmpSTC1hRTV3ZXJRVzVnVS1PczRKb3VWaGw3SElodW96Wnd0RHdtcmYzSmhBSFktVVN3cGI4RXBwWWlLQWQwMA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "3f72a8abada4d94f",
    "type": "entered",
    "player": "John Walker",
@@ -24,6 +70,26 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLWVkU2hSMW9yQXpjbHJXQjk2NGdkMUd0a0JDajlHNjFpemdDSGdJODViX3RJVFNReDJIdGZHMENLQ3ZDNjlkN1g2cnVjX09YcFV4aEJITG83R1pFem5iT1BwOHJoVGNwaDliNV9rZTVIR2RxaHJFSjNUUWVjNkRxcE95RFB0LUVMWGdSTzk5NDZSOFd2by1IWEtOMkR4WEF5SXdIMWdiaWRHcnZtNEo2WmpZR205TjdEOXdR?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGptakVicEFhajhEX1RrNHRKWDJKdGNCVDJUWlB6OGpqSVNta2VrcGhkbzlqRGVtN19fUzR2Q0Ywd0pnVm0xYS1Mc0piNkw5ZHB3ajRXVnVYY3JTVUl6VEo2TnFYTjQzQVpCYklKb2xEaXhiT2J3Wkp6ZV9DSFN0S196S1hJeHVyM0IxY1dYaEhsTk4wTEE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Eleven Warriors",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRGV0R2xXRnV2T3FoVTM2RjB5SjFGQU5UYm9sbS1PUnNMR1c0a016cmN2SFBlVVVZZDg0RVlYbWVMelNzWWdscnRtT0dBY0VJZE9jMEZOaHdBa2Y2S1RVTENmX1JSSXU5cDVIZndtUDBXdURPc3haV0N6bk9JSDFlMHg1bUpvaXNEX3hBcGlVOVdkOWRNOURWeDdZNXN3WVp0N0FMUXlvb0Ztd2lJT0JobXd4SzBGZElLcFpOTjVFTDNqZ1BVWUtzeWhpZEZiaVNUWlZGb0h1LW9ZR3V0U1E?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2g5cFltTGJvWHhwRFNxZ0tkMmREVWtkY3VNM0NadGpqZ1d4dDVHQTIxRzJseFNMWkJ3U2twbU1FazJnY3NCRnRXV2lHRmc4NjBrM3ZLVGtlT1ZCMGVzRG5tX0huUGprVkVPdzBxN3lpWDhJeExMRWJ3ZnFBdUpLUDIwQlJZUjJUU1I4ZVRuZzFIekhjM3Vrckpmd1VVbDA5UVYybmhLUVdCSGFwVHlFX0xwdw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1dUSDExa2VxSHpTMFlYQjd0R1ZJOXB2MWhuZ3J6akNGdjVYcHMxTXJIRUFHN0prWV9kRmRIZ0VoSm1MeU1QeGNYMmR2R2pPT3BUZGRSS2J2bGJEYkkxbnlLbFM3NFFmV0ZKUkFfaGtHY0NrbUFoc2tyMTdEN2pTTHhCM1k0ZDc2YTR4ZWI2OFo?oc=5",
      "source": "Google News"
     }
    ],
@@ -94,7 +160,7 @@
    "player": "Greg Wilfred Joins",
    "position": "WR",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "West Virginia WR Greg Wilfred Joins Growing List of Portal Departures",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTVVfV0NlRDV4VmhaNFYxV1dQdmVsaVdhOFByZmVZRnZsUjFkZnI0YUZmRVJzQUhPeHNkSmxPRzBlNVBSeUdmcThJd2NZWGV2aGdmTFo1M1dzdXg3eFN2LXl2bE43M0ZsbUxtZ2tNMWVXeHFNcU9JMmJGdUEwc2FwczNxc0xzQUhETndyUHlBSmdhUEZIWlBSN3RKbw?oc=5",
    "outlet": "Yahoo Sports",
@@ -107,6 +173,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTVVfV0NlRDV4VmhaNFYxV1dQdmVsaVdhOFByZmVZRnZsUjFkZnI0YUZmRVJzQUhPeHNkSmxPRzBlNVBSeUdmcThJd2NZWGV2aGdmTFo1M1dzdXg3eFN2LXl2bE43M0ZsbUxtZ2tNMWVXeHFNcU9JMmJGdUEwc2FwczNxc0xzQUhETndyUHlBSmdhUEZIWlBSN3RKbw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRDhUZmRoUVpURUdsSWxvNXFNbV9kNkhoZktEM3FLTDRncXZUdTNFdGhHZnhvTXduWnZ5aGhhblUyZTJ3SnNEUXRWR01OYUN3Q09pbjU4SFBBcWc2Y2c1cDZfRFVSZG80VlBwdUVtOFdUVkJaSnZLMXpjY1Y1TS14QmlhaF9ieHpzeFoyWV9rU0lmajk1VjJDcW54NWhxZnQwSWFiVXZzNjR1d2pxbFRabW5fRmcxZlN4TGc?oc=5",
      "source": "Google News"
     }
    ]
@@ -5251,6 +5322,16 @@
     {
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAL93098089007?channel=gfa437",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Sun Herald",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lZHU1QXhRX1QxZGxqb0UtS0lTRy1qMXpvSmRFdjJ5NFlyTTVhQXJSVkZNXzRFU3hyeWhpMmpJVWRXR0daU1ZCZ1QydnVDT0xhaVdPOUU5dVlRTUs1Q3FZdmszeWQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "monroenews.com",
+     "url": "https://www.monroenews.com/story/sports/college/football/2026/12/07/austin-mack-transfer-portal-alabama-football/93098089007/",
      "source": "Perplexity Search"
     }
    ],
@@ -18656,80 +18737,6 @@
     "jersey": "98",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5149497.png",
     "url": "https://www.espn.com/college-football/player/_/id/5149497/brandon-caesar"
-   }
-  },
-  {
-   "key": "1c58317e2bed4c89",
-   "type": "entered",
-   "player": "Chris Booker",
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "IOL Chris Booker (Alabama) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Alabama",
-   "to": null,
-   "published_at": "2026-09-22T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T09:01:10.933Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5269389",
-    "name": "Chris Booker",
-    "team": "Alabama Crimson Tide",
-    "team_short": "Alabama",
-    "abbr": "ALA",
-    "color": "#9e1b32",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-    "pos": "OL",
-    "jersey": "73",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5269389.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5269389/chris-booker"
-   }
-  },
-  {
-   "key": "99b7828917579fbd",
-   "type": "entered",
-   "player": "Jacoby Mathews",
-   "position": "S",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "S Jacoby Mathews (Auburn) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Auburn",
-   "to": null,
-   "published_at": "2026-09-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T09:01:10.933Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4685465",
-    "name": "Jacoby Mathews",
-    "team": "Auburn Tigers",
-    "team_short": "Auburn",
-    "abbr": "AUB",
-    "color": "#002b5c",
-    "alt": "#f26522",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-    "pos": "S",
-    "jersey": "20",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4685465.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4685465/jacoby-mathews"
    }
   }
  ]
