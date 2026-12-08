@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "72bc5934937a1e27",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida football transfer tracker: Who UF has added, lost following 2026 season",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWm53WEJNOU1PQklTRHdtcjJpRUx3UGJveWowbVpQOXl1NzlaZ2NhV3lEMWhlV0xGUGE2ckdaYWlaaWdMYUIwOVAtYzhUdm9UR09HOVZMRHI1TmZSOUY5OTFJcFpFbjR1ZkdBbG95bnA3X05Ba1MyQVdoSEF6N2JFYWpaOXZPT0JfWHYtZkxYajE1djJ1cUZ1eVg4MkxXUHVncXJudQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T19:35:03.000Z",
+   "first_seen_at": "2026-12-08T03:22:18.749Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWm53WEJNOU1PQklTRHdtcjJpRUx3UGJveWowbVpQOXl1NzlaZ2NhV3lEMWhlV0xGUGE2ckdaYWlaaWdMYUIwOVAtYzhUdm9UR09HOVZMRHI1TmZSOUY5OTFJcFpFbjR1ZkdBbG95bnA3X05Ba1MyQVdoSEF6N2JFYWpaOXZPT0JfWHYtZkxYajE1djJ1cUZ1eVg4MkxXUHVncXJudQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a692f6648cbebbe7",
+   "type": "entered",
+   "player": "Eli Lee",
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Hoban graduate Eli Lee plans to leave Ohio State, enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXVfb0taeEtmaWV4YWM4QlRBTWtmNzk5UGtaaVBGT295Rl9lVjVYRzJ1ajRCbThqVVhVOW9ZYzBDMnJGakRzdWkwZkpBZXRsTTQ4NlFUYTA5RlFzTEh0N2NDNFZPV0doS0hoTFdRYVl1azNaU1NfMnljOVdCM2Q1aFp1RlJkSHJFSk5RRWFxOURWVXpVcUMxa1hR?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T16:14:53.000Z",
+   "first_seen_at": "2026-12-08T03:22:18.749Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXVfb0taeEtmaWV4YWM4QlRBTWtmNzk5UGtaaVBGT295Rl9lVjVYRzJ1ajRCbThqVVhVOW9ZYzBDMnJGakRzdWkwZkpBZXRsTTQ4NlFUYTA5RlFzTEh0N2NDNFZPV0doS0hoTFdRYVl1azNaU1NfMnljOVdCM2Q1aFp1RlJkSHJFSk5RRWFxOURWVXpVcUMxa1hR?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5179362",
+    "name": "Eli Lee",
+    "team": "Ohio State Buckeyes",
+    "team_short": "Ohio State",
+    "abbr": "OSU",
+    "color": "#ba0c2f",
+    "alt": "#a8adb4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "pos": "LB",
+    "jersey": "33",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5179362.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5179362/eli-lee"
+   }
+  },
+  {
    "key": "ff493dd8b43e6604",
    "type": "news",
    "player": "Tech Malachi Hosley",
@@ -18364,57 +18424,6 @@
     {
      "outlet": "Burnt Orange Nation",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaG9DdmlISkFhSlBSbTZKX28xbHA0UlJ5RGpGZ1kwYkJSREN6T3NwRTdBOVYzSEdUTGhTallpejZKY1VuS255UEVYWFlqWTJKUGlIaWh6QVBpNGtuNHMxc0h4Z0g4MVJSdW5ybEN2WlVuRWxyOTEwLVZ2c2FRc1pOSjhUSTRIV0ZqakVuaGRzYW9vQzMwT1VhbDJvSUpxTm9LMHdlUXNkSXo?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "cf74b45298f5c394",
-   "type": "visiting",
-   "player": "Kitchen Recipes",
-   "position": "OL",
-   "osu": true,
-   "confidence": "reported",
-   "title": "From Kitchen Recipes to Grocery Shelves, Students Get a Taste of Food Innovation",
-   "url": "https://www.rutgers.edu/news/kitchen-recipes-grocery-shelves-students-get-taste-food-innovation",
-   "outlet": "rutgers.edu",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T21:30:47.224Z",
-   "sources": [
-    {
-     "outlet": "rutgers.edu",
-     "url": "https://www.rutgers.edu/news/kitchen-recipes-grocery-shelves-students-get-taste-food-innovation",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "cc1c238957d2ade5",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Reacts: Transfer Portal Help",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXh4dm5IN2VjYjNhUHNLeDRyUzhXOHhKa0g5ZG1vX2xXNFJLc29tcGdRdjVtbnRNTDNJWTBta1RYN0dJOWZzdkpzQlJTY05fUUx4QlpMV3BoeHplWi00QnkzUHpydWktWmJFRG9FdXlvSjNtUUhOekpHaUliQ1ZTM1E1bGJ4WUh1TDVLRXZ2SE52ZHA5RVpWVA?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T21:00:00.000Z",
-   "first_seen_at": "2026-12-04T21:20:46.350Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXh4dm5IN2VjYjNhUHNLeDRyUzhXOHhKa0g5ZG1vX2xXNFJLc29tcGdRdjVtbnRNTDNJWTBta1RYN0dJOWZzdkpzQlJTY05fUUx4QlpMV3BoeHplWi00QnkzUHpydWktWmJFRG9FdXlvSjNtUUhOekpHaUliQ1ZTM1E1bGJ4WUh1TDVLRXZ2SE52ZHA5RVpWVA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Addicted To Quack",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlREdETVVrTFYtMnlnR1ZiMUtYeUlRTFB4TzBuSUdYSTBaNk1HY0RSY0pHRDBGWDVRZmRrNXRBTmZYWUgxcU5LcmRsdFN3ZEgwTHliUVFXWFdSNFpzeVBUbm1jQW9OQ3R3MkJiLTFZWTFQckp2RXFCX2RoRE8?oc=5",
      "source": "Google News"
     }
    ]
