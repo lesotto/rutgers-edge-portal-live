@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "9a59f94d670bcc6e",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "BGSU Losing QB to Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/bgsu-losing-qb-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T21:33:10.524Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/bgsu-losing-qb-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "4fff73480c0e9f31",
    "type": "committed",
    "player": "Nation No",
@@ -5582,6 +5605,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOWtVODkyRk1Qa1dyRjF3ZnZ3ZlJsVkxPcURNXzlWSzV6Skg4UWs0djFzbzZBazRaUEU4T19mRDBHRVNNa0pWUEhhNG1ocDJucEdNYkh2VUJUanFSLVNhQ2NLOUlGNnRWUUlGcS1wZFU5TXJQNkgydlphbmtFRF9SbzlJREQ2YmItNHI4Wl9HSkNKejMzcDV6dURpVVJSZw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/florida-state-ot-enter-transfer-233140741.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18433,43 +18461,6 @@
     "jersey": "22",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5214831.png",
     "url": "https://www.espn.com/college-football/player/_/id/5214831/michael-clayton"
-   }
-  },
-  {
-   "key": "7c399c48e9aeda13",
-   "type": "entered",
-   "player": "Javeon Wilcox",
-   "position": "S",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "S Javeon Wilcox (Abilene Christian) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Abilene Christian",
-   "to": null,
-   "published_at": "2026-12-05T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:01:10.477Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4915981",
-    "name": "Javeon Wilcox",
-    "team": "Abilene Christian Wildcats",
-    "team_short": "Abilene Chrstn",
-    "abbr": "ACU",
-    "color": "#592d82",
-    "alt": "#b1b3b3",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png",
-    "pos": "DB",
-    "jersey": "22",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4915981.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4915981/javeon-wilcox"
    }
   }
  ]
