@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "307a4af27cfd8ccd",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan AD takes action to keep players from hitting transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZRmlNZ3VDaEdwSk00UWg5T3JPOHVCYWN3WVBhUDBzeTdNczFvNjkwanEwWmxoMEYxbnhNb3ZfNG9SN1RvZi1PWnNqX1VPQlFwSDNibzF3MVN0aE5DTWNYSmVySjNvc1pZUGhMVkg3a3Z3YnVkdlBSMUpNUmlmQQ?oc=5",
+   "outlet": "AOL.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T16:50:26.000Z",
+   "first_seen_at": "2026-12-08T07:22:33.146Z",
+   "sources": [
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZRmlNZ3VDaEdwSk00UWg5T3JPOHVCYWN3WVBhUDBzeTdNczFvNjkwanEwWmxoMEYxbnhNb3ZfNG9SN1RvZi1PWnNqX1VPQlFwSDNibzF3MVN0aE5DTWNYSmVySjNvc1pZUGhMVkg3a3Z3YnVkdlBSMUpNUmlmQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "fbfbf6a731c1e5df",
    "type": "news",
    "player": null,
@@ -425,6 +448,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/virginia-commonwealth/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/virginia-tech/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
      "source": "Perplexity Search"
     }
    ]
@@ -2515,6 +2543,11 @@
     {
      "outlet": "columbiatribune.com",
      "url": "https://www.columbiatribune.com/story/sports/college/football/2026/12/07/austin-mack-transfer-portal-alabama-football/93098089007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "usatoday.com",
+     "url": "https://www.usatoday.com/story/sports/college/football/2026/12/07/austin-mack-transfer-portal-alabama-football/93098089007/",
      "source": "Perplexity Search"
     }
    ],
@@ -18496,29 +18529,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSU1BWkY1dzFIS3JMbW1KbzlpWlU3YVdUakxScW9SYTd6MjR2MS1rWnhtcHZHYmlQRVY3cEh4alB2ajNMM2NGUEZMYWd0SUxkSXNpSk40VHIzcDV4RzRqcmZXajRJZEdfbUFWbUxPY09tZXNQNi1DTFFfeTN2dURhN3Zmb01IdWxrcmhKYkxDREx5LTF3ZnFhRFZmSHhWVm0wY3o0VGhlSTd5eDNFOE9va25XVEdUWVctNTc5Tk4zellESEdjRmxOXw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c69f943e842a905a",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Rutgers Transfer Portal Tracker 2026",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTU1TRDdzdFFfWld2QkNsVWo2aHhLZW9YeGM0WnR0aTFVMmtmX252UlVrdUhsc1k4YkFIcDVOWlpmdmQwZzV0dmEzelFBdnZ1SHFycjFpQy1wLUhGcDhuUzZPWGNtS3V5UEVRbXlMT0FSV3VEbmFXMDRmY3o?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T08:00:00.000Z",
-   "first_seen_at": "2026-12-04T22:00:47.256Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTU1TRDdzdFFfWld2QkNsVWo2aHhLZW9YeGM0WnR0aTFVMmtmX252UlVrdUhsc1k4YkFIcDVOWlpmdmQwZzV0dmEzelFBdnZ1SHFycjFpQy1wLUhGcDhuUzZPWGNtS3V5UEVRbXlMT0FSV3VEbmFXMDRmY3o?oc=5",
      "source": "Google News"
     }
    ]
