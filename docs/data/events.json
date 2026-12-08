@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "c69f943e842a905a",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTU1TRDdzdFFfWld2QkNsVWo2aHhLZW9YeGM0WnR0aTFVMmtmX252UlVrdUhsc1k4YkFIcDVOWlpmdmQwZzV0dmEzelFBdnZ1SHFycjFpQy1wLUhGcDhuUzZPWGNtS3V5UEVRbXlMT0FSV3VEbmFXMDRmY3o?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T10:37:12.000Z",
+   "first_seen_at": "2026-12-08T12:12:33.533Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTU1TRDdzdFFfWld2QkNsVWo2aHhLZW9YeGM0WnR0aTFVMmtmX252UlVrdUhsc1k4YkFIcDVOWlpmdmQwZzV0dmEzelFBdnZ1SHFycjFpQy1wLUhGcDhuUzZPWGNtS3V5UEVRbXlMT0FSV3VEbmFXMDRmY3o?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "5c239406180de426",
    "type": "news",
    "player": "Playoffs Here",
@@ -149,7 +172,7 @@
    "player": null,
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Thiam leads Michigan against Rutgers after 25-point outing",
    "url": "https://santamariatimes.com/ap/sports/thiam-leads-michigan-against-rutgers-after-25-point-outing/article_1422239f-4862-57e2-8b85-6708bae009a3.html",
    "outlet": "santamariatimes.com",
@@ -162,6 +185,11 @@
     {
      "outlet": "santamariatimes.com",
      "url": "https://santamariatimes.com/ap/sports/thiam-leads-michigan-against-rutgers-after-25-point-outing/article_1422239f-4862-57e2-8b85-6708bae009a3.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "record-eagle.com",
+     "url": "https://www.record-eagle.com/ap/sports/thiam-leads-michigan-against-rutgers-after-25-point-outing/article_60f62cfd-5301-5c42-b01c-a177c0d9b5e0.html",
      "source": "Perplexity Search"
     }
    ]
@@ -18704,34 +18732,6 @@
      "outlet": "A to Z Sports",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CV05BQXh2MEtQSWJia1IzYm1zemE4bHFmbUZvNGF3bHhoYlloT2dXblJzNlV6VHBSQXhEeDk0QjQtUTBhdXR2dkFyUVhNZHU0cXpNZWx2NnBsUUNfRTY2bXJKZjJYOFRwMHN3RGJJVnJlSnhEYzMybkZR?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bf8b95c8d16a9cc4",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Ryan Day Suffers Transfer Portal Loss After Ohio State Season",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWM3R1Y0TjRkYUpxRkxiTUI2SkN5NGhmb1ZZamhfTHU1UzJtOVJZdU9MMHFPanNOeVdwY2NWdUpyc1lwQTVYak9HcnBqZlBGSVZXZmhlZF9tYXJDWEdkOGpqNDRsVTUwT25KckNYSmZteko4NjlFdnNHbWNhX0VJUUwybEdQSm96UXBVWm5LOWpjaldlNjU5MlBWM3JqQms?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T22:55:17.000Z",
-   "first_seen_at": "2026-12-05T02:20:58.500Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWM3R1Y0TjRkYUpxRkxiTUI2SkN5NGhmb1ZZamhfTHU1UzJtOVJZdU9MMHFPanNOeVdwY2NWdUpyc1lwQTVYak9HcnBqZlBGSVZXZmhlZF9tYXJDWEdkOGpqNDRsVTUwT25KckNYSmZteko4NjlFdnNHbWNhX0VJUUwybEdQSm96UXBVWm5LOWpjaldlNjU5MlBWM3JqQms?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/ryan-day-suffers-transfer-portal-225517833.html",
-     "source": "Perplexity Search"
     }
    ]
   }
