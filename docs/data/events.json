@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "7ba5af48782a930b",
+   "type": "committed",
+   "player": "Job Rumors",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alabama Coach Kalen DeBoer Declares Commitment Amid Michigan Job Rumors",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ3JjTjFCUE5neDBFbVVlUUpWT3RSRjFVU3pQb0pDZmJwVHhTNk5VUDZSdW14azUxaTJmZkNsM1RhTDUxMVRaSUFWX1d5TU90UEt1aE5mWFhnRXNSUXhkb015MmtfTzU2Zktoc0NYMi1JeGkxR2JTRjZJR2d2T2VNcVNSaFNNaWdaTWo2N3ZlQ1JUWGdrY19rNkhqSFlRQmpiVDZWbzRVYV85YXQ5Q3FpZmpXWEE5a09SeG5SdkNJRVNGMHVXWW5tM09PLWU?oc=5",
+   "outlet": "University Herald",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T16:28:02.000Z",
+   "first_seen_at": "2026-12-08T16:42:50.824Z",
+   "sources": [
+    {
+     "outlet": "University Herald",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ3JjTjFCUE5neDBFbVVlUUpWT3RSRjFVU3pQb0pDZmJwVHhTNk5VUDZSdW14azUxaTJmZkNsM1RhTDUxMVRaSUFWX1d5TU90UEt1aE5mWFhnRXNSUXhkb015MmtfTzU2Zktoc0NYMi1JeGkxR2JTRjZJR2d2T2VNcVNSaFNNaWdaTWo2N3ZlQ1JUWGdrY19rNkhqSFlRQmpiVDZWbzRVYV85YXQ5Q3FpZmpXWEE5a09SeG5SdkNJRVNGMHVXWW5tM09PLWU?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "1edf7d6d704c784f",
+   "type": "news",
+   "player": "Power Four",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Transfer portal call-ups? These 10 QBs are ready to make Power Four jumps",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjBTR3NLMW90eDhidV9XWWNlSDlqUkJZU0p0a1RPS3JheE9HU3dUcUw0a2dQdjRsRGp4SlpXTnRPbEVCT0VCMlRWZWd1NTBHVFgtLVVFdzFPc2lCdjVjTUxuSnNESno5cXNDVTE3SzBUdUtRZ2VURmJoakRPcDB3b1pJbmdaNkNVbG1mZEo4Sl9ZQQ?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T13:05:11.000Z",
+   "first_seen_at": "2026-12-08T16:42:50.824Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjBTR3NLMW90eDhidV9XWWNlSDlqUkJZU0p0a1RPS3JheE9HU3dUcUw0a2dQdjRsRGp4SlpXTnRPbEVCT0VCMlRWZWd1NTBHVFgtLVVFdzFPc2lCdjVjTUxuSnNESno5cXNDVTE3SzBUdUtRZ2VURmJoakRPcDB3b1pJbmdaNkNVbG1mZEo4Sl9ZQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "4118aa7178cd4906",
    "type": "news",
    "player": "Aidan Chiles",
@@ -260,7 +306,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Oklahoma Transfer Portal Tracker: Analyzing Every Player Coming in and out of Norman",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVjk4LXB5YzJES0dmS0FCRmtsT2lLM0FXXzJjN0x4S2lIMTBFZ2I0U2pIemZRWFUtTUNfVGF4TlZxS2tsc3h6M1RSWmVjcWlLYWI4UkpneXRTanluaEt3M0tXUGptcWdFVkFOdWVRLUd0ZDZwWnJJelZNS2VZMU1XUkl4dFBVVzdzM2NpbUVULVp6MmRzRUIxNHltYmxxZDJ6dEdvNzV1alk2TmZJSDA4d2xhc1dnMzV3eFp0SXF3Y1hKMXVXMUNEbzN2R01ONTU4cGw2My1PaW8?oc=5",
    "outlet": "Sports Illustrated",
@@ -273,6 +319,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVjk4LXB5YzJES0dmS0FCRmtsT2lLM0FXXzJjN0x4S2lIMTBFZ2I0U2pIemZRWFUtTUNfVGF4TlZxS2tsc3h6M1RSWmVjcWlLYWI4UkpneXRTanluaEt3M0tXUGptcWdFVkFOdWVRLUd0ZDZwWnJJelZNS2VZMU1XUkl4dFBVVzdzM2NpbUVULVp6MmRzRUIxNHltYmxxZDJ6dEdvNzV1alk2TmZJSDA4d2xhc1dnMzV3eFp0SXF3Y1hKMXVXMUNEbzN2R01ONTU4cGw2My1PaW8?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcW9oM0o3UGtyYXpwZk5WV3ZHbnU0SEx2SVFtLWU5OU1YeXNKb1FOdUlKOHBuSjNWbk0tQmN1VlQteWxBUXRrdmR3ZWdsbU5zWGYtR2tFNGlaX2Z5eUQ4SzFGVzhmTVNjaDkyRHBIY041Vm1oT2ZhcVpkYTdnTHpheXRFeXB2ZGZYNzRXZUltc3AweXp6NmtraFdlaUlIWF9ub1BiWXp6bnYtNkwz?oc=5",
      "source": "Google News"
     }
    ]
@@ -697,6 +748,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTXg3ckZoM2ZiVHlWUzFtMFpSMjJ5UlpwVGM2Zm1yQjJqZVVNSDdLbmRBS19xMVExY296Y2syanlRV3dILTNRckJKdmdZNDRXeE1Da0JHNDZDTjhYbkJ3Q0hVdXVvelpuZTBzXzZjUmtZQVQxTFNiUnJCOXd4c0FUOHg1WlhfNHRZOGZWYzNENjd5ejJXakVIcmdHWVRqSUVidjR2RGRnbURPQWNiSVhPRFJEeFNIRXJ5VEU2d19aS3dkTGlLcDB2LUp6RkZpb1RNQkphYUpwLXlhZUwxQVZiTw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU0YwbjA2S0hjTE1waTVPb3V6UVJYTHlkckhCZGtQTVJKRVZESUFMc0laV0tVUUVnQU16dlJrQlNXeHhvQ1kyMnRPak9KMmRiSGdfWnBPV2hNbi1HN3YyUHBVaURQLW1SaGNTWTdvWGxQODBZMjFQeS01ZUJnc0t3Vlp6SmNTUTRvbVNLLXVvSUpXemowSlJyN3E5ekhsMEpTNTlWS2tqeVdfVDJUQzMwSDV6Rm9RSUxmMTZta2RMNlVfR3pCSzBRN3Y2TVdMQi1sWmYyeTZCM2xNd2N3RVJV?oc=5",
      "source": "Google News"
     }
    ]
@@ -2363,7 +2419,7 @@
    "player": "Freshman DB",
    "position": "S",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Florida 6-Foot-3 Freshman DB Leaving for Transfer Portal",
    "url": "https://sports.yahoo.com/college-football/articles/florida-6-foot-3-freshman-025330204.html",
    "outlet": "sports.yahoo.com",
@@ -2377,6 +2433,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/florida-6-foot-3-freshman-025330204.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTUJLajN6NzltT203SkJNMWkxUmpySHdobFMyVFZLYmFJbHdGalBBV3JGLV9YNzNSZ2dNMkcxandteDJwV295SjFBelJvRE9GSVFfWXktdS0yMnptWG9OX0YyUVBXRlFGME1Ra2NCc3N6RzFnUXdyb3ZkMXJkaGhXdVlfTzRQTGxORERwOGhTZ0JldHRPT1E?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -10289,6 +10350,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWnp4Y1ZNSVM4VHFETTJhRGpFLXo4NDZUdzZMdS15TnZIMU9Xakk0dlFFdHpKSmc5ckJQLXAzU21aakFuX1dTV3lRRTR0UFl4T2pTQzdwLTRDMkVHYmxjbldWQXF1cW1tZU1SUzdjMEZ1WFRzN2kzM1I2dW1XenRjT3QwOU9jZ3d4MG9tX0doczZ4TURDdXBsR2VrSQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN0szY0xYREtaTHVvTW05R2E0YzQ2eS1Ebnc5eG9nTWZNdjA4SEp2Tm55ZW44X0Q5RjZSNl9WUlFlTTFOSkNmVkliNnJWcncwLWxJT2hjSXhwM0hBWWRoV0VyRWZBYWpzUmxkMGhpb3FTdWtHSVQ2MjNKM2dQejJCNGk5ODA?oc=5",
      "source": "Google News"
     }
    ]
@@ -18624,52 +18690,6 @@
      "outlet": "collegefootballnetwork.com",
      "url": "https://collegefootballnetwork.com/michigan-is-where-wr-careers-go-to-die-cfb-world-reacts-as-andrew-marsh-plans-to-enter-transfer-portal/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "f1c4a1acbf0f6349",
-   "type": "withdrew",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ohio State Buckeyes withdraw from bowl consideration",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXE1TnEzcnpidGxjOFFNX0J5MkgwUWE1LUNoSDBzX3htS0xkVUZmOGt2TFExVkp1OURMSnFGdGhnSVJJRldURUxIdU9icVdadjNzZWJPM293VEJfM0FOaUtTXzNCcDhBeDZaUG5zYW9pWnZWNTlpa21HeUpfd09LY3c5NGV5clpxWVZRVGFmZmFwOGUtNVFvQTBqbHJiVmRWS3c?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T21:25:42.000Z",
-   "first_seen_at": "2026-12-05T06:20:58.507Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXE1TnEzcnpidGxjOFFNX0J5MkgwUWE1LUNoSDBzX3htS0xkVUZmOGt2TFExVkp1OURMSnFGdGhnSVJJRldURUxIdU9icVdadjNzZWJPM293VEJfM0FOaUtTXzNCcDhBeDZaUG5zYW9pWnZWNTlpa21HeUpfd09LY3c5NGV5clpxWVZRVGFmZmFwOGUtNVFvQTBqbHJiVmRWS3c?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "eb7e0dd43efc444d",
-   "type": "news",
-   "player": "Dashboard Reveals",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "NCAA Dashboard Reveals Transfer Portal Success and Playing Time Gaps",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yR3RsaW1NOXJuN1dRdGtzY1FFb3NXWlJGSWNnZDNORy1UR2U3bHh1S0UxZDJqeU5TeXN3Z3l6bFY1NDRTUzRBOFNNWi1qblBtRGc0V05PR1RGVldhRk52SmRmVHRGSWx0SUF2U3JjT0M?oc=5",
-   "outlet": "Limapagi",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T05:40:43.000Z",
-   "first_seen_at": "2026-12-05T06:10:58.652Z",
-   "sources": [
-    {
-     "outlet": "Limapagi",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yR3RsaW1NOXJuN1dRdGtzY1FFb3NXWlJGSWNnZDNORy1UR2U3bHh1S0UxZDJqeU5TeXN3Z3l6bFY1NDRTUzRBOFNNWi1qblBtRGc0V05PR1RGVldhRk52SmRmVHRGSWx0SUF2U3JjT0M?oc=5",
-     "source": "Google News"
     }
    ]
   }
