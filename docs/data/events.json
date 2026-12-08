@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "4d6f07d35d220998",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "John Johnson III Becomes 3rd WVU QB to Hit the Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTkV4TnlmNTkyQVVMV3VJUTMtd1FwSTNUaHFsVnJ2VngycFFpc2Z6VmtRTFFSZHhaQnZUUW96TEpUbzBiWWFFdklpQlkyeW1yZ29fMXEybXhaMHd3ODhaUzlqUmVNN0ZSb0dtRnJKYUJtSmNTVFJhWG9ISk92U3BLakhFWUdneWl2VEprWVRnOVBKUEU5WUhwSVgyd1RjWlBSdDRfVkdYcjEyV3hSWm0tQg?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T21:57:38.000Z",
+   "first_seen_at": "2026-12-08T22:33:10.632Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTkV4TnlmNTkyQVVMV3VJUTMtd1FwSTNUaHFsVnJ2VngycFFpc2Z6VmtRTFFSZHhaQnZUUW96TEpUbzBiWWFFdklpQlkyeW1yZ29fMXEybXhaMHd3ODhaUzlqUmVNN0ZSb0dtRnJKYUJtSmNTVFJhWG9ISk92U3BLakhFWUdneWl2VEprWVRnOVBKUEU5WUhwSVgyd1RjWlBSdDRfVkdYcjEyV3hSWm0tQg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "570334e388367095",
+   "type": "news",
+   "player": "Receive All-Big",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers football: 8 Players Receive All-Big Ten Postseason Honors",
+   "url": "https://www.onthebanks.com/rutgers-football/59287/rutgers-football-8-players-receive-all-big-ten-postseason-honors",
+   "outlet": "onthebanks.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T22:33:10.632Z",
+   "sources": [
+    {
+     "outlet": "onthebanks.com",
+     "url": "https://www.onthebanks.com/rutgers-football/59287/rutgers-football-8-players-receive-all-big-ten-postseason-honors",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "fc638258242d45ab",
    "type": "committed",
    "player": null,
@@ -7039,6 +7085,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX3FhMFdYWWpiZEl4T0ZuS1BiV0g1azdQeFJMc082Zjh6eVBBbnoycVNLcTlEXy1IMUVucTAzb2lvTC1wcU4tV0kxMUxWUERDNllnSVppVFc0TG5STFN1NFpZZGduM1pheWtPT0oybDNaZ3dlVFJzWF82ZHZoT2lLTlVudjhLSmlyRS1XeEhrd1N0MGx2NkNxN2JWZw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdmNsb2pwTlA3U1JIblNIamRHaHJhbE55c3JnZk5rbDFNWjIySUhZMmpkWUtkZW5LY0JqWU5YREhrTXRwSTlncmdwYkNJRldoZl9zQ2dfWTdLcG80WVAzVnZiclY2R0dLUXRqdzJERDdWcndTNmctQ3NOcGp3UkF3Ng?oc=5",
      "source": "Google News"
     }
    ]
@@ -18411,57 +18462,6 @@
     {
      "outlet": "podcasts.apple.com",
      "url": "https://podcasts.apple.com/us/podcast/rutgers-football-at-a-crossroads-what-must-change/id1776545082?i=1000805839643",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "7d9b4b36e8ddc6c7",
-   "type": "withdrew",
-   "player": "Without Postseason",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ohio State Withdraws From Bowl Consideration, Ends 8-4 Season Without Postseason",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzQkNkczlONFRRUTBLemRmTTJqa2xtc0dmdzMzUFM1S1M0WE5EZ1Z5T05EZUI0aXZWdjFDdWhqY19GMldrNzBuVGM5T01LQmM?oc=5",
-   "outlet": "懂球帝",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T01:47:00.000Z",
-   "first_seen_at": "2026-12-05T12:11:11.194Z",
-   "sources": [
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzQkNkczlONFRRUTBLemRmTTJqa2xtc0dmdzMzUFM1S1M0WE5EZ1Z5T05EZUI0aXZWdjFDdWhqY19GMldrNzBuVGM5T01LQmM?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a5cbd13f69b2833a",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Kent State football transfer portal tracker",
-   "url": "https://www.beaconjournal.com/story/sports/college/kent-state/2026/12/05/kent-state-football-transfer-portal-news/93093772007/",
-   "outlet": "beaconjournal.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T12:01:10.979Z",
-   "sources": [
-    {
-     "outlet": "beaconjournal.com",
-     "url": "https://www.beaconjournal.com/story/sports/college/kent-state/2026/12/05/kent-state-football-transfer-portal-news/93093772007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93093772007?channel=med415",
      "source": "Perplexity Search"
     }
    ]
