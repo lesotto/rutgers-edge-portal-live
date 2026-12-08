@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "5bed2af98d8144e9",
+   "type": "withdrew",
+   "player": "Withdraw Troops",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Zelensky Hopes Trump Drops Threat to Withdraw Troops",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc1I2c3FOdDdZdXZMTUxXQWNnOVd6OWhSYTFuSUpqZlRjb25kVUpNd1hzWk5jdW05eVlabGptZENMRHlsS21OWEd4SHFsWDNKU2RjRHlRcWlrWUFzYmMzU1ZzM01paExJRUxpbEJjbjE4d1FvUnlaMjFrTzU4MWVNN0pPbjRVUWduM05YVXFxa1NEdnhUdlA0?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T15:41:00.000Z",
+   "first_seen_at": "2026-12-08T23:23:11.041Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc1I2c3FOdDdZdXZMTUxXQWNnOVd6OWhSYTFuSUpqZlRjb25kVUpNd1hzWk5jdW05eVlabGptZENMRHlsS21OWEd4SHFsWDNKU2RjRHlRcWlrWUFzYmMzU1ZzM01paExJRUxpbEJjbjE4d1FvUnlaMjFrTzU4MWVNN0pPbjRVUWduM05YVXFxa1NEdnhUdlA0?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "9fa59f809d48ff0e",
    "type": "entered",
    "player": "Northern Colorado",
@@ -2520,6 +2543,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXpRZ0d3OFhuSnNSLXNUaEFzSzhfS2VtRlQ3amZkS0dEZERGTUg4V1RaODRvZDhNSG1fazBOYmM1ZG9TUS15cVNNV1NuRHdaZHk4cG80SnlyUmw3aXZzMzIwLUEtTDFpYjlfaFloYzAtYlpOUEZrd0QzekM0RXdNRl9SM3JGRnNIZThRbXpTZng3dmV0RkZZ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/florida-set-lose-key-young-195720910.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -7355,6 +7383,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/article/kalen-deboer-releases-statement-affirming-he-is-fully-committed-to-alabama-294078391/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/michigan/article/kalen-deboer-releases-statement-affirming-he-is-fully-committed-to-alabama-294078391/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -8362,6 +8395,11 @@
      "outlet": "Whole Hog Sports",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWlpJTHo0WXZnMWZiQkQtLVE0MjhVOHBQN3o4eWh2ZkV5ejh2cHliN1JaZXVBUXFPS0U0dHBIb3FrZy1pZ1JFZXFXRXVOQVlrSkZCbDgwS3U0V2xyTm84OTB0aE1JRWVrUGJqN3hINDZOUXFRd012SmFnd3N2WVZ4cC16MTMyb0VLTUJrU29Wc25iU2NIWWs5Q3BDT193cFVJeUc2eg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/arkansas/football/arkansas-qb-aj-hill-enters-transfer-portal-as-razorbacks-face-another-quarterback-reset-",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18369,43 +18407,6 @@
      "source": "CFBD"
     }
    ]
-  },
-  {
-   "key": "bcf3c1b93aaa5de3",
-   "type": "entered",
-   "player": "Carter Jackson",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "RB Carter Jackson (Nevada) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Nevada",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T14:01:23.513Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5148658",
-    "name": "Carter Jackson",
-    "team": "Nevada Wolf Pack",
-    "team_short": "Nevada",
-    "abbr": "NEV",
-    "color": "#041e42",
-    "alt": "#8a8d8f",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
-    "pos": "RB",
-    "jersey": "4",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5148658.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5148658/carter-jackson"
-   }
   }
  ]
 }
