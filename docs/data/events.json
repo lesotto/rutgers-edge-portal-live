@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "693b50d5e517bbfa",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Portal priorities: MSU’s path to building a more competitive roster",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVJ2QTlfeHhZMGQtUFJycVlTMzVBRG1FaWNhSmdkVUowb1JyUERxd1hBME1fS2VmYk5VRDZxdEZBdlE5emNPTHJWTksxNW1sMlU2ODJiRDRDLTZJeHFKM1QtejVaOEdmak9FX0luQU9rajhMZDFvY1lGWWVzVmpCMHQyZ0VJX21JMFVmbVYtSlptOEY4MVBQMjJXS25GY0xWM3V6MXVnNA?oc=5",
+   "outlet": "The State News",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T18:01:54.000Z",
+   "first_seen_at": "2026-12-08T18:22:50.809Z",
+   "sources": [
+    {
+     "outlet": "The State News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVJ2QTlfeHhZMGQtUFJycVlTMzVBRG1FaWNhSmdkVUowb1JyUERxd1hBME1fS2VmYk5VRDZxdEZBdlE5emNPTHJWTksxNW1sMlU2ODJiRDRDLTZJeHFKM1QtejVaOEdmak9FX0luQU9rajhMZDFvY1lGWWVzVmpCMHQyZ0VJX21JMFVmbVYtSlptOEY4MVBQMjJXS25GY0xWM3V6MXVnNA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "5eb8a3ea43469749",
    "type": "entered",
    "player": null,
@@ -90,6 +113,16 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1dUSDExa2VxSHpTMFlYQjd0R1ZJOXB2MWhuZ3J6akNGdjVYcHMxTXJIRUFHN0prWV9kRmRIZ0VoSm1MeU1QeGNYMmR2R2pPT3BUZGRSS2J2bGJEYkkxbnlLbFM3NFFmV0ZKUkFfaGtHY0NrbUFoc2tyMTdEN2pTTHhCM1k0ZDc2YTR4ZWI2OFo?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Buckeye Sports Bulletin",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHcyR09iUlBpNTVXRm14aDlNRjhzOXVvcVV2WU5WdHJqaURHODVzYnd3WW9XZ2VHbkhSV0RQbThaN1NBQTZsMHkyTVhWWTc2dlpJN0tQbEpjZG1vZkxtZTFDZ0t4WXRvbHlzZU9YcENPLUk1MnQ3bWlBd0RfZU14Z1lLRDlVN2VaX242Qmx4TDZJY01XTWpmRERaUVEzSmcyQnk1TG1rNk5rdG0wZ09iWEc5THdKX0QxU2NF?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX1B6LUd6T3NxOHpRTTUxc3lNZnhqM1V1RkpEOW4yYTFiaXdMRkV6bDFGZkxzd0xjWmFndzhEZG9SR3QyUWlqOG1XX2hXQi03anJoa3Bta3FEQzFFbENBOWw1Ulh5WkRrWnk4S2tEVENDcU1IVkFvTDVpY1BSckdkQmkwZ0phVEZHb24yUnpmZkd1dzBNa1JKUHEwWmsxY2NUUnVwRVU5WUUzeXFXdndYX1VZYWxxYVE3QXFPcW03c29tdENBX3FROHdwSQ?oc=5",
      "source": "Google News"
     }
    ],
@@ -9483,6 +9516,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/maryland/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/georgia/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18700,43 +18738,6 @@
     "jersey": "17",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079309.png",
     "url": "https://www.espn.com/college-football/player/_/id/5079309/xavier-atkins"
-   }
-  },
-  {
-   "key": "acc7d66d9008a804",
-   "type": "entered",
-   "player": "Brandon Caesar",
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "DL Brandon Caesar (West Virginia) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "West Virginia",
-   "to": null,
-   "published_at": "2026-10-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T09:01:10.933Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5149497",
-    "name": "Brandon Caesar",
-    "team": "West Virginia Mountaineers",
-    "team_short": "West Virginia",
-    "abbr": "WVU",
-    "color": "#eaaa00",
-    "alt": "#002855",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-    "pos": "DL",
-    "jersey": "98",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5149497.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5149497/brandon-caesar"
    }
   }
  ]
