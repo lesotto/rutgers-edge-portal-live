@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "beefe0eff68d4503",
+   "type": "news",
+   "player": "Alleigh Dutton",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Volleyball Loses Aspen Maxwell, Alleigh Dutton & Ema Grubanov to the Transfer Portal in One Day",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONnNwSFFaTzRRYUNRa1I5MXdsUkt3amU2UkZOVmxVN200LWg0Q3NCbUdla2hUY3RGWVZMaHF5QmttSkFNMS1sbFhuRG0xd1RISWlqVTNrcGQwNEtmRUI3WGFmNUhFdmJaRXVYc2dCelcwUDFGZ3o4bWNLMWJlbVh6aFlyVzY0RkoySHFQNjlkOWtvbVRPNE5zZF9adE1qOWxEU0dIX21oS1VpU1JsTjZ6VTNIYVN1V1FhcVBaNE05R2pFSG9YeXdQZEVuSjRXNDBmWUlSVWNLYnNRWlhjZ2w2a09UMENaQ3JiYUMyUg?oc=5",
+   "outlet": "On the Banks",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T02:17:00.000Z",
+   "first_seen_at": "2026-12-08T02:22:19.047Z",
+   "sources": [
+    {
+     "outlet": "On the Banks",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONnNwSFFaTzRRYUNRa1I5MXdsUkt3amU2UkZOVmxVN200LWg0Q3NCbUdla2hUY3RGWVZMaHF5QmttSkFNMS1sbFhuRG0xd1RISWlqVTNrcGQwNEtmRUI3WGFmNUhFdmJaRXVYc2dCelcwUDFGZ3o4bWNLMWJlbVh6aFlyVzY0RkoySHFQNjlkOWtvbVRPNE5zZF9adE1qOWxEU0dIX21oS1VpU1JsTjZ6VTNIYVN1V1FhcVBaNE05R2pFSG9YeXdQZEVuSjRXNDBmWUlSVWNLYnNRWlhjZ2w2a09UMENaQ3JiYUMyUg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "3b76410a5f3d9dbb",
+   "type": "entered",
+   "player": null,
+   "position": "DL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Grizzlies have their first player to announce transfer portal entry",
+   "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-have-their-first-player-to-announce-transfer-portal-entry/article_26d5215f-e827-4624-a28e-05bdb44d32ce.html",
+   "outlet": "406mtsports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T02:22:19.047Z",
+   "sources": [
+    {
+     "outlet": "406mtsports.com",
+     "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-have-their-first-player-to-announce-transfer-portal-entry/article_26d5215f-e827-4624-a28e-05bdb44d32ce.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "755c6cfc5247913d",
    "type": "news",
    "player": "Michael Clayton II",
@@ -18375,62 +18421,6 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/former-4-star-michigan-playmaker-205050411.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "8c7c78c423debf74",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ball State football transfer portal tracker for 2026-27 offseason",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQalYzbVozUmFqckUxdnN5X3d0TjBBY3BxS1gxRmNpZEdpemtzRjF3Si15TXYtMG5kem1sQ05EMWVEYWtWQnFRSmtPNVM1a19PcF9saFVGQjBrcm9iYjFuRE1VLThqd0V0NkNYZFdvRmdoSkNSZEV4MFk4cS1PQ3BjVkJqSjVKMk5MeEtlUWZIUTl2Ym1NQlR3bF9oYklPZnBtVGlj?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T14:38:21.000Z",
-   "first_seen_at": "2026-12-04T20:50:47.244Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQalYzbVozUmFqckUxdnN5X3d0TjBBY3BxS1gxRmNpZEdpemtzRjF3Si15TXYtMG5kem1sQ05EMWVEYWtWQnFRSmtPNVM1a19PcF9saFVGQjBrcm9iYjFuRE1VLThqd0V0NkNYZFdvRmdoSkNSZEV4MFk4cS1PQ3BjVkJqSjVKMk5MeEtlUWZIUTl2Ym1NQlR3bF9oYklPZnBtVGlj?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c9775689cdeac679",
-   "type": "news",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Boise State WR With Ohio State, Georgia Offers Leaving for Transfer Portal",
-   "url": "https://sports.yahoo.com/college-football/articles/boise-state-wr-ohio-state-191222568.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T20:50:47.244Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/boise-state-wr-ohio-state-191222568.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdENKek5xUnpqRW95WG1PSjgtMHBlQWN1Y21jZlZnUzB2YzFQSjZVbGl1dzVuNlIyUzZZaWhrcFFUdGlzYVpVSmswdzdKSzdmQ2ktdENEeEdod0JlS3hyTEVqYkFqS0pWOXR6d3VoNTdZRlZNYVYwTHFkWWJ3Q2c3VW1mY1Y2QS02b1JReG14QlRiNUxsQWc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYTkxejhrUUlxMkxSV040aUFtWHlleTNGRkhTanBLWjdXNTlsZThmclJZNVVfZlUwNXByWDM1UDhuSXE1NG5KRV9RT2lqbHB4WkN3MnFjc25kVG5iV3FWRUNUdmVkRDhIRnNTY0duNlE0X3Z6RzNWNUE5VXhmb2w5S1F5VXpJTVpjYXdJU002YTJxOE1wcC1iTzFFSk82Wm9ROFlBdA?oc=5",
-     "source": "Google News"
     }
    ]
   }
