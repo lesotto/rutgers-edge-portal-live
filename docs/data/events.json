@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "ff493dd8b43e6604",
+   "type": "news",
+   "player": "Tech Malachi Hosley",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Georgia Tech's Malachi Hosley Plans Transfer Portal Entry",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdkJKM01yc1hyNDUxX3FhZkVKUzBPU09fSnJtdklSQ1haOG5uLWdWUXEyYjU2TXh6RU00M1dRNkJ1bGtkTm80cUJQQjF3bGV2VzRVOUJvSlVxVXo2N096WXpCUEZmcEw0YlIzWDgxaGRFRDZuVENNMEVNNFk4OGJLS0Z6aDlzTEM0NFNQR1ZB?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:54:00.000Z",
+   "first_seen_at": "2026-12-08T03:12:18.349Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdkJKM01yc1hyNDUxX3FhZkVKUzBPU09fSnJtdklSQ1haOG5uLWdWUXEyYjU2TXh6RU00M1dRNkJ1bGtkTm80cUJQQjF3bGV2VzRVOUJvSlVxVXo2N096WXpCUEZmcEw0YlIzWDgxaGRFRDZuVENNMEVNNFk4OGJLS0Z6aDlzTEM0NFNQR1ZB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "daf95fca00a24ebb",
    "type": "entered",
    "player": null,
@@ -163,6 +186,11 @@
     {
      "outlet": "onthebanks.com",
      "url": "https://www.onthebanks.com/rutgers-scarlet-knights-sports/59261/volleyball-loses-aspen-maxwell-alleigh-dutton-ema-grubanov-to-the-transfer-portal-in-one-day",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-sports/articles/volleyball-loses-aspen-maxwell-alleigh-021725935.html",
      "source": "Perplexity Search"
     }
    ]
@@ -2352,6 +2380,11 @@
     {
      "outlet": "Armchair Illini",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWW45bXVmNGUtQ2NzWGFBVkMtY3prcEtjZjI2MlRXLThUX1pRT2FZUlZNWWtaSGZST0JtR1RQZHAzLXVKbzB5eVg3UTJ6QnpBaGVndjRKWXFJaVY5LUM2dFFjNnhZaHVJZHUxWEZmX0ZXMFROVlNrTTlwNHdSZzlIZWMzbk1ncEdNZjFGeWUzZUVGMjk4VEo5Wjl5SnJmbzBMZFVBcGVlY0w5Zw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZmVoRlpZSTlWZ0NnUFh1ck1FYTlWMHJ4MXBEQVVQX0xTQjlVSk9US1J1M3QwTEtDQURMQTdLb01oalo5UHR6Qzk4U0RHdmVBQlVPdFR6MmRsWTBTaTVKNWx4WkE4N1liZWdDNDMtTVVIX3JtUXZOLWROaGFUaDlva24yRnhxTHEwbl9MZ2x6aG1UTmQ1TzRHMEI3cVZNVHZxZDI0clhTdEVHczlEaEhiTi15SjNYV2NhT1dtWERidzVtN3VDTnl2N00ySnJ4dDJGVXh5Z2xKN2R0ZHo1U2h3?oc=5",
      "source": "Google News"
     }
    ],
@@ -18385,73 +18418,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "a692f6648cbebbe7",
-   "type": "entered",
-   "player": "Eli Lee",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Ohio State LB Eli Lee entering transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzUxUnpFTTlPcnRpOFRoYTY0YlF4VmFTLTdHbHAyT0ZyamNRMXJVZGJ4Y2M1NVhVdlBvNHhmM1ZMSGdnV2ZaVVZKRzNoVjAybXlBazV1dlotVUxXRldJUVl6RlVWRFplRXhrZFJLb0V6b2Q1bzRZSE1Mbk1vbmNEUnhtbC1GdTVGSnJYY21ubTRSems1OFRhSjhIbkVnaE0?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T21:04:26.000Z",
-   "first_seen_at": "2026-12-04T21:10:46.880Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzUxUnpFTTlPcnRpOFRoYTY0YlF4VmFTLTdHbHAyT0ZyamNRMXJVZGJ4Y2M1NVhVdlBvNHhmM1ZMSGdnV2ZaVVZKRzNoVjAybXlBazV1dlotVUxXRldJUVl6RlVWRFplRXhrZFJLb0V6b2Q1bzRZSE1Mbk1vbmNEUnhtbC1GdTVGSnJYY21ubTRSems1OFRhSjhIbkVnaE0?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaGZBcG5RcFlURll5QnhTZjFyRVBjZ3VYRE96YURPWGpiZy1MZ3hoSWZXeU9iOGI1c2l1bGg3RU5PanhPX09ha3BoTnh0MVh0MTVBNVhGX1lteXB1bjU4LUFKVF9uSEtCUDI4LVVGWlNVak9YN3ZxSnRibndIV1U4WGxNY2MxRWZrMm1jWWtLdnhwZ3gtUU5sRnVNMlhNa2R0Ym0tZWw3QjBQeFFxTE1RQ1NVSm5CV0lrQVFGMnZBZGQ5ZWwwc0s0TzdKbkhVcGJf?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Eleven Warriors",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGxoWmlDRTZwc2JLa19weTAxVHdjNlVqTTZScnlncHpDS0xYMms1U0NWbjl5ZXNQaVp0MVpsNVNuZHhZVy1ZajBTUHE0SlQxQzVZVjVKQVVMb0FiRmdVSHZEdDYzQXhjSkVjM2IxcEVGbUYyZ3UyYklHQmVYOHZlM2ZNUWxTX205eTl1NWdNMUpEQmpSSVVoSFloVWU3RWV5SGlrQUNZbmdlMG5LMlFWbTRiYkF0Sk9iaHRrbGRkR3FxSzR2ajRHOWV5dnV1OHRVWHY4eVp1bkFpbDA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "yardbarker.com",
-     "url": "https://www.yardbarker.com/college_football/players/eli_lee/937138",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Akron Beacon Journal",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQjJwcjBCcmFmMldldl9zTGFPMUhRdFRiOTRrc1ZhbldydW9LLUoxZ0YtalR2SmhkTTU0eGl5ZGhZSEQtQUJmRDJ1Vy1QeXdHZ0RjRHpJQ21DRHhPVy1BRHdTMElMdUktQlJtdXdTTVdwY0t6ZDMtcDJocjc2c2NMQ2dXYmcwLWZQS0F5WGU5dHJPblpoTVQzU01CUVRHaW5EV2djWVlxTEYtRlBBVjNUX1A3VmU3eGJQUjkydERsU21jcF9HZ2c?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "beaconjournal.com",
-     "url": "https://www.beaconjournal.com/story/sports/college/football/2026/12/07/eli-lee-transfer-portal-ohio-state-football/93127555007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXVfb0taeEtmaWV4YWM4QlRBTWtmNzk5UGtaaVBGT295Rl9lVjVYRzJ1ajRCbThqVVhVOW9ZYzBDMnJGakRzdWkwZkpBZXRsTTQ4NlFUYTA5RlFzTEh0N2NDNFZPV0doS0hoTFdRYVl1azNaU1NfMnljOVdCM2Q1aFp1RlJkSHJFSk5RRWFxOURWVXpVcUMxa1hR?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5179362",
-    "name": "Eli Lee",
-    "team": "Ohio State Buckeyes",
-    "team_short": "Ohio State",
-    "abbr": "OSU",
-    "color": "#ba0c2f",
-    "alt": "#a8adb4",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-    "pos": "LB",
-    "jersey": "33",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5179362.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5179362/eli-lee"
-   }
   }
  ]
 }
