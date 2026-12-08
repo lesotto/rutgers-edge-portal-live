@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "19147069727c05d8",
+   "type": "rumor",
+   "player": "Five Wolverines",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Michigan Football Transfer Portal Update: Five Wolverines Expected To Depart",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVjJwTFRWTWI2U1pyMmdFb3VjWldQZ204Qm1rcEktYzFEU2pNNzJZLVVOSkhSbDNGR1BfV0tBRktNeERydkZfdzNOTU5jNG1DTzYyQlFnYnFaOEhFSXk3a1UxTk9qdE9mQnNhN2FGV3BORWJpMV9xQzFWZDdwTlF1blNUdnNjaC1QZEtXaU9fWkY5SW9UcG9EMjVJUVJxQWVLTnVKcnJiOA?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T02:48:00.000Z",
+   "first_seen_at": "2026-12-08T05:22:18.807Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVjJwTFRWTWI2U1pyMmdFb3VjWldQZ204Qm1rcEktYzFEU2pNNzJZLVVOSkhSbDNGR1BfV0tBRktNeERydkZfdzNOTU5jNG1DTzYyQlFnYnFaOEhFSXk3a1UxTk9qdE9mQnNhN2FGV3BORWJpMV9xQzFWZDdwTlF1blNUdnNjaC1QZEtXaU9fWkY5SW9UcG9EMjVJUVJxQWVLTnVKcnJiOA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "8eddafe5b0b00b89",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "No. 7 Miami Hurricanes Reportedly Lose First Player to Transfer Portal",
+   "url": "https://sports.yahoo.com/college-football/articles/no-7-miami-hurricanes-reportedly-233920581.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T05:22:18.807Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/no-7-miami-hurricanes-reportedly-233920581.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "9f2ab5c509d5a07a",
    "type": "news",
    "player": null,
@@ -2351,6 +2397,11 @@
      "outlet": "northjersey.com",
      "url": "https://www.northjersey.com/story/sports/college/football/2026/12/07/austin-mack-transfer-portal-alabama-football/93098089007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUZidG9SUEcweFgzSWJUamptUWduNHNBRWtBMjdVNkdQWjhqb05zTkpLM0piVjBVTm9FMW5sOU9lVDJTazlCb2I1MTdpTnphYVlScFVhQ1Ffb0l4QWh2OHJkNkpLbkVyaVczbnE4eGIxUTJZVUZ6M0ZYb1NoYk8tZ1hxWUlmcVNwM2JrWGZBanIzWnFobXRMWERB?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -3520,6 +3571,11 @@
     {
      "outlet": "The Clarion-Ledger",
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTXhTZXVRQ1F3QTBXTUFRd3g3Z0JoNGVZN1liblZXcnE1VjFjQkRqUEYxdUJoZlhnS0VuWWptUTlhWkh3bVJfeWo0LTBlMnhjcml0ckdQNkpqeHVSd0xzVXNDdkpEUTZNalhVYWx0elpKQnZ1aXUwOTBreXZ3S2xEem9McXhyaGxrVkNWZHVhM2Z1SVdFQ2tRZThkeFVVWWFzUnk1S3FBNjFwbjFJWUtBdjNSVmxHeGV0MUV1YmNpYkNDb283VWNrQVIzSWdIZEpldmdpVXNxQi1ITk1Ea3R1dFF3bTNqMDVWTU5zSm5YdFM4Q1hfMEJtTg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "SuperTalk Mississippi Media",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbUxJYTZuX1NyN0NzMm1CZUJpUkphbHVvMTVoWUVnVVFiOVdYcUx3c3AtblRoWkZ2WF9KbVl4N0FkbU5mcE1makZBRGF3OGhiQ3otWVhzbXNuanRyOTRzMDVxM0tZcldiaGxOMm9QaUIwUjlINEVWY09GdmxzQXNfVm5xUHlLZnhjRFhhOTF1YnNBcTZReG16cw?oc=5",
      "source": "Google News"
     }
    ],
@@ -18429,57 +18485,6 @@
      "outlet": "saturdaydownsouth.com",
      "url": "https://www.saturdaydownsouth.com/news/college-football/florida-sees-experienced-offensive-lineman-opt-for-transfer-portal-after-4-seasons-with-gators/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "69b410ccdaefdd66",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former Indiana WR Recruit Entering Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTm81OTBaSXl5Z09NUEp6UXlIWXhHMGhZUXlYT2N4VzdBUDNRY2c1OTVISXpkeGJpWkVOLWZCZlphQURmTVNSLXh2d1hwdWx3dXRZbmMtblkwcjRMX3I2alZsdmU2S2Y2bm01aE05ZWtMaVNOVjlLMFZlODh3N2FUMUpqVll4eUpEeVBlWV8xVEtBVFpDYjNaNDZLOG05SGNwQTY3MjlQdXYtTU1LOTcw?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T21:22:48.000Z",
-   "first_seen_at": "2026-12-04T21:40:46.532Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTm81OTBaSXl5Z09NUEp6UXlIWXhHMGhZUXlYT2N4VzdBUDNRY2c1OTVISXpkeGJpWkVOLWZCZlphQURmTVNSLXh2d1hwdWx3dXRZbmMtblkwcjRMX3I2alZsdmU2S2Y2bm01aE05ZWtMaVNOVjlLMFZlODh3N2FUMUpqVll4eUpEeVBlWV8xVEtBVFpDYjNaNDZLOG05SGNwQTY3MjlQdXYtTU1LOTcw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHRaZ25FOV9Uajk4ZWF6RmRoNzVtdXg4TVNrbEdPYXVSRjk1dWJUSHJFQS1JSUY1SlJBd0gtdFMtWmR2OEM4RDFKNFFYeTBfNGFaSUNrSnE0MG1NY21kZE90aS1qWkp4ZW8yRTlXemcxWWRSN2tNeXpURzMyYjNadDJWbjc2YUM1SldXTGJRWXdkQ1VjZkpxQ19qa0Jhcy1HUVE?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d5cd9e934530bf9c",
-   "type": "entered",
-   "player": "Two Years Left",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Johnson Enters Transfer Portal With Two Years Left",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOei1JdlVJUkJrdVgybjhFZXFXTGxidjVGby0xNEJuUnhyR3RMOFJDWjRjYmhyUndXZERRQ1NWcVZObzRGWGp2Y0x6Vmx0WFdGeWxjVl9CbzRjc2F2VlNyd1VWTlM3QUp4anNOUnpvdWhsbXFhMVBhNUdfbVRyWFNHSzctVW1waUVkeE03dk1B?oc=5",
-   "outlet": "Wisevoter",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T21:07:09.000Z",
-   "first_seen_at": "2026-12-04T21:40:46.532Z",
-   "sources": [
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOei1JdlVJUkJrdVgybjhFZXFXTGxidjVGby0xNEJuUnhyR3RMOFJDWjRjYmhyUndXZERRQ1NWcVZObzRGWGp2Y0x6Vmx0WFdGeWxjVl9CbzRjc2F2VlNyd1VWTlM3QUp4anNOUnpvdWhsbXFhMVBhNUdfbVRyWFNHSzctVW1waUVkeE03dk1B?oc=5",
-     "source": "Google News"
     }
    ]
   }
