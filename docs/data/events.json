@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "d9096bd978439b3b",
+   "type": "news",
+   "player": "Several ODU",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Several ODU football players heading to portal",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNV9tZ1B4OTVyOHlRR21NLUItc0wwQklTUE5QLWJicmlybzNEdUpmQk81MGhJREx2anNMdWRCanhLNFRkY3QtaEVQTVVIWDF1ZWlVbkZ4Y191ZF9rVmZVcHo0VnFheE9MMXRCZ3VadW00RHNsN2ZDQmtUSTM1REFuZjBIUDhMTlV3WHFManVUSQ?oc=5",
+   "outlet": "The Virginian-Pilot",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T03:23:05.000Z",
+   "first_seen_at": "2026-12-08T04:12:18.757Z",
+   "sources": [
+    {
+     "outlet": "The Virginian-Pilot",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNV9tZ1B4OTVyOHlRR21NLUItc0wwQklTUE5QLWJicmlybzNEdUpmQk81MGhJREx2anNMdWRCanhLNFRkY3QtaEVQTVVIWDF1ZWlVbkZ4Y191ZF9rVmZVcHo0VnFheE9MMXRCZ3VadW00RHNsN2ZDQmtUSTM1REFuZjBIUDhMTlV3WHFManVUSQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "b1f059df3fee7d8a",
    "type": "committed",
    "player": "OC Ryan Grubb",
@@ -1878,6 +1901,11 @@
      "outlet": "si.com",
      "url": "https://www.si.com/college/wisconsin/football/former-wisconsin-wr-commit-enters-transfer-portal-could-the-badgers-be-interested",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/former-wisconsin-wr-commit-enters-210003191.html?fr=sycsrp_catchall",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -2440,6 +2468,11 @@
     {
      "outlet": "A to Z Sports",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOVFPMmxhay1LNldVcmFSajlkcWxRb2plaUJhWkZ2RlI2WjZkbUR5OXZOTl9tdG1TUE03WkVhX3BLZlpVSFJ1SmRZZlJNWDFCUGFpUHdaN0E0RDZrUmpJaGJRZU40bmJDQTFiUl9MYURHcGJIa3VaeGpRQkk3WWxSXzBwalpFblUxLWF6RE1Oa2kzY1YwM3ViclcxV1FBT0hSb3ZzU2ZfTEJtYmpqTGZRVUwxbDdmSXpWVjI1UEJVVnNFR3VjcXRGYzRPN05RYzA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLXd6WUZvRWdmQ1VDekpybVVFY0lwc1BtOW1Qb1FUMExCaHdtekZqaUl4UUc4RGNkQmplUHVjT3VTTU9xZkp2c2Q2YzNOWU9DVTVoVUNDWkdiR3g3TnJXbmtnT05KSVNFZjk0OWtvWVBDcjRVNHFzZGhfekdMVjMtSU9xT0JNSURpZGs4ZmMyVW9SSE9GbE1FbFY1NjZCdm1oNkdFdEdLWQ?oc=5",
      "source": "Google News"
     }
    ]
@@ -18416,29 +18449,6 @@
     {
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYUlHa3poREZvcGw4QjZXdUxuZi00eTFDSVg3UXFTQjVfMDNzRnZEb0F5eTNZODhHSVNFVmpaQ094Rm1EN29kTG1yb1dtUFZ2N1dVV2lvNDZpSkFfc01rMzVvbU9yRFZZNGNCeVY5aVJQaFV3UUp1ZlZEemNkYkVKOTNJcWtMMFphSUs2RTBHbVZOa25sQVFUQWpSbEJEdlpGVXpzMFVCRGV2TXNoYm91c3ExWEpzVFNxYnh2UEtDVS1yb0N5LTVmMUJ4R09NbjZ5VzVVcnJYTjUtQndPWHNFTA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "62049ac93a591c21",
-   "type": "entered",
-   "player": null,
-   "position": "K/P",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse long snapper will enter his name into transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMFU2U1ZsRmpnQjNvUTdoVWp6azBFR3h1aTBNUHNoS19pNEZqbVd1ZlR4SlNyaV9MeDFoSTFERU9PMlVSZS1HQkV3ZG0tRjRWZzFCUFZJWnJCNTQzQzVhLWYxSUdNMlJibGdtZnVJbVZkX3VCWjdfUngzbThMUlg2dm9QWlltV215Zm02UWtsTGFIQTJTUjRaVEFrQTdkcDdxS3ByRTFrbEdGWWt3QUVSTVJ0WEV0OWM?oc=5",
-   "outlet": "Syracuse.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T20:01:00.000Z",
-   "first_seen_at": "2026-12-04T21:40:46.532Z",
-   "sources": [
-    {
-     "outlet": "Syracuse.com",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMFU2U1ZsRmpnQjNvUTdoVWp6azBFR3h1aTBNUHNoS19pNEZqbVd1ZlR4SlNyaV9MeDFoSTFERU9PMlVSZS1HQkV3ZG0tRjRWZzFCUFZJWnJCNTQzQzVhLWYxSUdNMlJibGdtZnVJbVZkX3VCWjdfUngzbThMUlg2dm9QWlltV215Zm02UWtsTGFIQTJTUjRaVEFrQTdkcDdxS3ByRTFrbEdGWWt3QUVSTVJ0WEV0OWM?oc=5",
      "source": "Google News"
     }
    ]
