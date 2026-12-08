@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "9dc29022de5bd70e",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers football recruiting class superlatives: Best player? Most underrated? Who can make an early impact?",
+   "url": "https://247sports.com/college/rutgers/article/rutgers-football-recruiting-class-superlatives-best-player-most-underrated-who-can-make-an-early-impact-294055714/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T06:12:19.131Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/rutgers-football-recruiting-class-superlatives-best-player-most-underrated-who-can-make-an-early-impact-294055714/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "19147069727c05d8",
    "type": "rumor",
    "player": "Five Wolverines",
@@ -18472,29 +18495,6 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSUt1OFlWM2FqNTMzUHZZWXVCemFfREJDOVU2bkR6SngwZVNLV3JoVFBhXzh4UzJYUEVOS3k2NXcxR2x0TTR3SldFTlRkT3lzR0lJSnNRR0xlNm5xRzNDQzZIY1hiTGR4bkVpSUoxRWg2WkJhSFp5eHFaN2FFYkZBeXdIYzJtNVdsVXBUQ3A2MV9jU0MxOUpVLXdkb2NfeGpCdHRDQ3ZZbw?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8ec7e9bd9e18bf6a",
-   "type": "entered",
-   "player": null,
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida sees experienced offensive lineman opt for transfer portal after 4 seasons with Gators",
-   "url": "https://www.saturdaydownsouth.com/news/college-football/florida-sees-experienced-offensive-lineman-opt-for-transfer-portal-after-4-seasons-with-gators/",
-   "outlet": "saturdaydownsouth.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T21:50:47.011Z",
-   "sources": [
-    {
-     "outlet": "saturdaydownsouth.com",
-     "url": "https://www.saturdaydownsouth.com/news/college-football/florida-sees-experienced-offensive-lineman-opt-for-transfer-portal-after-4-seasons-with-gators/",
-     "source": "Perplexity Search"
     }
    ]
   }
