@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "a47e7fd742b6402f",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Where do transfer portal players end up? 7 takeaways from new NCAA data",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGhMX3JsVVRaaTdqa1dmeXZKRHVFREdMVlE0QU05RGxJX1NFeUh2dE81UVh0bHo2a0t0ZzV4aGlTa2U0MUg4cUVicWNEb1B0bFFXWkNfSlhROG13b2lrTTEyUktqcEJLeUwyaGhKVmdoSFV5Y0VKWGtmdmZLaktDaGdaUHFuVWNvT3ZHSTh0N1pGeTBoSF9qYnUtUmtRbHNodHg3TVdGbE4?oc=5",
+   "outlet": "The New York Times",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T14:44:00.000Z",
+   "first_seen_at": "2026-12-08T01:42:18.340Z",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGhMX3JsVVRaaTdqa1dmeXZKRHVFREdMVlE0QU05RGxJX1NFeUh2dE81UVh0bHo2a0t0ZzV4aGlTa2U0MUg4cUVicWNEb1B0bFFXWkNfSlhROG13b2lrTTEyUktqcEJLeUwyaGhKVmdoSFV5Y0VKWGtmdmZLaktDaGdaUHFuVWNvT3ZHSTh0N1pGeTBoSF9qYnUtUmtRbHNodHg3TVdGbE4?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "88601cae5252851a",
    "type": "news",
    "player": "Cole McConathy II",
@@ -18434,29 +18457,6 @@
      "outlet": "Inside Lacrosse",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWlaWXpRanlFdS10cDA1TTdlSEhsb2tidl9ZZWVzUFFCXzVzc2oteTRyb0M3MHBOejJURmF5WDBYNDYyYXJrVjFqSU16aW51RUlmeG9UOWZKaWY2eVZCWFJvRVc5NmZxT1VDc3NBaU5tYnBOZ3RSczQ5dnE3QXpMOTFpSG5jREE3UEx3a1QyMDBCRUpWcEhVWncxa2FyNXB5ZUl3SzlUM2dtTmZ4bU1BSGg5YVJTVHhjekVXMFJn?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "06fd7fadbf8b654a",
-   "type": "visiting",
-   "player": "Derek Swartz",
-   "position": "OL",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Rutgers basketball set to host Top 60 four-star Derek Swartz",
-   "url": "https://247sports.com/college/rutgers/article/rutgers-basketball-set-to-host-top-60-four-star-derek-swartz-293869619/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T20:20:46.534Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/rutgers/article/rutgers-basketball-set-to-host-top-60-four-star-derek-swartz-293869619/",
-     "source": "Perplexity Search"
     }
    ]
   }
