@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "dddcc2f07fc76031",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State football just had a 2026 starter make it clear he’s going to the transfer portal once it opens | Yardbarker",
+   "url": "https://www.yardbarker.com/college_football/articles/ohio_state_football_just_had_a_2026_starter_make_it_clear_hes_going_to_the_transfer_portal_once_it_opens/s1_17313_44683248",
+   "outlet": "yardbarker.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T19:33:10.311Z",
+   "sources": [
+    {
+     "outlet": "yardbarker.com",
+     "url": "https://www.yardbarker.com/college_football/articles/ohio_state_football_just_had_a_2026_starter_make_it_clear_hes_going_to_the_transfer_portal_once_it_opens/s1_17313_44683248",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "f82c5c7a4c51165a",
+   "type": "entered",
+   "player": "Eli Drinkwitz",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Eli Drinkwitz says several Missouri football players have been tampered with",
+   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETMO93085676007?channel=mbb799",
+   "outlet": "rmb.reuters.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T19:33:10.311Z",
+   "sources": [
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETMO93085676007?channel=mbb799",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "678db6d06a2426f5",
    "type": "committed",
    "player": "Power Four",
@@ -18679,80 +18725,6 @@
     "jersey": "30",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5265155.png",
     "url": "https://www.espn.com/college-football/player/_/id/5265155/camron-brown"
-   }
-  },
-  {
-   "key": "ef09c3e35bf306c5",
-   "type": "entered",
-   "player": "Jevon Edwards",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "RB Jevon Edwards (Coastal Carolina) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Coastal Carolina",
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:01:10.477Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5265325",
-    "name": "Jevon Edwards",
-    "team": "Coastal Carolina Chanticleers",
-    "team_short": "Coastal",
-    "abbr": "CCU",
-    "color": "#006f71",
-    "alt": "#a27752",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
-    "pos": "RB",
-    "jersey": "20",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5265325.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5265325/jevon-edwards"
-   }
-  },
-  {
-   "key": "5b330a1caa97a78f",
-   "type": "entered",
-   "player": "Dana Greenhow",
-   "position": "S",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "S Dana Greenhow (Purdue) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Purdue",
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:01:10.477Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5268016",
-    "name": "Dana Greenhow",
-    "team": "Purdue Boilermakers",
-    "team_short": "Purdue",
-    "abbr": "PUR",
-    "color": "#ceb888",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
-    "pos": "DB",
-    "jersey": "28",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5268016.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5268016/dana-greenhow"
    }
   }
  ]
