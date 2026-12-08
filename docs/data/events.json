@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "fcc6d33b098d2263",
+   "type": "committed",
+   "player": "Jermaine Cobbins",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "How Jermaine Cobbins' commitment boosts Vanderbilt football and impact he can have in program",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeFlkMGxmck1rdEdzMURBNzJzdUp4LXAzREVKZ1p5bGdGczRFdXZOUkpIaGo1RHhHQkxvRzRQcHp3LXNqaEJzQ2JoMldXQ1JGNlRXVFBiUWF0ZVo5NW5DYlBpZXQxbk5wVm8yRDFyQWRCV2xzeWdya0pmNi1WazduWHVkT1ZVRmZMVC00ZGhudWxSWVc3dnFTSFNmRXhiQ2s5MDNZWm16aHBuR2JUZUx2bm9kc0JTSkxsbmhPYzdSNDROSVdVUmZCRmJKUW9PNG9HZlpoMkpMMFJDR1hTWXdz?oc=5",
+   "outlet": "The Tennessean",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T11:01:00.000Z",
+   "first_seen_at": "2026-12-08T11:12:33.743Z",
+   "sources": [
+    {
+     "outlet": "The Tennessean",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeFlkMGxmck1rdEdzMURBNzJzdUp4LXAzREVKZ1p5bGdGczRFdXZOUkpIaGo1RHhHQkxvRzRQcHp3LXNqaEJzQ2JoMldXQ1JGNlRXVFBiUWF0ZVo5NW5DYlBpZXQxbk5wVm8yRDFyQWRCV2xzeWdya0pmNi1WazduWHVkT1ZVRmZMVC00ZGhudWxSWVc3dnFTSFNmRXhiQ2s5MDNZWm16aHBuR2JUZUx2bm9kc0JTSkxsbmhPYzdSNDROSVdVUmZCRmJKUW9PNG9HZlpoMkpMMFJDR1hTWXdz?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "1fffc79bfa442058",
+   "type": "entered",
+   "player": "Four Jayhawk",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Four Jayhawk reserves reveal plans to enter portal",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJFekFLRThEMXFJWklLalU5eEIxWV9YclVPNTlGWFhwRVd0TjlreXh0eFBzdjZLWDZSdm5TX3V4N3B6ZnZwR0diYkJnanZkcThBMU5UVi1fYXNuYTQ3QmREZC1wSW9zNkJwMmpuaXBoNmh1NmlJM2FGdEdBOUFVejA2c1JxZXJOVG1QcUw2ZE1hejdINDMwbEV0Z1lLQ1BvWFhIMm1WYWFESWxfQVJiWEZn?oc=5",
+   "outlet": "KU Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T05:19:18.000Z",
+   "first_seen_at": "2026-12-08T11:12:33.743Z",
+   "sources": [
+    {
+     "outlet": "KU Sports",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJFekFLRThEMXFJWklLalU5eEIxWV9YclVPNTlGWFhwRVd0TjlreXh0eFBzdjZLWDZSdm5TX3V4N3B6ZnZwR0diYkJnanZkcThBMU5UVi1fYXNuYTQ3QmREZC1wSW9zNkJwMmpuaXBoNmh1NmlJM2FGdEdBOUFVejA2c1JxZXJOVG1QcUw2ZE1hejdINDMwbEV0Z1lLQ1BvWFhIMm1WYWFESWxfQVJiWEZn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a51b66b5bd65302d",
+   "type": "news",
+   "player": "Did Audi Crooks",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Transfer fit tiers: Did Audi Crooks, Aaliyah Crump and others find the right spot?",
+   "url": "https://www.nytimes.com/athletic/7846427/2026/12/08/womens-basketball-transfer-fits-audi-crooks/",
+   "outlet": "nytimes.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T11:12:33.743Z",
+   "sources": [
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/athletic/7846427/2026/12/08/womens-basketball-transfer-fits-audi-crooks/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "b68a1bf6edb7a2c5",
    "type": "entered",
    "player": "Alleigh Dutton",
@@ -3494,6 +3563,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQXhiUEdHSU83MjhKUzFlMnNVbXpLalNvNWExNThCYTlWdFFjM1k4ei1qXzVXamNnM1ZkSEQxZzl4Zm1SMFNDend6bkdyVmxhd0VRYjc0bHRseHRGUmtrVG5IWUtUQ0JVYTIxaEpjbEJQQWhHNU1ILWkwUGlWZmZqa29nWFFwWnV6aEdlNXFhYkpWSDQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/former-no-8-edge-rusher-213431192.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18702,80 +18776,6 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkJSRFVrWEpQR05rcTZoZkVQT0ZNaUVPWWlGR2llUEJJZVYxZXBLQ25NTEV4RVNUSnZWLXZva1RuTV9yUVl2bkZtTHRKQk1zYkdzVC01eXB5QTJXM0xsWWd2dzI5bXREaTZyazRZUHRuVnZRbVluRkxUUjJ4OUt2MjVLTkt0NnN4S1NDUjRlbXg5WmI3T19IRVhkNms1V08wLUhQbEN0R2k5RE9SdWk2RUI4MlU2eVU5TmE3RlJsZDlmZw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "1d467d0ad410f1fd",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Ohio State football reportedly returning pair of key defensive starters, and it clears up transfer portal rumors with one of them",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT1UtdUNXemN3dG1RSVVNTzRnaDJNcnVOUFNGZ0VCUHBhTzhpRHR6UzMySTlxTUxCUXVuVWczQ3JveG1ON3lUQzNEbVBkZzlCRjRaUHpHX3diX0ZYRURvN0FDRFhKNG45WkNyUm9zekZFMUNlT0llcHI0MlNEQXFtcUFjSnlHLWZOaU5USEhWSWFxMXl3NFFaRFZXMDBBYmR2RkhESFZkbkV6ZWxqdDRtX2drOUh1cHBjM0hsdEd0c0l0NTRPQmI3VldlMEFlbWZ5Q1E?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T01:33:30.000Z",
-   "first_seen_at": "2026-12-05T01:40:46.319Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT1UtdUNXemN3dG1RSVVNTzRnaDJNcnVOUFNGZ0VCUHBhTzhpRHR6UzMySTlxTUxCUXVuVWczQ3JveG1ON3lUQzNEbVBkZzlCRjRaUHpHX3diX0ZYRURvN0FDRFhKNG45WkNyUm9zekZFMUNlT0llcHI0MlNEQXFtcUFjSnlHLWZOaU5USEhWSWFxMXl3NFFaRFZXMDBBYmR2RkhESFZkbkV6ZWxqdDRtX2drOUh1cHBjM0hsdEd0c0l0NTRPQmI3VldlMEFlbWZ5Q1E?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzRIU01ORzBYM05pZGM5NktTdDJVc29FVnpVZkRfUnZzVGxfcWZIeGRsbTNzSVlBRE1DT21FQW1vWm5QLU52b2xjUS1MSklXUHBDLXhOS1dhYS1wdnJMR3ZCMDNVSmR1ZHZpRkVaUmRGMVhlYlBJQ3oyemxlNXhFbXFSX3UyQmc3UDNkMmhSdTVNRjRWcmJzanJoREZKT0xBNHo5OENpb204UQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d59fb18195965a98",
-   "type": "news",
-   "player": "Wrestling Previews",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "WBB and Wrestling Previews, MBB projections | The Rutgers Realm",
-   "url": "https://podcasts.apple.com/us/podcast/wbb-and-wrestling-previews-mbb-projections/id6800851768?i=1000805758774",
-   "outlet": "podcasts.apple.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:40:46.319Z",
-   "sources": [
-    {
-     "outlet": "podcasts.apple.com",
-     "url": "https://podcasts.apple.com/us/podcast/wbb-and-wrestling-previews-mbb-projections/id6800851768?i=1000805758774",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "b272c90bcda91793",
-   "type": "entered",
-   "player": null,
-   "position": "DL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Arkansas defensive lineman to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU2l1MXlZZHdUTjdBU282RER2Y3NRQTFwME5jQzZmRFdsVzdhdi1Pb0JPWEdGUXc3YVc3ZXNYemJlMk9TSjh3NGF0TlJ0TmVXVVVPai1XU1hNYXlwWHVHc0h4MUYyOEpwWTVVSkMtdTM0WEx1VzJYOE1jRFdGQjR2R1RzVEtGanVOUmFieTkwRXBBZXJMZ2s2OA?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T22:44:34.000Z",
-   "first_seen_at": "2026-12-05T01:30:46.650Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU2l1MXlZZHdUTjdBU282RER2Y3NRQTFwME5jQzZmRFdsVzdhdi1Pb0JPWEdGUXc3YVc3ZXNYemJlMk9TSjh3NGF0TlJ0TmVXVVVPai1XU1hNYXlwWHVHc0h4MUYyOEpwWTVVSkMtdTM0WEx1VzJYOE1jRFdGQjR2R1RzVEtGanVOUmFieTkwRXBBZXJMZ2s2OA?oc=5",
      "source": "Google News"
     }
    ]
