@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "b1f059df3fee7d8a",
+   "type": "committed",
+   "player": "OC Ryan Grubb",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alabama fires OC Ryan Grubb: Kalen DeBoer parts with longtime assistant after reaffirming commitment to Tide",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMXRBaTdwX2VsUkFIU1lNVHh3VEV6WEVUSThuMEdtWkV2WFhVTXJXc1pmeEJuRlFZdXduSkw2ekJDTmpYMjJaejUwNzVIX2t6Uk5jVXNCNmlrNFJ3NUVXcVE3N3pfcndiYUplUTROaHNwMzkxWnN4T203X0ZLTXVYQTVuYko4NFZLOGRKalJrWHcwYWh3MWRGWWJzRUl1SFo1ZXBMeExibDhBX012?oc=5",
+   "outlet": "CBS Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T02:28:58.000Z",
+   "first_seen_at": "2026-12-08T03:52:19.148Z",
+   "sources": [
+    {
+     "outlet": "CBS Sports",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMXRBaTdwX2VsUkFIU1lNVHh3VEV6WEVUSThuMEdtWkV2WFhVTXJXc1pmeEJuRlFZdXduSkw2ekJDTmpYMjJaejUwNzVIX2t6Uk5jVXNCNmlrNFJ3NUVXcVE3N3pfcndiYUplUTROaHNwMzkxWnN4T203X0ZLTXVYQTVuYko4NFZLOGRKalJrWHcwYWh3MWRGWWJzRUl1SFo1ZXBMeExibDhBX012?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "68030b6f6c7fa103",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "UTEP Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OSWhuNUF5UzJYWlJlU0dOUFR0clQ1MjdWQjRtX3lxZTZrTHFqMy05bFkxZlhCdkVEb0I1alVfMG1NTkxjOG1zTW1OOU9ZTGFlM3VqOXVyR3ZyYWYwU0NHclpnTVVacmFwTWFMVHZwZjZuVk1MeV8wRg?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T01:59:23.000Z",
+   "first_seen_at": "2026-12-08T03:52:19.148Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OSWhuNUF5UzJYWlJlU0dOUFR0clQ1MjdWQjRtX3lxZTZrTHFqMy05bFkxZlhCdkVEb0I1alVfMG1NTkxjOG1zTW1OOU9ZTGFlM3VqOXVyR3ZyYWYwU0NHclpnTVVacmFwTWFMVHZwZjZuVk1MeV8wRg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "72bc5934937a1e27",
    "type": "news",
    "player": null,
@@ -579,6 +625,11 @@
     {
      "outlet": "centredaily.com",
      "url": "https://www.centredaily.com/sports/college/article318445213.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sacbee.com",
+     "url": "https://www.sacbee.com/sports/college/article318445213.html",
      "source": "Perplexity Search"
     }
    ]
@@ -1729,7 +1780,7 @@
    "player": "Tony Petitti",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Tony Petitti calls out CFP committee for 'disrespectful' treatment of Indiana, Big Ten",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZVdtbzN2cXlZUzkzbEhoMmN2MzNxUGpMLVVIMlJkZE4zOFJUekE5WUtLQkVjN0E1QzRBM3F1eGQ5Nk1icEI1UklaellZenhWSFRXUXZyWURpbjdjdk90dnVoU0dSSHV5XzFsMFJENk56YVBrMWNlOENMV1V3WTV2ZTBRa0VRMUF5RnE0TnNoaGJudkNseDRvMjRseXZNdnFrN2dUOTdOTm1Ea1FkZV83UC1yemNWdEJwNkY1eDhlVzI?oc=5",
    "outlet": "On3",
@@ -1742,6 +1793,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZVdtbzN2cXlZUzkzbEhoMmN2MzNxUGpMLVVIMlJkZE4zOFJUekE5WUtLQkVjN0E1QzRBM3F1eGQ5Nk1icEI1UklaellZenhWSFRXUXZyWURpbjdjdk90dnVoU0dSSHV5XzFsMFJENk56YVBrMWNlOENMV1V3WTV2ZTBRa0VRMUF5RnE0TnNoaGJudkNseDRvMjRseXZNdnFrN2dUOTdOTm1Ea1FkZV83UC1yemNWdEJwNkY1eDhlVzI?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHc0VWdpbXVsVk10eHlpTEdVeVNFeDlTZm1BWFZhZGtpWnVDeWU3MkxtajFWZTdEanVkVlRSV2lXRk5qUWozQ2hjUFd1QngxejBEd0N4RFdncGhIOEtHWlZ3QnhQZDBZcVpIQmNaQUVQTWd2azR6WVBkLVNTcFE3UmxpRUx6bkp0eWxEWVBWWEJmS2JUcndLdTdySUZ0UmM?oc=5",
      "source": "Google News"
     }
    ]
@@ -2394,7 +2450,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Illinois Losing History-Making QB to Transfer Portal",
    "url": "https://heavy.com/sports/college-football/illinois-losing-history-making-qb-transfer-portal/",
    "outlet": "heavy.com",
@@ -2408,6 +2464,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/illinois-losing-history-making-qb-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUdDcG5hZzVGY0UyQnhOSVNQUC1xYkF1QUdHTTJUeUVmNlptQXl6eW1FZ0tzV2dyQUVPeHFSd0Z3YV9TbTJLNHJPSURzSGRhbkt6eWRETDdDTHlWM3c5Zk5tTS1uUzlOYTZiUkg4SmQ0NUtRV3ozbnJrd3dqS0JJQmU5eWJ5dFBlMnBGUUxBOURpT3VGd1lkc3hjbTRfZ3dh?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18378,52 +18439,6 @@
     {
      "outlet": "Syracuse.com",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMFU2U1ZsRmpnQjNvUTdoVWp6azBFR3h1aTBNUHNoS19pNEZqbVd1ZlR4SlNyaV9MeDFoSTFERU9PMlVSZS1HQkV3ZG0tRjRWZzFCUFZJWnJCNTQzQzVhLWYxSUdNMlJibGdtZnVJbVZkX3VCWjdfUngzbThMUlg2dm9QWlltV215Zm02UWtsTGFIQTJTUjRaVEFrQTdkcDdxS3ByRTFrbEdGWWt3QUVSTVJ0WEV0OWM?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "2d32a9c70e594516",
-   "type": "news",
-   "player": "Marshall Faulk",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Southern football transfer portal tracker: Who’s in, who’s out for Marshall Faulk after 2026 season",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcjZ3U3JVbk5MdkVKQVFZeDhkaDcybndzVWtCbFczRXRXR0Y5MEJRTi1HZ0tFUlBsRUFYYVVON0l6ZjNBU085UHJ1LTltUFNidll1YW9NdDZpeWRKNlV4WEI5X014enhIZ3B5ZFVMMWhGdEFyeTU4MFk4SlpDb21RRGpJUnNjQ09heUdYM1BhSFFoeThMaHZ0WEQtSWI4eFVjRDMtckVQUzVsaTRlWHRqa3F3SElrWlhrQkx0U1FTRDFEalQ0VW9qLXhYWDJvaTRReFNZWUpqX3VVMVdUZ0t5TUJqWW91NnZkQ2tkXzZvRjVISEZDWENzX3B3?oc=5",
-   "outlet": "The Advocate",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T19:44:55.000Z",
-   "first_seen_at": "2026-12-04T21:40:46.532Z",
-   "sources": [
-    {
-     "outlet": "The Advocate",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcjZ3U3JVbk5MdkVKQVFZeDhkaDcybndzVWtCbFczRXRXR0Y5MEJRTi1HZ0tFUlBsRUFYYVVON0l6ZjNBU085UHJ1LTltUFNidll1YW9NdDZpeWRKNlV4WEI5X014enhIZ3B5ZFVMMWhGdEFyeTU4MFk4SlpDb21RRGpJUnNjQ09heUdYM1BhSFFoeThMaHZ0WEQtSWI4eFVjRDMtckVQUzVsaTRlWHRqa3F3SElrWlhrQkx0U1FTRDFEalQ0VW9qLXhYWDJvaTRReFNZWUpqX3VVMVdUZ0t5TUJqWW91NnZkQ2tkXzZvRjVISEZDWENzX3B3?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8767c2d9569216c9",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Tracking potential transfer portal targets for Texas",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaG9DdmlISkFhSlBSbTZKX28xbHA0UlJ5RGpGZ1kwYkJSREN6T3NwRTdBOVYzSEdUTGhTallpejZKY1VuS255UEVYWFlqWTJKUGlIaWh6QVBpNGtuNHMxc0h4Z0g4MVJSdW5ybEN2WlVuRWxyOTEwLVZ2c2FRc1pOSjhUSTRIV0ZqakVuaGRzYW9vQzMwT1VhbDJvSUpxTm9LMHdlUXNkSXo?oc=5",
-   "outlet": "Burnt Orange Nation",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T17:10:58.000Z",
-   "first_seen_at": "2026-12-04T21:40:46.532Z",
-   "sources": [
-    {
-     "outlet": "Burnt Orange Nation",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaG9DdmlISkFhSlBSbTZKX28xbHA0UlJ5RGpGZ1kwYkJSREN6T3NwRTdBOVYzSEdUTGhTallpejZKY1VuS255UEVYWFlqWTJKUGlIaWh6QVBpNGtuNHMxc0h4Z0g4MVJSdW5ybEN2WlVuRWxyOTEwLVZ2c2FRc1pOSjhUSTRIV0ZqakVuaGRzYW9vQzMwT1VhbDJvSUpxTm9LMHdlUXNkSXo?oc=5",
      "source": "Google News"
     }
    ]
