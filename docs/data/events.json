@@ -1,6 +1,80 @@
 {
  "events": [
   {
+   "key": "c6b8b411002da067",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2027 Oregon Football Transfer Portal Tracker: Latest news, rumors, commitments and departures",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcWFFZ2hjYVduaF9VTUhabk9fRDdsQWt5UlRtMHBJTW9mZlZUV05nVTBTdDQ0NzhEZlNRV0ViNlItb0ZxZmpZS19NUHRZa0FiSWplczVXV09ERkFNM1p3ZzBzOEg3R0puVjJHeXFUVGRTaUtQM1NBYUFxdTZIZmNjRXBJelhRQklBYTE3UTdkZEgzeWxLQlFlN0tTbThNdmlpNXRvcnlhdTBvbmVrcFluSXRZcHlPb2hJTnF3QVNlaDFzam5fdnFtdjBOSVdYeXRXRklqUXNLbWZUbnMwZXl2Vk9tbWhKNHlyRGc?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T23:28:12.000Z",
+   "first_seen_at": "2026-12-08T23:43:10.586Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcWFFZ2hjYVduaF9VTUhabk9fRDdsQWt5UlRtMHBJTW9mZlZUV05nVTBTdDQ0NzhEZlNRV0ViNlItb0ZxZmpZS19NUHRZa0FiSWplczVXV09ERkFNM1p3ZzBzOEg3R0puVjJHeXFUVGRTaUtQM1NBYUFxdTZIZmNjRXBJelhRQklBYTE3UTdkZEgzeWxLQlFlN0tTbThNdmlpNXRvcnlhdTBvbmVrcFluSXRZcHlPb2hJTnF3QVNlaDFzam5fdnFtdjBOSVdYeXRXRklqUXNLbWZUbnMwZXl2Vk9tbWhKNHlyRGc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "22743c5cc2c7545d",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Ohio State football transfer portal tracker: Who's coming and going for 2027",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQUVoZVF5a0VCQ3FJWjNiTlFmdmRrMnd4R01WYzFnMW5EN0lETFdRMzIxMzY2RmVBazJLRWtEUWdrUUhJV1FXUWMzMmpLUjl1Q19LQkY0amJkcDhLdTdMVHJQZUpRZTkxNW5ETXVtQlotYTJ2Rkp6NjRMREdxTXA1aUFhNTNKXzBFdnhXYVUySGhxMndYUmZOaHJScWZUVEdfMldV?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T23:17:38.000Z",
+   "first_seen_at": "2026-12-08T23:43:10.586Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQUVoZVF5a0VCQ3FJWjNiTlFmdmRrMnd4R01WYzFnMW5EN0lETFdRMzIxMzY2RmVBazJLRWtEUWdrUUhJV1FXUWMzMmpLUjl1Q19LQkY0amJkcDhLdTdMVHJQZUpRZTkxNW5ETXVtQlotYTJ2Rkp6NjRMREdxTXA1aUFhNTNKXzBFdnhXYVUySGhxMndYUmZOaHJScWZUVEdfMldV?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "dispatch.com",
+     "url": "https://www.dispatch.com/story/sports/college/football/2026/12/08/ohio-state-football-transfer-portal-tracker-2027/93146518007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "197a5d287c7f07e9",
+   "type": "entered",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "USC defensive tackle announces intention to enter transfer portal",
+   "url": "https://247sports.com/college/usc/article/usc-defensive-tackle-floyd-boucard-announces-intention-to-enter-transfer-portal-294123117/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T23:43:10.586Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/usc/article/usc-defensive-tackle-floyd-boucard-announces-intention-to-enter-transfer-portal-294123117/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "5bed2af98d8144e9",
    "type": "withdrew",
    "player": "Withdraw Troops",
@@ -18310,103 +18384,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146880.png",
     "url": "https://www.espn.com/college-football/player/_/id/5146880/amontrae-bradford"
    }
-  },
-  {
-   "key": "a33fb9f5c504be26",
-   "type": "entered",
-   "player": "Darius Afalava",
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "IOL Darius Afalava (Oklahoma) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Oklahoma",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T14:01:23.513Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141353",
-    "name": "Darius Afalava",
-    "team": "Oklahoma Sooners",
-    "team_short": "Oklahoma",
-    "abbr": "OU",
-    "color": "#990000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
-    "pos": "OL",
-    "jersey": "74",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141353.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141353/darius-afalava"
-   }
-  },
-  {
-   "key": "2e636bddadf1aff1",
-   "type": "entered",
-   "player": "Gracen Harris",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Gracen Harris (Mississippi State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Mississippi State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T14:01:23.513Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141501",
-    "name": "Gracen Harris",
-    "team": "Mississippi State Bulldogs",
-    "team_short": "Mississippi St",
-    "abbr": "MSST",
-    "color": "#5d1725",
-    "alt": "#c1c6c8",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
-    "pos": "WR",
-    "jersey": "0",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141501.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141501/gracen-harris"
-   }
-  },
-  {
-   "key": "37c0eab71d253af2",
-   "type": "entered",
-   "player": "Jo Cryer",
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "IOL Jo Cryer (Northwestern State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Northwestern State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T14:01:23.513Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
   }
  ]
 }
