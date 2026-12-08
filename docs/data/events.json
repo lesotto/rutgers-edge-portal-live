@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "fc638258242d45ab",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Sam Houston Recruiting Class 2027: Commits and Rankings",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wZUNJWEpwOU1kU05TelM2cU84NUkyeEtvUVhEZm5iZFhIQndHOG1yd1lhbmxWMzZvSVZHc0E3TjlTdElQdWtuRG56Ti03cHNYNjNuLXo4Q085QzNzZkp2T0M2UGltb1huNXo5NEIxM2RVMWdFZlc0emVwSQ?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T08:00:00.000Z",
+   "first_seen_at": "2026-12-08T22:23:10.461Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wZUNJWEpwOU1kU05TelM2cU84NUkyeEtvUVhEZm5iZFhIQndHOG1yd1lhbmxWMzZvSVZHc0E3TjlTdElQdWtuRG56Ti03cHNYNjNuLXo4Q085QzNzZkp2T0M2UGltb1huNXo5NEIxM2RVMWdFZlc0emVwSQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "af6f56f65e059776",
    "type": "entered",
    "player": null,
@@ -6581,6 +6604,11 @@
      "outlet": "AOL.com",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWFR1Q0Y0bS1CcEpSdjc0cHdXeXBQa0hIcXhmc1FCY1ByYkY1SHBrWkNVUk1jc3lJWjBwOVllNk1td3JLZ21rR2VDeHFiWjdfYy0xdmpOT2JsbzRVU3h0VGZkaGNnYzlXanl5ZXo2aUYyMWhFMkdRNFc3cGpZRzlGTjR3?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/oklahoma/article/florida-football-gators-kaiden-hall-plans-enter-transfer-portal-294077839/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18437,43 +18465,6 @@
      "source": "Perplexity Search"
     }
    ]
-  },
-  {
-   "key": "d8f82664746d1101",
-   "type": "entered",
-   "player": "Drake Lindsey",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "QB Drake Lindsey (Minnesota) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Minnesota",
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T12:01:10.979Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5144959",
-    "name": "Drake Lindsey",
-    "team": "Minnesota Golden Gophers",
-    "team_short": "Minnesota",
-    "abbr": "MINN",
-    "color": "#5e0a2f",
-    "alt": "#fab41c",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-    "pos": "QB",
-    "jersey": "5",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144959.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5144959/drake-lindsey"
-   }
   }
  ]
 }
