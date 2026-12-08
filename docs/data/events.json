@@ -1,6 +1,154 @@
 {
  "events": [
   {
+   "key": "385337943a3b5976",
+   "type": "entered",
+   "player": "Xavier Johnson",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Xavier Johnson (North Alabama) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "North Alabama",
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T20:03:11.301Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5207620",
+    "name": "Xavier Johnson",
+    "team": "North Alabama Lions",
+    "team_short": "North Alabama",
+    "abbr": "UNA",
+    "color": "#000000",
+    "alt": null,
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png",
+    "pos": "WR",
+    "jersey": "0",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5207620.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5207620/xavier-johnson"
+   }
+  },
+  {
+   "key": "d06e01dbbb2ba85b",
+   "type": "entered",
+   "player": "Camron Brown",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "CB Camron Brown (Mississippi State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Mississippi State",
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T20:03:11.301Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5265155",
+    "name": "Camron Brown",
+    "team": "Mississippi State Bulldogs",
+    "team_short": "Mississippi St",
+    "abbr": "MSST",
+    "color": "#5d1725",
+    "alt": "#c1c6c8",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
+    "pos": "CB",
+    "jersey": "30",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5265155.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5265155/camron-brown"
+   }
+  },
+  {
+   "key": "ef09c3e35bf306c5",
+   "type": "entered",
+   "player": "Jevon Edwards",
+   "position": "RB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "RB Jevon Edwards (Coastal Carolina) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Coastal Carolina",
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T20:03:11.301Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5265325",
+    "name": "Jevon Edwards",
+    "team": "Coastal Carolina Chanticleers",
+    "team_short": "Coastal",
+    "abbr": "CCU",
+    "color": "#006f71",
+    "alt": "#a27752",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+    "pos": "RB",
+    "jersey": "20",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5265325.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5265325/jevon-edwards"
+   }
+  },
+  {
+   "key": "7623c72f7e8be8d6",
+   "type": "entered",
+   "player": "Dre Kirkpatrick Jr.",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "CB Dre Kirkpatrick Jr. (Alabama) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Alabama",
+   "to": null,
+   "published_at": "2026-11-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T20:03:11.301Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5109274",
+    "name": "Dre Kirkpatrick Jr.",
+    "team": "Alabama Crimson Tide",
+    "team_short": "Alabama",
+    "abbr": "ALA",
+    "color": "#9e1b32",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+    "pos": "DB",
+    "jersey": "21",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5109274.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5109274/dre-kirkpatrick-jr"
+   }
+  },
+  {
    "key": "6c1f4f110fe3f877",
    "type": "news",
    "player": "More WNBA",
@@ -18568,154 +18716,6 @@
     "jersey": "0",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079660.png",
     "url": "https://www.espn.com/college-football/player/_/id/5079660/brandon-winton"
-   }
-  },
-  {
-   "key": "b6c29f200902b70d",
-   "type": "entered",
-   "player": "Desean Bryant Jr.",
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "OT Desean Bryant Jr. (Arizona State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Arizona State",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:01:10.477Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5156856",
-    "name": "Desean Bryant Jr.",
-    "team": "Arizona State Sun Devils",
-    "team_short": "Arizona St",
-    "abbr": "ASU",
-    "color": "#ffc627",
-    "alt": "#8c1d40",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-    "pos": "OL",
-    "jersey": "54",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5156856.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5156856/desean-bryant-jr"
-   }
-  },
-  {
-   "key": "a9b8bbd32c9e1411",
-   "type": "entered",
-   "player": "Devin Farrell",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "QB Devin Farrell (Rhode Island) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Rhode Island",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:01:10.477Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4715345",
-    "name": "Devin Farrell",
-    "team": "Rhode Island Rams",
-    "team_short": "Rhode Island",
-    "abbr": "URI",
-    "color": "#091f3f",
-    "alt": "#5ab3e8",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/227.png",
-    "pos": "QB",
-    "jersey": "7",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4715345.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4715345/devin-farrell"
-   }
-  },
-  {
-   "key": "a372fd71a341379e",
-   "type": "entered",
-   "player": "Kayleb Barnett",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Kayleb Barnett (Vanderbilt) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Vanderbilt",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:01:10.477Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5257993",
-    "name": "Kayleb Barnett",
-    "team": "Vanderbilt Commodores",
-    "team_short": "Vanderbilt",
-    "abbr": "VAN",
-    "color": "#000000",
-    "alt": "#cfae70",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-    "pos": "WR",
-    "jersey": "13",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5257993.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5257993/kayleb-barnett"
-   }
-  },
-  {
-   "key": "0f175d1d12bafe37",
-   "type": "entered",
-   "player": "Kenneth Boston",
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "OT Kenneth Boston (Grambling) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Grambling",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:01:10.477Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5222244",
-    "name": "Kenneth Boston",
-    "team": "Grambling Tigers",
-    "team_short": "Grambling",
-    "abbr": "GRAM",
-    "color": "#ee8601",
-    "alt": "#ffd10a",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
-    "pos": "OL",
-    "jersey": "51",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5222244.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5222244/kenneth-boston"
    }
   }
  ]
