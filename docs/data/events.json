@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "4fff73480c0e9f31",
+   "type": "committed",
+   "player": "Nation No",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nation's No. 5 recruit commits to Georgia basketball",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPd2lZbHMwVVAzcHpDeEtuX09vMkk0V0RZdnJ6UmZwd240SkVfVHY3VjJqb0t4ZzZNaTJVRVh2NlhFNzVuVE5xdHhGZmRFT2o0NEs2V3FhTmVfUVdjYnVLMzJmT3J4dGh1Q0VZRUhKZkt2M0Z4Z3JsY1RsSVBDYm1zODZNODNkLXJNNTNoTHhxS0F6WXVMNkdiNWR2WVhyYkhMWVJUa3BOQXNPTW1tWUhlaFpCT3JIbjJZd1M2bDl6OXV0N1U1STJWYXhFR1VrUXJYNGNtQWxZeEtXTTR2bFBWck13?oc=5",
+   "outlet": "UGA Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T20:38:00.000Z",
+   "first_seen_at": "2026-12-08T21:23:10.601Z",
+   "sources": [
+    {
+     "outlet": "UGA Wire",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPd2lZbHMwVVAzcHpDeEtuX09vMkk0V0RZdnJ6UmZwd240SkVfVHY3VjJqb0t4ZzZNaTJVRVh2NlhFNzVuVE5xdHhGZmRFT2o0NEs2V3FhTmVfUVdjYnVLMzJmT3J4dGh1Q0VZRUhKZkt2M0Z4Z3JsY1RsSVBDYm1zODZNODNkLXJNNTNoTHhxS0F6WXVMNkdiNWR2WVhyYkhMWVJUa3BOQXNPTW1tWUhlaFpCT3JIbjJZd1M2bDl6OXV0N1U1STJWYXhFR1VrUXJYNGNtQWxZeEtXTTR2bFBWck13?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "3fc8cbcd756fe603",
+   "type": "entered",
+   "player": null,
+   "position": "S",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Florida safety, former Tennessee target plans to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOYW85eGcxWGlpTUlkUGthWkFjVHdxS3FxeFd2ZDRhTmtWVWh4dzlWVXFBMndfZkdtM3UzZ0lEZ196MUpXM1ZmT1NvWlFvYkJlZ19xdEc5d1JJSlZCbi10UU9IWnV5ellTbm53MjZxNFJKYS1SbkIwMndqSm1RUDJvQ2l6NGFvNkZjUTloR1FjRk1CUHZjYktFVFh5cHN1YXlwTmJtUU1qdDRUZzNDYjByWjVEMjlKekI1bU5pdjVnOTlIRk9MdjR2Szg0a0dwLVR5bGxuaUZreE9CSjRkbFFMNk53cGpzaVVpVV92T0ZTZl9mdnc0czZTT1BsS2FyRmVvbFVXWHFVMVppSnZzalZN?oc=5",
+   "outlet": "Vols Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T20:30:00.000Z",
+   "first_seen_at": "2026-12-08T21:23:10.601Z",
+   "sources": [
+    {
+     "outlet": "Vols Wire",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOYW85eGcxWGlpTUlkUGthWkFjVHdxS3FxeFd2ZDRhTmtWVWh4dzlWVXFBMndfZkdtM3UzZ0lEZ196MUpXM1ZmT1NvWlFvYkJlZ19xdEc5d1JJSlZCbi10UU9IWnV5ellTbm53MjZxNFJKYS1SbkIwMndqSm1RUDJvQ2l6NGFvNkZjUTloR1FjRk1CUHZjYktFVFh5cHN1YXlwTmJtUU1qdDRUZzNDYjByWjVEMjlKekI1bU5pdjVnOTlIRk9MdjR2Szg0a0dwLVR5bGxuaUZreE9CSjRkbFFMNk53cGpzaVVpVV92T0ZTZl9mdnc0czZTT1BsS2FyRmVvbFVXWHFVMVppSnZzalZN?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "06054711d86ada99",
    "type": "news",
    "player": "Complete Guide",
@@ -671,7 +717,7 @@
    "player": "Young Defender",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Florida Set to Lose Key, Young Defender to Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMU1NelBFUUI0QldhOFdrdWpzaTRYWmgzSnNaWHo2bzk1U0kwLVpxLTVtMzdoTkN4TTIteld3bGdiX1BnSlJoMnA0OVF1b2dNWjYyZTRyS2JEMkVWNmgySld2WWc4Rk5ETTZPSHhNaG9LX2RoMHU0M0pkWUtjTDh1OGt4U0NPeWxLcWJjTHA3VnFjd2xCczN3N082NkpPaVRNMmtMYXJySVFGSnZM?oc=5",
    "outlet": "roundtable.io",
@@ -684,6 +730,11 @@
     {
      "outlet": "roundtable.io",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMU1NelBFUUI0QldhOFdrdWpzaTRYWmgzSnNaWHo2bzk1U0kwLVpxLTVtMzdoTkN4TTIteld3bGdiX1BnSlJoMnA0OVF1b2dNWjYyZTRyS2JEMkVWNmgySld2WWc4Rk5ETTZPSHhNaG9LX2RoMHU0M0pkWUtjTDh1OGt4U0NPeWxLcWJjTHA3VnFjd2xCczN3N082NkpPaVRNMmtMYXJySVFGSnZM?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXpRZ0d3OFhuSnNSLXNUaEFzSzhfS2VtRlQ3amZkS0dEZERGTUg4V1RaODRvZDhNSG1fazBOYmM1ZG9TUS15cVNNV1NuRHdaZHk4cG80SnlyUmw3aXZzMzIwLUEtTDFpYjlfaFloYzAtYlpOUEZrd0QzekM0RXdNRl9SM3JGRnNIZThRbXpTZng3dmV0RkZZ?oc=5",
      "source": "Google News"
     }
    ]
@@ -1156,7 +1207,7 @@
    "player": null,
    "position": "RB",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Rutgers Running Back Position: Retention plans and Transfer Portal options",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMFYxUHAzZWlqZTR6aE1uMHJYOWxYS3dGMmVQTmt0Wm4xYTlvSks5QWU5RHliQTEtSDFoMUg2ZS1mZVRGaFdGczR5dHlGYmRib0hiRzVNNUYwUDY2YXIzRERoMGwxZkxZYzdKSjlfNDVRVFczRkdITVJQeHZ2akE4RVY5RDBlQkcyMzB2SGlJZjNmODBBcENCVGpSbC1kZTlVNThjSGhsWTZjMFZ4N3JkeS05RWZjZmpiRmxmczZ2empZV1FJZHFSWWNn?oc=5",
    "outlet": "247Sports",
@@ -1170,6 +1221,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMFYxUHAzZWlqZTR6aE1uMHJYOWxYS3dGMmVQTmt0Wm4xYTlvSks5QWU5RHliQTEtSDFoMUg2ZS1mZVRGaFdGczR5dHlGYmRib0hiRzVNNUYwUDY2YXIzRERoMGwxZkxZYzdKSjlfNDVRVFczRkdITVJQeHZ2akE4RVY5RDBlQkcyMzB2SGlJZjNmODBBcENCVGpSbC1kZTlVNThjSGhsWTZjMFZ4N3JkeS05RWZjZmpiRmxmczZ2empZV1FJZHFSWWNn?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/rutgers-running-back-position-retention-plans-and-transfer-portal-options-294108061/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18414,80 +18470,6 @@
     "jersey": "22",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4915981.png",
     "url": "https://www.espn.com/college-football/player/_/id/4915981/javeon-wilcox"
-   }
-  },
-  {
-   "key": "3ff2aaa283f67e48",
-   "type": "entered",
-   "player": "Eli Lee",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "LB Eli Lee (Ohio State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Ohio State",
-   "to": null,
-   "published_at": "2026-12-05T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:01:10.477Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5179362",
-    "name": "Eli Lee",
-    "team": "Ohio State Buckeyes",
-    "team_short": "Ohio State",
-    "abbr": "OSU",
-    "color": "#ba0c2f",
-    "alt": "#a8adb4",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-    "pos": "LB",
-    "jersey": "33",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5179362.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5179362/eli-lee"
-   }
-  },
-  {
-   "key": "22c5aba50374404f",
-   "type": "entered",
-   "player": "Keiundre Johnson",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "EDGE Keiundre Johnson (Arkansas) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Arkansas",
-   "to": null,
-   "published_at": "2026-12-05T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:01:10.477Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5195482",
-    "name": "Keiundre Johnson",
-    "team": "Arkansas Razorbacks",
-    "team_short": "Arkansas",
-    "abbr": "ARK",
-    "color": "#a32136",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
-    "pos": "DL",
-    "jersey": "93",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5195482.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5195482/keiundre-johnson"
    }
   }
  ]
