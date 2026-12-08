@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "2d20b380f4426261",
+   "type": "entered",
+   "player": "Catcher Carlie Muhlbach",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nebraska Catcher Carlie Muhlbach Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUjJpRVh0MTJFU0tMckh2eC1vRXAzMlFuUFpGOE1nOWVNcTB4N29XdGV6b001WW40U05vUzdtOGh6NkpYeFNjczRGcVlsOHZtUjF3bHBUMnBkcVMtX183TWZhY3ZpTEFwWXNMODhwSTVQQWdJMDFJaTRIampIeUU2NFlXQndEYTlzbzUw?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T16:55:00.000Z",
+   "first_seen_at": "2026-12-08T21:53:11.055Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUjJpRVh0MTJFU0tMckh2eC1vRXAzMlFuUFpGOE1nOWVNcTB4N29XdGV6b001WW40U05vUzdtOGh6NkpYeFNjczRGcVlsOHZtUjF3bHBUMnBkcVMtX183TWZhY3ZpTEFwWXNMODhwSTVQQWdJMDFJaTRIampIeUU2NFlXQndEYTlzbzUw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "dcbcf1364d8637a4",
    "type": "entered",
    "player": "Austin Novosad",
@@ -810,7 +833,7 @@
    "player": "Freshman All-American",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State Losing Former Freshman All-American to Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHdYZm1SRnNLd3d2ZUlfNnFNZWJxSUFMaEpHNmdDQjl3RW5KUVZaRmhtN2FwOS1YTDNOcWRlOUlPcXByX29CMzlHRDJla09seDJWVDlSeG5BXzl1RmNlbS11bHJJcGp2Zlp1c2E4ZXNYckNoeDlUWmtYNGJvRFpMMm9PS3l2WkVtTEoyakVsLTNCcXNFc3h3NXMzTDZPWno1SnJrNDhROTN4TkZBOEs4Vw?oc=5",
    "outlet": "Heavy.com",
@@ -823,6 +846,11 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHdYZm1SRnNLd3d2ZUlfNnFNZWJxSUFMaEpHNmdDQjl3RW5KUVZaRmhtN2FwOS1YTDNOcWRlOUlPcXByX29CMzlHRDJla09seDJWVDlSeG5BXzl1RmNlbS11bHJJcGp2Zlp1c2E4ZXNYckNoeDlUWmtYNGJvRFpMMm9PS3l2WkVtTEoyakVsLTNCcXNFc3h3NXMzTDZPWno1SnJrNDhROTN4TkZBOEs4Vw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "EssentiallySports",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTm0yRW9FdkQ3UUhDd0s3a0hjQnNYVGdyX3JlOTJvVEc5eE1sQnRvRjJiZkhNNUQ4QzVSYi0ySGZtMlUzTzl5b045ME43VjgwZGNtXzA4ZXF3bWhBSDljOGw1YThrdG5IY0hjLU5fUmZPazFiNndMZ1kwWmhId0tHeGxzVDFTem5oOWFhUnAxRTdPcDFGeGxnbXA3blJkYW03RllacWNuY0dOUm1obXNIaUQxeHNDODZaX2VOTE90VVlzWEpadVh0WW9GSFhKNVhOSmc?oc=5",
      "source": "Google News"
     }
    ]
@@ -1078,6 +1106,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWlZudGJrM1hIN2Y2Tm1WLURFdzJsTVFGN290YnhnMFFnc3pXaXQ2X0ExVWRBYngtLXhlSmtRYWRCcHpORHNuUzVfY09VT3lGMDhQbDBzaktjUTgzajVreDNISjJMQWRHaUJaZW5HNGFjcVdpYU9qQTNGUkY1eDdCTzJ2MDk1TXJycWc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjZpZzhUcF93UDd5YUt3amE4RnVnZjg5Q2NDRlQzLXdiV1R6Z0UtU191eTlEYmNaMnJWQzE4SUpMYVpIZU5qZDhHbmlmQjVnYlo3emJFRVR3aXhFZGI5SEhwZTJhTkYtLXF1bVZTZkNWSElLMHI2VzJhd0F1bHk1MTlxcDB0Qm1Kdk9yRndBSQ?oc=5",
      "source": "Google News"
     }
    ],
@@ -6806,6 +6839,11 @@
     {
      "outlet": "The New York Times",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHc0VWdpbXVsVk10eHlpTEdVeVNFeDlTZm1BWFZhZGtpWnVDeWU3MkxtajFWZTdEanVkVlRSV2lXRk5qUWozQ2hjUFd1QngxejBEd0N4RFdncGhIOEtHWlZ3QnhQZDBZcVpIQmNaQUVQTWd2azR6WVBkLVNTcFE3UmxpRUx6bkp0eWxEWVBWWEJmS2JUcndLdTdySUZ0UmM?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOEU4MlI5emw3N1NzRGQtcDNrdzNkQUZjYUNmUzVXYzlwYkN2XzJxWVR2VENlQnNFRUl0ZDNoeFMxVUN2aFBRSXR6c1RKZGpFcmR4LWVKVWZSdVFuMVdGSGdjeTZvM1NEZ0VZU1c5SVhabjdKZ3NOWGk4dzdncVlmaWFaeWtzQndLUVV3TUR0U1FTM2ViWWxlb3RCOThaNTIzZFVUWUxDRDE2QlNaSU1Lb1dDS05zV3hkSTRveExqdFhVd25MMkFrUTJCVEVrcFR1cmdCQ291T0M?oc=5",
      "source": "Google News"
     }
    ]
@@ -18458,29 +18496,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5148650.png",
     "url": "https://www.espn.com/college-football/player/_/id/5148650/jerome-myles"
    }
-  },
-  {
-   "key": "95f36f6a76bea833",
-   "type": "entered",
-   "player": "Jason Hewlett Jr.",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "LB Jason Hewlett Jr. (Lake Erie) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Lake Erie",
-   "to": null,
-   "published_at": "2026-11-17T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T12:01:10.979Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
   }
  ]
 }
