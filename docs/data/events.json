@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "a830768d8e4d2534",
+   "type": "news",
+   "player": "Western Michigan",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2026 Maryland Football Transfer Portal Tracker: Terps additions, departures and Western Michigan transfers",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNGRrZDNudzBqdkNHTWxXYVhNaVljUHZ4VmJpSlRVTVVYYVpVY3pIYnc4Q3haTWFjeTdIUzRLME1zQXBkNERFLXZhR0F0Q1hBZURlU1NhTEE5cUd2YTd0R2l6ZkRLWHZLQjBnLXpQMlFGWFl2cFpGem83ci1RSHlQMVJzMXRZRXJXY0s2ZWhzMnBHUjhpZE5PaFZzTGNHaGxialVNQ1RpSklKQVNlWXpFcmdsUWV0anVRdHlmcHJuX2UxeU81dlQtZFA3OW4xT1hEdjRPM1d1QjNFVGZVSEZWZk9qeDBURWcwdzBwd2FUcjRsN0pSRU5zV29JWkJtT0E?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T19:58:45.000Z",
+   "first_seen_at": "2026-12-09T20:04:18.026Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNGRrZDNudzBqdkNHTWxXYVhNaVljUHZ4VmJpSlRVTVVYYVpVY3pIYnc4Q3haTWFjeTdIUzRLME1zQXBkNERFLXZhR0F0Q1hBZURlU1NhTEE5cUd2YTd0R2l6ZkRLWHZLQjBnLXpQMlFGWFl2cFpGem83ci1RSHlQMVJzMXRZRXJXY0s2ZWhzMnBHUjhpZE5PaFZzTGNHaGxialVNQ1RpSklKQVNlWXpFcmdsUWV0anVRdHlmcHJuX2UxeU81dlQtZFA3OW4xT1hEdjRPM1d1QjNFVGZVSEZWZk9qeDBURWcwdzBwd2FUcjRsN0pSRU5zV29JWkJtT0E?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b2e67175b43356f7",
+   "type": "entered",
+   "player": "KU Sports",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Latest portal movement: Kubecka to leave KU - KU Sports",
+   "url": "https://www2.kusports.com/sports/college/football/2026/dec/09/latest-portal-movement-kubecka-to-leave-ku/",
+   "outlet": "www2.kusports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T20:04:18.026Z",
+   "sources": [
+    {
+     "outlet": "www2.kusports.com",
+     "url": "https://www2.kusports.com/sports/college/football/2026/dec/09/latest-portal-movement-kubecka-to-leave-ku/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "d94e321c81e1c795",
    "type": "entered",
    "player": "Tote Harris",
@@ -52,7 +98,7 @@
    "player": "Braylen Russell",
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Arkansas RB Braylen Russell plans to enter NCAA Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnZVNVg4THVRbmk0dWNBbVpkd3dSN3BGQlhRZnljSE5Pc2RwaXdQY2FMVjNKMHFkb09ldXF3SFctM08yd18xQVlfcHpnNk4tcG9rdHd2ODNnRkZ2ZUZRWTBEdGlaR0I4ZnZLU3M3czZXTC1ERFFrQV9rOHJkdEc3WlVlOW44bXoyeG8wVTRtcjlKM3JyVnNONkFpV0N4WWk2?oc=5",
    "outlet": "Yahoo Sports",
@@ -65,6 +111,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnZVNVg4THVRbmk0dWNBbVpkd3dSN3BGQlhRZnljSE5Pc2RwaXdQY2FMVjNKMHFkb09ldXF3SFctM08yd18xQVlfcHpnNk4tcG9rdHd2ODNnRkZ2ZUZRWTBEdGlaR0I4ZnZLU3M3czZXTC1ERFFrQV9rOHJkdEc3WlVlOW44bXoyeG8wVTRtcjlKM3JyVnNONkFpV0N4WWk2?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Whole Hog Sports",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdmxmQWx3T21nQ1YyU1JYTVhOdFVrM1lwNXVQOHF4MnNwWm9oQ25iR1JSankwZWdxQ2NoLXd4ejBZc0s2bFZkYTFlMW9ma2x5Mm44NGpXbkNfaFVubmtMQW5VUGtPUE83TFJQLVZyUktiTjFNdG1ka2pCeC1ULVdCOTU5dmlsZkh3Zlp0aFZTTC1Nc1oxZmtKcXhDVEZ3X1ZsM0dvWXp4LUZacW5CaGlCNFNPQ2hWYU0?oc=5",
      "source": "Google News"
     }
    ],
@@ -18550,52 +18601,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmFZd3pRb2xONmNCX3ZfRkZLWjRycmg0dDl2Q0dXbGZOaDQ2YjNHZVdVdlJJQUowdmJmYzlxT0RCRmQ3c1hfdDJ4WFA1eDZGckdsVm00bko4NTllazY4azgtbXoyS29jcWtqNVUtNjFfYnR5SFRFSWVfa3c4WGxxNXliR1AxNFY1NkNneUZ3OXhyNFduUjRLZGFYX00zWGV1YzVyV21FSTNDQzFyeGNmRGxjdjBXWVJyM2NQMmpuWngzWmdZamkzU2IwTElvSU9FUWpGU1N2bGRLYzJMeWYtQ1JISVhpT1pr?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "b030437dcb7cb650",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Louisville Transfer Portal Tracker 2026",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWJsd2ZyODdEdFpmdjBlTV9tV2JuWGtGX3Z6VzNnQzlMejhfTmtHRmVOZWJIMTM4Slg2MF9MWlNBYkc0d1hvRXlkdDRYdEFhMEVqQzlkTTlZYWF1SlBUQko2Z0hDMTd2Wk1wMUp1eXRPT0pSNGMwenBCbHkzRk4zbQ?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T02:16:50.000Z",
-   "first_seen_at": "2026-12-07T04:32:48.132Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWJsd2ZyODdEdFpmdjBlTV9tV2JuWGtGX3Z6VzNnQzlMejhfTmtHRmVOZWJIMTM4Slg2MF9MWlNBYkc0d1hvRXlkdDRYdEFhMEVqQzlkTTlZYWF1SlBUQko2Z0hDMTd2Wk1wMUp1eXRPT0pSNGMwenBCbHkzRk4zbQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "92803b548f15a360",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "SMU Transfer Portal Tracker 2026",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xM2RMQTVObGk2YlJNYTNKMm1ZM3BVay10Q2psRWVBNzlJdjZaQ0gxNU1kLTF3Z2hYMWxPZUhybnZLTGdfNlZJLU9vdkxxVnN3Y1V6d1ZsdFdpR194b1VqUGpQZXpMVmJCel9ueWx0RDFwekh0T3FB?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T07:34:34.000Z",
-   "first_seen_at": "2026-12-07T04:22:47.345Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xM2RMQTVObGk2YlJNYTNKMm1ZM3BVay10Q2psRWVBNzlJdjZaQ0gxNU1kLTF3Z2hYMWxPZUhybnZLTGdfNlZJLU9vdkxxVnN3Y1V6d1ZsdFdpR194b1VqUGpQZXpMVmJCel9ueWx0RDFwekh0T3FB?oc=5",
      "source": "Google News"
     }
    ]
