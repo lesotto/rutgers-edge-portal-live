@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "86c3663dc3d7e71c",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida football transfer tracker: UF losing two DBs to portal",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV3FEVFlZRWV2cEF5T2lUU1d3WUV1VmZVSEJOZG13MFZlLV9fZkZMeURFcXRFV040N1ZIbHQtMll0Mm5lV3lBbWF3Ml9lNmkwLTZfSTgwVU5UQ1Y5OUFyMm04VkdfbGxNNHVQQlBNTWhWMHBTSzdZNFJOY0oyWVFkUmhTY2x4aGZYZmdyVnFTS0g4b1RnaFN2Q0pEODd0YkthSi14a0dBN2RDLTRPalJVQ1AyUHM1ZnVIbzAyWk1NdjFnNFFyYzhiXy1SUnJKYUdOSlJHZU00WTRJN3Y1d0FKRmhEbEM0bFBr?oc=5",
+   "outlet": "Gainesville Sun",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T14:05:00.000Z",
+   "first_seen_at": "2026-12-09T15:13:58.069Z",
+   "sources": [
+    {
+     "outlet": "Gainesville Sun",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV3FEVFlZRWV2cEF5T2lUU1d3WUV1VmZVSEJOZG13MFZlLV9fZkZMeURFcXRFV040N1ZIbHQtMll0Mm5lV3lBbWF3Ml9lNmkwLTZfSTgwVU5UQ1Y5OUFyMm04VkdfbGxNNHVQQlBNTWhWMHBTSzdZNFJOY0oyWVFkUmhTY2x4aGZYZmdyVnFTS0g4b1RnaFN2Q0pEODd0YkthSi14a0dBN2RDLTRPalJVQ1AyUHM1ZnVIbzAyWk1NdjFnNFFyYzhiXy1SUnJKYUdOSlJHZU00WTRJN3Y1d0FKRmhEbEM0bFBr?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ab73f81088531faf",
    "type": "entered",
    "player": null,
@@ -18781,29 +18804,6 @@
     {
      "outlet": "Bradenton Herald",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiWHk5T2g5N1dXUEY2MG9heTVUNWpTU2d4a3NSellXWE1paFJ0RkpxVElrbmZSQTJmMmY5WDVDYUs2OTRtYUJOcXRMcjBuZENWMDFNVnRaZFg3eXNKNkpBZzBQWUQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d76c5e1f5c1865dd",
-   "type": "withdrew",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan Withdraws From 2026 Bowl Season After Coaching Change",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oZll5ZnlBSjNEVFZOZjZ5NTh2b0NjdUZNTEV1eG9LbnF5ZEpURlp0MFFEa0RGWUF0VGo3cXFKZ29GVy1wanNlamRSMDRkZzk3eW9aYXkxQkZmVWN0TEZRcVJxVXlIdEEyenVR?oc=5",
-   "outlet": "Demokratis.co.id",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T15:48:56.000Z",
-   "first_seen_at": "2026-12-06T16:12:21.104Z",
-   "sources": [
-    {
-     "outlet": "Demokratis.co.id",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oZll5ZnlBSjNEVFZOZjZ5NTh2b0NjdUZNTEV1eG9LbnF5ZEpURlp0MFFEa0RGWUF0VGo3cXFKZ29GVy1wanNlamRSMDRkZzk3eW9aYXkxQkZmVWN0TEZRcVJxVXlIdEEyenVR?oc=5",
      "source": "Google News"
     }
    ]
