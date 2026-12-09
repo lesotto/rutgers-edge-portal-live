@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "77c7cba6ae405c99",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Illinois Volleyball's season ended with a lot of promise...and then the transfer portal opened",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObm5fUnRrN1YzUWpXWUpDdEF6NVYtQnY2eWJORU5wRWtCaUlsbnEwelhOYnJYdTFMUExXUjFLeGhGM25sMVZXa1NTZDFLOGlnMm5XR1lvRE94ZWI1MFprZ3JvUzc4Yk1MaFFxanRxVjltcXJKaTBMTzlnUGdjeFd6TElKa19iOWFrbTNfeUJnNGdCNzRUOXhlM29nSkxNanhuMzdoSkhsczF6VmJuY2k4bngyajduczhiVVE?oc=5",
+   "outlet": "Writing Illini",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T11:08:07.000Z",
+   "first_seen_at": "2026-12-09T11:23:38.242Z",
+   "sources": [
+    {
+     "outlet": "Writing Illini",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObm5fUnRrN1YzUWpXWUpDdEF6NVYtQnY2eWJORU5wRWtCaUlsbnEwelhOYnJYdTFMUExXUjFLeGhGM25sMVZXa1NTZDFLOGlnMm5XR1lvRE94ZWI1MFprZ3JvUzc4Yk1MaFFxanRxVjltcXJKaTBMTzlnUGdjeFd6TElKa19iOWFrbTNfeUJnNGdCNzRUOXhlM29nSkxNanhuMzdoSkhsczF6VmJuY2k4bngyajduczhiVVE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "14715610d07d1a63",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Virginia Tech football transfer portal tracker: Tracking every arrival and departure",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYVZvQ0FkQ2J3bW4wQVZYQzdpemNQcU4tTml0TFdqUlYwOGlZUU1RNmJxbHhzUF9mX0FUaWV1YnZ4OUdCZFY3WDFLdFVvOU5aU3VfclI2c0dsdEhpcmpjYlZvbFYzRnNoa0Z5VDFGYzVETXFOS1RGVHI3cHdKalI0UE9DeFc3d1E5cC1DVzRKcTZvT0F3NWN3QTZJeVVfa3hIQWtuRGFSU05fS095TkdnZDdBb0dmZFE?oc=5",
+   "outlet": "Fighting Gobbler",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T11:00:03.000Z",
+   "first_seen_at": "2026-12-09T11:23:38.242Z",
+   "sources": [
+    {
+     "outlet": "Fighting Gobbler",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYVZvQ0FkQ2J3bW4wQVZYQzdpemNQcU4tTml0TFdqUlYwOGlZUU1RNmJxbHhzUF9mX0FUaWV1YnZ4OUdCZFY3WDFLdFVvOU5aU3VfclI2c0dsdEhpcmpjYlZvbFYzRnNoa0Z5VDFGYzVETXFOS1RGVHI3cHdKalI0UE9DeFc3d1E5cC1DVzRKcTZvT0F3NWN3QTZJeVVfa3hIQWtuRGFSU05fS095TkdnZDdBb0dmZFE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "057694336e453d4f",
+   "type": "committed",
+   "player": "Philip Rivers",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "How Philip Rivers plans to build NC State program in NIL, transfer portal era",
+   "url": "https://www.charlotteobserver.com/sports/article318431130.html",
+   "outlet": "charlotteobserver.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T11:23:38.242Z",
+   "sources": [
+    {
+     "outlet": "charlotteobserver.com",
+     "url": "https://www.charlotteobserver.com/sports/article318431130.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "114df1111c37d9f6",
    "type": "visiting",
    "player": null,
@@ -18798,90 +18867,6 @@
     {
      "outlet": "Sun Herald",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5TDhBYVVoV3VkbFl5NkFGRVhYNnpncHFNbHF0ZDNhZEcySEYwQVZ5LXYwUnNoRnhhOWx4SGZkaklNOFhaUzI2dmRQYWhIYWJkODdFTEh6cnVTNFFtNWlzYmFOWDg?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "4d3606df82851f5c",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "UNC Football Transfer Portal Tracker: Who's In, Who's Out",
-   "url": "https://www.si.com/college/unc/tar-heels-football-transfer-portal-tracker",
-   "outlet": "si.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T00:00:00.000Z",
-   "first_seen_at": "2026-12-06T11:12:07.005Z",
-   "sources": [
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/unc/tar-heels-football-transfer-portal-tracker",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BajVxVmNZOEF0cVYxMm4yTU1rQ3M0YlhpSExnQlpueXFkbjQ1ZkdCX05zdHdxVUVrc0pWUTg2cTN1VnNHV0dUazVrUVhkVV9SdzdxYlpyMlVBMmJLd1ZxS1VYbEs0Qlc3NEhFVmJEVU5tOHBDbHcteFJlNkJQUQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/unc-football-transfer-portal-tracker-110004867.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "a3d87c207ced1758",
-   "type": "entered",
-   "player": "UH Otis",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "UH's Otis enters portal with intent to play for Power 4 team",
-   "url": "https://www.staradvertiser.com/2026/12/06/sports/uhs-otis-enters-portal-with-intent-to-play-for-power-4-team/",
-   "outlet": "staradvertiser.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T00:00:00.000Z",
-   "first_seen_at": "2026-12-06T11:02:06.914Z",
-   "sources": [
-    {
-     "outlet": "staradvertiser.com",
-     "url": "https://www.staradvertiser.com/2026/12/06/sports/uhs-otis-enters-portal-with-intent-to-play-for-power-4-team/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/uh-otis-enters-portal-intent-170400554.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "c02de8811b871a81",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "How Kentucky's outgoing transfers fared elsewhere in 2026",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObXdzQmVUZkRld19ZaGhyal8tWUZ6V25BaW84azg3c3dkOERxR3hqUWpvUWE3cEpDNWhTaWJweFZwc0hNZG5hVV9KaEJJc0wtblNRY0RlNk5xY1JIeEpiNlc3bkZXaFIwenpELUIwNTk5bzR4VnNTeW5oMTN2cDRRVmNaT3M4NDBhY2FVV2hMdHBuVDYzUWdUdHF3X3YzR3ND?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T12:00:00.000Z",
-   "first_seen_at": "2026-12-06T11:02:06.914Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObXdzQmVUZkRld19ZaGhyal8tWUZ6V25BaW84azg3c3dkOERxR3hqUWpvUWE3cEpDNWhTaWJweFZwc0hNZG5hVV9KaEJJc0wtblNRY0RlNk5xY1JIeEpiNlc3bkZXaFIwenpELUIwNTk5bzR4VnNTeW5oMTN2cDRRVmNaT3M4NDBhY2FVV2hMdHBuVDYzUWdUdHF3X3YzR3ND?oc=5",
      "source": "Google News"
     }
    ]
