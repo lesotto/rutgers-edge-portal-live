@@ -1,6 +1,103 @@
 {
  "events": [
   {
+   "key": "a9706e8d1ed4bd7b",
+   "type": "entered",
+   "player": "Christian Ward",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Colorado wide receiver Christian Ward plans to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQ3lIdTh4bU5HNXJLM01VM1dDT0tkZTRmMUFxMkZmZHJRbFlJTmdUVmExeTNJR1pxcm1XdkdZTUpfWEJ1b1hHOENON3hxVEU4aS1OMFM5cV9aRjBkc3pOTGNHRXV4ejFnTEtLd296b0JOSVN1RVpkWlB0R0dCZDFSRE5OcUhmYkExV3N6TEJvdW11aTgzbldHZERxNFl6Y1VXU2toZUk4bUJURmJGV01STmF5THVZNE9jd0xNWTZKZEkxMzNuMUl4OEtxZnVsaGtmbEdNTWU4RVRsd0ctMFAtcHlXdDJPQmJZZFdZ?oc=5",
+   "outlet": "Buffaloes Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T23:52:00.000Z",
+   "first_seen_at": "2026-12-09T00:23:10.371Z",
+   "sources": [
+    {
+     "outlet": "Buffaloes Wire",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQ3lIdTh4bU5HNXJLM01VM1dDT0tkZTRmMUFxMkZmZHJRbFlJTmdUVmExeTNJR1pxcm1XdkdZTUpfWEJ1b1hHOENON3hxVEU4aS1OMFM5cV9aRjBkc3pOTGNHRXV4ejFnTEtLd296b0JOSVN1RVpkWlB0R0dCZDFSRE5OcUhmYkExV3N6TEJvdW11aTgzbldHZERxNFl6Y1VXU2toZUk4bUJURmJGV01STmF5THVZNE9jd0xNWTZKZEkxMzNuMUl4OEtxZnVsaGtmbEdNTWU4RVRsd0ctMFAtcHlXdDJPQmJZZFdZ?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5159060",
+    "name": "Christian Ward",
+    "team": "Colorado Buffaloes",
+    "team_short": "Colorado",
+    "abbr": "COLO",
+    "color": "#cfb87c",
+    "alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png",
+    "pos": "WR",
+    "jersey": "17",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5159060.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5159060/christian-ward"
+   }
+  },
+  {
+   "key": "ab54842249ac50ae",
+   "type": "entered",
+   "player": "Kamore Harris",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Productive FCS EDGE Kamore Harris plans to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbWlSQ2JMNWJMb3Y5c2Y4UTA2YVFMTkRPenhfWjJDMENDZWU3SjQ2dVkwakdUWkFlUUxKSW5BZ1FwLXlKWEY5RV9NZFhQZkJnbS1JYnBJR2xVQkxFYkhZTFA3bnpvMW5zWkRMUXhiMU5FUExSUmZLVEV0WFZkREpCd3lqZ3Q2bGMxenJUb1RBNjV3cHRZT3pfdVRSeWxYa1Ew?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T21:57:36.000Z",
+   "first_seen_at": "2026-12-09T00:23:10.371Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbWlSQ2JMNWJMb3Y5c2Y4UTA2YVFMTkRPenhfWjJDMENDZWU3SjQ2dVkwakdUWkFlUUxKSW5BZ1FwLXlKWEY5RV9NZFhQZkJnbS1JYnBJR2xVQkxFYkhZTFA3bnpvMW5zWkRMUXhiMU5FUExSUmZLVEV0WFZkREpCd3lqZ3Q2bGMxenJUb1RBNjV3cHRZT3pfdVRSeWxYa1Ew?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5154456",
+    "name": "Kamore Harris",
+    "team": "North Alabama Lions",
+    "team_short": "North Alabama",
+    "abbr": "UNA",
+    "color": "#000000",
+    "alt": null,
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png",
+    "pos": "DL",
+    "jersey": "7",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5154456.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5154456/kamore-harris"
+   }
+  },
+  {
+   "key": "c88b8f0f248746d1",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Temple Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Hdk01al80VUd0YnRZSG50QkpRWkZ2Zjd2ZVRfdk5GM3NDTmhkVENYQUVjcElST19RZUYzMkd4R2daODJlTndweGtEUzFjMWlFUHRaVTRWd05OTEVOUVBwYkl2NGp4d1lEVWh5aS1aTDEwR05nYlJUUmptMA?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T08:00:00.000Z",
+   "first_seen_at": "2026-12-09T00:23:10.371Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Hdk01al80VUd0YnRZSG50QkpRWkZ2Zjd2ZVRfdk5GM3NDTmhkVENYQUVjcElST19RZUYzMkd4R2daODJlTndweGtEUzFjMWlFUHRaVTRWd05OTEVOUVBwYkl2NGp4d1lEVWh5aS1aTDEwR05nYlJUUmptMA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "149f2149c41b7d78",
    "type": "entered",
    "player": "Grant Washington",
@@ -1541,6 +1638,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUXprWkFiNUJNSmZQNUZMenFFQTI0Z0h5dVRvd0NnOWxYeXNnUG9YdmFQYWFjYlVQTWdsSVREUWluOUZtN2U1NDZXeVNxajhEMFUzcXIwdDRpbHp0X2VfR2l0WXJvUHpxYjdIYkN6aG9XVTZWX3A0b0NsYkFvb3VWaElua0RVOGhUVUgtSDFmcHBPZWlrQVFSM1hhWDhwUWs?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZkQydUFpYWowSlZ2Y2RjUnZFR19EeGdkaktJS3ViREdBcFBNa2tYY1lRVzJjRVZ4b3hGbkNkTHpUekkwa1JNWFlxeFhrSm5fTU5rSWpBRXJFRHU2Qjh1dlVWRXJzeGZNMldqTGNpcGI1RThxbW9BeHk5bVFLQmE5WF94VFJJTENwdWJEaTcwQTNNejlxbGxQeVlDaFEzS0lJOHhYSGFGOTYxYzR4QkwtdG9sWkdRQlcwUDM0dFlDeDd5U3pG?oc=5",
      "source": "Google News"
     }
    ],
@@ -3707,7 +3809,7 @@
    "player": "Jace Clarizio",
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan State RB Jace Clarizio to enter transfer portal; What it means & what's next",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUzdNZEtITGEyTy01SHRfX2FzM0Q2N2tXUDBNbmlZZlVKakhzd1RwUk12R2RKTmlOc1REUWJIQnl5MHRfYnBSOTJCMmZMTVlyVnNmdFFOaEJlOUJyRDdvMTFYRUZPR3FZRzZKV3FXU1VGSXlJSWlabHFCLWNVQWZ6RFZZOHN5ZXYyR2VTSU00VVhRTEJvWlhUTU1iaEVhUmhlR0dmdl92WkJZa002QWN2aGpVWWpmMFpqam5LaHhEUQ?oc=5",
    "outlet": "On3",
@@ -3721,6 +3823,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUzdNZEtITGEyTy01SHRfX2FzM0Q2N2tXUDBNbmlZZlVKakhzd1RwUk12R2RKTmlOc1REUWJIQnl5MHRfYnBSOTJCMmZMTVlyVnNmdFFOaEJlOUJyRDdvMTFYRUZPR3FZRzZKV3FXU1VGSXlJSWlabHFCLWNVQWZ6RFZZOHN5ZXYyR2VTSU00VVhRTEJvWlhUTU1iaEVhUmhlR0dmdl92WkJZa002QWN2aGpVWWpmMFpqam5LaHhEUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/michiganstate/spartans-what-rb-jace-clarizio-portal-departure-means-football",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18365,117 +18472,6 @@
     "jersey": "18",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5182334.png",
     "url": "https://www.espn.com/college-football/player/_/id/5182334/davian-groce"
-   }
-  },
-  {
-   "key": "7beed9e56f62c870",
-   "type": "entered",
-   "player": "Dijon Johnson",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Dijon Johnson (Florida) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Florida",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T16:01:23.703Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4899671",
-    "name": "Dijon Johnson",
-    "team": "Florida Gators",
-    "team_short": "Florida",
-    "abbr": "FLA",
-    "color": "#0021a5",
-    "alt": "#fa4616",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-    "pos": "CB",
-    "jersey": "27",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4899671.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4899671/dijon-johnson"
-   }
-  },
-  {
-   "key": "b1e13aefa758b99d",
-   "type": "entered",
-   "player": "Marcus Stokes",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "QB Marcus Stokes (Memphis) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Memphis",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T16:01:23.703Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5165807",
-    "name": "Marcus Stokes",
-    "team": "Memphis Tigers",
-    "team_short": "Memphis",
-    "abbr": "MEM",
-    "color": "#004991",
-    "alt": "#8e908f",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-    "pos": "QB",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
-   }
-  },
-  {
-   "key": "d0783f7627c7314e",
-   "type": "entered",
-   "player": "Hayward Howard Jr.",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Hayward Howard Jr. (Texas) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Texas",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T16:01:23.703Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5274303",
-    "name": "Hayward Howard Jr.",
-    "team": "Texas Longhorns",
-    "team_short": "Texas",
-    "abbr": "TEX",
-    "color": "#af5c37",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-    "pos": "DB",
-    "jersey": "21",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5274303.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5274303/hayward-howard-jr"
    }
   }
  ]
