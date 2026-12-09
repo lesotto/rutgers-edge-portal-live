@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "90bdd013ec3ff03f",
+   "type": "entered",
+   "player": "Another Michigan",
+   "position": "WR",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "BREAKING: Another Michigan Football WR from the 2025 recruiting class is set to enter the transfer portal: www.maizenbrew.com/football/130...",
+   "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n4ba6d2kfe24",
+   "outlet": "@maizenbrewsbn.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T20:45:01.398164Z",
+   "first_seen_at": "2026-12-09T20:54:16.410Z",
+   "sources": [
+    {
+     "outlet": "@maizenbrewsbn.bsky.social",
+     "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n4ba6d2kfe24",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
    "key": "de1ddf80e4ec67c3",
    "type": "news",
    "player": null,
@@ -18613,29 +18636,6 @@
     {
      "outlet": "A to Z Sports",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ETDFlXzVVT3lTNTVicHRrWllrZ1c5YUQ0RDJ0VEJxNmdlRzVXa2YxS29QNTVwQS1jcGlyWUtpZDk0QmwwY0RzVmxKbDNVczUyYzFvN212VUZ1WFdBLVhSNVRteklPZUdtb0ZscjZ3NThvdXJNQjRF?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "fc9c48e8ebbe7fc4",
-   "type": "news",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "WVU Football Transfer and Roster Tracker - RB and WR out",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQlJ5ZVFRQjRTOERyRkZPaTFPZUprZWdNZDBra1dFbG9UR3JsYzZWOWJoN25OZ292NktaUDNFVms1LVFpdElRa05SRmVuZjVzRzRnZ2ZiOGdoQ0FxMS1oRU5KU2NLSGJITklUc1BNNmVqX2pjQkJDUFY3ZUd2ejZJVndiNE1JSzFweVh3UWpzT3FiZ0h0OVdZNnJqNmNhdXJtYUNoQnlNd0Q?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T05:03:41.000Z",
-   "first_seen_at": "2026-12-07T08:03:03.390Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQlJ5ZVFRQjRTOERyRkZPaTFPZUprZWdNZDBra1dFbG9UR3JsYzZWOWJoN25OZ292NktaUDNFVms1LVFpdElRa05SRmVuZjVzRzRnZ2ZiOGdoQ0FxMS1oRU5KU2NLSGJITklUc1BNNmVqX2pjQkJDUFY3ZUd2ejZJVndiNE1JSzFweVh3UWpzT3FiZ0h0OVdZNnJqNmNhdXJtYUNoQnlNd0Q?oc=5",
      "source": "Google News"
     }
    ]
