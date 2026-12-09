@@ -1,6 +1,57 @@
 {
  "events": [
   {
+   "key": "59d06f0cb90f2deb",
+   "type": "news",
+   "player": "Talking CFB",
+   "position": null,
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Talking CFB: Delaware State Announces DeSean Jackson Successor, Big Ten Team Hires New OC, Texas Tech Suffers Transfer Portal Blow & More",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MSHJGc0xpbGs0TmN5X2o1WTRqY001Sm14NDBfWVhsNllLUi1TbW8wZEFkYTFJUEZTRGZoRWpiajJCX2hhOWhjQk51NGFNZWM3Y1E4?oc=5",
+   "outlet": "شبكة تواصل الإخبارية",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T20:03:33.000Z",
+   "first_seen_at": "2026-12-09T20:24:16.485Z",
+   "sources": [
+    {
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MSHJGc0xpbGs0TmN5X2o1WTRqY001Sm14NDBfWVhsNllLUi1TbW8wZEFkYTFJUEZTRGZoRWpiajJCX2hhOWhjQk51NGFNZWM3Y1E4?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "EssentiallySports",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNcXN2VGFwRlhXN1lJY3ZTVk1Lcng1WXE0N2ZTRHlocTIxOGxReFpPUHc3Ri1IV0drRVRIUW9DOGdKc2ZobGQzRjJoU2ZDNWRMNmFjNG9XMy1uaWFFaElScWdxR1A4bmFDWjM3cThnY2tJRDJiU1lvN3laYzBDMUJkODQ4a2Z2ZDBrVmxOVzNaVk5UWlZob21abm9VVmF4VGJsRWd3d015TXF6dE93UHk2aXlBU1ZTT1A4Vzk4NVFlMmNsT3ZpOUtBVjRnYmV3MTdhWUVKTFVMdTJRSWxCeWVxTHZkajBibjNzUE43T0xtMWxNOFN0Y0ViLXRUNGMzVzY1YWhXLWFmZGltc0ZXdUowZF9ZRTd6eE1IT0U1a2p0SQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "e1dc90dcd1261bb5",
+   "type": "entered",
+   "player": "Inside Michigan",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Inside Michigan's coaching search: Where do Wolverines turn now after Kalen DeBoer, Will Stein news?",
+   "url": "https://247sports.com/college/colorado/article/inside-michigan-coaching-search-kalen-deboer-will-stein-news-293997309/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T20:24:16.485Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/colorado/article/inside-michigan-coaching-search-kalen-deboer-will-stein-news-293997309/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "a55a47feeb096e66",
    "type": "entered",
    "player": null,
@@ -1130,6 +1181,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/rutgers/article/rutgers-wide-receivers-and-the-transfer-portal-what-comes-next-294160077/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT01jNW05YTJyZVdNZ25BOWx5bG41bnl3S3VsQzBld1l2WUthTXNSY1J0anBQTGdXT1ZEWFZWN1ZJSy10WG1TSVlOd2ZmelFDYjNhdkV1UVptRFAwbG5kNlhaU2M5NXo5NjhvSzRPRVBzNERZS1FxcDFaM2dUMmtfVlNHd3Y3bXZ1RVJuUVEtZlhYekhzS241Zm5VdE1EQVZXMk53UkFR?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -1217,6 +1273,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-miles-lockhart-to-enter-transfer-portal-267140940/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ohio-state/Article/ohio-state-football-miles-lockhart-to-enter-transfer-portal-267140940/",
      "source": "Perplexity Search"
     }
    ]
@@ -3496,7 +3557,7 @@
    "player": "Dennis Glenn Jr",
    "position": "EDGE",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "How Rutgers football managed to flip its own de-committed player in Dennis Glenn Jr.",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOWphWFMzWkVjNnVmVHBiOE93Uk43bUg3SnVUMXlDeEg1anNkS053eW1zeElFLUZNWmMxa2gycFhHa3dYbEdRcl8xdlVrMl9WTjBpZHQtZXo0TkpoV3pFdi1UOWJUZndlU3g0czV5SnVUeHljTW1pcDZPeHB0UFFYNTNiT1NQQm5pQTFqSjhHUWRyOHFnSk1kQmJnV29iRkxzMGR5M0VaMFh2UDZLSlVtVlBvOV9RS3BrSWFWbFFmT3pVY3Z3QnV5Q0JyOC1zZXR1VEdFVlZpSQ?oc=5",
    "outlet": "247Sports",
@@ -3510,6 +3571,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOWphWFMzWkVjNnVmVHBiOE93Uk43bUg3SnVUMXlDeEg1anNkS053eW1zeElFLUZNWmMxa2gycFhHa3dYbEdRcl8xdlVrMl9WTjBpZHQtZXo0TkpoV3pFdi1UOWJUZndlU3g0czV5SnVUeHljTW1pcDZPeHB0UFFYNTNiT1NQQm5pQTFqSjhHUWRyOHFnSk1kQmJnV29iRkxzMGR5M0VaMFh2UDZLSlVtVlBvOV9RS3BrSWFWbFFmT3pVY3Z3QnV5Q0JyOC1zZXR1VEdFVlZpSQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/how-rutgers-football-managed-to-flip-its-own-de-committed-player-in-dennis-glenn-jr-294138412/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18565,52 +18631,6 @@
     {
      "outlet": "懂球帝",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HUk1xZjhNTFBJWHhySnI5Y05GbWtSN2EzbEdqcmRXbFdKdjRvbWt0YkRnSWdtcG5ldU5LZExnTXJoU2FIRzdZV0x2LU9ydFU?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ee52e5450d68553d",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan Football WR Set to Enter Transfer Portal | Yardbarker",
-   "url": "https://www.yardbarker.com/college_football/articles/michigan_football_wr_set_to_enter_transfer_portal/s1_16580_44673893",
-   "outlet": "yardbarker.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T05:32:47.871Z",
-   "sources": [
-    {
-     "outlet": "yardbarker.com",
-     "url": "https://www.yardbarker.com/college_football/articles/michigan_football_wr_set_to_enter_transfer_portal/s1_16580_44673893",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "88bc9218d54ea5bc",
-   "type": "entered",
-   "player": "Jason Eck",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Jason Eck's First Big Test At TCU Begins In The Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUVVwMlRwV1JZVF9nWTJzQmY2emVUcjJlTS1USmdsLWd2M0JmS2FfNW5MOUN4RXNyelVtMmVYMDJaQzhOQ201Q185azRvNUxoOU1CaWoyRXY2Z0dRd3Q5ekE2WTFJTW9yMURVLTZqdEVnT2hPU1h1TDdMalFYRzcwRU04Q0Q3VnZzZXNlcjRQM2JYYlpoWmc?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T23:00:04.000Z",
-   "first_seen_at": "2026-12-07T04:52:47.410Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUVVwMlRwV1JZVF9nWTJzQmY2emVUcjJlTS1USmdsLWd2M0JmS2FfNW5MOUN4RXNyelVtMmVYMDJaQzhOQ201Q185azRvNUxoOU1CaWoyRXY2Z0dRd3Q5ekE2WTFJTW9yMURVLTZqdEVnT2hPU1h1TDdMalFYRzcwRU04Q0Q3VnZzZXNlcjRQM2JYYlpoWmc?oc=5",
      "source": "Google News"
     }
    ]
