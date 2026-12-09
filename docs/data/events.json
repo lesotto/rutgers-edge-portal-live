@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "f638ccf6c3d01627",
+   "type": "visiting",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "2027 Football Recruit Interests",
+   "url": "https://247sports.com/college/kansas-state/season/2027-football/?View=Interests",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T20:34:16.826Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/kansas-state/season/2027-football/?View=Interests",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "59d06f0cb90f2deb",
    "type": "news",
    "player": "Talking CFB",
@@ -18608,29 +18631,6 @@
     {
      "outlet": "The Daily Illini",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNGlGa28yQWVpbjdVRDBMcDNtRWNILThSbUdPRGVod3NIRzhMbEgxZDBIdEZzY0c1cEpVTVlKeE9mRFZFX2I2RU5UeTlpTGJZN3hoUWZodW1oSVZHMzNrQ1lVTTdlOUZsRG83QS1Wd1R5S2Q3Szc4b1hPalNMWHVBUEVjVmJ6Zm1BR2l2UjBaUjh1VlRJSjJhZWNlcjJmRGZjcjRMbWZTcmM2YVExQjh0ci1YNVNXRUQ3S1FZ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "db25d89a5da8b4fc",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "UCF cornerback Jackson, receiver Bibbs to enter transfer portal ahead of Jan. 4 window",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HUk1xZjhNTFBJWHhySnI5Y05GbWtSN2EzbEdqcmRXbFdKdjRvbWt0YkRnSWdtcG5ldU5LZExnTXJoU2FIRzdZV0x2LU9ydFU?oc=5",
-   "outlet": "懂球帝",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T02:17:00.000Z",
-   "first_seen_at": "2026-12-07T05:42:47.450Z",
-   "sources": [
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HUk1xZjhNTFBJWHhySnI5Y05GbWtSN2EzbEdqcmRXbFdKdjRvbWt0YkRnSWdtcG5ldU5LZExnTXJoU2FIRzdZV0x2LU9ydFU?oc=5",
      "source": "Google News"
     }
    ]
