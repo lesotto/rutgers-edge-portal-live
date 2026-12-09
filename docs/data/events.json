@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "441e4090e6f9f41f",
+   "type": "entered",
+   "player": null,
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Football Post-Mortem #1: Offensive Line | The Rutgers Realm",
+   "url": "https://radar.particle.pro/podcasts/the-rutgers-realm/episodes/rutgers-football-post-mortem-1-offensive-line",
+   "outlet": "radar.particle.pro",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T14:03:58.181Z",
+   "sources": [
+    {
+     "outlet": "radar.particle.pro",
+     "url": "https://radar.particle.pro/podcasts/the-rutgers-realm/episodes/rutgers-football-post-mortem-1-offensive-line",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "b5851d1473227cb2",
+   "type": "news",
+   "player": "YOU’RE IN",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "YOU’RE IN! NOW LET’S PLAN FOR THE MONTHS AHEAD. - Financial Aid Reminder",
+   "url": "https://admissions.rutgers.edu/sites/default/files/2026-01/2026_FY_Timeline_0.pdf",
+   "outlet": "admissions.rutgers.edu",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T14:03:58.181Z",
+   "sources": [
+    {
+     "outlet": "admissions.rutgers.edu",
+     "url": "https://admissions.rutgers.edu/sites/default/files/2026-01/2026_FY_Timeline_0.pdf",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "48f7943cb69dc729",
    "type": "news",
    "player": null,
@@ -6879,6 +6925,11 @@
     {
      "outlet": "broncoswire.usatoday.com",
      "url": "https://broncoswire.usatoday.com/story/sports/college/university-michigan/wolverines/2026/12/08/michigan-recruits-coaching-change-transfer-kyle-whittingham-firing/93145834007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "hawkcentral.com",
+     "url": "https://www.hawkcentral.com/story/sports/college/university-michigan/wolverines/2026/12/08/michigan-recruits-coaching-change-transfer-kyle-whittingham-firing/93145834007/",
      "source": "Perplexity Search"
     }
    ]
@@ -18743,52 +18794,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVF4RHBuOWJSUnZpaGxVT2VpUTltMDJ1QzROSFd1Y2NYQmhseC1TNjRGNXpTN054LUNOcDA3Ym9xRzROTTZKbnBQTkZrNWJQZE1kODNkeGhzTDNWbDFrZVk5VGlBS1ZWT3J1UlhEZEd0RWNIcFpnRko2QUxSNlJ4UVFTY1VjT3JGbjQwc1Rramc5enZPamFXbFhGVXAwbkF5b3Q2MU1PQkVQTGNGdUJMSnJLSTM2QQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "0e2adb86e052d4b7",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "How Illini will approach the 2027 transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXJhOVZiemhBZk9VOVBURlFhOEFRUEtCanZfaS1LQVd5akN0Z3FkajNhcXRrdnBPdUctN2RNM2x5ZzlKT1dWcWFQRnkwcnAwYV9pQ0FhaFM0U2VkWVBEWk5WRXV2YmpvTUxNZG9XTkxXTV9STXhPUHE5R043VUMySFBPWXZQbVNOMjM4NmRxVm1acXJmMElweFlmcmpiLVNSQS03Zkc0Mm5GU1BrT0xwVFcta3o?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T14:54:00.000Z",
-   "first_seen_at": "2026-12-06T15:42:20.972Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXJhOVZiemhBZk9VOVBURlFhOEFRUEtCanZfaS1LQVd5akN0Z3FkajNhcXRrdnBPdUctN2RNM2x5ZzlKT1dWcWFQRnkwcnAwYV9pQ0FhaFM0U2VkWVBEWk5WRXV2YmpvTUxNZG9XTkxXTV9STXhPUHE5R043VUMySFBPWXZQbVNOMjM4NmRxVm1acXJmMElweFlmcmpiLVNSQS03Zkc0Mm5GU1BrT0xwVFcta3o?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "9e151787b1956aaa",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Penn State Transfer Portal Tracker 2026",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1dnQUx2LWtVTFJ2Zmp6TUtScVEycEVXcGE3THdUaUlPNURsdlB0bXowNWtqWHp5Z252Tl9nQUdhZ3lZN0pXUkNGWHAyOUJ1eUNRc1pWb240R3pleXd3ckkzSFdpRHdJU0lMcW1vRVNJcFpmWXV5Rk1wdkJTekZTcg?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T00:36:18.000Z",
-   "first_seen_at": "2026-12-06T15:42:20.972Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1dnQUx2LWtVTFJ2Zmp6TUtScVEycEVXcGE3THdUaUlPNURsdlB0bXowNWtqWHp5Z252Tl9nQUdhZ3lZN0pXUkNGWHAyOUJ1eUNRc1pWb240R3pleXd3ckkzSFdpRHdJU0lMcW1vRVNJcFpmWXV5Rk1wdkJTekZTcg?oc=5",
      "source": "Google News"
     }
    ]
