@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "a55a47feeb096e66",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Latest portal movement: Kubecka to leave KU",
+   "url": "https://www2.kusports.com/sports/college/football/2026/dec/09/latest-portal-movement-kubecka-to-leave-ku/",
+   "outlet": "www2.kusports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T20:14:16.464Z",
+   "sources": [
+    {
+     "outlet": "www2.kusports.com",
+     "url": "https://www2.kusports.com/sports/college/football/2026/dec/09/latest-portal-movement-kubecka-to-leave-ku/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "a830768d8e4d2534",
    "type": "news",
    "player": "Western Michigan",
@@ -1642,6 +1665,11 @@
      "outlet": "LouisianaSports.Net",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3luMHVXRWU4Zm9FV0YzeUJDUGcxaFhEaXI3Qk1JSDJHNk5uZkNnc1YxYV9rbkd1dGZvTEF4RTYyZjlDaGFDdVZRcktoZ2xvdWZ6ODhHY1o3emMwNmQ5N3lMUnA2bW1JRnNHMXZxMUNCc2t4c24za2t6S2d3VDFhT0N1RUdNV29fc1I1eGN6UGVLYm5Xa0VnMGozbw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazBucng2MjJ3M2RFa0t6Q01VTWFTaUJWRkRLbUlIcFdBbVRzVHluRVRqUVR2dkhnc3pLUlo2SDFOUFFzSGFCSmYzNG5sVlN1bEJoNWFyNTZOaGdXT05zbGRvREZteU9Qdk0xVk5NM2dVUE9hdE83c3h1UkVRVmtOa0dPUXVWZ2M?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -1665,7 +1693,7 @@
    "player": "Health Commissioner",
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "State Health Commissioner Visits Rutgers to Discuss Public Health in New Jersey",
    "url": "https://www.rutgers.edu/news/state-health-commissioner-visits-rutgers-discuss-public-health-new-jersey",
    "outlet": "rutgers.edu",
@@ -1679,6 +1707,11 @@
      "outlet": "rutgers.edu",
      "url": "https://www.rutgers.edu/news/state-health-commissioner-visits-rutgers-discuss-public-health-new-jersey",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Rutgers University",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTG1adFVBSnIwSHRUeWdkeHJVaUN1clBoQUFsWFlBMG10UWR0eUljZjhpWDY5Z1RnRVhINU9sdzdVWHozMkUtZzI2QW9YVS1CZXJwaXFaaGJ5MEVJSDFQSlJfVlluUnlxR1NLREVzaGlfd3VzNzBkSDRTclUtSFlxX19hT1hGT285U3g4SHhPTF9FMllKb0Rmal9iSTFWS0RIZDdBSA?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18578,29 +18611,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUVVwMlRwV1JZVF9nWTJzQmY2emVUcjJlTS1USmdsLWd2M0JmS2FfNW5MOUN4RXNyelVtMmVYMDJaQzhOQ201Q185azRvNUxoOU1CaWoyRXY2Z0dRd3Q5ekE2WTFJTW9yMURVLTZqdEVnT2hPU1h1TDdMalFYRzcwRU04Q0Q3VnZzZXNlcjRQM2JYYlpoWmc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "1c267fc3864c14c7",
-   "type": "committed",
-   "player": "Jarrid Williams",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Twitter reacts to Jarrid Williams commitment to Miami",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmFZd3pRb2xONmNCX3ZfRkZLWjRycmg0dDl2Q0dXbGZOaDQ2YjNHZVdVdlJJQUowdmJmYzlxT0RCRmQ3c1hfdDJ4WFA1eDZGckdsVm00bko4NTllazY4azgtbXoyS29jcWtqNVUtNjFfYnR5SFRFSWVfa3c4WGxxNXliR1AxNFY1NkNneUZ3OXhyNFduUjRLZGFYX00zWGV1YzVyV21FSTNDQzFyeGNmRGxjdjBXWVJyM2NQMmpuWngzWmdZamkzU2IwTElvSU9FUWpGU1N2bGRLYzJMeWYtQ1JISVhpT1pr?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T02:37:30.000Z",
-   "first_seen_at": "2026-12-07T04:32:48.132Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmFZd3pRb2xONmNCX3ZfRkZLWjRycmg0dDl2Q0dXbGZOaDQ2YjNHZVdVdlJJQUowdmJmYzlxT0RCRmQ3c1hfdDJ4WFA1eDZGckdsVm00bko4NTllazY4azgtbXoyS29jcWtqNVUtNjFfYnR5SFRFSWVfa3c4WGxxNXliR1AxNFY1NkNneUZ3OXhyNFduUjRLZGFYX00zWGV1YzVyV21FSTNDQzFyeGNmRGxjdjBXWVJyM2NQMmpuWngzWmdZamkzU2IwTElvSU9FUWpGU1N2bGRLYzJMeWYtQ1JISVhpT1pr?oc=5",
      "source": "Google News"
     }
    ]
