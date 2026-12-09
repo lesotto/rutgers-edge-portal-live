@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "0c7f16a6ed384c07",
+   "type": "news",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Southern Miss Didn't Wait for the Transfer Portal to Rebuild Its Offensive Line",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVlVsSVdDVEZSbDFwMzNac0wyaEo4TnBSQ1FHSXE2QWxYM1Z2MmFXVVVfVi1CNlhNSjN2NWZvMTAyV3ZnQnZwelpmMlZSRHl3alBSX3hoMURhSUdCODJ1Qy1XcGcyVmxXYnZvU0hqTEUyeUxyUXZkVVVFYU82QTZEbVlPcEcyR3FGZDJiYjZwbnN2cDdqYkUzOExfOUJENWtUVWRDZFc4b3VhQ29UZVNhaXZoVDV2ZjRzZHE0?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T22:19:16.000Z",
+   "first_seen_at": "2026-12-09T03:13:25.397Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVlVsSVdDVEZSbDFwMzNac0wyaEo4TnBSQ1FHSXE2QWxYM1Z2MmFXVVVfVi1CNlhNSjN2NWZvMTAyV3ZnQnZwelpmMlZSRHl3alBSX3hoMURhSUdCODJ1Qy1XcGcyVmxXYnZvU0hqTEUyeUxyUXZkVVVFYU82QTZEbVlPcEcyR3FGZDJiYjZwbnN2cDdqYkUzOExfOUJENWtUVWRDZFc4b3VhQ29UZVNhaXZoVDV2ZjRzZHE0?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "cad8c5b5e9a2bcb7",
    "type": "committed",
    "player": null,
@@ -1793,6 +1816,11 @@
     {
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93146518007?channel=med415",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "kansas.com",
+     "url": "https://www.kansas.com/sports/article318462633.html",
      "source": "Perplexity Search"
     }
    ]
@@ -18603,29 +18631,6 @@
     {
      "outlet": "news.anthony-netto.de",
      "url": "https://news.anthony-netto.de/news/3urxhgyglbygi0zotpfcu5",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "dc4d7d19b8c744cc",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "transfer portal — SportsWire Live",
-   "url": "https://sportswirelive.site/en/tag/transfer%20portal",
-   "outlet": "sportswirelive.site",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T22:11:38.034Z",
-   "sources": [
-    {
-     "outlet": "sportswirelive.site",
-     "url": "https://sportswirelive.site/en/tag/transfer%20portal",
      "source": "Perplexity Search"
     }
    ]
