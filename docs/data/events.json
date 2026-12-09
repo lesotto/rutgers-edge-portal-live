@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "bfbeca540f60678c",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Transfer portal call-ups? These 10 QBs are ready to make Power 4",
+   "url": "https://247sports.com/college/rutgers/board/104069/contents/transfer-portal-call-ups-these-10-qbs-are-ready-to-make-power-4-294103959/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T01:23:24.696Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/board/104069/contents/transfer-portal-call-ups-these-10-qbs-are-ready-to-make-power-4-294103959/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "44e1c2ffcdc337ad",
    "type": "committed",
    "player": null,
@@ -34,7 +57,7 @@
    "player": "CJ Bronaugh",
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Florida cornerback CJ Bronaugh entering the transfer portal",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR203S1VPY0pjSEtaWVJBY3JsZm5XX2s0R0Y3WTF4RlhVVFo2MWFKc3JrZ20ydmxWUm9sT1QtTFFXMS1IaHlyYlNZUDk2RlFyLUhiaUV5ZXBJYXNiUjk1LUFMZEdGRlFIRGpjWE5naDdKWDEtcmVGaDdvSDVjUU5yRWJyaXptSC0zd0hYM2FBUzlJbzJjOGJZbGVOSHB4TzRKcFY5VXM1TV95djg?oc=5",
    "outlet": "On3",
@@ -48,6 +71,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR203S1VPY0pjSEtaWVJBY3JsZm5XX2s0R0Y3WTF4RlhVVFo2MWFKc3JrZ20ydmxWUm9sT1QtTFFXMS1IaHlyYlNZUDk2RlFyLUhiaUV5ZXBJYXNiUjk1LUFMZEdGRlFIRGpjWE5naDdKWDEtcmVGaDdvSDVjUU5yRWJyaXptSC0zd0hYM2FBUzlJbzJjOGJZbGVOSHB4TzRKcFY5VXM1TV95djg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/florida/article/florida-football-gators-transfer-portal-cornerback-cj-bronaugh-intends-to-enter-ncaa-roster-offseason-294130056/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18576,34 +18604,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/transfer-portal/article/marcus-jones-not-sign-tennessee-signing-period-remains-committed-vols-293921799/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "8b9a4c0ced8c8701",
-   "type": "committed",
-   "player": "Dane Weber",
-   "position": "QB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "UCLA plays long game, lands commitment from top QB target Dane Weber",
-   "url": "http://247sports.com/college/syracuse/article/ucla-commitment-top-qb-target-dane-weber-293890000/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T20:41:38.072Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/syracuse/article/ucla-commitment-top-qb-target-dane-weber-293890000/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZi1VOTdCNThqUkpnMzNvWUZacl9Gdmg3R1RiRmRsVHdVVC1JaUpLQUJnbDlOUVYxOVdEcXV1ay1QeUQ3QU95ZnNFbEVhdEJmZjFsNExrWWNWeVFXZEtuVGdmc3QwWERobWZ5R2tPb3ZycUFsM0tzQWhwTjMxVzV3RHVSSjJwUmdscWxxMnVodVdkWDRyZDJ4RUJR?oc=5",
-     "source": "Google News"
     }
    ]
   }
