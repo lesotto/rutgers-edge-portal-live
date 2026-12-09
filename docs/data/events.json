@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "60c13c125e89f114",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Pair of UCLA Bruins Hit Transfer Portal Ahead Of Sun Bowl",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSzJNaHVQMks3M0c5MnptSllyTXJ2Z2tIUHk5RnJNbEIyb25KSDBra20xZm9QRU9NdXhSejQzWGxWMWh4NENoU25zWHZtbF9kWHJlbjN3aVNBcjN0TzVxNUw3S3dndVVZeGdTZXpxYU90dGN5dGlXSFBvaTlfcnN6N3FkSUpHbkU?oc=5",
+   "outlet": "LA Sports Report",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T22:33:17.000Z",
+   "first_seen_at": "2026-12-09T22:44:16.305Z",
+   "sources": [
+    {
+     "outlet": "LA Sports Report",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSzJNaHVQMks3M0c5MnptSllyTXJ2Z2tIUHk5RnJNbEIyb25KSDBra20xZm9QRU9NdXhSejQzWGxWMWh4NENoU25zWHZtbF9kWHJlbjN3aVNBcjN0TzVxNUw3S3dndVVZeGdTZXpxYU90dGN5dGlXSFBvaTlfcnN6N3FkSUpHbkU?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "a4a801f77d263416",
    "type": "entered",
    "player": "Kendrick Bell",
@@ -619,6 +642,11 @@
      "outlet": "africa.espn.com",
      "url": "https://africa.espn.com/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01R3FBeHd3NGJtcGV1RF9HN3Mtci1XbWlPNTY0MW4xc0xNT0o3aWZiaGtOclpHc2k4OWxTa0NlMkN1ZFh0WmNfczNDWTJVTDl4LTc1cFhBbEdxSnQ3V3g2dXFKLTQ4cEVkdzFj?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18721,29 +18749,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS2pMLXRUWjBGZlBhWVlBbHpHdUxiQnBBRGRwenhkR01VQnNqT1BlZjlOSF9kRWNaSnI4TDZkOHBYWUh1UE1XMXM5QUc2ZFRYSGdzMm4tVkxvSHl6d2lMVVJVZG1raExkT0hKSk5iNVI5MGFELVVLc205b1RhRzdZU0VpclVfRlVkZG8yTjdlM1ZUM0hHS0sxZDd3TmtEcVRUc1VqRHhJV3pxdzBjZkk1Tms1TFRQa2REYW1jblRCZ1lQd1oxdVFraENVbmpIclNRQm9j?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ac7385109871c18f",
-   "type": "entered",
-   "player": "JUST IN",
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "JUST IN: Another Michigan Football defensive player is set to enter the transfer portal: www.maizenbrew.com/football/130...",
-   "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n43jyxiab32e",
-   "outlet": "@maizenbrewsbn.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T14:25:00.845892Z",
-   "first_seen_at": "2026-12-07T14:33:17.306Z",
-   "sources": [
-    {
-     "outlet": "@maizenbrewsbn.bsky.social",
-     "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n43jyxiab32e",
-     "source": "Bluesky"
     }
    ]
   }
