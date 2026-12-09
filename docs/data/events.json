@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "e09ae68ed8ee63e1",
+   "type": "entered",
+   "player": "Washburn J.C. Heim",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Washburn’s J.C. Heim set to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGQ0QjdGdFhKWkZ2OXpFNDFBQlpNT080QTJZanQtY1hmLWFFanE2Rk9NaDI0QnRkU1p1OTFLTG4wT2w4TjFINFN4dnFKb2c0VFR3cEpGYkJVX3dlM2ZxT1lUM0E0dllUQThaZzVmMFZXejhjbzFLRDlDOWpHU0JIV0xBYUt3VHRONEhpQm03UWY?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T23:35:19.000Z",
+   "first_seen_at": "2026-12-09T02:43:26.085Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGQ0QjdGdFhKWkZ2OXpFNDFBQlpNT080QTJZanQtY1hmLWFFanE2Rk9NaDI0QnRkU1p1OTFLTG4wT2w4TjFINFN4dnFKb2c0VFR3cEpGYkJVX3dlM2ZxT1lUM0E0dllUQThaZzVmMFZXejhjbzFLRDlDOWpHU0JIV0xBYUt3VHRONEhpQm03UWY?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "abb427220c7ac2e3",
    "type": "news",
    "player": "Jace Clarizio",
@@ -18603,29 +18626,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbU9sUHh2VXdueUR4RDZfeG1vcHRRbjM2WkMwYUZZQThRUTY4LWJYMUp4dUlXUFg4MDV6UWcyVzdwam5scTBvYjZfREVIYWhCWk5TSmpDOHBfNkJfODVORGo5UzUzY2ZocmtUdHZtaUgydXdBMjJ1emJtbmVNcTBvbDJrOGsxQ2MxN04zMVdYZGJmSzRCaWJuaDA1SHF5NzRMRGRpTVJwZ3REa1dxbm1aZ2tCYkh2cnJrTTVKY3NfQ3owMFo1dVNOTlpkeTRSSFNpNkNvR3M2TzZKUE4yenZjQnBvZTY4YnBxclpsSUNidS0xNVljV2c?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "10bb33b8c01e0d20",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Oregon State Recruiting Class 2028: Commits and Rankings",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0WkF3X1VFSURkdnU4NnoyeWRXelZWcV9YTUhCTGsyeXpGR2VEV0t2Q3Rva2xqbEdWelBuY0RKSjNBelQtS0FEWTJ3M2ZqenIxZkYzQ1laNjNFXy11NEo5dWdjcVYtbGhYYWdGdTlCMmdGeGhabnp6aTNpZ2c?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T08:00:00.000Z",
-   "first_seen_at": "2026-12-05T22:01:37.929Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0WkF3X1VFSURkdnU4NnoyeWRXelZWcV9YTUhCTGsyeXpGR2VEV0t2Q3Rva2xqbEdWelBuY0RKSjNBelQtS0FEWTJ3M2ZqenIxZkYzQ1laNjNFXy11NEo5dWdjcVYtbGhYYWdGdTlCMmdGeGhabnp6aTNpZ2c?oc=5",
      "source": "Google News"
     }
    ]
