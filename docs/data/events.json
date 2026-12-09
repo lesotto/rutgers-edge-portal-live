@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "74a35cdff511459f",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Reports: K-State’s top receiver to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbWRtcjRabTBXcThRMUZTX3A5ci1RMjJjUXhQZ0lkbGFqcXZ1WmlmTXZNcHdIU05kWWtZTWhnMXFncXBFWmdZU0NyRTlsVGVHTVRrRThXOHhiZlZCV1U3Zks1TFdzZlFldnpSTFBvVXRLTXJTdG5kdWxSbXFxRkpPemFxNGVSQ3BPWXVYblRn0gGiAUFVX3lxTE1YcnkxMlRvRWR6bG80RjNoMG05MEpWMTV3aDI0ck1qVjdfQ2dYVDFGckZLeWZfZUFuOUV6TzFsOHRWWGRQTlpkQnlGYlhEUzVfTjc4NmhtQW1ZUXZELXRpd2wwRkhLYW9xeS1lQmNkUVFoM3BCRVFKY0ROWnhrT1E3dTdvX2h5X3Yzd0VnNENPbGNBVVhjeGxzSHMxQXlnV0lrQQ?oc=5",
+   "outlet": "KCTV",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T01:46:00.000Z",
+   "first_seen_at": "2026-12-09T09:23:39.074Z",
+   "sources": [
+    {
+     "outlet": "KCTV",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbWRtcjRabTBXcThRMUZTX3A5ci1RMjJjUXhQZ0lkbGFqcXZ1WmlmTXZNcHdIU05kWWtZTWhnMXFncXBFWmdZU0NyRTlsVGVHTVRrRThXOHhiZlZCV1U3Zks1TFdzZlFldnpSTFBvVXRLTXJTdG5kdWxSbXFxRkpPemFxNGVSQ3BPWXVYblRn0gGiAUFVX3lxTE1YcnkxMlRvRWR6bG80RjNoMG05MEpWMTV3aDI0ck1qVjdfQ2dYVDFGckZLeWZfZUFuOUV6TzFsOHRWWGRQTlpkQnlGYlhEUzVfTjc4NmhtQW1ZUXZELXRpd2wwRkhLYW9xeS1lQmNkUVFoM3BCRVFKY0ROWnhrT1E3dTdvX2h5X3Yzd0VnNENPbGNBVVhjeGxzSHMxQXlnV0lrQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "f082064d820e4107",
    "type": "news",
    "player": null,
@@ -18836,29 +18859,6 @@
     {
      "outlet": "recruitsignal.ai",
      "url": "https://recruitsignal.ai/portal/s/rutgers",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "bd0dd7a133e06c46",
-   "type": "news",
-   "player": "MATCH NOTES MATCHDAY",
-   "position": "EDGE",
-   "osu": true,
-   "confidence": "reported",
-   "title": "RUTGERS UNIVERSITY WOMEN’S SOCCER | SCARLETKNIGHTS.COM | @RUWSOCCER 2026 MATCH NOTES MATCHDAY 4: vs PROVIDENCE",
-   "url": "https://scarletknights.com/documents/download/2026/8/29/Providence_Notes.pdf",
-   "outlet": "scarletknights.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T00:00:00.000Z",
-   "first_seen_at": "2026-12-06T09:52:06.808Z",
-   "sources": [
-    {
-     "outlet": "scarletknights.com",
-     "url": "https://scarletknights.com/documents/download/2026/8/29/Providence_Notes.pdf",
      "source": "Perplexity Search"
     }
    ]
