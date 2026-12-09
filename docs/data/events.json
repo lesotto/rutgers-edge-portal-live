@@ -1,12 +1,81 @@
 {
  "events": [
   {
+   "key": "1497867730a47056",
+   "type": "news",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "PODCAST: Penn State adds receiver recruit | Transfer Portal priorities (LIVE at 2 pm)",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVHJ1dkZrWTlmNFlFR2hJOE1vSjF6NHdoM2phVU9IODdMdC1DUzJBalpRNFUwWEFmODZVT0I1N1dsTXV3SjFkR2dCYzMxdzlFWHJfV0Ntb1FlbnhrVnBiLWN0a3lDalMySkZaaTdzYTJRSmJGYjJMQUROWWpWWG9FTVZsTlh0SE5FNXR5bGFJdTJNanJBN1hDUFhsMjZndUs4dTBVQmx4R2ZUN0NwRWkwNkJUbWtvMV9kcDRxamp6ZjNCaVVGcWxoNm93RjItWjdGSE14Umg4YTNQMUYwOHFheDJwZ1dfM05DbVFkSGp5WGk1LUE?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T18:02:03.000Z",
+   "first_seen_at": "2026-12-09T18:04:16.513Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVHJ1dkZrWTlmNFlFR2hJOE1vSjF6NHdoM2phVU9IODdMdC1DUzJBalpRNFUwWEFmODZVT0I1N1dsTXV3SjFkR2dCYzMxdzlFWHJfV0Ntb1FlbnhrVnBiLWN0a3lDalMySkZaaTdzYTJRSmJGYjJMQUROWWpWWG9FTVZsTlh0SE5FNXR5bGFJdTJNanJBN1hDUFhsMjZndUs4dTBVQmx4R2ZUN0NwRWkwNkJUbWtvMV9kcDRxamp6ZjNCaVVGcWxoNm93RjItWjdGSE14Umg4YTNQMUYwOHFheDJwZ1dfM05DbVFkSGp5WGk1LUE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "18ab36ccf7d1a144",
+   "type": "entered",
+   "player": "Wide Receivers",
+   "position": "WR",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Wide Receivers and the Transfer Portal: What comes next",
+   "url": "https://247sports.com/college/rutgers/article/rutgers-wide-receivers-and-the-transfer-portal-what-comes-next-294160077/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T18:04:16.513Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/rutgers-wide-receivers-and-the-transfer-portal-what-comes-next-294160077/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "6a6c26f5be0e5db6",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Maryland Football Scoop: Who's hitting the transfer portal and which coaches will be back?",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTkNHYVNvNWFlRHd6bUtZaHhOZFhDOGFXZmFjTVkzUkw5NjdudTJMSTZBdHhObGdhRDNNNS1PWk02Z3ZvNUJNRWZWY3NTWWZTTmJfbERteDk0NWxONVJORVM1WTg0NkFmM2UzZjkxRmRMUGRVTlNVNmJENUJMUDU3a2ZjMFNKOEJIa09fTFRrcXktc2J2VmtzUEFTQzNMM1pyQ0YyV0h2QXhIQXhtdnhSRkZhUnlkZm90bXc1eFFMa0YyZzNrQW5IOE1ueE40dUEyOXFmanN4S2ZDTTA2WVE?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T17:03:47.000Z",
+   "first_seen_at": "2026-12-09T18:04:16.513Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTkNHYVNvNWFlRHd6bUtZaHhOZFhDOGFXZmFjTVkzUkw5NjdudTJMSTZBdHhObGdhRDNNNS1PWk02Z3ZvNUJNRWZWY3NTWWZTTmJfbERteDk0NWxONVJORVM1WTg0NkFmM2UzZjkxRmRMUGRVTlNVNmJENUJMUDU3a2ZjMFNKOEJIa09fTFRrcXktc2J2VmtzUEFTQzNMM1pyQ0YyV0h2QXhIQXhtdnhSRkZhUnlkZm90bXc1eFFMa0YyZzNrQW5IOE1ueE40dUEyOXFmanN4S2ZDTTA2WVE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "840d1c18b8e50d81",
    "type": "news",
    "player": "Wide Receivers",
    "position": "WR",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Rutgers Wide Receivers and the Transfer Portal: What comes next",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmRabTZqZHd0SVl1Z0QxMGMxUmdRTHhjSXVlVXNhd0ZTSkUxaUpIUVdnd295Wm5ZQjhCd0I3X1VPbDZhRzgydjJuTlNGLUhZd081SXVtVDFyTnQyTXFEMHg3RlVGLTM3eUN6aDREOWNKVWRNRXUxV0FiLXlNbjZwY29CYmRyUnRlR1MzZ05xUWZmaEVTOERhc3YxRXdNSTBtTE9yanZ4NER0VkRpdmk4bXJ3R2lqZnM1Ynpz?oc=5",
    "outlet": "247Sports",
@@ -20,6 +89,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmRabTZqZHd0SVl1Z0QxMGMxUmdRTHhjSXVlVXNhd0ZTSkUxaUpIUVdnd295Wm5ZQjhCd0I3X1VPbDZhRzgydjJuTlNGLUhZd081SXVtVDFyTnQyTXFEMHg3RlVGLTM3eUN6aDREOWNKVWRNRXUxV0FiLXlNbjZwY29CYmRyUnRlR1MzZ05xUWZmaEVTOERhc3YxRXdNSTBtTE9yanZ4NER0VkRpdmk4bXJ3R2lqZnM1Ynpz?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/rutgers/article/rutgers-wide-receivers-and-the-transfer-portal-what-comes-next-294160077/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18547,194 +18621,6 @@
     {
      "outlet": "ca.sports.yahoo.com",
      "url": "https://ca.sports.yahoo.com/news/michigan-football-wr-set-enter-212154698.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "bea5988eff0faecf",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "West Virginia Losing Speedy WR to Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/west-virginia-mountaineers/west-virginia-losing-speedy-wr-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T00:00:00.000Z",
-   "first_seen_at": "2026-12-06T21:22:34.792Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/west-virginia-mountaineers/west-virginia-losing-speedy-wr-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlp0dGNFcDVRWVQtV0FhS1pqNUVBSVc1QWZHNF9YbjVFYzlYWVZhQ2s1Wm94NVd1aExGa1dvYnRiTUxyTzdHbnZFc2EtQTNMWTRZbV9OeVNZN0ZadElOWEYyb2pMbFU2ejZyM25MemEyM1dsbVVPcGhrbGJaT1VTWW5rcl9EWHlIYmNIMFFuOVN2LTZveVg5ak5vM0lBcVZWOFpYd1F3NG1Td04xTXIxcUhxRmcxM0E?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/west-virginia-losing-speedy-wr-000025828.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "1756acfb4f7c3142",
-   "type": "entered",
-   "player": "Jaime Ffrench",
-   "position": "WR",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "BREAKING: Michigan Football WR Jaime Ffrench will reportedly enter the transfer portal once it opens up next month: www.maizenbrew.com/football/130...",
-   "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3zptipsvg2e",
-   "outlet": "@maizenbrewsbn.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T21:04:00.790291Z",
-   "first_seen_at": "2026-12-06T21:12:35.135Z",
-   "sources": [
-    {
-     "outlet": "@maizenbrewsbn.bsky.social",
-     "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3zptipsvg2e",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONXRUSFM0N3BrRGp6WDhZOVBJYk52N09LZzNmaVBNUmJiWmt6Vk92VDB3M0o0TDc5anplRzhGSExtcXhXSl9tMEVjSzlmekF2NnJqNlItUGpUNlZiU2QycFl4RWpHUWQwN0taLTdYZnRfNmp6bGlXZkJQbU5VQ3E3andhVUNsXy1wd1RndjNpX2xmVXZxODV6OVFIYS05Z2Mzemc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUF9yUFYySlpwWFQtZlI1ekt3T0hPWlJ1OUptY2Q4bHJfelZyWjhuQUZVRG9HOERqYy1CaUJWZEF5MFRyVUdVNlJEd2x4N0JGVGRjbjZ1dGFiQW92d0d5WWRQU25rNDJsUkhuVXpka1R1QWprX19pby1GQTB3ZURNWEVTRnQydHRkdkJNSXlJbjZtZl9ndS1yUEhUQnRkYnQzeWZCa1RpYw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "@grimaldi.tv",
-     "url": "https://bsky.app/profile/grimaldi.tv/post/3n3zqv7od2r2m",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/michigan-football-wr-jaime-ffrench-210239200.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdlNXeUp4Ykp3dTZsLTZzTWhjNUZ4Y0Q2S2xuRHE3TXlEa0hCeVFPcXd0ZWQyM252UmgtcVZpYWtBRWc4VE9OSzBWeW9FQ3ROaEJESkxuTnpMb1B5S0p6X3NuTkg4UC1tX0RKcWtVOTY0M3JXUWlEY2FKLVpEYkl4TElDM1laeUJFMkJLQkVNR3V3TWNPRU1TSVY1cFl0OFBXckE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/michigan-football-wr-jaime-ffrench-213926611.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "wolverineswire.usatoday.com",
-     "url": "https://wolverineswire.usatoday.com/story/sports/college/wolverines/football/2026/12/06/michigan-football-transfer-portal-jaime-ffrench-to-leave-wolverines/93119713007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Sacramento Bee",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TdnEzbnFUbjJ0ZWMyd3RIVlpiVnhHOFBvM3VwYzRQVGVxN3BINE5CUU53VERrUmFCV2Jrc3Ewa0hsTzZvcmF2dFVIcUwyVHY5dkJ0M0JlX0NwZm5MRVJPdw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Centre Daily Times",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sSlpqRTRhckRaNzdMQzlxQktQc2RMQTdQS1Vqd0xsRVRocjBvSkJGZmlvRnF6akxIb2dFdERxYTA0QzJOc05qUHNQUVVJV0pkSjFxd0x2VFdORDFYcTR1Y1ZOdTZsYU0?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Maize n Brew",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSnZaaEZ4WWg2b2ZsR3RsQ0M0UWREVTRIRGNRWkN1STlYcGRMUkw5MTNtYzdiSm9ZdXVUTVRCanU2YXFwZWZqWUJnd0RFZUpfOHUycUQ2N3dMQ0VOX0hPdkJwckNCV3ZjajkwdjR6b2pDNFk5OVdEQU4zSlo3U2V0ZnN2QWhUbHprVWZBc2R2SGpfVEIzUXZhZWd3VGowZG9nelBTVkVnNkt2RTVSbFYtbkNseEs0U00?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGkzSEtsQWRsUmhlX21LUVJhT1ZuVHB4b3NTbjdBYkZZdDVaQjZCTlpvMVlHNUFuNmx5UW90WE9WVXZjOHRMcXY2UnFOODdwRFEtUkE1WDBRZlNfdldMNS1yM1NIbkRSRWFUVmdOMV82VEFFNnJ6YkNrUTRFRDVpLUktaW8?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41dXhVZHU3YVZHU2tTblBDaGQtS2hwN0xGekhvN0Ywc3paekUxWkFLWWxfSkRTTVF4ZXllcmF5VUxUdEpoVDFvQ3NoUVVDTzg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYVR3cG9TcVpxSnp1RE53VC1OcFBMVklCck1IcFdCTkduV3lmakhlU3U2dEVYQkVRN204eU54RGlfMmtyRnVTcWRmVkFKc3VsaVREbUw3ci1HVjFnS2NNOXNCNFZVSS1XZi1aRGpyenVzUk9ScWJlMkdwQ3NtMGZ1SjA0cU9EcFlMdV9PLUV5RGstaUViUXZfUDB0RE9IWUEyaWV6VUtzclRNT28?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Fresno Bee",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pUF9LY3VlTHZGY2ZBc1hfQUpkNV85N1ltQUhhcDRGTTN3cFRIem9EVGhvUVJoQXkweUtuRVVmOWl4a2htNkpSUng3UzRGT0g4YmtER3hDTVBaVmxjbjNoZEJYRlA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Bellingham Herald",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rMlpNc19RSkU2djNMSE1lNWRZbjZCakp3QWs0a3FCbFRsY1VmWVktMGk3VUJiVGdZU092d1RqeUxENFlhcjFHaWJtcklkVkM2UzJlOXgwSEcyVXNmeTJQUElJNUJVZjl1VWNkdUJR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Columbus Ledger-Enquirer",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yN1YzWlhjWHkzemNDa2JxejczZVI3WkEybHB4TU5CamxnT2dJNmc5YWlmS3pmc2hsTGF4THBaMlNrMzVvTDZlYzlnTTd3cnIyb1VTOWo2R3BKeUZPaE1kSWFDTjdMaDVnS3lwMw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Wichita Eagle",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tOV93MUlhclN0NHc0R21tUFFtZ1ZTRkdROVhkWGZjN09FYk1rbjRSZFE4bHRQc0NLcllZN2pqRlZwMkU1NDZGdm82bDJzcXAzSzFUWmh1aTFPRmFISzlEdg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Belleville News-Democrat",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpMEhjNDNkTU8zZGE4bUp2N3YxS0g5TXBlSnNpanBnaENhb2ZsNDRyclNsMXpVSFczaC1lSklaNTJxQTlOa1U0ekQ2S1JTYVdEeFRBWXVlbjN5Rnc2?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Wolverines Wire",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYy1lMG5MSjlpbG82ZFZDOEhBZHBlUUd6YlpjekkxcmFkVmZPVWVveHlUYi1RdWVqenVXNHp1SGd6UWlTMnNWMUFPaGNvOC1ER01LUFZveGlBLTN4OVEyaDRNT1lLSVlxeGR4Tzl0Y1oxOV9HT0ZyVmNIWWpSWHVtdFdrelpjMFhoMVhpbFd6b1lKaGNEa1prS1hsdjJCOHNqdWE5QTlVNjlUYURlSG41UlREcGtxeEVLTlpWT2tMS05oU3BWR1dEUmowZkl2aThrNTExOFgwb0Mtb3p3R2tBNkdwVE5qQXBnNk5nN1FZc0hUZmhkSGRDQ1FJWXM?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141435",
-    "name": "Jaime Ffrench Jr.",
-    "team": "Michigan Wolverines",
-    "team_short": "Michigan",
-    "abbr": "MICH",
-    "color": "#00274c",
-    "alt": "#ffcb05",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
-    "pos": "WR",
-    "jersey": "10",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141435.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141435/jaime-ffrench-jr"
-   }
-  },
-  {
-   "key": "6fdd26f590111677",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan Loses Former Texas WR to Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/michigan-jaime-ffrench-transfer-portal-texas/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T00:00:00.000Z",
-   "first_seen_at": "2026-12-06T21:12:35.135Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/michigan-jaime-ffrench-transfer-portal-texas/",
      "source": "Perplexity Search"
     }
    ]
