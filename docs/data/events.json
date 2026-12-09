@@ -1,6 +1,204 @@
 {
  "events": [
   {
+   "key": "db0b8aefcb4d74dd",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Two more Michigan wide receivers to enter NCAA transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeFhQWVdnSEFhWmN4N0VZV0ZNSFRHek1IZzFkUUFRYXRyWk9mUl9tUk12Uko4T2p2akNUbkprMHVHUnJ4QXZmbE5xb2JiU0pLa0JhZU9xMXowb2tWODB4a2E1LXQtTXhIOHVvcFI2SnF1UERjMmd2U0tKcmlNUUtYVk42NUMxcWlQYU1ZSTRLeHpEbVlPTVFHOFNWcDNielFoNEw2YVNvZC1DdnN3c3dlVUw2Y0pWQVhoQnB6Mk5TejdiU2x0LXl0dA?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T22:06:47.000Z",
+   "first_seen_at": "2026-12-09T22:14:16.791Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeFhQWVdnSEFhWmN4N0VZV0ZNSFRHek1IZzFkUUFRYXRyWk9mUl9tUk12Uko4T2p2akNUbkprMHVHUnJ4QXZmbE5xb2JiU0pLa0JhZU9xMXowb2tWODB4a2E1LXQtTXhIOHVvcFI2SnF1UERjMmd2U0tKcmlNUUtYVk42NUMxcWlQYU1ZSTRLeHpEbVlPTVFHOFNWcDNielFoNEw2YVNvZC1DdnN3c3dlVUw2Y0pWQVhoQnB6Mk5TejdiU2x0LXl0dA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "eb6a41046389fdc4",
+   "type": "entered",
+   "player": "Nasir Rankin",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former four-star Nasir Rankin entering transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFgxaGhwdnliV0ZSR0hMdFN2aVI5b2FyQkdjYWowdktLM2dHZmFvQUlkamxpRVRGMXRYcktfMjBWWTZMMkozTHRCc0RkWnZNb2sxZWFPTGdRNFBuZlJWRkNtODJqZXpqWVB4bGNhWTEtRjJVYUFyTzlmU0lrMzZGZXZlYkdyZHdBeGxXaTRTTjZzMVVieVN1S0xnU0w?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T21:58:20.000Z",
+   "first_seen_at": "2026-12-09T22:14:16.791Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFgxaGhwdnliV0ZSR0hMdFN2aVI5b2FyQkdjYWowdktLM2dHZmFvQUlkamxpRVRGMXRYcktfMjBWWTZMMkozTHRCc0RkWnZNb2sxZWFPTGdRNFBuZlJWRkNtODJqZXpqWVB4bGNhWTEtRjJVYUFyTzlmU0lrMzZGZXZlYkdyZHdBeGxXaTRTTjZzMVVieVN1S0xnU0w?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "9f43b0093dbee770",
+   "type": "news",
+   "player": "Miles Lockhart",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Transfer Portal Tracker: Cornerback Miles Lockhart and Defensive Tackle John Walker Are the Latest Portal-Bound Buckeyes",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjVwLWI5eDRrT19CcC0wS1pYMC1teGxUa0RrZmItUUc1YzNtMklaaG52cERyUHhCOXhxR3JxekZjdC1NaVNpSkY2TFI2TUtCTnM2dG92N05DdVRRbVJiTm1RSWtuYXg1Sktxa19ZNGkzNGRWM3RTcll6V01VQ21XZlk4Mm53OFpaNEp6M2dvZ24tMThNd1ItTnRMZWhqLW1aWGc?oc=5",
+   "outlet": "Eleven Warriors",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T21:24:17.000Z",
+   "first_seen_at": "2026-12-09T22:14:16.791Z",
+   "sources": [
+    {
+     "outlet": "Eleven Warriors",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjVwLWI5eDRrT19CcC0wS1pYMC1teGxUa0RrZmItUUc1YzNtMklaaG52cERyUHhCOXhxR3JxekZjdC1NaVNpSkY2TFI2TUtCTnM2dG92N05DdVRRbVJiTm1RSWtuYXg1Sktxa19ZNGkzNGRWM3RTcll6V01VQ21XZlk4Mm53OFpaNEp6M2dvZ24tMThNd1ItTnRMZWhqLW1aWGc?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5079583",
+    "name": "Miles Lockhart",
+    "team": "Ohio State Buckeyes",
+    "team_short": "Ohio State",
+    "abbr": "OSU",
+    "color": "#ba0c2f",
+    "alt": "#a8adb4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "pos": "CB",
+    "jersey": "13",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079583.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5079583/miles-lockhart"
+   }
+  },
+  {
+   "key": "f90799743e4c05ef",
+   "type": "news",
+   "player": "Following Disaster",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State Loses QB to Transfer Portal Following Disaster Season",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmMyLVEtbFdHZEdnV1VWV3NZMGJjWXRQajVIRFdOcHZnQWh2Y2Q1Q3VGdWlIdWU3OEFoUUotTVBSa3phM3FMYk41b1MzS1ZjQ2FzS1VzbTRWaFZ5VlRIZWRScXBMN1hQNDh4MFM4aUd0ckpzVHlxcTAxX0cyaG1IcW5TTDRhVllCME1ObFQ5MF9Dc01lVUxwRkdn?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T21:22:24.000Z",
+   "first_seen_at": "2026-12-09T22:14:16.791Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmMyLVEtbFdHZEdnV1VWV3NZMGJjWXRQajVIRFdOcHZnQWh2Y2Q1Q3VGdWlIdWU3OEFoUUotTVBSa3phM3FMYk41b1MzS1ZjQ2FzS1VzbTRWaFZ5VlRIZWRScXBMN1hQNDh4MFM4aUd0ckpzVHlxcTAxX0cyaG1IcW5TTDRhVllCME1ObFQ5MF9Dc01lVUxwRkdn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "4c6e7d4b4b50bd6c",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "3 Clemson Players Most Likely to Enter the Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT0hZT2FzcW1FdU5BYmtsbmxDR1F6QUFSa01icjNTUzNpekt0bEtCc1VNWTBDNGFtZmx3YjJVMGpEN2xpZmdaejh2UlZsVTFzalcyOVRyWWNhYWxTX3Z4M25jQWtadEZKTXJFZ2NneFFQM1ZoMHh5a25XZjFnME9fYmdNU1VROGxBVTN3STQ4SzA4dFhDSFY0ZVdCRVdkckhnVlZtQUV3?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T21:18:09.000Z",
+   "first_seen_at": "2026-12-09T22:14:16.791Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT0hZT2FzcW1FdU5BYmtsbmxDR1F6QUFSa01icjNTUzNpekt0bEtCc1VNWTBDNGFtZmx3YjJVMGpEN2xpZmdaejh2UlZsVTFzalcyOVRyWWNhYWxTX3Z4M25jQWtadEZKTXJFZ2NneFFQM1ZoMHh5a25XZjFnME9fYmdNU1VROGxBVTN3STQ4SzA4dFhDSFY0ZVdCRVdkckhnVlZtQUV3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "106a2bc523d9af28",
+   "type": "news",
+   "player": "Including Dante Moore",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "10 College Football Transfer Portal Candidates To Watch, Including Dante Moore, Bryce Underwood, and Gio Lopez",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaVZieklmYVBGQThNUFdwOG01Z1NpdEF0bGxORS1uZzZPN3B5YVJST0g4YVNBUDVsNUZLeDNleTMyT3IzWE5FSDhEaWxwVjZqWmhaX01FTE5yNmF3VUkxVzM0TzBGdUVtQzRBS0haNTRKNUJ4Yzh5ek1ZeU5zckVCVFlnMXRGRmlLZDZ4SHBNNWw3T1FfSXcwc25KQlZSc3lQcFBoanVzVXBiTlV3VnBWelloRUhVY09tcXU5dnRKS1VSSjZtbldDZm1UQ2ZJcmRzdHJldV8tdkV0MkxIR2k4Nw?oc=5",
+   "outlet": "Pro Football Network",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T18:07:19.000Z",
+   "first_seen_at": "2026-12-09T22:14:16.791Z",
+   "sources": [
+    {
+     "outlet": "Pro Football Network",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaVZieklmYVBGQThNUFdwOG01Z1NpdEF0bGxORS1uZzZPN3B5YVJST0g4YVNBUDVsNUZLeDNleTMyT3IzWE5FSDhEaWxwVjZqWmhaX01FTE5yNmF3VUkxVzM0TzBGdUVtQzRBS0haNTRKNUJ4Yzh5ek1ZeU5zckVCVFlnMXRGRmlLZDZ4SHBNNWw3T1FfSXcwc25KQlZSc3lQcFBoanVzVXBiTlV3VnBWelloRUhVY09tcXU5dnRKS1VSSjZtbldDZm1UQ2ZJcmRzdHJldV8tdkV0MkxIR2k4Nw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b6b0552215329977",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Purdue Volleyball Player Enters Transfer Portal Ahead of Regionals",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3AybS1zMUY5cE41ejRLeUNFbnFiSGFKZFBWVS14aGtlQVl2T2ZmM2ZHTjViSVNiUDZHMzE1ZTdmNjA5NFlEYmFvMW93WGdYRWg5RTlhT3pnU0tJeDBGeTM1SklDQy1HRmoyZmtkZFkyTkhOSEF2SDlybDVLQ181MkR6ZWhiWEdVZzlWMXJfdHY2VUpjYUkyMVhBVkd2TjlCNDNoYWhBYw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T16:45:00.000Z",
+   "first_seen_at": "2026-12-09T22:14:16.791Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3AybS1zMUY5cE41ejRLeUNFbnFiSGFKZFBWVS14aGtlQVl2T2ZmM2ZHTjViSVNiUDZHMzE1ZTdmNjA5NFlEYmFvMW93WGdYRWg5RTlhT3pnU0tJeDBGeTM1SklDQy1HRmoyZmtkZFkyTkhOSEF2SDlybDVLQ181MkR6ZWhiWEdVZzlWMXJfdHY2VUpjYUkyMVhBVkd2TjlCNDNoYWhBYw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a46a04e7dad6eb12",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Four commit predictions, two Navy All-American decisions and the 2028 class is just getting started",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU3U5T1NTQ3pVWnptT0lwQ09GYnE2SS1MQzRmeHA1VEhraHFocVJxT3FjVWdZRndhZHhtM1pGcWN1akV5UVo5U0Q0OTVUOWlHUXZtaXY4WUhwRWplaDBxazg0NmNhcTY2WmZjQ3poYmpBcmdPd1pRUjBvNHMzcFhzSHZJdHJLb3FHRlJOdDA2NlZNanJQc1FTeGpFUkZwTG02VW1ydjhmMzdLXzVpQkxLOEs5SE9GSXVLN01iZ2ZqbEhWRnFBWFU2VXN4NzdNanFGcXljRFZSYw?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T07:16:40.000Z",
+   "first_seen_at": "2026-12-09T22:14:16.791Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU3U5T1NTQ3pVWnptT0lwQ09GYnE2SS1MQzRmeHA1VEhraHFocVJxT3FjVWdZRndhZHhtM1pGcWN1akV5UVo5U0Q0OTVUOWlHUXZtaXY4WUhwRWplaDBxazg0NmNhcTY2WmZjQ3poYmpBcmdPd1pRUjBvNHMzcFhzSHZJdHJLb3FHRlJOdDA2NlZNanJQc1FTeGpFUkZwTG02VW1ydjhmMzdLXzVpQkxLOEs5SE9GSXVLN01iZ2ZqbEhWRnFBWFU2VXN4NzdNanFGcXljRFZSYw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "01253046ad66b0c4",
    "type": "entered",
    "player": "Jaime Ffrench Jr.",
@@ -290,6 +488,16 @@
      "outlet": "espn.com.au",
      "url": "https://www.espn.com.au/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWFqUk1HcHdDOUJaVWVSa3NxckJWUjhINTltWDhCazQzUk1IZFdpbHl2bEVOQnFZZThVTlRsU3lNLXhKM1hmLVNEZ0pFSk5UXzNyT3RVQVNtOW1lY2ppZGQtMGVoOFZLOVlVeXl2MVV2QlY1enVFR0VTZGtybVpwQ0thenk4OElTYlNKemNobXhYRV96ZnM2MlQwLWs4YXJuYUlxdWYxNXZVWHBFQlgxV3lHSDMwdw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVRUUjBFZ180dnl3V05XZjQ4UktzTS1qSnp2MGFiSENlNzBJXzU3N2hHNVhpUHY4dUY0TXRQaEgtMHpCQXdyTk84S1liSVpHcm4wUTA0dUhIMzVUM1hNS2pnVlUxMHNtR25oVkd3SHQ4V1FQR1NNNDhwZmVGcm1XY2Zza1dYMzROLWVzSEN3YzF6bzlHM2FnSE51YzBtUQ?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18616,195 +18824,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb3BZZ0tHRTJuR05aTkJtQllBdnNFOWRJMFR3SURXdGgxeFQxXzEydkZJTDVPbnBOWkVEdXEwdHY5bXVMUXh6anhhVlh5cUUxcjljOVl4RU00UEE1cEhPTHp5eGxCb1JwZExSMlRUYmZaQzdrcndCZDVEekQwQXEycXNNdmdYOUx6OF9XWmYyMUtpc2dxcUJWUDU5YnlXQWVtbzNhNWlYWHRWRXFSTllETDY4cTk4NmIyQlVWTFdHMHpfQ2dfRzliVWZnY0hoR1VNY0ktZGRRc2diOGNyTzB0Szd1My1PbDJJUldweUhuN2FNWl9XbWxqeEx2dE5TZw?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "52b027da7e963ab3",
-   "type": "news",
-   "player": "Women Basketball Edged",
-   "position": "CB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Women's Basketball Edged by No. 19/19 Ohio State, 54-49",
-   "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/womens-basketball-edged-by-no-1919-ohio-state-54-49-18652545",
-   "outlet": "chatsports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T13:43:16.724Z",
-   "sources": [
-    {
-     "outlet": "chatsports.com",
-     "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/womens-basketball-edged-by-no-1919-ohio-state-54-49-18652545",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "0307283700f47a87",
-   "type": "news",
-   "player": "Recruiting Notebook",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Recruiting Notebook: A Dec. 31 bowl, then the portal opens | GatorBait Media",
-   "url": "https://www.gatorbaitmedia.com/post/recruiting-notebook-a-dec-31-bowl-then-the-portal-opens",
-   "outlet": "gatorbaitmedia.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T13:43:16.724Z",
-   "sources": [
-    {
-     "outlet": "gatorbaitmedia.com",
-     "url": "https://www.gatorbaitmedia.com/post/recruiting-notebook-a-dec-31-bowl-then-the-portal-opens",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "5f70eb327a943f35",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Illinois Volleyball loses four to transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNR0lieUpVaHFWOFZyVHFzbVVuQURGenF5SG9ua1F4QjFNT0pjMXYtMzdRSnBZZjZiVkRDMzdiZkxyR3NkVG5yRWtPVTFCbmJnWDVBV0hIUFhMQUZiVjUwaGwwSW1URGotcnZ3U3k0ZG1zcVctQTFKbGVteUhOeGI3N2c5VmpLUDVnTWktc2pYMDhsTm5lLVM4VlRQQkFwc0FWZ01BeFI0TFk0QnZJZGZFMzdPQ25yR3JJbU9VbkVBcFBZS0R6LTU3bFNGS0R4cGMxVU5BNzc1UW9uWkpnRVdjWGtmaWhDZmwxelRGUmJrMjJJRFFQOUFDNUhjUlMxbklKRnYzRFBNYmp0TkcxTWRBSjVORHFzLWFKYV9vakFsVDZZelc3OFZXSmpnRzFld3dfZ2VTMHdrY1RDbXgwZ2p5U1BPc19JbVhmMnhPUldR?oc=5",
-   "outlet": "The Champaign Room",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T13:23:53.000Z",
-   "first_seen_at": "2026-12-07T13:33:16.432Z",
-   "sources": [
-    {
-     "outlet": "The Champaign Room",
-     "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNR0lieUpVaHFWOFZyVHFzbVVuQURGenF5SG9ua1F4QjFNT0pjMXYtMzdRSnBZZjZiVkRDMzdiZkxyR3NkVG5yRWtPVTFCbmJnWDVBV0hIUFhMQUZiVjUwaGwwSW1URGotcnZ3U3k0ZG1zcVctQTFKbGVteUhOeGI3N2c5VmpLUDVnTWktc2pYMDhsTm5lLVM4VlRQQkFwc0FWZ01BeFI0TFk0QnZJZGZFMzdPQ25yR3JJbU9VbkVBcFBZS0R6LTU3bFNGS0R4cGMxVU5BNzc1UW9uWkpnRVdjWGtmaWhDZmwxelRGUmJrMjJJRFFQOUFDNUhjUlMxbklKRnYzRFBNYmp0TkcxTWRBSjVORHFzLWFKYV9vakFsVDZZelc3OFZXSmpnRzFld3dfZ2VTMHdrY1RDbXgwZ2p5U1BPc19JbVhmMnhPUldR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnVoblZYWm44LU9LWU9paGhPeHhNOVNWVWp6SzJ2RFF5bktkT2plYnVTcVBBbmNUSXhSY3lrazVZald3dEYzZnFzVTkxXzd5TWNxcWhJLXlrQ3ljaFBCc2M1Vlh1em92RnpqX2lhT01aU05PdEo5Z25IdlUzVUxYOGdMSXFEdV9kazlfc0t3NFVNaDMxNWV0eUFrd0hKTFRVb2MxRkFB?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "1b5f156fc523754b",
-   "type": "news",
-   "player": null,
-   "position": "CB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "4 takeaways from Rutgers football’s latest high school recruiting class",
-   "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/4-takeaways-from-rutgers-footballs-latest-high-school-recruiting-class-18644696",
-   "outlet": "chatsports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T13:33:16.432Z",
-   "sources": [
-    {
-     "outlet": "chatsports.com",
-     "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/4-takeaways-from-rutgers-footballs-latest-high-school-recruiting-class-18644696",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "b03588604a3e09e4",
-   "type": "news",
-   "player": "Women Basketball Holds",
-   "position": "CB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Women’s Basketball Holds #19 Ohio State to 26 Percent Shooting But Turns It Over 25 Times and Loses 54-49",
-   "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/womens-basketball-holds-19-ohio-state-to-26-percent-shooting-but-turns-it-over-25-times-and-loses-54-49-18652383",
-   "outlet": "chatsports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T13:33:16.432Z",
-   "sources": [
-    {
-     "outlet": "chatsports.com",
-     "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/womens-basketball-holds-19-ohio-state-to-26-percent-shooting-but-turns-it-over-25-times-and-loses-54-49-18652383",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "9f52543f3d43f818",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Key for Illini when scouting transfer portal QBs",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYzd4U1VnUlJVMmQ2TzV6MUdKcmFJb1Z5YmU1YTBBWVRiV0FNOFFWNEFkYzM2UUVOU0ZNOHJhRXBFSlRIODJ6ZUo3ZkZfcWNIMHRCV1Z0cDQ4NER1U0IwUmNYdnZxU0JFUXBDNzlDcjdGaC1MWXViaDAwT0Y4WGkzTk1RS3VoOHFNekVaSVJGYjhHSUhDcFIwS0QyMEtPZkxYOS1YZGVnN2Y2VmF1bm9NWGlPZw?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T14:54:00.000Z",
-   "first_seen_at": "2026-12-07T13:33:16.432Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYzd4U1VnUlJVMmQ2TzV6MUdKcmFJb1Z5YmU1YTBBWVRiV0FNOFFWNEFkYzM2UUVOU0ZNOHJhRXBFSlRIODJ6ZUo3ZkZfcWNIMHRCV1Z0cDQ4NER1U0IwUmNYdnZxU0JFUXBDNzlDcjdGaC1MWXViaDAwT0Y4WGkzTk1RS3VoOHFNekVaSVJGYjhHSUhDcFIwS0QyMEtPZkxYOS1YZGVnN2Y2VmF1bm9NWGlPZw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "e5ad2bbd0a632bb3",
-   "type": "news",
-   "player": "Josh Boland",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "This transfer portal tracker will keep tabs on Michigan players who are on the way out as well as those who are set to join the program in 2027. See link below ⬇️\n\n📸 Josh Boland, Detroit Free Press",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWUVtcW9naENoMm9kNDYxcXJRaFlEcUZ0ME5RbUFQVHJVOG5pb0RmNno0MXE5cU15Q0NXYUNKSTRlS0YtWC1PR2oyRWpEYWR2bWlqdTh3Vy1jdUJtZmZ0Q1pKN2dOQV9PdTFEVzE5WVlVZW5KcGtiSElkbm9MRnRqYmJYdUd6cHpyWHJvZ0M0NE9yRDVSQWxIRHhkMlJFNTJBaXd0eW9XMkRGQW9Lb0pWOGFQV25yVUNkTUItV0dhUlpueHN5dWZ3RHU2MWlRWGtUVGZPZjdIdEhsTWpQQ0pn?oc=5",
-   "outlet": "Facebook",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T01:00:19.000Z",
-   "first_seen_at": "2026-12-07T13:23:17.017Z",
-   "sources": [
-    {
-     "outlet": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWUVtcW9naENoMm9kNDYxcXJRaFlEcUZ0ME5RbUFQVHJVOG5pb0RmNno0MXE5cU15Q0NXYUNKSTRlS0YtWC1PR2oyRWpEYWR2bWlqdTh3Vy1jdUJtZmZ0Q1pKN2dOQV9PdTFEVzE5WVlVZW5KcGtiSElkbm9MRnRqYmJYdUd6cHpyWHJvZ0M0NE9yRDVSQWxIRHhkMlJFNTJBaXd0eW9XMkRGQW9Lb0pWOGFQV25yVUNkTUItV0dhUlpueHN5dWZ3RHU2MWlRWGtUVGZPZjdIdEhsTWpQQ0pn?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "9f6cd64466a4574a",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Rutgers football offseason tracker 2026: Which players are staying, going?",
-   "url": "https://sports.yahoo.com/college-football/articles/rutgers-football-offseason-tracker-2026-111219450.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T12:43:16.536Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/rutgers-football-offseason-tracker-2026-111219450.html",
-     "source": "Perplexity Search"
     }
    ]
   }
