@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "96d913f2a392db6e",
+   "type": "entered",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Iowa State football losing star center to transfer portal",
+   "url": "https://sports.yahoo.com/college-football/articles/iowa-state-football-losing-star-214839322.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T23:14:16.542Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/iowa-state-football-losing-star-214839322.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "9fc434a6611ffbe4",
    "type": "news",
    "player": null,
@@ -18705,64 +18728,6 @@
     {
      "outlet": "A to Z Sports",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY1kzR2hpNWx5N1VvRUN4Q1E0WWt5NWtCZlMxd3JlVFg2dXFVZDRORmlFeExIS2NUT3dkUXZGeWNJc3E2UWw2UmFfY0IwUlJQancyekRTUFF3QkxucXk4WFBtN09RaGlKQ19oV3cyOWt0TjdvMjUzc285TEVkb19VZUUwa2g?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "e646928352da830d",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "MSU football defensive back to reportedly enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjJUMkh6bWlwWUUwS1pkbTNqVzR2Qk1LWWMtZDVrOXRNY0xMal9ZS0ZKaUJPMW5lanU1d2l2MDdRWWVWdGJmMGwxMndxUThTUEt2VG9ma0UtS056LTg4MEVKeENZRGxjTDdnQjYxOW5hd0ZnNWx1VWFCMS01MWNDbjZRZ1dUOVFMbUFGM0pKREVsV0hLTHVXLTRnd0dFWFZ6SzZPMk1NRQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T14:38:12.000Z",
-   "first_seen_at": "2026-12-07T15:03:17.486Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjJUMkh6bWlwWUUwS1pkbTNqVzR2Qk1LWWMtZDVrOXRNY0xMal9ZS0ZKaUJPMW5lanU1d2l2MDdRWWVWdGJmMGwxMndxUThTUEt2VG9ma0UtS056LTg4MEVKeENZRGxjTDdnQjYxOW5hd0ZnNWx1VWFCMS01MWNDbjZRZ1dUOVFMbUFGM0pKREVsV0hLTHVXLTRnd0dFWFZ6SzZPMk1NRQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Charlotte Observer",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82Tk9fS0ptdThaNm1EWDFJdWx4VkNpYUNMdkU5OHItWl9iSnVicU9RTXlvLW5JOEdJNXhYdE93dkEtTExpNWNWcF92U2czQXhJMzN0TEdhNjFjc09GWWJyX1N6Wmp2bVZHbi1vU0ZfNA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Spartans Wire",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd21xNUN3NndsSktXbFoza01DaUVMOXVwVEJKTFhFMlUyVkxCWWFIOWhPeV96dnNOdXpaLVFtRWhJNUQ1QU5KTGt6aXF2YmVYTm82ZUVSb1ZzZkh5emxPVVl0RWc2ZzZGNGg4SWhRekFsY25vSHA3Y0xrTHZDakZBYWRrVlFkb2RZZFo0aGwzaGV1VlA3bWkwLUZyOGU3V20xUGtzQWxjVnYzcm5VNXhmX093SHpIOVd5eWNjMl9OaDFsOWFQZUx2LUh4WE84OWk2VWhmMmhRQUdEY2xwcUVYMjRJLVJUX2VK?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Tri-City Herald",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4OG5BenlpR2dLTExKR252ODNNVzJyX01WQWctRWVUWk1qUWFCT3E3RldocE9HUVludXU0Z2N4elh0LU5uRm1WaklxZ0xGRnU3eVZBQmQxZXZUUDNGc0lJaDBRWGs5VVZMOXp3?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Rock Hill Herald",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1URnB0N0k2NUJ4ckY3eUlyQUpId0RMWk9SNnJHWFE4dUkyX0J5dFV1anJRcG4yRm15YU1EZ2l6eEdvV1BaVnhaYktmYm4yNWZFenItejZxbFpIRTVPSzBvY2JsMU5RcjZJ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Bellingham Herald",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kMGgxYThjSFY1MDAzTFlvdV9SR2Q3eHdZNVdyTWlVZm5tdHpWZ2hKNGw4c2M4ZXNWVFZHWFNVenRJSWN6eE51dzhvVUdLeWUyU0xxaG1SWkdmSjJYRmZhX1B5RzlLckdwVkxpclp3?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Myrtle Beach Sun News",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzVUtEb3pWaG41Vk1CNGtTQklJZWxoalRKTkdQaGdweG5PaVFNMjZ1dXhwNzlYZks0aFN4UWtpN0RybnowbURPbkNQLUZ4dXRuOGZYWFNlNV8zaWVtbnc4N1V3SGpMek1zZjJGNHkydw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Bradenton Herald",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TNTdjRGh0NnowUmJKOXhNdlBIQi1NcWs3STByQWk0RkVuZFBlX0RTRXRIU0t3MnBiSmtBYmlvbm5kMjJyMkhLU1lvSlJVT3NocU8zZHVpalJhelQzbW9ubFhpaFI?oc=5",
      "source": "Google News"
     }
    ]
