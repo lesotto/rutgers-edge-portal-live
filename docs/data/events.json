@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "7170c07ba5e48790",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2027 College Football Transfer Portal",
+   "url": "https://transferportl.com/portal?date=2026-12-06",
+   "outlet": "transferportl.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T13:13:57.744Z",
+   "sources": [
+    {
+     "outlet": "transferportl.com",
+     "url": "https://transferportl.com/portal?date=2026-12-06",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "2fef990ec30d61ab",
    "type": "entered",
    "player": null,
@@ -18768,29 +18791,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5159035.png",
     "url": "https://www.espn.com/college-football/player/_/id/5159035/keisean-henderson"
    }
-  },
-  {
-   "key": "6f45a4dc0bd2335b",
-   "type": "committed",
-   "player": "Olivier Leonard",
-   "position": "OL",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Rutgers adds to class with signing day commit of re-classified OL Olivier Leonard",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelJqNzEtTWJleEh0RmlBWk1fLTk4Z04zcFcwTm1aYTFsRmlxWENoaXdBTHlSeWVGeUg5N250alpQS2pLRkUzVUdRX2lqXzVSQ0lfb1ViN2M1TkZ1T2JuNGFZbUE0ekQtUWVBajVncmxETnVkVHhCczZFYXZzMWdzamZOSTlMYUY0OVZyaVlpZXk0RzZSd2c3SXJWckgxWVVQV3BhVjVXOHB2dENQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T19:35:00.000Z",
-   "first_seen_at": "2026-12-06T15:12:20.707Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelJqNzEtTWJleEh0RmlBWk1fLTk4Z04zcFcwTm1aYTFsRmlxWENoaXdBTHlSeWVGeUg5N250alpQS2pLRkUzVUdRX2lqXzVSQ0lfb1ViN2M1TkZ1T2JuNGFZbUE0ekQtUWVBajVncmxETnVkVHhCczZFYXZzMWdzamZOSTlMYUY0OVZyaVlpZXk0RzZSd2c3SXJWckgxWVVQV3BhVjVXOHB2dENQ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
