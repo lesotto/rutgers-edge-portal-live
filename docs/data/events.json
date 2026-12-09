@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "80de682c6be77050",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2027 transfer portal: Tracking moves for Texas, Texas Tech, A&M, SMU, other area schools",
+   "url": "https://www.dallasnews.com/sports/college-sports/article/football-transfer-portal-updates-smu-texas-tech-am-22571101.php",
+   "outlet": "dallasnews.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T04:03:25.542Z",
+   "sources": [
+    {
+     "outlet": "dallasnews.com",
+     "url": "https://www.dallasnews.com/sports/college-sports/article/football-transfer-portal-updates-smu-texas-tech-am-22571101.php",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "60e68926552b41fe",
    "type": "entered",
    "player": "Softball Catcher",
@@ -18632,29 +18655,6 @@
     {
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-losing-great-person-player-transfer-portal/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "f30a4c1dba7a7ff0",
-   "type": "entered",
-   "player": null,
-   "position": "OL",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Aaron D Martin (@AaronDMartin2) on X",
-   "url": "https://x.com/AaronDMartin2/status/2129304724104995062",
-   "outlet": "x.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T22:41:37.744Z",
-   "sources": [
-    {
-     "outlet": "x.com",
-     "url": "https://x.com/AaronDMartin2/status/2129304724104995062",
      "source": "Perplexity Search"
     }
    ]
