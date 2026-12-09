@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "60e68926552b41fe",
+   "type": "entered",
+   "player": "Softball Catcher",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nebraska Softball Catcher Enters Transfer Portal Following World Series Run",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORnh4d1otTVZwUy13NkV5SEUzb2JCQ3pQZjlMRXB1MW1LRkcwQl9qMmd3c0FTX3h3MmI3R3FFbUhSVFVtOWFXdGY0LTdJNi04OUthMEFXSl9ZVndBbUdKcVdVRmhZT29XaXFKaWFXSFNCZTBKSUtQX0NHRldya1hObzkxZlRldDI2NkQ4R2p0dzYzUmx6OWxacVRydUxGbW9IeGV0eWQydDc2aVNEX0Z1b0cyRTVYdWc?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T16:43:54.000Z",
+   "first_seen_at": "2026-12-09T03:43:25.484Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORnh4d1otTVZwUy13NkV5SEUzb2JCQ3pQZjlMRXB1MW1LRkcwQl9qMmd3c0FTX3h3MmI3R3FFbUhSVFVtOWFXdGY0LTdJNi04OUthMEFXSl9ZVndBbUdKcVdVRmhZT29XaXFKaWFXSFNCZTBKSUtQX0NHRldya1hObzkxZlRldDI2NkQ4R2p0dzYzUmx6OWxacVRydUxGbW9IeGV0eWQydDc2aVNEX0Z1b0cyRTVYdWc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "74a9d60575a0b785",
    "type": "entered",
    "player": "ECU Cayman Reynolds",
@@ -18628,29 +18651,6 @@
      "outlet": "x.com",
      "url": "https://x.com/AaronDMartin2/status/2129304724104995062",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "c2651193b6c2bcf9",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "LIVE TRACKER: Elon football’s outgoing, incoming players in 2027 transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWZGNOSGNRV0JtbVNaemZxeWYwRXB3RnUxa0I4TXBWYmloY2ZtbmlGckVxSXFxaTVEZkhjQkNlbGZLenJ1QUdOLVBJMWluYTNOZ1pxZ1pUMGQzNGEyR2FnRWxSZXFUeWdLTmlOOEpn?oc=5",
-   "outlet": "Elon News Network",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T22:04:43.000Z",
-   "first_seen_at": "2026-12-05T22:31:37.470Z",
-   "sources": [
-    {
-     "outlet": "Elon News Network",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWZGNOSGNRV0JtbVNaemZxeWYwRXB3RnUxa0I4TXBWYmloY2ZtbmlGckVxSXFxaTVEZkhjQkNlbGZLenJ1QUdOLVBJMWluYTNOZ1pxZ1pUMGQzNGEyR2FnRWxSZXFUeWdLTmlOOEpn?oc=5",
-     "source": "Google News"
     }
    ]
   }
