@@ -1,6 +1,57 @@
 {
  "events": [
   {
+   "key": "05c0770fc556395f",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "UMass to Lose Former Three-Star Recruit to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdUNzaVVxeUNUeHZkbGlwdmw3aWMxTEJ3SXFib1VlOXc0WXJQSEpabWNWMWpzb3BuLWsyRjZYc0tmX2Nxem93aGs2ZnhBbWM5U3VobmpsTFVQM0NmeWlCUHBrckVOeENZaXlQajRGVktFTWkzbWtGbFJCQ0tkZ3JBaA?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T16:54:24.000Z",
+   "first_seen_at": "2026-12-09T17:03:59.195Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdUNzaVVxeUNUeHZkbGlwdmw3aWMxTEJ3SXFib1VlOXc0WXJQSEpabWNWMWpzb3BuLWsyRjZYc0tmX2Nxem93aGs2ZnhBbWM5U3VobmpsTFVQM0NmeWlCUHBrckVOeENZaXlQajRGVktFTWkzbWtGbFJCQ0tkZ3JBaA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/ty-harding-umass-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "79c54b58455a64e4",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "LSU Losing WR to Transfer Portal Before Bowl Game",
+   "url": "https://heavy.com/sports/college-football/lsu-tigers/lsu-losing-wr-transfer-portal-before-bowl-game/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T17:03:59.195Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/lsu-tigers/lsu-losing-wr-transfer-portal-before-bowl-game/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "9f4cdf5d359e1d1d",
    "type": "entered",
    "player": "Malaki Soliai-Tui",
@@ -18710,57 +18761,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5227946.png",
     "url": "https://www.espn.com/college-football/player/_/id/5227946/mikey-munn"
    }
-  },
-  {
-   "key": "69f45d193c2d8b4a",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Southern Star Trey Holly Enters Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3lZbVlzVl9CTkhDMXB0enZvelNSbnpUUTdla0VPVHhfQmpvaXhHSDF3cGFRRXJMSHdFLXNxUnRGaTV5aDJnWFc1ZDNKZFJreXZaZGNZT1lFS1l5YjhlSXVnYVJhV1kxR3RTLU1zeVRrNnZCdGpldnNuWVc3UzdPcGRVdWxJeGNXdGZqMWwtWUh0VTJO?oc=5",
-   "outlet": "Wisevoter",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T04:12:00.000Z",
-   "first_seen_at": "2026-12-06T18:42:20.824Z",
-   "sources": [
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3lZbVlzVl9CTkhDMXB0enZvelNSbnpUUTdla0VPVHhfQmpvaXhHSDF3cGFRRXJMSHdFLXNxUnRGaTV5aDJnWFc1ZDNKZFJreXZaZGNZT1lFS1l5YjhlSXVnYVJhV1kxR3RTLU1zeVRrNnZCdGpldnNuWVc3UzdPcGRVdWxJeGNXdGZqMWwtWUh0VTJO?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a8151179ba680e81",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "4 Arizona State freshman football players say they're staying",
-   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93115334007?channel=sde526",
-   "outlet": "rmb.reuters.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T00:00:00.000Z",
-   "first_seen_at": "2026-12-06T18:42:20.824Z",
-   "sources": [
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93115334007?channel=sde526",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "azcentral.com",
-     "url": "https://www.azcentral.com/story/sports/college/asu/2026/12/06/jake-fette-leads-key-freshman-players-returning/93115334007/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
