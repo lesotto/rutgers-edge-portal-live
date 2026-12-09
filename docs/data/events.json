@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "8440fdd66c09f0ab",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "FAQ: What to know as Arkansas enters important portal stretch",
+   "url": "https://247sports.com/college/arkansas/article/arkansas-razorbacks-football-recruiting-faq-transfer-portal-stretch-294144742/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T07:23:37.307Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/arkansas/article/arkansas-razorbacks-football-recruiting-faq-transfer-portal-stretch-294144742/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "285329fbe4575598",
    "type": "entered",
    "player": "Floyd Boucard Jumped",
@@ -18638,34 +18661,6 @@
      "outlet": "muckrack.com",
      "url": "https://muckrack.com/podcast/rutgers-rant-podcast/episodes/6786669-rutgers-blows-2nd-half-lead-to-michigan-st/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "6f31220d3671854e",
-   "type": "entered",
-   "player": null,
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Ohio State's first entry into the Transfer Portal is not a surprise",
-   "url": "https://scarletandgame.com/ohio-state-s-first-entry-into-the-transfer-portal-is-not-a-surprise",
-   "outlet": "scarletandgame.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T00:00:00.000Z",
-   "first_seen_at": "2026-12-06T00:31:37.639Z",
-   "sources": [
-    {
-     "outlet": "scarletandgame.com",
-     "url": "https://scarletandgame.com/ohio-state-s-first-entry-into-the-transfer-portal-is-not-a-surprise",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Scarlet and Game",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGFyUXQxeDhZWkdCcjhGUGp0VzR6OE5VbUk4dm4wTXdQelFKZWsydzg3czZJWFBRTGxNUnozdnN0dEtwUHV1RG1QN2RNS1h1QS0xVDB2R3ZWMERqTmk1ZXdIeTJEN1M1akdvdEFQLVF3VEx1U0xPVVQtWVRXUHBtd1MtMy0yQU5DdXdvVFNkNllKc2FBZVJGQi1n?oc=5",
-     "source": "Google News"
     }
    ]
   }
