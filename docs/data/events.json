@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "ab73f81088531faf",
+   "type": "entered",
+   "player": null,
+   "position": "CB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Former FSU cornerback target to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNEtXYmJCSjI5NXhoMkF4QTV5dWhIRTZveGhPdEFRbS1xU1RDQkFVZUxpUFBLTG1ENHVoNWlUQzJfN2Fna2ZLNGl2aEFHT3Zrd1RkaUJrNTRiSmdFX0NITmJCejM5WDZqampIeVdielRZaE5tV3FfU1kxZy1mbUZHZ3dlcGRZVkd1bEU4dGYtUDM5akdVZDEwQUhkSG40b3Y0VXZPTEZ6Mi1zdWdNMjI0am9ZQzR6YjI4d2ZDaFZUcWVUb1Q3NDNJalQ5V2hHQQ?oc=5",
+   "outlet": "FSU Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T14:38:00.000Z",
+   "first_seen_at": "2026-12-09T14:53:57.995Z",
+   "sources": [
+    {
+     "outlet": "FSU Wire",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNEtXYmJCSjI5NXhoMkF4QTV5dWhIRTZveGhPdEFRbS1xU1RDQkFVZUxpUFBLTG1ENHVoNWlUQzJfN2Fna2ZLNGl2aEFHT3Zrd1RkaUJrNTRiSmdFX0NITmJCejM5WDZqampIeVdielRZaE5tV3FfU1kxZy1mbUZHZ3dlcGRZVkd1bEU4dGYtUDM5akdVZDEwQUhkSG40b3Y0VXZPTEZ6Mi1zdWdNMjI0am9ZQzR6YjI4d2ZDaFZUcWVUb1Q3NDNJalQ5V2hHQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "97aab8f94c0b68af",
    "type": "news",
    "player": null,
@@ -3046,7 +3069,7 @@
    "player": "Grant Washington",
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Minnesota RB Grant Washington set to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVm9XblQtUTlMWi01d19lOUZCWGppdmhnbU5aektXcHBZUHhGSGJzMnRQT0xwMHNXbzNFWEs5R3RmOXlMcmJXUTNNVC1OVWQwWGUyNkpPTTcwbFdrd1FNLUZ0Y1V1VDZQdXVVRl9rNEhFYzFIbDlnRHNFNmlqNzJlTnFaT09Ndw?oc=5",
    "outlet": "On3",
@@ -3059,6 +3082,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVm9XblQtUTlMWi01d19lOUZCWGppdmhnbU5aektXcHBZUHhGSGJzMnRQT0xwMHNXbzNFWEs5R3RmOXlMcmJXUTNNVC1OVWQwWGUyNkpPTTcwbFdrd1FNLUZ0Y1V1VDZQdXVVRl9rNEhFYzFIbDlnRHNFNmlqNzJlTnFaT09Ndw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSkVpdVRqQlhQT3NfOW5WOVpCRzlOSmprWUtfb0NBaEdUOUpXdFJLelBwTVBqdzhTTDBfWml4NzBiUTVkcmtZd1lCR1lNdlcyVTlGaVJtNlYyU0R4NDRVQ3hrdEROSmZFLXlWc253M09ieElLQzdKeXg4WklKOVNGSW01bHFfWEt3OGpqTHNlUFdNa0YyZ2pZQ3g1MDBqaE1kYmtvYktEM3lKM1NJYWxxNFdxbUEyRG5KazlfNTF3YzE?oc=5",
      "source": "Google News"
     }
    ],
@@ -18771,29 +18799,6 @@
     {
      "outlet": "Demokratis.co.id",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oZll5ZnlBSjNEVFZOZjZ5NTh2b0NjdUZNTEV1eG9LbnF5ZEpURlp0MFFEa0RGWUF0VGo3cXFKZ29GVy1wanNlamRSMDRkZzk3eW9aYXkxQkZmVWN0TEZRcVJxVXlIdEEyenVR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bbfeb8afbc4c36e4",
-   "type": "news",
-   "player": "Nainoa Lopes Becomes",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Nainoa Lopes Becomes First Cal Football Transfer Portal Declaration",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORl9VT1h6QzBVYWxLdHlqZFREZzQ2ZFRNeXgxR0k2dUo1T1NnVlpndnpCWmVBRG5VS2lNUGQ5c215TnpWVmdFNmVOaVBOU0FjS1JPcXpRb21RTlNVWDRwRzBJLXN1NnhlY3hicWtlQWFIU2NJc1pSS3ZTcDdHb3hfM25NOUloOENLUUt0dnVCWVlCOHFQYi16a0xsVlQ4WGhKYnRDdlp5WVljNEl6NHplSDA5OU1FMWVXbGc?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T16:00:25.000Z",
-   "first_seen_at": "2026-12-06T16:02:20.493Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORl9VT1h6QzBVYWxLdHlqZFREZzQ2ZFRNeXgxR0k2dUo1T1NnVlpndnpCWmVBRG5VS2lNUGQ5c215TnpWVmdFNmVOaVBOU0FjS1JPcXpRb21RTlNVWDRwRzBJLXN1NnhlY3hicWtlQWFIU2NJc1pSS3ZTcDdHb3hfM25NOUloOENLUUt0dnVCWVlCOHFQYi16a0xsVlQ4WGhKYnRDdlp5WVljNEl6NHplSDA5OU1FMWVXbGc?oc=5",
      "source": "Google News"
     }
    ]
