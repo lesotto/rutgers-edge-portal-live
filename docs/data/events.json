@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "a4a801f77d263416",
+   "type": "entered",
+   "player": "Kendrick Bell",
+   "position": "WR",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Michigan WR Kendrick Bell reportedly intends to enter the NCAA transfer portal, another hit to the Wolverines' receiver room.",
+   "url": "https://bsky.app/profile/grimaldi.tv/post/3n4bg4ju7lg23",
+   "outlet": "@grimaldi.tv",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T22:31:21.293570+00:00",
+   "first_seen_at": "2026-12-09T22:34:16.203Z",
+   "sources": [
+    {
+     "outlet": "@grimaldi.tv",
+     "url": "https://bsky.app/profile/grimaldi.tv/post/3n4bg4ju7lg23",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5108220",
+    "name": "Kendrick Bell",
+    "team": "Michigan Wolverines",
+    "team_short": "Michigan",
+    "abbr": "MICH",
+    "color": "#00274c",
+    "alt": "#ffcb05",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "pos": "WR",
+    "jersey": "0",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5108220.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5108220/kendrick-bell"
+   }
+  },
+  {
    "key": "02009efb2a7a5598",
    "type": "news",
    "player": null,
@@ -111,6 +148,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFgxaGhwdnliV0ZSR0hMdFN2aVI5b2FyQkdjYWowdktLM2dHZmFvQUlkamxpRVRGMXRYcktfMjBWWTZMMkozTHRCc0RkWnZNb2sxZWFPTGdRNFBuZlJWRkNtODJqZXpqWVB4bGNhWTEtRjJVYUFyTzlmU0lrMzZGZXZlYkdyZHdBeGxXaTRTTjZzMVVieVN1S0xnU0w?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0lOM2VSb2ZqNVVFWENQR2kzaDk5NG9iaV9hM3c2cGdoR1hJTEdQNkZIY0s3QV9BUERTbVpCank5ZWcyekxlRjF6NHhOcjh6d0htN3VKMnZud1VfRVYzQ1A4eE50ZmRfaDljb2ZxR0g5UDh4dTluTDlkSEhOTzRvSHk4T01BTzAwYUVLaU41OTVVYm9Yb2FiNjFnM1YybUZCSHp4OURB?oc=5",
      "source": "Google News"
     }
    ]
@@ -567,6 +609,16 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVRUUjBFZ180dnl3V05XZjQ4UktzTS1qSnp2MGFiSENlNzBJXzU3N2hHNVhpUHY4dUY0TXRQaEgtMHpCQXdyTk84S1liSVpHcm4wUTA0dUhIMzVUM1hNS2pnVlUxMHNtR25oVkd3SHQ4V1FQR1NNNDhwZmVGcm1XY2Zza1dYMzROLWVzSEN3YzF6bzlHM2FnSE51YzBtUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "espn.ph",
+     "url": "https://www.espn.ph/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "africa.espn.com",
+     "url": "https://africa.espn.com/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -2203,6 +2255,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWldwYjdSVUo0WnJCa0hPOFFrS1FPUkhqTS0zY2N6cjV2SHpBdHVoanQwVTJuSnhmN1RNV1Q2dm93QVUwbldlRWJiQ1FxQU1yZE9xNjZHRjNjNEctSFgzbFhreXBjdVJaNWZLM1NzVkRMcWZMbnlpM3pqZ3gxQ3ZiNTlidGRBNHZIUExTRjB4cDFUbEtHU3BHVWk2VmFJMEhoUVIxeUw1VXZRVDBPNExBTUpYVWpiR3VPbTUzOW96YjZHNHJDd1RUNU43ZFhpSkpncU5rZQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVU4Ui1OWWpaeUtlY3c5U09VZFJCUVhQclpYV2t6eHRLZy1tRm9PbXdiS1B2RU1EenlzMzVPNlY5am0zMlJSNlZXX2dWcE1zM3hBQzg1OUtidE1PZS1NOTA2b3pRbGg2ME1fVVNrNnRGMm5Lby1OVFVfZzJKYVNZUXhGWlZtLVVFcDdpdTJYQ1d1Q0R6WG1LT1VoY2Z1ZGhodXc?oc=5",
      "source": "Google News"
     }
    ]
@@ -7223,6 +7280,11 @@
      "outlet": "kansas.com",
      "url": "https://www.kansas.com/sports/article318462633.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "The Columbus Dispatch",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1R2NTF3VXJtTWZGWnczZkhIb0dTV0FGQjVfcFlqMGJDOTBhMnVDVmREdVVDYTZoNkl2eXdHNnNKY1BSdm91WW1qQ25uUmxfblhMU0NwRXVSdi1OTmk5NHRXMWpwV0dqRmxZNGo0MnkzcW5ONmtiMk1PTFA1U1ZIVWdqV2hCdWRyWHBmRDkyVzVWN05mVEdVRFNhMThFOEh5bUpZTWJpZDRnaUphU3FEXzh5UVhNZXZKTkVlVlVsU1BLMTZ0dWc?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18684,153 +18746,6 @@
      "source": "Bluesky"
     }
    ]
-  },
-  {
-   "key": "10d12b683c8289be",
-   "type": "entered",
-   "player": "Jo’Ziah Edmond",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Michigan Football CB Jo’Ziah Edmond entering the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3JZTlhFTnZ5UjFQQXNIMVlBdnFJdV9QLUszLWFXMmMtdmVzRzdpQ0ttNDBkLWV4N2dudzltQUYzUXRjcjRiVVBSRTRHOGtSRUlSbjRkM3pEdE1xUTI2X0hXVkppemNYRFBxdXhvRkVUR2phOUFHQzdXcVg4MVR4eEtsaGZheHBPRmpZR3dqZ0JoVV9Zd01CSG94LV95SGdDZW5fWUpUNEhjQVo5b1ZYOUtHYw?oc=5",
-   "outlet": "Maize n Brew",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T14:24:18.000Z",
-   "first_seen_at": "2026-12-07T14:33:17.306Z",
-   "sources": [
-    {
-     "outlet": "Maize n Brew",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3JZTlhFTnZ5UjFQQXNIMVlBdnFJdV9QLUszLWFXMmMtdmVzRzdpQ0ttNDBkLWV4N2dudzltQUYzUXRjcjRiVVBSRTRHOGtSRUlSbjRkM3pEdE1xUTI2X0hXVkppemNYRFBxdXhvRkVUR2phOUFHQzdXcVg4MVR4eEtsaGZheHBPRmpZR3dqZ0JoVV9Zd01CSG94LV95SGdDZW5fWUpUNEhjQVo5b1ZYOUtHYw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "@grimaldi.tv",
-     "url": "https://bsky.app/profile/grimaldi.tv/post/3n43klkkdia2v",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "wolverineswire.usatoday.com",
-     "url": "https://wolverineswire.usatoday.com/story/sports/college/wolverines/football/2026/12/07/michigan-football-transfer-portal-cornerback-joziah-edmond-to-leave/93127381007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVNLa2dsaWRBUWhtS1BSS3A0cVE1a0VNNnhaR1pCd21PV0ZuM0RPRnFOUC1sNTNvOUhXLVZ2TTBsTzlqYm1Nb29ua2hTdWRLck5BQ2wyNF9LeV83SWFyT05XRHdKU3hMZkczOXhIOVhhUzQ3cnN6bTlJc2hCS3dzZGhxaGhJMWN1S3V6RHF4ZGVKRWNMTkMyUnpR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXZ1ZEEtdzd0X1duZnAwOTk0OVJ5a01wYmQ4S2YxbV85Yjlkcy0ybGpfRGhEVEFzWmgtaG9ZbWowSm9RZkEzYkUzbEhIMGo5UjFQZXpJS1YxX21NSUNvSkFrUUszT1JoOGsxODVpbzlMTldnVUlmTFdiNW5naEF3bWJaX1F6TFBfTUdoWXZ4SXRlMnpJSW5aTEZmUjlfdmE2Qmc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-defensive-back-joziah-edmond-to-enter-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU3dOczI0Y1o4bk5IcDdodUFoLXBfYTFnaVJ6QjZBYkM4SW9sbjhRUDFQNm1GMHpuYWo1LXVCeGZJUWp5cEwxb0FhM3BSRFlLTGI5T3FnQU9ObnR2MVpfdlBLU3lkaHkxWUh5SWw2YjVxakdqTTdWVVQzS1M0WC1tR2VlY28wOGl5d2NIdTdxZDFjMkpiVXVGZnNWUXRMT1VGeE4xZVFTVF9ad0M1UWlDeml6Q18?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Hilton Head Island Packet",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5RU9od2UwSDh5U050ZE1waXBvLTAwS3pDcnJoNTBudnZWRkZXLW5qRW9JR1ByX2JRR2pRT0hyaWRXdW5CalFNemN6ZlY4RzBqQW10LXdVaEI3T0UwUmFYLU96R0lfT1ha?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETMI93127381007?channel=vqx101",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/michigan-football-cb-joziah-edmond-143455892.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "San Luis Obispo Tribune",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81NVluUG90d2hFX1MyMlo2d0xGSHZpNWliMVpMbHJHV2ljdlJUd1NFeVhJWkhyNWxPblNqY1RfNEFZc0dkMVJXWjNKZ1JUVnpQWm1MZmpkMUgwcU5pZmlDWHZqWkZDS3BBemc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Sacramento Bee",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GbzNKcndLMG9aYnBDVFQyeHFfUnJkaGFRd3UzQXVDcXY4WFNrZjZGb0xZZkZpdFNYOWVXUEkwXzVZckdWaU8xY3loUU15QjF3YWhMUXlVdG5vOGs4LWUwZg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Lexington Herald Leader",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IMlloZkNpYlloaFcxMnd2VEZsZDg1MDN1NlZfZlhGOGNpeFdWR05HVXEyUFJxZFp2V0QtVDlwa0tUV2ROTWJJeWc0M3J4SGxtWUVwcU1raUdfeVlOYVo1V0NKVQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "MSN",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTTk3SGlJMXhtVVJsOFBzbVRTOGlOQjdNalJnTWlsbTEyaFFyY0p0YjlNSWhMamloclo0cUM2MVo3dmd5ZXJlTjIzWENoN19DVnhhSlktenltUzlwMUY5WUQxRHljeHVQejdvSGF0YzA3RTloZE80Y21QQk9zSm1YRVd0WDNSbEVrUjFnRW1DTmpHX20yQXpRNmZXa1dJT0FQTDJyMEFEUFJReGMtdzVJWWh3eFVXWkZCRW1BbmFJa25MQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/michigan-football-cb-jo-ziah-142418000.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Modesto Bee",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTYnlpVXlZcEdwd2F2c1RmamtzcW8xdlNHeW5PbjFxaUtvSnNEaGpiVnZycnM2OXA5blNPOGNOQVFSdWNyeHhYMFlGQmh4UmlsQnhoMnFwYjNQdzlpcUVWVQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV19aOU4zQmktYzgzZXdreUVMUTdvMmFaOThIZXF2OTdjemxsRktkSmdaZ3JQeDJiTlhMZjFaQWtOanZ2bnNtcHVaQmRROUx2Vk1KY0ZJRjZWc016aXRtc3ZtUHJKRDdJeFZpdm1zZVgzbFY1R3l6SEpQRW9YUUtyM05DRUc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Tri-City Herald",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UTERYNFU2ZnhqaE43ME03Z25RU25IUzY2ZEozWkd6ZUhYVDFlX3U3RGh6bmpTenk1MTAwWTRaa0ZGZWV2b1dRR25TNWR5VlRtUkFId3lkd2tEY3V2Vnl0cG1uUENoZ09WR1lv?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "The Olympian",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FSkF5SHo4X1N3dnFwS3BfNV9aaTc3YVlmazdtZFZzV1k3SWZiWHFoUTNoSVgxbmdDQ2ZrbXVEYTZFY2YyQm43WnJEa0FvOGZiWXdXdEdkSkZ1Q3I0NV9ZLUt0ZVJ6dU0?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Merced Sun-Star",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oTlVGN3dDbE11N0Q0RXA1Mm1wbklVTGxxVFdJdnJKWWpyOWVqZloxVWhNSzI2eVZLX1RMdVd6bWZ3V1JxY0VLQU9QVnBkLVRIdTZWdGpvSGRqVVA3YzBWcGV6YlVhSHhYR1E?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Charlotte Observer",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Nbmp0MnZsVTg2VnlXNG1NTWdoUnNLckg3bE4tZmxLcUNpN0FiUEpIZ001VllLTGlYTWJpS2QtaTVDNHB2YTVVOTA4RENmR1d0cl9IVHczS3lhYnN5cDh6VVZzY1BYWDZoWGRITGl5SQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Kansas City Star",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qeFNUdTh2dzRsNlZhTTFxcUZQMlJhTlZkblpqdTZSRTRIZjNyX05YVUNRZlhlQ3pWSldiSG1SNldBTW9aQ29xdzY5NTNfek5qdVVWWU1DRDhRV0VhTUhJejJNVVlyUQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Wolverines Wire",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOVItVG1mV0U2TS1vYnhzdXY1blZxT3ZJTnVpOGIwc2I2THVzUTZKWDYzWklUdnlQdE1TMExiSlJJLXNLVjMzM1Vab21keEpfQi16TGFXekExNGk3dzZFMUtscWJUNDl5SmdCR2JfSXkwaEZyUzVQUTFZNU5LeGlBUHlQbkpZUDBGVEl5d1hlRjFyLUt3dlcwMDl2UEgwTmZWaDF4M1VUTWtKOE85NUxtWW55bHZsRnNsOE4zeFExTk9EVkl5M3IwRTduS1VaTmFZZ0VGb291SXhCcjg3ZWVzTW5MaTdJWnBuZkdDcGM4NWRuaWFGYUdIbzVKVEU?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5084045",
-    "name": "Jo'Ziah Edmond",
-    "team": "Michigan Wolverines",
-    "team_short": "Michigan",
-    "abbr": "MICH",
-    "color": "#00274c",
-    "alt": "#ffcb05",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
-    "pos": "CB",
-    "jersey": "16",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5084045.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5084045/joziah-edmond"
-   }
   }
  ]
 }
