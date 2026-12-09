@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "edf3b341c1fadba3",
+   "type": "entered",
+   "player": null,
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Auburn safety to enter the transfer portal after one season on the Plains",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeGQyb1JJb0hSRUFCdlJPdEVRaktIWFRndHF5NFZCeG1BbmdtQ1VzYmQ2ZzQ3Qm1ycEROR2RkS1Znb2hER2NPNjhjU0d3RHllR2pfYXd4ZU0ycDNSVW8tMHhSUU51TGFpMUZhb0hjQ0hWbjJ5SmxQYjhCb3duTmxjODZCaWxpZXZKOXhXYjF5QUlpcm9lczF5dVhkQmVRUml6YWdsNG1UMFdaUkd5d2NWTnF0dnhCREk1NkV6ME1WWnp6SE42OFJScWhHS3pvVVhDTHJDbUtGcWVVSDg?oc=5",
+   "outlet": "Auburn Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T18:47:00.000Z",
+   "first_seen_at": "2026-12-09T19:04:16.863Z",
+   "sources": [
+    {
+     "outlet": "Auburn Wire",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeGQyb1JJb0hSRUFCdlJPdEVRaktIWFRndHF5NFZCeG1BbmdtQ1VzYmQ2ZzQ3Qm1ycEROR2RkS1Znb2hER2NPNjhjU0d3RHllR2pfYXd4ZU0ycDNSVW8tMHhSUU51TGFpMUZhb0hjQ0hWbjJ5SmxQYjhCb3duTmxjODZCaWxpZXZKOXhXYjF5QUlpcm9lczF5dVhkQmVRUml6YWdsNG1UMFdaUkd5d2NWTnF0dnhCREk1NkV6ME1WWnp6SE42OFJScWhHS3pvVVhDTHJDbUtGcWVVSDg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d0638c30688a790f",
+   "type": "news",
+   "player": "NJ Health Benefits",
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "State of NJ Health Benefits Program 2026 Special Enrollment",
+   "url": "https://discover-uhr.rutgers.edu/docs/open-house-webinar-schedule-april-26.pdf",
+   "outlet": "discover-uhr.rutgers.edu",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T19:04:16.863Z",
+   "sources": [
+    {
+     "outlet": "discover-uhr.rutgers.edu",
+     "url": "https://discover-uhr.rutgers.edu/docs/open-house-webinar-schedule-april-26.pdf",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "964444de65298139",
    "type": "entered",
    "player": "Caden Jensen",
@@ -807,6 +853,11 @@
      "outlet": "The Advocate",
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQTFQMnR2YlJCQmVLTE0yVXY4Z1NVaGZqcDJLbVZIdDFwTUNDVGR4MTQ1Sjhsakd1bVpHUE9MR0ZaYktEangzNG5SV1V4OURWRXh3TzctOUo1Sk1yX2d1a0hzUXA4Ri1hSTJRbkk1bVl3ektfMktBTmotSE1Uc0poQU00UlQwcE1uSWVhc3NoZXRMa012MVNZUEZ6WG5UaUVhQ0o2OFpydHN4VXY5VVpPenpGeDluaVpUY2lzQS1XY28zLWpNR2Jkenh0dXZBcWdLSHZ0bHE2ampDNlRoanhYZWQtOXhDd3FOZXdtZUdjYTdWZw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "The Advocate",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY1pvYWFWVnlHOFZaMDlLOUxjRmFmNFFOeUpDWXZtYVhkWlN1anVIdGdzTi1YLThLdU05MjdLLUlVX3lyNG11b3M0eUxZN01QWm54ZmliLUhxWm9pT09QWGJ2VlhpWHNENUVZVmlTdnh3cWFfVHpLdmZubWxTODdFWnVrcmo4M0ZBc0sxLTU3SjVkdDg5cFdXRnRNUE9NQmFEdDkzZE1QT1J5OUt5aC00akJwVmJZcFdPcF9UelN4cExZMk1IQW02Xzhxdk9IYV9VM0ZEbk5HQ3dmV1FmdFA2aEpLelhuNnpnYXZDRmdJSEFyc3piMlRR?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -931,6 +982,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVlY3NExuTGtMNnlNYU9CTzJELXZmQThYSkxFYjZ3cXZnZGl3bVFsa3IyVUpUa1NIRlBpU0w0ZXVjLTRPeXpuUjU5VGV5a3E4MFB4Um02LWZmZ3EzRmtPMUd3LXR0UlB2SVZtZl9OUnA2b0Z4M1dYcHBXUnVDUHdzX1hoTUswR2MxbWdMaTRvSEp1d0V3RklaUno2WEp2TU1lcEUyYg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDJfNFNkZEt6aTZFbjltUDNCZXcyckdTMFVIajJISzV4NVJ2Y3pHR1VXYWU4UVZHT0JRSTAtWENtQy1GeGZDS2czcmM3V1ZQT2F1azduRkh0cVJTdEVlb2lpZEFwc2ZQMWIza0ZQb2JSd2tJdC1yR1VhOVRiZThnTnBJSjlzVzdQSFJDSy11Tl8wdWZvbkZHYXoxamZDMnUyNzdvUg?oc=5",
      "source": "Google News"
     }
    ],
@@ -1159,6 +1215,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/lsu/article/lsu-tigers-football-wide-receiver-jayce-brown-enters-transfer-portal-lane-kiffin-dominoes-294157159/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "LouisianaSports.Net",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3luMHVXRWU4Zm9FV0YzeUJDUGcxaFhEaXI3Qk1JSDJHNk5uZkNnc1YxYV9rbkd1dGZvTEF4RTYyZjlDaGFDdVZRcktoZ2xvdWZ6ODhHY1o3emMwNmQ5N3lMUnA2bW1JRnNHMXZxMUNCc2t4c24za2t6S2d3VDFhT0N1RUdNV29fc1I1eGN6UGVLYm5Xa0VnMGozbw?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18566,57 +18627,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141471.png",
     "url": "https://www.espn.com/college-football/player/_/id/5141471/hardley-gilmore-iv"
    }
-  },
-  {
-   "key": "7458c24cb3969c58",
-   "type": "committed",
-   "player": null,
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Ben Murawski Accepts Invite to the Senior Bowl",
-   "url": "https://roundtable.io/sports/ncaa/michigan-state/football/ben-murawski-accepts-invite-to-the-senior-bowl",
-   "outlet": "roundtable.io",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T01:12:47.747Z",
-   "sources": [
-    {
-     "outlet": "roundtable.io",
-     "url": "https://roundtable.io/sports/ncaa/michigan-state/football/ben-murawski-accepts-invite-to-the-senior-bowl",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/ben-murawski-accepts-invite-senior-005256628.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "3cfc0941bf224ac4",
-   "type": "news",
-   "player": "West Virginia Mountaineers",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "West Virginia Mountaineers football 2026-2027 transfer portal tracker",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1psMTBhWWR4anVVRFUzdmxSaXhkS01BY3NrT0t4enZvdlNLUlZ5eVhrZVF4S1lYOHVHbmR6dzZ0LU9tMXlNMmxfaW1OVWlfNFhmY0dpM1hfMU1GTzR1QldNS3FjamU0R0M3R3JsaXdJSzdZc2FHNVhOSklNcFVXajBydFZTWlY4RWc4em9NYVRBQQ?oc=5",
-   "outlet": "Hail WV",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:14:00.000Z",
-   "first_seen_at": "2026-12-07T01:02:48.163Z",
-   "sources": [
-    {
-     "outlet": "Hail WV",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1psMTBhWWR4anVVRFUzdmxSaXhkS01BY3NrT0t4enZvdlNLUlZ5eVhrZVF4S1lYOHVHbmR6dzZ0LU9tMXlNMmxfaW1OVWlfNFhmY0dpM1hfMU1GTzR1QldNS3FjamU0R0M3R3JsaXdJSzdZc2FHNVhOSklNcFVXajBydFZTWlY4RWc4em9NYVRBQQ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
