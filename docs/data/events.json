@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "835cf34072d808e7",
+   "type": "rumor",
+   "player": "Fit Oregon",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Three Transfer Portal Targets Who Could Fit Oregon Ducks",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRVBReEpTdkQ2WUZ1akpTUERPYVRaS0ZtZnZ4VU9WSUJyc2hvYjZucFJPMlFpMkNuN3oxTm4tNkZZa1puVE40S2Zoa3Y4Nlo1WHJ4NXJiaDQwS2o0eEFlT3lVcHZGS205NE54cWl6M2c0VFlFQnliMnV0RWYxSzdyTFU5R3pJWnNjX3lGSGkxZ1V4SllMMDg3c1ZqbjMyTDUz?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T17:00:19.000Z",
+   "first_seen_at": "2026-12-09T19:14:18.003Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRVBReEpTdkQ2WUZ1akpTUERPYVRaS0ZtZnZ4VU9WSUJyc2hvYjZucFJPMlFpMkNuN3oxTm4tNkZZa1puVE40S2Zoa3Y4Nlo1WHJ4NXJiaDQwS2o0eEFlT3lVcHZGS205NE54cWl6M2c0VFlFQnliMnV0RWYxSzdyTFU5R3pJWnNjX3lGSGkxZ1V4SllMMDg3c1ZqbjMyTDUz?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "9785c10bdbc80010",
+   "type": "news",
+   "player": "CJ Carr",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Notre Dame’s quarterback decision: Should Marcus Freeman pursue a transfer portal option if CJ Carr declares for the NFL Draft?",
+   "url": "https://atozsports.com/college-football/notre-dame-football-quarterback-decision-should-marcus-freeman-pursue-transfer-portal-option-cj-carr-declares-2027-nfl-draft/",
+   "outlet": "atozsports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T19:14:18.003Z",
+   "sources": [
+    {
+     "outlet": "atozsports.com",
+     "url": "https://atozsports.com/college-football/notre-dame-football-quarterback-decision-should-marcus-freeman-pursue-transfer-portal-option-cj-carr-declares-2027-nfl-draft/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5079369",
+    "name": "CJ Carr",
+    "team": "Notre Dame Fighting Irish",
+    "team_short": "Notre Dame",
+    "abbr": "ND",
+    "color": "#062340",
+    "alt": "#c99700",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+    "pos": "QB",
+    "jersey": "13",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079369.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5079369/cj-carr"
+   }
+  },
+  {
    "key": "edf3b341c1fadba3",
    "type": "entered",
    "player": null,
@@ -178,6 +238,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNEFkM0t6M19wc21TT09YczFXOHg5QkNpc2duUjNBTHdNODMxMGU3cWI1bG9oWXQ3akp1NUVfdGRtWm9xSWFfbU9SLTB2Ym9QYjB2S0kwNnljVUZPQ29iaEFUNnk2Y0drUXlua3A0WTBOZm9mZEhlT2ZWbUlzWE1tbFppd2hjYWt1V25DNHlB?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "duckswire.usatoday.com",
+     "url": "https://duckswire.usatoday.com/story/sports/college/ducks/football/2026/12/09/oregon-football-aj-pugliano-intends-to-enter-transfer-portal/93161766007/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -551,7 +616,7 @@
    "player": "Audi Crooks",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Women's college basketball transfer grades: Audi Crooks underwhelms early, Kate Koval shines",
    "url": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-transfer-grades-audi-crooks-kate-koval-kaylene-smikle/",
    "outlet": "cbssports.com",
@@ -564,6 +629,11 @@
     {
      "outlet": "cbssports.com",
      "url": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-transfer-grades-audi-crooks-kate-koval-kaylene-smikle/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sportsfly.cbsistatic.com",
+     "url": "https://sportsfly.cbsistatic.com/womens-college-basketball/news/womens-college-basketball-transfer-grades-audi-crooks-kate-koval-kaylene-smikle/",
      "source": "Perplexity Search"
     }
    ]
@@ -18547,85 +18617,6 @@
     "jersey": "31",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5081058.png",
     "url": "https://www.espn.com/college-football/player/_/id/5081058/marcus-washington-jr"
-   }
-  },
-  {
-   "key": "932bc5ae0a5fa3a8",
-   "type": "entered",
-   "player": "Hardley Gilmore IV",
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Kentucky Receiver Hardley Gilmore IV Enters Portal",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWXhJSC1rVDdSTVpiUjhEcm1LUDZjb0F1eWRleUZOZmxFbi1WNDJMY3BvMGtmSkpuSnVuV3JuUEJvSnpjMm84TXh0eTExNzUybFVrT1JRbVc5X21qWlFIcVZjZE11ZW9la0JVV3BPdDc4di1qcDJqaGMxOXdfUUh1aFJ3?oc=5",
-   "outlet": "Wisevoter",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T01:14:00.000Z",
-   "first_seen_at": "2026-12-07T01:22:47.378Z",
-   "sources": [
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWXhJSC1rVDdSTVpiUjhEcm1LUDZjb0F1eWRleUZOZmxFbi1WNDJMY3BvMGtmSkpuSnVuV3JuUEJvSnpjMm84TXh0eTExNzUybFVrT1JRbVc5X21qWlFIcVZjZE11ZW9la0JVV3BPdDc4di1qcDJqaGMxOXdfUUh1aFJ3?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141471",
-    "name": "Hardley Gilmore IV",
-    "team": "American International Yellow Jackets",
-    "team_short": "American Int'l",
-    "abbr": "AIC",
-    "color": "#000000",
-    "alt": null,
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2022.png",
-    "pos": "WR",
-    "jersey": "17",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141471.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141471/hardley-gilmore-iv"
-   }
-  },
-  {
-   "key": "e1ef92f415f17174",
-   "type": "entered",
-   "player": "Hardley Gilmore",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former Kentucky wide receiver Hardley Gilmore is entering transfer portal again",
-   "url": "https://www.on3.com/teams/kentucky-wildcats/news/hardley-gilmore-transfer-portal-kentucky-football/",
-   "outlet": "on3.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T01:12:47.747Z",
-   "sources": [
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/teams/kentucky-wildcats/news/hardley-gilmore-transfer-portal-kentucky-football/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWFVWlN5UkJpamFVci1zckNUODRyZURwaWp3aWtaU1ZSN0wxdUxFMEJOeGM4bm5tYWVSeDc0dWpyX3M3ZmFlYlRtUmVrZEtiZWtwQWxrU0JRVC00aVYybkNmemR1ci0yRWoxZ1FEdy03TnRyd0tmWDRJbXNsMEE1M3FKR2pINUQtaW5zVUk5b2NJdnJCQktVQjViSWY3TTND?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141471",
-    "name": "Hardley Gilmore IV",
-    "team": "American International Yellow Jackets",
-    "team_short": "American Int'l",
-    "abbr": "AIC",
-    "color": "#000000",
-    "alt": null,
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2022.png",
-    "pos": "WR",
-    "jersey": "17",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141471.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141471/hardley-gilmore-iv"
    }
   }
  ]
