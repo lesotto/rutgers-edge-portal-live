@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "4d2e86253e567008",
+   "type": "news",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "LSU Suffers a Transfer Portal Loss at Wide Receiver",
+   "url": "https://www.si.com/college/lsu/football/lsu-suffers-a-transfer-portal-loss-at-wide-receiver",
+   "outlet": "si.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T17:23:58.612Z",
+   "sources": [
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/lsu/football/lsu-suffers-a-transfer-portal-loss-at-wide-receiver",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "5b22061554757ab2",
    "type": "entered",
    "player": "Miles Lockhart",
@@ -761,6 +784,11 @@
     {
      "outlet": "transferportl.com",
      "url": "https://transferportl.com/portal?date=2026-12-06",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "transferportl.com",
+     "url": "https://transferportl.com/portal?status=nfl_draft",
      "source": "Perplexity Search"
     }
    ]
@@ -18713,29 +18741,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5081197.png",
     "url": "https://www.espn.com/college-football/player/_/id/5081197/grady-brosterhous"
    }
-  },
-  {
-   "key": "e15ae5c70bb3ef2d",
-   "type": "entered",
-   "player": null,
-   "position": "LB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse Linebacker Enters Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSjA4YkcxTU1pZHlhSFVybGdUYk5PbC0zVWFGdFVmTmJ0UGNkVjNSZkxsdmxtX3dFdU14SmZLYnpkV0xCV2I4ajJId1F5QnhxNjRRRkFQUDJ5ZExiVXB6LVB3T3BtNzFLcC1ROWVDbjhsMVpkaXkwcmpUN2dXemNueEhRUFNET0lydXRRRGMtRjRtSHRXYi1pVzR0MXBsRlZuSFlBeWI3WmRKZw?oc=5",
-   "outlet": "Wisevoter",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T23:15:00.000Z",
-   "first_seen_at": "2026-12-06T19:32:33.510Z",
-   "sources": [
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSjA4YkcxTU1pZHlhSFVybGdUYk5PbC0zVWFGdFVmTmJ0UGNkVjNSZkxsdmxtX3dFdU14SmZLYnpkV0xCV2I4ajJId1F5QnhxNjRRRkFQUDJ5ZExiVXB6LVB3T3BtNzFLcC1ROWVDbjhsMVpkaXkwcmpUN2dXemNueEhRUFNET0lydXRRRGMtRjRtSHRXYi1pVzR0MXBsRlZuSFlBeWI3WmRKZw?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
