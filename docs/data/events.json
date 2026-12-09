@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "02009efb2a7a5598",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Penn State has a difficult QB needle to thread in an underwhelming transfer portal class",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2VJd3hrT1h6cHh3cUxUZmtwcENOOVY1czFVcWhnbzNtYjcyZTEzcmRSOWtDR3VFRzdMZVdlRTk4U3JqdmQtZnpNTElBLUtSMW1VZUJ5NVEyMGNMSHBJc3NDNzdzNUxTamdiOGhDYXdQTW40Yy1YTEVUMUV6RnRrUE8yUGNpSll6TUZ2NUNhREVyOFpmdkZkTnRncjRkNW5RVlJDa3piZG5SbTg5YkwxRWlRUnhmalJE?oc=5",
+   "outlet": "Victory Bell Rings",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T22:00:01.000Z",
+   "first_seen_at": "2026-12-09T22:24:16.859Z",
+   "sources": [
+    {
+     "outlet": "Victory Bell Rings",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2VJd3hrT1h6cHh3cUxUZmtwcENOOVY1czFVcWhnbzNtYjcyZTEzcmRSOWtDR3VFRzdMZVdlRTk4U3JqdmQtZnpNTElBLUtSMW1VZUJ5NVEyMGNMSHBJc3NDNzdzNUxTamdiOGhDYXdQTW40Yy1YTEVUMUV6RnRrUE8yUGNpSll6TUZ2NUNhREVyOFpmdkZkTnRncjRkNW5RVlJDa3piZG5SbTg5YkwxRWlRUnhmalJE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "12302b3f9843cd7b",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State Buckeyes lose former 5-star recruit to the transfer portal as the fifth departure from Columbus",
+   "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ohio-state-buckeyes-lose-former-5-star-recruit-to-the-transfer-portal-as-the-fifth-departure-from-columbus/",
+   "outlet": "atozsports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T22:24:16.859Z",
+   "sources": [
+    {
+     "outlet": "atozsports.com",
+     "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ohio-state-buckeyes-lose-former-5-star-recruit-to-the-transfer-portal-as-the-fifth-departure-from-columbus/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "f8a0755809b67566",
+   "type": "news",
+   "player": "Which Illini",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Transfer portal tracker: Which Illini players are leaving via the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRjl1eDREekRCLXVsWXZsLXludzRXdkZmZi1qVHpJQU42Rm5UM2Y3X0lPNXloV1pKUjE3bTJ1b1l5am1rS0p1a2VkT0hTSUpsTklDckFWcVJWWjl2TWpyVjQ3WGtYb09BYVlxRlE0akVBemRMSG5pdUtabEF4MmFCU01CdHY5UXNlYTZQUnpzdmFJNDZsTlJGTkk5TjJqd0g0MGNsbzRJWlRraGpBbENtdmZVd1JyWUtkQXdIUjVSbGlIdlVJZkMyM2pZU2VodnhicFhmUHptVkFEdmp4SWtTT2hMNWJZazQ?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T21:13:34.000Z",
+   "first_seen_at": "2026-12-09T22:24:16.859Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRjl1eDREekRCLXVsWXZsLXludzRXdkZmZi1qVHpJQU42Rm5UM2Y3X0lPNXloV1pKUjE3bTJ1b1l5am1rS0p1a2VkT0hTSUpsTklDckFWcVJWWjl2TWpyVjQ3WGtYb09BYVlxRlE0akVBemRMSG5pdUtabEF4MmFCU01CdHY5UXNlYTZQUnpzdmFJNDZsTlJGTkk5TjJqd0g0MGNsbzRJWlRraGpBbENtdmZVd1JyWUtkQXdIUjVSbGlIdlVJZkMyM2pZU2VodnhicFhmUHptVkFEdmp4SWtTT2hMNWJZazQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "db0b8aefcb4d74dd",
    "type": "entered",
    "player": null,
@@ -1662,6 +1731,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRTZiMm90SVNCX1VCMGVVU2owSGJZZDA1UzU3SVcwdnluSkwtaXRtR3BMNHJJRmhkdlI0aS1xNDUtMU1TVnBNaGpnaTlveU1VZFdLWDlhVEFaanBBbXJ1WXpwWXVPNGF0NzA0Y2Y3N19wclVpdHVockdhRk1rWFRuMFkyTWdiYkFWTzZ4WlJlcW9oaFRvdjhSWEpKWEh3TG1nbjRLLS1VaGtEVmJINnc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORi1VV2dRVGdoR3hsWkpLSVhMRl9qR0hjcEVJaFUwaDdFU1VjUW55YV9RT1ZOVEJmdFUydkpHLXBIQ0tfTzNoR0FSczZ5MGVWMmxteHBkSTkxREVYQ1JDS3NwQU9qUkZsd0RjUEVtR3FRVFRvMEJxOTV5ekVPc3dqS3M3Q2ItUDhnZ3hpVWZtc1VWOV93XzZjTEdHd2x6bG5tUjJwSVZmS3dWMXJObWc?oc=5",
      "source": "Google News"
     }
    ],
@@ -8189,6 +8263,11 @@
     {
      "outlet": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGJXbHV0eVdKeUdodC0xWV9rMFFndVVxTDlNOHVFQjNZTi1Fa1h5cU42TU8yYXhRSGI2amx6ZmdxaTRNSFk5OGQ2MFoxRElsRFkwTkZ1T3gxWDVfb0xBZDJTelZyNUIzOWEwcGNic3d6RDJTc2tQZU52ajhqLXRxekkzYzhFZjB1QkY0R3dPVG9icEpLMUpVXzNlUkp1Z1hlS0NKVlVVUlF5ZUh0SjVPbmJKN3NOOHJJbUFPLXgyaEVTNGx1dXZXeXN4VksxNFJqQURYOGhqeU5sem5uMW55bzN0QUdVbGwtelRIR2wydFFHLXVXNzVn0gH3AUFVX3lxTE1sYldsdXR5V0p5R2h0LTFZX2swUWd1VXFMOU04dUVCM1lOLUVrWHlxTjZNTzJheFFIYjZqbHpmZ3FpNE1IWTk4ZDYwWjFESWxEWTBORnVPeDFYNV9vTEFkMlN6VnI1QjM5YTBwY2Jzd3pEMlNza1BlTnZqOGotdHF6STNjOEVmMHVCRjRHd09Ub2JwSksxSlVfM2VSSnVnWGVLQ0pWVVVSUXllSHRKNU9uYko3c044ckltQU8teDJoRVM0bHV1dld5c3hWSzE0UmpBRFg4aGp5Tmx6bm4xbnlvM3RBR1VsbC16VEhHbDJ0UUctdVc3NWc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdDRxQXV2RVFGdjY2M1hMUG9nak9xbUZJVHBIdHBjbjBKaHd4STRUWGctbTJNQWpDeTVCTThSUUZMR1B2bXkxcUlsTVEzMHU0bUFmNWlORkF2WE5SR2pmVXpEQ0xKZEs1ZFc2S212MGs0aXdkaWlTeFBPWE42VnRiX1V2MU5HcVdxbnZBSWEzRl85eW9WQUtWUWVQVHB3X0dWbjBBek5mMFFlU0ZLbFB4ZHNpdGhUQ1pQcEZ4eGVTb3Z5di1fNWcySzFRbzdZV3c5a1A1ZENScllZbEdabEExamRUWkJLSWc4NEZ2OGpRY0RCQdIB9wFBVV95cUxNbGJXbHV0eVdKeUdodC0xWV9rMFFndVVxTDlNOHVFQjNZTi1Fa1h5cU42TU8yYXhRSGI2amx6ZmdxaTRNSFk5OGQ2MFoxRElsRFkwTkZ1T3gxWDVfb0xBZDJTelZyNUIzOWEwcGNic3d6RDJTc2tQZU52ajhqLXRxekkzYzhFZjB1QkY0R3dPVG9icEpLMUpVXzNlUkp1Z1hlS0NKVlVVUlF5ZUh0SjVPbmJKN3NOOHJJbUFPLXgyaEVTNGx1dXZXeXN4VksxNFJqQURYOGhqeU5sem5uMW55bzN0QUdVbGwtelRIR2wydFFHLXVXNzVn?oc=5",
      "source": "Google News"
     }
    ]
@@ -18752,80 +18831,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5084045.png",
     "url": "https://www.espn.com/college-football/player/_/id/5084045/joziah-edmond"
    }
-  },
-  {
-   "key": "712f4a49f2e6666f",
-   "type": "news",
-   "player": null,
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Michigan Loses Former 4-Star CB to Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlkwX3oyTnNaUlMyOW9kdDJ2eHBjZk9PQTBPTjkwZ1JTVkl0TEtLa2s3TklrY19JYzc5S2JrSGFaMFRINkxNLUZJMXAtMXk0eGQ1ZW5KRFotUG9pU3BiaHVKanlSVmJiTmFuM3c3OHBqLUtVbmhYVzN2YlA5MzlPQi1qU00tYWtsS3ZyMW9UckJPemZvY3E1azFn?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T14:22:06.000Z",
-   "first_seen_at": "2026-12-07T14:33:17.306Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlkwX3oyTnNaUlMyOW9kdDJ2eHBjZk9PQTBPTjkwZ1JTVkl0TEtLa2s3TklrY19JYzc5S2JrSGFaMFRINkxNLUZJMXAtMXk0eGQ1ZW5KRFotUG9pU3BiaHVKanlSVmJiTmFuM3c3OHBqLUtVbmhYVzN2YlA5MzlPQi1qU00tYWtsS3ZyMW9UckJPemZvY3E1azFn?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/michigan-loses-former-4-star-142206064.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "594b83c2ecdf984f",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Nemo’s notes...T-Town turbulence",
-   "url": "https://247sports.com/college/mississippi-state/article/nemos-notes-latest-observations-college-sports-related-mississippi-state-athletics-sec-294046637/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T14:23:16.913Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/mississippi-state/article/nemos-notes-latest-observations-college-sports-related-mississippi-state-athletics-sec-294046637/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "33467fcf72fc915d",
-   "type": "committed",
-   "player": "Jakyi Miles",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "'It was a no-brainer': Top-50 recruit Jakyi Miles talks Arizona State commitment",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb3BZZ0tHRTJuR05aTkJtQllBdnNFOWRJMFR3SURXdGgxeFQxXzEydkZJTDVPbnBOWkVEdXEwdHY5bXVMUXh6anhhVlh5cUUxcjljOVl4RU00UEE1cEhPTHp5eGxCb1JwZExSMlRUYmZaQzdrcndCZDVEekQwQXEycXNNdmdYOUx6OF9XWmYyMUtpc2dxcUJWUDU5YnlXQWVtbzNhNWlYWHRWRXFSTllETDY4cTk4NmIyQlVWTFdHMHpfQ2dfRzliVWZnY0hoR1VNY0ktZGRRc2diOGNyTzB0Szd1My1PbDJJUldweUhuN2FNWl9XbWxqeEx2dE5TZw?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T17:35:00.000Z",
-   "first_seen_at": "2026-12-07T14:13:17.145Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb3BZZ0tHRTJuR05aTkJtQllBdnNFOWRJMFR3SURXdGgxeFQxXzEydkZJTDVPbnBOWkVEdXEwdHY5bXVMUXh6anhhVlh5cUUxcjljOVl4RU00UEE1cEhPTHp5eGxCb1JwZExSMlRUYmZaQzdrcndCZDVEekQwQXEycXNNdmdYOUx6OF9XWmYyMUtpc2dxcUJWUDU5YnlXQWVtbzNhNWlYWHRWRXFSTllETDY4cTk4NmIyQlVWTFdHMHpfQ2dfRzliVWZnY0hoR1VNY0ktZGRRc2diOGNyTzB0Szd1My1PbDJJUldweUhuN2FNWl9XbWxqeEx2dE5TZw?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
