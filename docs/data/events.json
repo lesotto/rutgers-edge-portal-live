@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "abb427220c7ac2e3",
+   "type": "news",
+   "player": "Jace Clarizio",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "What RB Jace Clarizio's Portal Departure Means for MSU Football",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGgzM2poQ0F2S1M5VHdyVEJ0bGd2WWNqY0ozeGJVVzZHZnlnNmttcFZUSUw3azFFZXgzQmRvd2k3RWE4RUxoc2dnb2lfRXZZeTltVjhjYjhIaXM4X0oxRmhTVUVwUzFPbHYzQ2dITTZMRktHY3pQbDdJT0pKZFR2M3hwLU9DdmoxTWxhMW5SQktRTkdqaWN0bjFpamJOWkkyRUlhZmtR?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T17:15:14.000Z",
+   "first_seen_at": "2026-12-09T02:23:26.207Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGgzM2poQ0F2S1M5VHdyVEJ0bGd2WWNqY0ozeGJVVzZHZnlnNmttcFZUSUw3azFFZXgzQmRvd2k3RWE4RUxoc2dnb2lfRXZZeTltVjhjYjhIaXM4X0oxRmhTVUVwUzFPbHYzQ2dITTZMRktHY3pQbDdJT0pKZFR2M3hwLU9DdmoxTWxhMW5SQktRTkdqaWN0bjFpamJOWkkyRUlhZmtR?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5195698",
+    "name": "Jace Clarizio",
+    "team": "Michigan State Spartans",
+    "team_short": "Michigan St",
+    "abbr": "MSU",
+    "color": "#173f35",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+    "pos": "RB",
+    "jersey": "25",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5195698.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5195698/jace-clarizio"
+   }
+  },
+  {
    "key": "8259994e001f0651",
    "type": "entered",
    "player": null,
@@ -4775,6 +4812,11 @@
     {
      "outlet": "knoxnews.com",
      "url": "https://www.knoxnews.com/story/sports/college/university-michigan/wolverines/2026/12/08/michigan-recruits-coaching-change-transfer-kyle-whittingham-firing/93145834007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "pressconnects.com",
+     "url": "https://www.pressconnects.com/story/sports/college/university-michigan/wolverines/2026/12/08/michigan-recruits-coaching-change-transfer-kyle-whittingham-firing/93145834007/",
      "source": "Perplexity Search"
     }
    ]
@@ -18587,43 +18629,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "e504e79fc1bf1d3f",
-   "type": "news",
-   "player": "Julian McFadden",
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Julian McFadden becomes Syracuse's 3rd wide receiver who intends to transfer",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0pidVY2RkZsa3VOY0NONEl3bDlxQUJPeFNCYkpqZTIydU5FQlVlQWM5eW0ydGhyRFNSVVR4U3JjQVNTcWw5dVNtV2RjMmd1d2hKUHF6U3lrcXRodGd2b3BYUnVBenpvN1ZFVjlCQzdKNkhBay1UTk1fX1dHRFdwMlY1ZHRUb2hIS3RwTGEtU2RGUFFIejV2bHdEV3ZhRDZla21VR3BVU203c3FmMi1JU2J2Zm9uQQ?oc=5",
-   "outlet": "Syracuse.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T18:32:00.000Z",
-   "first_seen_at": "2026-12-05T21:41:37.630Z",
-   "sources": [
-    {
-     "outlet": "Syracuse.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0pidVY2RkZsa3VOY0NONEl3bDlxQUJPeFNCYkpqZTIydU5FQlVlQWM5eW0ydGhyRFNSVVR4U3JjQVNTcWw5dVNtV2RjMmd1d2hKUHF6U3lrcXRodGd2b3BYUnVBenpvN1ZFVjlCQzdKNkhBay1UTk1fX1dHRFdwMlY1ZHRUb2hIS3RwTGEtU2RGUFFIejV2bHdEV3ZhRDZla21VR3BVU203c3FmMi1JU2J2Zm9uQQ?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5209143",
-    "name": "Julian McFadden",
-    "team": "Syracuse Orange",
-    "team_short": "Syracuse",
-    "abbr": "SYR",
-    "color": "#000e54",
-    "alt": "#ff431b",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
-    "pos": "WR",
-    "jersey": "83",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5209143.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5209143/julian-mcfadden"
-   }
   }
  ]
 }
