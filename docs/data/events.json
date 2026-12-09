@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "7ae446beb2e8aa13",
+   "type": "entered",
+   "player": "Rodney Gallagher III",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Rodney Gallagher III (Arizona) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Arizona",
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T02:03:25.300Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870754",
+    "name": "Rodney Gallagher III",
+    "team": "Arizona Wildcats",
+    "team_short": "Arizona",
+    "abbr": "ARIZ",
+    "color": "#cc0033",
+    "alt": "#003366",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+    "pos": "WR",
+    "jersey": "84",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870754.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870754/rodney-gallagher-iii"
+   }
+  },
+  {
    "key": "e244a1d8281b3019",
    "type": "entered",
    "player": null,
@@ -20,6 +57,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/buckeyes-bowl-opt-reasoning-gets-005408137.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjF2ajdfc0YydVlLWEtud0ZyeXJwcXRiV0JaT2xNMm9oOXdrcC1rUnVhUjFkb084dGt1Vi1kci1sQTFuMUFDYzNnMUFBVnBfOFEzdWRJZWVwQXcycjNBVTBfSnJ1a21qQ0NWM3lxWmFKd1B3TkZSYWVkSmRnVjVtTGdBaFN2dXpXLUQ2X3NWc3p2aU1jVDlTdmdEdndla0U?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -1607,6 +1649,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcWFFZ2hjYVduaF9VTUhabk9fRDdsQWt5UlRtMHBJTW9mZlZUV05nVTBTdDQ0NzhEZlNRV0ViNlItb0ZxZmpZS19NUHRZa0FiSWplczVXV09ERkFNM1p3ZzBzOEg3R0puVjJHeXFUVGRTaUtQM1NBYUFxdTZIZmNjRXBJelhRQklBYTE3UTdkZEgzeWxLQlFlN0tTbThNdmlpNXRvcnlhdTBvbmVrcFluSXRZcHlPb2hJTnF3QVNlaDFzam5fdnFtdjBOSVdYeXRXRklqUXNLbWZUbnMwZXl2Vk9tbWhKNHlyRGc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOY1Rxbmw3ZXpScjFSSW5aTk5mTnUzV2xMTktYRm9WU1FmWXBaWkNXWFFLSlhvY0QxSzVYaVdhRkdtck5zZ0dzdHJNdXpmcThQY1ZyV0FtZTh4alhCRlZDdERBRDlHVXJqS2pUa2I1dWtGdXhoT2QwVGQ1NFlTdFpKaVo0azJYcHRwenJBMjhSMGhHZFBPUFpIZkNTNUczaThXVG96eGptT3ZtX0xWRWpPci04VkpCczJkbnBPeXJ1OWxEWFBueFFPVzlkVjZuRk1SdEd0Z21HTGt2N2tqakFFSXFiU3piaGxaLUhyRA?oc=5",
      "source": "Google News"
     }
    ]
@@ -18575,29 +18622,6 @@
      "outlet": "yardbarker.com",
      "url": "https://www.yardbarker.com/college_football/articles/first_usc_trojans_player_announces_transfer_portal_entry/s1_16541_44665248",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "453ab83ef77faf40",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Three more Syracuse football players plan to enter transfer portal, including SU's leading tackler",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWUtBTjFRdWtUTTRjRFAyWXk4UW4za09GZTlhY054Y3BpODJUcHUzdmFzbHJTeWRTME5KVmIwVTFtM2dpOTFWeUFPdG5xWVU2OWpPQmRJb1E2QVhfcXlPbE8tSDVuVl9BbFctby1IYXUtR01ZT2pUZHh2aDVwZGw3R0lCTERKblh6OVVPcXBuU29uZGJ5ZU1tQmZSZDV5eERkbmxUVHZWMEZKZ3VxdW05RFA2dW1QY0lwcmwxckduaEVaRXI0eEo4?oc=5",
-   "outlet": "Inside the Loud House",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T21:10:46.000Z",
-   "first_seen_at": "2026-12-05T21:21:37.870Z",
-   "sources": [
-    {
-     "outlet": "Inside the Loud House",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWUtBTjFRdWtUTTRjRFAyWXk4UW4za09GZTlhY054Y3BpODJUcHUzdmFzbHJTeWRTME5KVmIwVTFtM2dpOTFWeUFPdG5xWVU2OWpPQmRJb1E2QVhfcXlPbE8tSDVuVl9BbFctby1IYXUtR01ZT2pUZHh2aDVwZGw3R0lCTERKblh6OVVPcXBuU29uZGJ5ZU1tQmZSZDV5eERkbmxUVHZWMEZKZ3VxdW05RFA2dW1QY0lwcmwxckduaEVaRXI0eEo4?oc=5",
-     "source": "Google News"
     }
    ]
   }
