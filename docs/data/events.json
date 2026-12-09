@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "8259994e001f0651",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "K-State seniors Tibbs and McIntosh to enter portal",
+   "url": "https://themercury.com/k_state_sports/k-state-seniors-tibbs-and-mcintosh-to-enter-portal/article_b369cfe7-755d-462e-a139-c57efabcf6e7.html",
+   "outlet": "themercury.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T02:13:25.615Z",
+   "sources": [
+    {
+     "outlet": "themercury.com",
+     "url": "https://themercury.com/k_state_sports/k-state-seniors-tibbs-and-mcintosh-to-enter-portal/article_b369cfe7-755d-462e-a139-c57efabcf6e7.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "7ae446beb2e8aa13",
    "type": "entered",
    "player": "Rodney Gallagher III",
@@ -18601,29 +18624,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5209143.png",
     "url": "https://www.espn.com/college-football/player/_/id/5209143/julian-mcfadden"
    }
-  },
-  {
-   "key": "13215d9046565802",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "First USC Trojans Player Announces Transfer Portal Entry | Yardbarker",
-   "url": "https://www.yardbarker.com/college_football/articles/first_usc_trojans_player_announces_transfer_portal_entry/s1_16541_44665248",
-   "outlet": "yardbarker.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T21:31:37.956Z",
-   "sources": [
-    {
-     "outlet": "yardbarker.com",
-     "url": "https://www.yardbarker.com/college_football/articles/first_usc_trojans_player_announces_transfer_portal_entry/s1_16541_44665248",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
