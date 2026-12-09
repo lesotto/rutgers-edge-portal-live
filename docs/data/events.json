@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "276e95471ab36dd2",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "USC Transfer Portal: Potential Departures Starting to Come Into Focus",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNm5ZcFRBSTdTM1NRQ1RBSEppUEhjT0lGWXNDU29IajR6TzBVZURVMWJSTzRoMzdwZE1wU3didXNrQ0tLMXJXRHJ2ZktsbVNDMVd3RUVDdWx2QUxHdXJtY1Y4clFZQk5rcnZmQlJ6eThwN0s5TGR3MDcxeElaekktM3k5S3ZxWG02TkVsSUVwZXg4NDl2V2hRWG1NclRuc1RoTGRsS3pTX1k1MEdrdlBBbXVB?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T21:38:46.000Z",
+   "first_seen_at": "2026-12-09T04:23:25.933Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNm5ZcFRBSTdTM1NRQ1RBSEppUEhjT0lGWXNDU29IajR6TzBVZURVMWJSTzRoMzdwZE1wU3didXNrQ0tLMXJXRHJ2ZktsbVNDMVd3RUVDdWx2QUxHdXJtY1Y4clFZQk5rcnZmQlJ6eThwN0s5TGR3MDcxeElaekktM3k5S3ZxWG02TkVsSUVwZXg4NDl2V2hRWG1NclRuc1RoTGRsS3pTX1k1MEdrdlBBbXVB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "80de682c6be77050",
    "type": "news",
    "player": null,
@@ -1139,6 +1162,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZ3NzNzhTeElJaGtVNXJQbUNmRXZlNVFFSDNqNW15dmI2bW4tVFVrRHhHbzJjZlFIcEZvaVhhMFdSQWJQcXVtakgtRkhOOFM0Snk0VVZubXljQnJURGZjRnpqYkpNU1hBNm05c2lmbE56V1lreHJtZmlheExnVEJKS1pyU2dxX2t6eUR5VzljbmN5blQ4MndvWDdGaGxyZWI2WFlLNkFTX3lveGxNNHl4RGI3MERUbFFLMUpwa1dwRENuNmU3cHVDQk9NUGRybTA1c1g1RnBvZV93Z1o0OFAxb1hsNk04ZWVDS2pkag?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeGN5dm8zX2NuZlNlcmY3cnpGNzlUcjdvN2FBTjN1eVFSX3VzVnN2UE1RZWtCNW1SNnFWRlZvNGZucGJCdnVDbFVodWJkNTMxczRWeEl4MjhrU3RfZzgyMnBhT19BNVVNMFdvREtpUFpGc0dqRnRSTWp6THRmMDV1a2FTbUNNZTZCQU1IQTdDYVF0SWFiT3dhUUpfQ2dER29senFhTjRCMFA?oc=5",
      "source": "Google News"
     }
    ],
@@ -18635,29 +18663,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5214516.png",
     "url": "https://www.espn.com/college-football/player/_/id/5214516/serious-stinyard"
    }
-  },
-  {
-   "key": "9eb62cd41137d4f1",
-   "type": "entered",
-   "player": "Great Person",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Arizona State Losing ‘Great Person and Player’ to Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-losing-great-person-player-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T22:51:37.956Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-losing-great-person-player-transfer-portal/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
