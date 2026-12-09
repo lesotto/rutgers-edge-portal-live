@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "f082064d820e4107",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "College Football Transfer Portal 2027: The Big Names Leaving and What Every Team Needs",
+   "url": "https://ballexclusives.com/college-football-transfer-portal-2027-the-big-names-leaving-and-what-every-team-needs/",
+   "outlet": "ballexclusives.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T09:13:38.228Z",
+   "sources": [
+    {
+     "outlet": "ballexclusives.com",
+     "url": "https://ballexclusives.com/college-football-transfer-portal-2027-the-big-names-leaving-and-what-every-team-needs/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "423b1f58b0c65d8d",
    "type": "entered",
    "player": "CJ Bronaugh",
@@ -18837,29 +18860,6 @@
      "outlet": "scarletknights.com",
      "url": "https://scarletknights.com/documents/download/2026/8/29/Providence_Notes.pdf",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "71dda516ce65896f",
-   "type": "committed",
-   "player": "Greg Sankey",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "All of SEC, including LSU, committed to ‘moving forward together,’ Greg Sankey says",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXREUDZ1TWZxMk1TYWJWem1rWEVmRWFMV242T2wtZ0duXzMwUGdRcFIwWkRGMVd4MVpELTM5WmktOGZfTXpzUlZBaGwzdnpWWEhrWk9pRHRRZHdjeFQwWHl4QmJ4MENoSnNEd3p5SGdKV1NaY21NMFYwVnBDZDh6eVBBckFPUEhqYzZJaTZhSjdjRTk2OFZHRTIybjFCSjA?oc=5",
-   "outlet": "The New York Times",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T21:18:00.000Z",
-   "first_seen_at": "2026-12-06T09:52:06.808Z",
-   "sources": [
-    {
-     "outlet": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXREUDZ1TWZxMk1TYWJWem1rWEVmRWFMV242T2wtZ0duXzMwUGdRcFIwWkRGMVd4MVpELTM5WmktOGZfTXpzUlZBaGwzdnpWWEhrWk9pRHRRZHdjeFQwWHl4QmJ4MENoSnNEd3p5SGdKV1NaY21NMFYwVnBDZDh6eVBBckFPUEhqYzZJaTZhSjdjRTk2OFZHRTIybjFCSjA?oc=5",
-     "source": "Google News"
     }
    ]
   }
