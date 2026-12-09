@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "c4aca5a0a7c19c9b",
+   "type": "rumor",
+   "player": "Tavien St Clair",
+   "position": "QB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Ohio State Football News: Tavien St Clair Update and Transfer Portal Targets",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU1JPZjJkVVBCT3dDV0dkYUZoZXE1amxTZTIxMmpRUXdJZXo4WHYtaGZuNTJxeERsWmpnNm9EVlBkVkZLQ0ZBREQyMzhvY19rMFpmcGh6Q1l1VHNFc1J2dUd4UDNnU0pZbUR5SjBSSkdabmRlWm9TeWI3OHRoX25IaTZZZnlmR1M4UUFhLW1sbG5vMlFsdUlvVlNMT3JzeXE0MzBod25nMENjMGZnWWZiTHhxdmQ3LTNwNGFKVk1rRkdINEhmNUltWHhR?oc=5",
+   "outlet": "Chat Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T23:40:04.000Z",
+   "first_seen_at": "2026-12-09T23:54:29.761Z",
+   "sources": [
+    {
+     "outlet": "Chat Sports",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU1JPZjJkVVBCT3dDV0dkYUZoZXE1amxTZTIxMmpRUXdJZXo4WHYtaGZuNTJxeERsWmpnNm9EVlBkVkZLQ0ZBREQyMzhvY19rMFpmcGh6Q1l1VHNFc1J2dUd4UDNnU0pZbUR5SjBSSkdabmRlWm9TeWI3OHRoX25IaTZZZnlmR1M4UUFhLW1sbG5vMlFsdUlvVlNMT3JzeXE0MzBod25nMENjMGZnWWZiTHhxdmQ3LTNwNGFKVk1rRkdINEhmNUltWHhR?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5146824",
+    "name": "Tavien St. Clair",
+    "team": "Ohio State Buckeyes",
+    "team_short": "Ohio State",
+    "abbr": "OSU",
+    "color": "#ba0c2f",
+    "alt": "#a8adb4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "pos": "QB",
+    "jersey": "9",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146824.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5146824/tavien-st-clair"
+   }
+  },
+  {
+   "key": "f6b7e8f5b29098cb",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Former four-star quarterback prospect, Tennessee target to transfer",
+   "url": "https://volswire.usatoday.com/story/sports/college/volunteers/football/2026/12/09/florida-state-football-quarterback-kevin-sperry-transfer-portal/93157826007/",
+   "outlet": "volswire.usatoday.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T23:54:29.761Z",
+   "sources": [
+    {
+     "outlet": "volswire.usatoday.com",
+     "url": "https://volswire.usatoday.com/story/sports/college/volunteers/football/2026/12/09/florida-state-football-quarterback-kevin-sperry-transfer-portal/93157826007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "47dbc6dc49af8bec",
    "type": "entered",
    "player": "Past Ohio",
@@ -18670,52 +18730,6 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXdNU1dQT25pREtjOVU4bWFZU21JWFZ4alJQSkRPQnpQOUZsMVg1R1JKNGhfajVmVG5PUXdSV2RPenl2Mnk3aHg4RWZPbk9UOHprVmZxSHNVb1NyU2Nvc3R2RWFibUdxQVNYVnZVa2VGdVZFNHBENXNVVmVVRjZYbDlkZ25UQklTcWh4RUJ5Wkoydw?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c9309ed0fc3ad08c",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Kiffin Says LSU Has Work to Do in Portal",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmZQU19VTDRrUkIzU2t1aVNGc2oxeXp5bThNZkt2NDgybnN6NGVkaEt6OEJpYWhZekZtdXNXVTJpcEF0NVNBelY0VlVkNnZtclAwbUE2NXdEc2RUWExEOGFwXzNqR3AwakZ0MlYzbWZGRXFRNTByWVJyZGZHaU9NWUdYU1kyNm56aDlEMHVkUXQ5ZEZKM0JCQVZR?oc=5",
-   "outlet": "Wisevoter",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T02:44:00.000Z",
-   "first_seen_at": "2026-12-07T16:13:18.209Z",
-   "sources": [
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmZQU19VTDRrUkIzU2t1aVNGc2oxeXp5bThNZkt2NDgybnN6NGVkaEt6OEJpYWhZekZtdXNXVTJpcEF0NVNBelY0VlVkNnZtclAwbUE2NXdEc2RUWExEOGFwXzNqR3AwakZ0MlYzbWZGRXFRNTByWVJyZGZHaU9NWUdYU1kyNm56aDlEMHVkUXQ5ZEZKM0JCQVZR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "99fc920963f55a58",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan hit with another transfer blow following Kyle Whittingham firing",
-   "url": "https://www.newsweek.com/sports/ncaa/michigan-hit-with-another-transfer-blow-following-kyle-whittingham-firing-12800254",
-   "outlet": "newsweek.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T16:13:18.209Z",
-   "sources": [
-    {
-     "outlet": "newsweek.com",
-     "url": "https://www.newsweek.com/sports/ncaa/michigan-hit-with-another-transfer-blow-following-kyle-whittingham-firing-12800254",
-     "source": "Perplexity Search"
     }
    ]
   }
