@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "be21381303cc1558",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State's postseason gamble: No bowl, higher stakes for transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWlJGN0E5b2dWVjk5UHRZVGRRNW1YV1NpT18wdXFRY1M5UFAtTkowNk5UMkVIUjF5WWFSakgwaVIyclZoTFlyTnZ5ck1qdTZGOFh6V2MyQVBaSGdtcHkwX2RzZWJDMXo0eGg2djVpN3BBUEZGVnZieXAwdTNBcXBXVXRYbkxhbGFORjRtZWxkVmJUc05lSk11cV9hZHBBam05ZG9FNWxjY1oteTk5ejhPRXVVU3VaTThyNFk0dF9qWXVQSWU2a2JXeVd5aw?oc=5",
+   "outlet": "Cleveland.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T06:00:00.000Z",
+   "first_seen_at": "2026-12-09T06:03:25.464Z",
+   "sources": [
+    {
+     "outlet": "Cleveland.com",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWlJGN0E5b2dWVjk5UHRZVGRRNW1YV1NpT18wdXFRY1M5UFAtTkowNk5UMkVIUjF5WWFSakgwaVIyclZoTFlyTnZ5ck1qdTZGOFh6V2MyQVBaSGdtcHkwX2RzZWJDMXo0eGg2djVpN3BBUEZGVnZieXAwdTNBcXBXVXRYbkxhbGFORjRtZWxkVmJUc05lSk11cV9hZHBBam05ZG9FNWxjY1oteTk5ejhPRXVVU3VaTThyNFk0dF9qWXVQSWU2a2JXeVd5aw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "632ff4af9a55c72d",
    "type": "rumor",
    "player": null,
@@ -18580,29 +18603,6 @@
      "outlet": "WRUF 98.1 FM",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUdaS2tkSm91emNNVm1aNmFCdklsQWVyZUY1SVlCclBSeC1tLXgxQ3h5ZWRYSFV4Y1dwLXlnWDdsUU9QMzBfcktnUW5RcHlKU1o2VnQ0aE8yd3RqbGVhdmlvS1UyUHRSSFIteDgtdUdLRjJyQ2tPZHp1ak9DVEM5SlpnZW1tZ3UtUndHRllyc1lJaWVNODA0Z2xQUQ?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "5c6d23266842919f",
-   "type": "entered",
-   "player": "Sneaker Shop Talk",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "December 4, 2026 - Sneaker Shop Talk",
-   "url": "https://sneakershoptalk.com/2026/12/04/",
-   "outlet": "sneakershoptalk.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T23:51:38.094Z",
-   "sources": [
-    {
-     "outlet": "sneakershoptalk.com",
-     "url": "https://sneakershoptalk.com/2026/12/04/",
-     "source": "Perplexity Search"
     }
    ]
   }
