@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "abc1b065bc7f45ec",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Who will be UCLA’s QB in 2027? Top QB options in the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTV1Ums4QXNGeTZaTDIyUjR5UktZeDF6a2UwMjRuaUplRUhJSU1OZVVVajJIczhLM2RjSzByb1FFS2oxaUY5MmNUYU1zeTRraVBmZXVKVEl6TF9yMVpFLU5WQndkSVVZU3puU0Zzc21YVGlDazFzM05vWDJiNGVucVhCZUlwcEJYOFNkU0V3QWV0Um9sRklaYzBnZw?oc=5",
+   "outlet": "SuperWest Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T21:13:26.000Z",
+   "first_seen_at": "2026-12-09T21:34:16.343Z",
+   "sources": [
+    {
+     "outlet": "SuperWest Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTV1Ums4QXNGeTZaTDIyUjR5UktZeDF6a2UwMjRuaUplRUhJSU1OZVVVajJIczhLM2RjSzByb1FFS2oxaUY5MmNUYU1zeTRraVBmZXVKVEl6TF9yMVpFLU5WQndkSVVZU3puU0Zzc21YVGlDazFzM05vWDJiNGVucVhCZUlwcEJYOFNkU0V3QWV0Um9sRklaYzBnZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "88a3adc19d6b37db",
    "type": "entered",
    "player": "Tavien St.",
@@ -29,7 +52,7 @@
    "player": "Tavien St. Clair",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State QB Tavien St. Clair plans to enter NCAA transfer portal",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeW13NGR3dUY2OWZXUEEzODY5TTdUVlBpYWJBdWo3M0lrTmNKNzQyYkdCVWdzTVY2OEV3aElPZHlUaVNmc3FvNUI2MFYtVVJYVzBGZGFBeU9zazJwa1RJUmZrZjVTdS1NVU14Z0xMZUxaZ012SnJnN1dpTWU2TW1zVTkzNUpYai1rbU9Z?oc=5",
    "outlet": "On3",
@@ -48,6 +71,21 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFZhRXJWa1Zic1hYTDVLYmtQS3Y1RzJnd3lnZlF1M01TVFNkWDRDSjBQajVfb3V1cVF3dmV2V2d0VlAwTE81aWNuazFxNmN1Unk1QWxNM1A1ZlVXTUlvOEZ5WEFMTkhKcURVdlJwczltN1lpMzVkXzNpZm9TWlNFTDJVVkdXS0VaUHNrMlN5VHZ6VXpsdWtYampuTFhpeC1UTi1uSW96WVhVdw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "espn.co.uk",
+     "url": "https://www.espn.co.uk/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
+     "source": "ESPN News"
+    },
+    {
+     "outlet": "@grimaldi.tv",
+     "url": "https://bsky.app/profile/grimaldi.tv/post/3n4bctkqxxr2d",
+     "source": "Bluesky"
     }
    ],
    "pinfo": {
@@ -2389,6 +2427,11 @@
      "outlet": "Rutgers University",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTG1adFVBSnIwSHRUeWdkeHJVaUN1clBoQUFsWFlBMG10UWR0eUljZjhpWDY5Z1RnRVhINU9sdzdVWHozMkUtZzI2QW9YVS1CZXJwaXFaaGJ5MEVJSDFQSlJfVlluUnlxR1NLREVzaGlfd3VzNzBkSDRTclUtSFlxX19hT1hGT285U3g4SHhPTF9FMllKb0Rmal9iSTFWS0RIZDdBSA?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sph.rutgers.edu",
+     "url": "https://sph.rutgers.edu/news/state-health-commissioner-visits-rutgers-discuss-public-health-new-jersey",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -16216,7 +16259,7 @@
    "player": "Kevin Hartsfield",
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Elite 2028 RB Kevin Hartsfield set to announce commitment on CBS Sports College Football YouTube channel",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSDBFeGtScnI5RmVQY1RMeWQtaUYwZHhJUmc2MmsxNzhyVllYdDBhNU90bnd4UHM1ZWRiTWZlRGo2M2x1R1RJdjdBdkl3MnQwLTkwenFkMFJYWmRsMTExX0pVRDJxN0RzcGppNWJEb3JJcXVqQ0ltR3VTcFVwOFFxUGVrbjJfc0FEN2l6dW90RjFldjdWVGl2a2FWc083dENNckR6WllvNEdSaDBnRVlBV1ZB?oc=5",
    "outlet": "247Sports",
@@ -16235,6 +16278,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSzlUZlQ0ejRtXzlmZFV0U2taT2ZPQmtlRUlfdHh6ZVkxSTBUUGVldlo0ZUd3YUVxdHN0YkdHVHBWRGg4eHZMQmVYeG10d0dYNTVuc1V4UjFFMFo2UEM3NFBoWEhUNXpwWm9OSEtLY1FnYklxLVVodW54V2x6MklwLV81OXY3bFpXVkNVeUFFSEZOVWNJTVp1WUx2b2xQXzFyeG5ScDBpSFE4bG5ZZWl4Z3JxdDBDWnpLMnRtLXlGUUVpOFZa?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "ballexclusives.com",
+     "url": "https://ballexclusives.com/kevin-hartsfield-commits-to-georgia/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18714,29 +18762,6 @@
      "outlet": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVkNKNmZWTGRJaWdncHE0V3hCbk1Gci1JWURDY3l6Tm9tYy1mYUZVTHNOdnFTUjVoZUd0d2tUa3JjNFlTc0hhc05tZUp5djRsVkZNRURQZjhoY05FYVBZcmRtVWhwMXJSbGgwNTRlUzVWeW9ncXNROEtsQV9kTU5YSmlZVmFqeFNPTkJUWGJ6LTZyOURMT0tTeGZzRk8zcWt1Y0thc1NmLS1FRnNUN2w3NQ?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "dbb909815f9f83f3",
-   "type": "entered",
-   "player": "Akron Zips",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Akron Zips football transfer portal tracker. Updates on who's in and out",
-   "url": "https://www.beaconjournal.com/story/sports/college/zips/2026/12/07/akron-football-transfer-portal-news-updates/93099491007/",
-   "outlet": "beaconjournal.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T11:23:03.943Z",
-   "sources": [
-    {
-     "outlet": "beaconjournal.com",
-     "url": "https://www.beaconjournal.com/story/sports/college/zips/2026/12/07/akron-football-transfer-portal-news-updates/93099491007/",
-     "source": "Perplexity Search"
     }
    ]
   }
