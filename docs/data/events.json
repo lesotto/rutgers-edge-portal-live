@@ -1,6 +1,112 @@
 {
  "events": [
   {
+   "key": "9f4cdf5d359e1d1d",
+   "type": "entered",
+   "player": "Malaki Soliai-Tui",
+   "position": "LB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "UCLA freshman linebacker Malaki Soliai-Tui announced this morning he intends to enter the transfer portal:",
+   "url": "https://bsky.app/profile/tracymcdannald.bsky.social/post/3n4at55j3o22v",
+   "outlet": "@tracymcdannald.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T16:51:46.061Z",
+   "first_seen_at": "2026-12-09T16:53:58.748Z",
+   "sources": [
+    {
+     "outlet": "@tracymcdannald.bsky.social",
+     "url": "https://bsky.app/profile/tracymcdannald.bsky.social/post/3n4at55j3o22v",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5276975",
+    "name": "Malaki Soliai-Tui",
+    "team": "UCLA Bruins",
+    "team_short": "UCLA",
+    "abbr": "UCLA",
+    "color": "#2774ae",
+    "alt": "#f2a900",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+    "pos": "LB",
+    "jersey": "49",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5276975.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5276975/malaki-soliai-tui"
+   }
+  },
+  {
+   "key": "b8a38036e89560f8",
+   "type": "news",
+   "player": "Define Limits",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Pinellas Residents Ask Legislators to Define Limits on Withdrawing From 287(g) Agreements",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORDFlUGpmRlNYbXhZeWMyM3BMT3dySHZQNGFUME1VckRwcTVHMEtDZS1STElQOXIzYk56eTU1YzlBQm03Y2xyWHZ2bDMxX3N3SWY0aENiSUJMdW1RQ295eElPN0kyT21PaGcwRUh4OUhpVkFQTU5nb2MtSW1Ibzk3eDU0QXRTRTNVZDJ5Mm1Kd1M3MmE4bEpjNWtkcUk?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T16:43:00.000Z",
+   "first_seen_at": "2026-12-09T16:53:58.748Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORDFlUGpmRlNYbXhZeWMyM3BMT3dySHZQNGFUME1VckRwcTVHMEtDZS1STElQOXIzYk56eTU1YzlBQm03Y2xyWHZ2bDMxX3N3SWY0aENiSUJMdW1RQ295eElPN0kyT21PaGcwRUh4OUhpVkFQTU5nb2MtSW1Ibzk3eDU0QXRTRTNVZDJ5Mm1Kd1M3MmE4bEpjNWtkcUk?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "5ab613dceeb46523",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "College football's 10 most impactful transfers: Picking the best newcomer at every position in 2026",
+   "url": "https://247sports.com/college/saint-bonaventure/LongFormArticle/college-football-10-most-impactful-transfers-294108979/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T16:53:58.748Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/saint-bonaventure/LongFormArticle/college-football-10-most-impactful-transfers-294108979/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "70179ca63408b1d5",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "The Knight Report - Ask The Experts Chat: December 9th Edition",
+   "url": "https://www.on3.com/sites/the-knight-report/news/the-knight-report-ask-the-experts-chat-december-9th-edition/",
+   "outlet": "on3.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-09T16:53:58.748Z",
+   "sources": [
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/sites/the-knight-report/news/the-knight-report-ask-the-experts-chat-december-9th-edition/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "8cfa426682cd1cda",
    "type": "entered",
    "player": "Jayce Brown",
@@ -18653,118 +18759,6 @@
      "outlet": "azcentral.com",
      "url": "https://www.azcentral.com/story/sports/college/asu/2026/12/06/jake-fette-leads-key-freshman-players-returning/93115334007/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "3483ef1611090e6a",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Report: FSU QB Sperry to Enter the Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnk0MXRiXzlad2tpTVUzNWlhOWdMWUV1ZXVoSXlfTzhIMS1yMnREUWJkN1dNZmo4VVR4ZnYtd2ZhUjgyX1dGOVYzbE1aY1pyb3hDOGlySm9FcFczT2I1WHBmdVUwQzB2THpJVnFuSDVpdTExNElmVy1CNU9URldqSmcwRDZXMm80MnRoTHowc2VHVjhzeElVd3hUMlg?oc=5",
-   "outlet": "roundtable.io",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T21:38:04.000Z",
-   "first_seen_at": "2026-12-06T18:42:20.824Z",
-   "sources": [
-    {
-     "outlet": "roundtable.io",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnk0MXRiXzlad2tpTVUzNWlhOWdMWUV1ZXVoSXlfTzhIMS1yMnREUWJkN1dNZmo4VVR4ZnYtd2ZhUjgyX1dGOVYzbE1aY1pyb3hDOGlySm9FcFczT2I1WHBmdVUwQzB2THpJVnFuSDVpdTExNElmVy1CNU9URldqSmcwRDZXMm80MnRoTHowc2VHVjhzeElVd3hUMlg?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "4846034ef34aea21",
-   "type": "news",
-   "player": "Firing Kyle Whittingham",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan Faces Roster Exodus After Firing Kyle Whittingham as Transfer Portal Deadline Nears",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbnRUMHdVTl9hR05UWFhoM1BxcE92LWFSemZKcW1KTUVjNlR5TXFLY2R3c1hHS2NiQk1fcnRjR2tieUZyUmFUeXZldGdReUg1Nk9PTXZHa1J6d2ZVcTR6WUVyVklULWJ6WEpnUmk0XzhhZmhEdzNhSGFQcjJLeDgwaExfTDExUU1TZ0MtM0JyUWNHUThZb0wxVFRLa3BsM19xNWV5ZThnQ0RkbW1uamU1aElBM0xvSHd1V1E?oc=5",
-   "outlet": "International Business Times, Singapore Edition",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T18:08:34.000Z",
-   "first_seen_at": "2026-12-06T18:32:20.740Z",
-   "sources": [
-    {
-     "outlet": "International Business Times, Singapore Edition",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbnRUMHdVTl9hR05UWFhoM1BxcE92LWFSemZKcW1KTUVjNlR5TXFLY2R3c1hHS2NiQk1fcnRjR2tieUZyUmFUeXZldGdReUg1Nk9PTXZHa1J6d2ZVcTR6WUVyVklULWJ6WEpnUmk0XzhhZmhEdzNhSGFQcjJLeDgwaExfTDExUU1TZ0MtM0JyUWNHUThZb0wxVFRLa3BsM19xNWV5ZThnQ0RkbW1uamU1aElBM0xvSHd1V1E?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "6c2da362b7eff7a5",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "UCF football 2027 transfer portal tracker: Which players are leaving?",
-   "url": "https://www.news-journalonline.com/story/sports/college/ucf/2026/12/06/ucf-football-transfer-portal-tracker-departures-commitments/93043554007/",
-   "outlet": "news-journalonline.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T00:00:00.000Z",
-   "first_seen_at": "2026-12-06T18:32:20.740Z",
-   "sources": [
-    {
-     "outlet": "news-journalonline.com",
-     "url": "https://www.news-journalonline.com/story/sports/college/ucf/2026/12/06/ucf-football-transfer-portal-tracker-departures-commitments/93043554007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETFL93043554007?channel=htt810",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/ucf-football-2027-transfer-portal-181733108.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdm1Qc0k2QlFmSUhNcDk1ZGI4M3N5ZXRQX0h5akRFNElTU0Q0OGlydUwyU3U3eUp6TjRBYkJNZHNucFhiUFlfMk5oaUNnSmlWalJDTTBWYkZDZXVKY2lHemMzU0tsUTZRUkROeUxpVTc1Z2lYR1lRak9XaVNOa0NQNEQ2elNXRk1aTVkxcWJJUlhKX0l2bDMySFZIRXB0cnVP?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "pnj.com",
-     "url": "https://www.pnj.com/story/sports/college/ucf/2026/12/06/ucf-football-transfer-portal-tracker-departures-commitments/93043554007/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "357534824172fe30",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan State's Trevaughn Martinez Enters Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUTNxclp1ZnQxTTdwcV9BU3BWdTU5RlZnSDdrUm9Sdno3Ymp6dkE3UFdUM3BXellTSVpSY1NZMlliNXJqNjZBMEtsMVF0QjBDOU5HbG9fNlVVT3ZkWWh0enpLTE1JWUoxdWZpTWdSTjcxSEhLdm9lOG5TVTVIcWx6WjRzZURfTjNoTDVVdEJ6RktXeDRlT1RLUFJaczFQcVN5?oc=5",
-   "outlet": "Wisevoter",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T16:45:00.000Z",
-   "first_seen_at": "2026-12-06T18:22:20.349Z",
-   "sources": [
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUTNxclp1ZnQxTTdwcV9BU3BWdTU5RlZnSDdrUm9Sdno3Ymp6dkE3UFdUM3BXellTSVpSY1NZMlliNXJqNjZBMEtsMVF0QjBDOU5HbG9fNlVVT3ZkWWh0enpLTE1JWUoxdWZpTWdSTjcxSEhLdm9lOG5TVTVIcWx6WjRzZURfTjNoTDVVdEJ6RktXeDRlT1RLUFJaczFQcVN5?oc=5",
-     "source": "Google News"
     }
    ]
   }
