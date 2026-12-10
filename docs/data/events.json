@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "f699649271cbf8d4",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Conference-Leading Quarterback Set for College Football Transfer Portal Exit",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXg4UjQ1VnBmQ0F1bTNRYWEtLVJlZ3Q5bWxHN2l0NzBONV9Qc1lzZTZ1NnNMNmMyQUVYWEpkcTZBVkJRcXc3b185UEZrcFNRUlctYVhmQlQxLTVlMjJBd0xielg3enhKczFZYU14WDFGTWo1TGc3Y1Y0NXc5U2UtVXVENUtsM1I2c3Uta3hEVU1MVVdpZW56d0gtLTYtMml5MjgyRndOeXNqcjJ0?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T22:32:56.000Z",
+   "first_seen_at": "2026-12-10T02:54:29.653Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXg4UjQ1VnBmQ0F1bTNRYWEtLVJlZ3Q5bWxHN2l0NzBONV9Qc1lzZTZ1NnNMNmMyQUVYWEpkcTZBVkJRcXc3b185UEZrcFNRUlctYVhmQlQxLTVlMjJBd0xielg3enhKczFZYU14WDFGTWo1TGc3Y1Y0NXc5U2UtVXVENUtsM1I2c3Uta3hEVU1MVVdpZW56d0gtLTYtMml5MjgyRndOeXNqcjJ0?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "d2476f1890daf3dd",
    "type": "committed",
    "player": "Jernaro Gilford Jr",
@@ -1710,6 +1733,16 @@
      "outlet": "thespun.com",
      "url": "https://thespun.com/college-football/ohio-state-5-star-qb-tavien-st-clair-is-transferring",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0ZvM1NFMjJJZ3pmY2NIUzFFQzY3eTU4YWNtdncxMFVNdnk5WEowai1rS1locTdZeTFHdmpVNFJiVXNmOGhuZE1vZXpOMGlnSk5UbVFadGx2VTh4czlKdy1KeER0OXlSdHQ1TjlQS0RQMF83VExzTndaT0RCa1hjeU9VaEJIXzJBbnhhLWViT1pGYUJLbmVCUExWMnFWa2VNVTM5MXh1TQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOejNxNDZqb1ctZXlmNldzTGEyLU5aRE9ybXNqZXpTc29lQUNKMnFOallkQjlHNnNrNGIycF9BQno0SElPRGt4cDN1OWYxcDdleUlrdmZIcFBxMVpCcFNOR3p0aWVHYWQ5bm5NUTlhNUNkYXV2UmdnWEcwazdGM0tFeXFTck5ZbXZBdldXaGRTNlNjNlU?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -2103,7 +2136,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Maryland defensive standout planning to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRUc3eWhDeGFITWVxM2JQT2R3cVlIS08zN2p1SEFISVZMR0QwWS1DcW11SnBtdDFKZFhoYXFWT1pfVXFWZkZBOUs5U3Fkb1JxbG1ORmdBMUhPUDJZQlI2LUhMd0taSHBYSUk5Q0wwckNpTjcyQUVYSFY4SU1HVWN6akV1bGplVFo5NXhpWndoeTJsWFZWY3czWVo4bUFNTGpvclpFQVI4bDgtTlE?oc=5",
    "outlet": "247Sports",
@@ -2122,6 +2155,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRTlWa3NhbVdHUVZ4OUxJd0JnRzlEOXNVenFfa0ZRSFJQdUlLbDVjci11ZVhzWTVmV1JvSVZheU56c21ENllHOEJRYTJKSXJFenJrRWJLdUlGbXdOOERwUXlVUTk3ZnBnNmN0QzZVV3I5Z0lEenJXS0N2VUZ0T0dvcTRxdmlYTXpzWnIwQg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/colorado/article/maryland-defensive-standout-transfer-portal-294163565/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18652,39 +18690,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5214523.png",
     "url": "https://www.espn.com/college-football/player/_/id/5214523/jordyn-woods"
    }
-  },
-  {
-   "key": "b4d27c3a0b83f832",
-   "type": "entered",
-   "player": null,
-   "position": "DL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "WVU Football Transfer and Roster Tracker - First year DL entering the portal",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWN5YUlQZUxlS1c1aVZ0QkxYSFBYTnNwX29qZjRDc3dIZE5YcThjUmZOQWhfZlJSbEZQV3dIUk9fTzhlV3RKN282MTZnb3FkMnZqWmhUNFh0bG9VZExfcnRYc1pwc0l4QUNGWkdBS1paZERMeTJ0R0haYXNtUGVFY2I2Q29YZUljZ2h6YzVrNG10SW9ZNEQ0d3V2YXMzTFM1bWdNRU93UlF5alE3b3JqOFdsQ2NiZm1hcnZKRXJ3UU1rMWgtYlNfdzZmOW1sb1pCdzZWT0xpNFpYRUFKT0E?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T18:20:00.000Z",
-   "first_seen_at": "2026-12-07T18:53:31.877Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWN5YUlQZUxlS1c1aVZ0QkxYSFBYTnNwX29qZjRDc3dIZE5YcThjUmZOQWhfZlJSbEZQV3dIUk9fTzhlV3RKN282MTZnb3FkMnZqWmhUNFh0bG9VZExfcnRYc1pwc0l4QUNGWkdBS1paZERMeTJ0R0haYXNtUGVFY2I2Q29YZUljZ2h6YzVrNG10SW9ZNEQ0d3V2YXMzTFM1bWdNRU93UlF5alE3b3JqOFdsQ2NiZm1hcnZKRXJ3UU1rMWgtYlNfdzZmOW1sb1pCdzZWT0xpNFpYRUFKT0E?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0VFb1ZLRGRtZ1JLQVBKLWdNbmtXdTVPaTZ6TjRVcnVmOGJxU3lvdWdOazM0SEt6Xy1wZTFoMEZRbWMwZW4tU3hzRFJTWXAxbVBMTWtFcW1vUnByYVVFN0EwVERwRF9jMWhCZlBPMnhlak0ta3U3QThxYWZtNUM4VVVKSFEtMzdtOWVJRVFROXNVV3VzcWJiN3F4dUhRODVFaExMcWNCbnY0VTJIRVROSW9WbEUyeEd0M3NGei0wQmU?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmlTaVhpdTlGc0VILV9pUWJzQlV6djdzcEFDQW1XY1NZUnJQcXB3OWczUkFKT3d2SndyVklPYkotWklldVNOaXc4OVBSbE90dHYtbmRueElUOTh2R0ZTRzJPbGVCN0xjNTdqZERZdkJXbE9qOVdpcHExZjhZTlZKMUVST1o5dUdlZ2FBbzVTNmtoNTNpdGJWT0IzQUdfZjVrNHFLbklPYk5LZnprbjM3SGR3SnRoZC1NR3E2bUZNOHFLRUE?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
