@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "cbfd38e54ab90a5f",
+   "type": "entered",
+   "player": "All-Conference Defender",
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Auburn All-Conference Defender Entering Transfer Portal Again",
+   "url": "https://sports.yahoo.com/college-football/articles/auburn-conference-defender-entering-transfer-205328981.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-10T04:44:29.476Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/auburn-conference-defender-entering-transfer-205328981.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "ca3cb2c6e37cb676",
    "type": "news",
    "player": "National Security",
@@ -18652,29 +18675,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296439.png",
     "url": "https://www.espn.com/college-football/player/_/id/5296439/deuce-bailey"
    }
-  },
-  {
-   "key": "4f9744bbc264ea2e",
-   "type": "entered",
-   "player": "Two More Orange",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse Football: Two More Orange Players Set to Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVpLUEJmVjV6Y1g2NEVSVnJMVTBzM2NTNmdDRGVwbGE5T2h0bjFjbkE3MzRONmRKaWQtX2gxR29WZTN1Tk0xNjZfekY2dlhNQWdoSTRUaVJMSzZ4UmNwTHRFLUI2RUJzTkhrTjJzWEduREI1REVqVThSUkZkTGdWRlVDSFp4SkZ5QnlENW96ZnZBUDZUR0JwYjNzZFlKRHlaZF9zSHZkZU5EbVlPcU9aOEt0MUQ4elpTVGhFZW84TQ?oc=5",
-   "outlet": "roundtable.io",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T19:12:04.000Z",
-   "first_seen_at": "2026-12-07T19:13:32.020Z",
-   "sources": [
-    {
-     "outlet": "roundtable.io",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVpLUEJmVjV6Y1g2NEVSVnJMVTBzM2NTNmdDRGVwbGE5T2h0bjFjbkE3MzRONmRKaWQtX2gxR29WZTN1Tk0xNjZfekY2dlhNQWdoSTRUaVJMSzZ4UmNwTHRFLUI2RUJzTkhrTjJzWEduREI1REVqVThSUkZkTGdWRlVDSFp4SkZ5QnlENW96ZnZBUDZUR0JwYjNzZFlKRHlaZF9zSHZkZU5EbVlPcU9aOEt0MUQ4elpTVGhFZW84TQ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
