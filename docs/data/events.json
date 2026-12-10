@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "ca3cb2c6e37cb676",
+   "type": "news",
+   "player": "National Security",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Bill Clinton Warns Troop Withdrawals and Ukraine Aid Cuts Threaten National Security",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZG5xMmVfMm1laWxEZkc5QVhHcVMteUFBMFJqQ1hMdHBrUGFLNmJNd1N2ZEpSOERTMWlwOU8yRFM2N25lZ2FoZTdrQzJmckRONXlXdmNjeUlGWThWRWY2aTFTU1dDUlpJNE9SV2pPUG9NUU1PdDdxOVRWOTNGQnF2b2RrWDkzb3VqcXlfMHlXNnFWQjg?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-10T04:07:00.000Z",
+   "first_seen_at": "2026-12-10T04:34:29.625Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZG5xMmVfMm1laWxEZkc5QVhHcVMteUFBMFJqQ1hMdHBrUGFLNmJNd1N2ZEpSOERTMWlwOU8yRFM2N25lZ2FoZTdrQzJmckRONXlXdmNjeUlGWThWRWY2aTFTU1dDUlpJNE9SV2pPUG9NUU1PdDdxOVRWOTNGQnF2b2RrWDkzb3VqcXlfMHlXNnFWQjg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c3115f05756807a3",
+   "type": "entered",
+   "player": null,
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "UAB’s leading rusher to enter NCAA transfer portal",
+   "url": "https://take.news/news/555d6999484d-uab-s-leading-rusher-to-enter-ncaa-transfer-portal/",
+   "outlet": "take.news",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-10T04:34:29.625Z",
+   "sources": [
+    {
+     "outlet": "take.news",
+     "url": "https://take.news/news/555d6999484d-uab-s-leading-rusher-to-enter-ncaa-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "46afd88335e9f51c",
    "type": "news",
    "player": null,
@@ -18626,52 +18672,6 @@
     {
      "outlet": "roundtable.io",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVpLUEJmVjV6Y1g2NEVSVnJMVTBzM2NTNmdDRGVwbGE5T2h0bjFjbkE3MzRONmRKaWQtX2gxR29WZTN1Tk0xNjZfekY2dlhNQWdoSTRUaVJMSzZ4UmNwTHRFLUI2RUJzTkhrTjJzWEduREI1REVqVThSUkZkTGdWRlVDSFp4SkZ5QnlENW96ZnZBUDZUR0JwYjNzZFlKRHlaZF9zSHZkZU5EbVlPcU9aOEt0MUQ4elpTVGhFZW84TQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8be50b0e788f2933",
-   "type": "entered",
-   "player": "Couz Corner",
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "WVU Football’s Leading Tackler to Enter Transfer Portal - Couz's Corner",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16M3BORU1FNXFtQmhlVVQtVXAyTGVrUFZJM3Y5aDVWTG5ndENvMlFnWGpFcFh5eVhST3Zv?oc=5",
-   "outlet": "Howl.Link",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T19:01:35.000Z",
-   "first_seen_at": "2026-12-07T19:13:32.020Z",
-   "sources": [
-    {
-     "outlet": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16M3BORU1FNXFtQmhlVVQtVXAyTGVrUFZJM3Y5aDVWTG5ndENvMlFnWGpFcFh5eVhST3Zv?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "2982d8a6cfcc5099",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "A fourth Syracuse wide receiver plans to enter name in transfer portal (report)",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeEhQU3FfTWhiaVc0Q2RDRVJfVEt6cGdJdXhyVnJsbDhrSXBFUVhMU1FvQ0JmMkI0SjUwZXFqUXgyMzNQYXJkbm9ORWotNW5wb3ctSU54TlJ1LWx6b2dXWFpRN202Nzd1a2hBVHJrc2p0S29aN1l5X3hKWklPMWJ1dUVvRnN4MXdsX1VFY2ZxY2ZmOFRDVEpJM29hQ2pLeVhRSjdfU1p2ZnVpbnlVRzFMNkxPUXFkdS1JRUZpazBsS0M?oc=5",
-   "outlet": "Syracuse.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T19:01:00.000Z",
-   "first_seen_at": "2026-12-07T19:13:32.020Z",
-   "sources": [
-    {
-     "outlet": "Syracuse.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeEhQU3FfTWhiaVc0Q2RDRVJfVEt6cGdJdXhyVnJsbDhrSXBFUVhMU1FvQ0JmMkI0SjUwZXFqUXgyMzNQYXJkbm9ORWotNW5wb3ctSU54TlJ1LWx6b2dXWFpRN202Nzd1a2hBVHJrc2p0S29aN1l5X3hKWklPMWJ1dUVvRnN4MXdsX1VFY2ZxY2ZmOFRDVEpJM29hQ2pLeVhRSjdfU1p2ZnVpbnlVRzFMNkxPUXFkdS1JRUZpazBsS0M?oc=5",
      "source": "Google News"
     }
    ]
