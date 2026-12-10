@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "895caac323d64b93",
+   "type": "news",
+   "player": null,
+   "position": "TE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Oregon losing local 4-star reserve tight end to transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcFhlTlYtcW1TTklWNnQ5T1Z1OUVlbVFqMWZtUDNPZG95SVBfeW85bUdmSXRMazhPUXVyMWM3MTN6RW5yc0s0cVp3Q3F5a2dqZEFsZFV5T3h3OEZTRVFjZ0NSTVFXTlF6Tm9mbm9GNUpQVW56OE9xMDMwbFJ6WlR3YkFINU5NdzVNZUp1NnI2TjRSYWRNQWhF?oc=5",
+   "outlet": "SuperWest Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T21:13:26.000Z",
+   "first_seen_at": "2026-12-10T04:54:29.877Z",
+   "sources": [
+    {
+     "outlet": "SuperWest Sports",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcFhlTlYtcW1TTklWNnQ5T1Z1OUVlbVFqMWZtUDNPZG95SVBfeW85bUdmSXRMazhPUXVyMWM3MTN6RW5yc0s0cVp3Q3F5a2dqZEFsZFV5T3h3OEZTRVFjZ0NSTVFXTlF6Tm9mbm9GNUpQVW56OE9xMDMwbFJ6WlR3YkFINU5NdzVNZUp1NnI2TjRSYWRNQWhF?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "cbfd38e54ab90a5f",
    "type": "entered",
    "player": "All-Conference Defender",
@@ -18638,43 +18661,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "8bcd0e906534480c",
-   "type": "entered",
-   "player": "Deuce Bailey",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Deuce Bailey to Enter Transfer Portal - College Football News | Fantasy CFB",
-   "url": "https://www.rotoballer.com/player-news/deuce-bailey-to-enter-transfer-portal/2015205",
-   "outlet": "rotoballer.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T19:23:31.374Z",
-   "sources": [
-    {
-     "outlet": "rotoballer.com",
-     "url": "https://www.rotoballer.com/player-news/deuce-bailey-to-enter-transfer-portal/2015205",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5296439",
-    "name": "Deuce Bailey",
-    "team": "Coastal Carolina Chanticleers",
-    "team_short": "Coastal",
-    "abbr": "CCU",
-    "color": "#006f71",
-    "alt": "#a27752",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
-    "pos": "QB",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296439.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5296439/deuce-bailey"
-   }
   }
  ]
 }
