@@ -5307,5 +5307,33 @@
  "wish-list": null,
  "past-ohio": null,
  "maui-tonata": null,
- "finals-schedule-guide": null
+ "finals-schedule-guide": null,
+ "kevin-peay-jr": {
+  "espn_id": "5212663",
+  "name": "Kevin Peay Jr.",
+  "team": "Georgia Tech Yellow Jackets",
+  "team_short": "Georgia Tech",
+  "abbr": "GT",
+  "color": "#b3a369",
+  "alt": "#ffffff",
+  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+  "pos": "OL",
+  "jersey": "52",
+  "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5212663.png",
+  "url": "https://www.espn.com/college-football/player/_/id/5212663/kevin-peay-jr"
+ },
+ "nas-rankin": {
+  "espn_id": "5210514",
+  "name": "Nas Rankin",
+  "team": "Illinois Fighting Illini",
+  "team_short": "Illinois",
+  "abbr": "ILL",
+  "color": "#ff5f05",
+  "alt": "#13294b",
+  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+  "pos": "WR",
+  "jersey": "0",
+  "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5210514.png",
+  "url": "https://www.espn.com/college-football/player/_/id/5210514/nas-rankin"
+ }
 }
