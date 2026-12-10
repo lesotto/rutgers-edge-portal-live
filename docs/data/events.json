@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "bc22c9bbf59ab720",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Michigan 5-Star QB Recruit Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMmdPNTJEZ2pwRXd1NnIxel91OGxnZkF6TThxQVhPdHk4NHE1MWNIeS16YV94d1gtT0VmVVVzT3NvX1FDZm9vOU1LUlA2OHlFcUpMbTFYd2NQQUtXVHFPSFp3Qmhma2h6LW0wQmpZOFZIVE1JbXVQWmotTFdLTEdxMWtnYm9PeWdQeTZnMk95QzBFY2lGbEE?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-10T00:50:00.000Z",
+   "first_seen_at": "2026-12-10T02:04:29.364Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMmdPNTJEZ2pwRXd1NnIxel91OGxnZkF6TThxQVhPdHk4NHE1MWNIeS16YV94d1gtT0VmVVVzT3NvX1FDZm9vOU1LUlA2OHlFcUpMbTFYd2NQQUtXVHFPSFp3Qmhma2h6LW0wQmpZOFZIVE1JbXVQWmotTFdLTEdxMWtnYm9PeWdQeTZnMk95QzBFY2lGbEE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "8c1be5ca78921d38",
    "type": "entered",
    "player": null,
@@ -694,6 +717,16 @@
     {
      "outlet": "Fresno Bee",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zQWFZQ25KTm9EYVRwTDJVOUNGX0ZKLW5YWXU2clBUNVBPQTFOQXJQX0M5OTR3VExJQlFQbGxLY1pWd3NqWG5pUU02MlF0X0RCeWxneGpOWkVsdmNUSjVwRG9OU3M?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Centre Daily Times",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Kd0NZNmxFcTlfS1hHbWZlTkZfZ3MxU2xyb24ybEZUVWpCcGtNVDJXYzR4MnZHTVNDaXRPX2o1TTVPQWtCX1FtRnNmSzIwalJDaEpSZXU5ZE5ZbWwwS05oQUxlQXdmSTA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdXlnMWpNaERDTEIzdjR0cWROYVhralZsMXVIdHNUVGRhOEp3cDRCZDlhTmtuclJCSUZWTVdXcG9aNXhqS1JtelRSTGV4bUpqRWJYMG10bzFscXQ2a2xCU21HUldFSC1WUWVGcm9vTV9hMTFrZUI4Vi1HcWg0VXd0cy1IY0UzbFU?oc=5",
      "source": "Google News"
     }
    ]
@@ -1644,6 +1677,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/football/recruiting/article/ohio-state-quarterback-tavien-st-clair-transfer-portal-293608886/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Bradenton Herald",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxQzdRMXFDdWxGMDFncS1lb1NUMUVfRjJPNExuRTE4dlcxN0dSQkZYTWNNME93WFFnN0ROanJrOVl3REI4YzlMVnE4UWRkUWN6WTdxamxWZVkwRG52c1hIMTFSdkQ?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18634,29 +18672,6 @@
     {
      "outlet": "Wisevoter",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPanlmWlJGRFd5ZElLdzk4NWFEV2hZQllSZWVNTWFLVDZfcFFqQ0pfYzNvbmdpVFBLTmxvNGhfNWNDT0lsbWNHbXh2dlRnOXY4VXZaa05uUlV1bEc0S3pNdWJCdkxpNTNjeHg0MWl1R2hRSmhDVFo5MHFmVUdYWURmVE5oWnNkdUpuUGRDNw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "37d4187330ccab33",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ranking College Football Playoff teams by transfer portal impact: Who got the most out of their new additions?",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3Zfc3JoR0NIVVRaOUpZRTFvVEZmZ044OGthR1JmeGZHRmZBZkhJOEhBaGE4OVZTQnFYZWRKMzNmQmJ4YzdmQktDelk3Y2wwV1VnRTRlN2NxRDhHVWlyYzY3YmZGQUxWeWtqYnJNdXhvaU9yVGo2b1FHNDRINFhzMmJkNTIyR3F5VG5DZ0VCRU9SNUlQMlNYMTV4UkpBVVE5MUQwanhR?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T18:20:47.000Z",
-   "first_seen_at": "2026-12-07T18:33:32.164Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3Zfc3JoR0NIVVRaOUpZRTFvVEZmZ044OGthR1JmeGZHRmZBZkhJOEhBaGE4OVZTQnFYZWRKMzNmQmJ4YzdmQktDelk3Y2wwV1VnRTRlN2NxRDhHVWlyYzY3YmZGQUxWeWtqYnJNdXhvaU9yVGo2b1FHNDRINFhzMmJkNTIyR3F5VG5DZ0VCRU9SNUlQMlNYMTV4UkpBVVE5MUQwanhR?oc=5",
      "source": "Google News"
     }
    ]
