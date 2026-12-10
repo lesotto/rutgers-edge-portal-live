@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "ffb8df63d9b48675",
+   "type": "committed",
+   "player": null,
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Assessing the signing class by position: Defensive backs fill needs",
+   "url": "https://247sports.com/article/osu-cowboys-football-recruiting-assessing-2027-signing-class-position-defensive-backs-294155082/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-10T01:34:29.697Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/osu-cowboys-football-recruiting-assessing-2027-signing-class-position-defensive-backs-294155082/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "fccb0cc9fac4d1fd",
    "type": "committed",
    "player": null,
@@ -111,6 +134,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/football/recruiting/article/kevin-hartsfield-commitment-georgia-running-back-recruiting-294160094/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/football/recruiting/Article/kevin-hartsfield-commitment-georgia-running-back-recruiting-294160094/",
      "source": "Perplexity Search"
     }
    ]
@@ -1475,6 +1503,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/ohio-state/article/ohio-state-quarterback-tavien-st-clair-transfer-portal-293608886/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "espn.in",
+     "url": "https://www.espn.in/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
      "source": "Perplexity Search"
     }
    ],
@@ -18635,48 +18668,6 @@
     "jersey": "16",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5084045.png",
     "url": "https://www.espn.com/college-football/player/_/id/5084045/joziah-edmond"
-   }
-  },
-  {
-   "key": "70c86567f426bf95",
-   "type": "entered",
-   "player": "Malachi Hosley",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Jackets' RB Malachi Hosley intends to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcThIdnkwc0ZzOUhBYlBGUEEwV2JsZjdlRmhEYVVGYkNNUi1LRDZ0NTd6MDNOWkhYS000dnpTUzdHa0hGWlpDZngzWklVZ0lVVVZZMDFaM0Z3WmR1X0s1aHZoaDJ0Z3poOXlTaEpmQXJzaTZIRTF3SEdHR3J6Sm5NUVhwVGVoRVppSHlnMkVrcUhXenlkb243cmRJSnktanhQRTVyVw?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T17:24:30.000Z",
-   "first_seen_at": "2026-12-07T17:43:18.031Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcThIdnkwc0ZzOUhBYlBGUEEwV2JsZjdlRmhEYVVGYkNNUi1LRDZ0NTd6MDNOWkhYS000dnpTUzdHa0hGWlpDZngzWklVZ0lVVVZZMDFaM0Z3WmR1X0s1aHZoaDJ0Z3poOXlTaEpmQXJzaTZIRTF3SEdHR3J6Sm5NUVhwVGVoRVppSHlnMkVrcUhXenlkb243cmRJSnktanhQRTVyVw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3QyaUpNc0VHTGNwcEt6S3MyRzBTaEZ3c01Fd0M4REdSemZNRWhDb3ZDNy1VaE5OMUlqS0hHZ3hTbnBBU20tMFJNbEFwaWt4d2NNSU5TSTFBWDdzYUxsdk5ka3VydUk1SlhCWUNMVTJndUtWYk9na09CMzhRY1pzMDRqN2FQcThPeG95SVlLYWFEenlPbkloNDVjcXc1ZzlXMmZwdWxtU09KSlN1UnptMWFJcENoSm9PMVpFYVVHaG1oZ2ps?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5155366",
-    "name": "Malachi Hosley",
-    "team": "Georgia Tech Yellow Jackets",
-    "team_short": "Georgia Tech",
-    "abbr": "GT",
-    "color": "#b3a369",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
-    "pos": "RB",
-    "jersey": "0",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5155366.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5155366/malachi-hosley"
    }
   }
  ]
