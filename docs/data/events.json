@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "c4143d2664a1127e",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Arizona football transfer portal tracker: updated look at outgoing, incoming Wildcats",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHFvTlFOVTZ3Z0Nldm5zX3gyZmJHUUZ0Z1dJVE5jOEVOa3FDNFlRS3NiYllOLVR4SEc1MVFvQW5ibGJPZ3VKLVRBd1NmU3lycFBXUW5TcmtrLWk1RHdqNGtNOElLYXRDUVppWWVoWFh5WDJUeFd6VUI4bDctaWdUaG0wZkNmSkVTbjdDdnpzazVjMjhYYzloYnBETFRyZUpVa3c?oc=5",
+   "outlet": "Arizona Daily Star",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-10T02:55:53.000Z",
+   "first_seen_at": "2026-12-10T03:44:30.109Z",
+   "sources": [
+    {
+     "outlet": "Arizona Daily Star",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHFvTlFOVTZ3Z0Nldm5zX3gyZmJHUUZ0Z1dJVE5jOEVOa3FDNFlRS3NiYllOLVR4SEc1MVFvQW5ibGJPZ3VKLVRBd1NmU3lycFBXUW5TcmtrLWk1RHdqNGtNOElLYXRDUVppWWVoWFh5WDJUeFd6VUI4bDctaWdUaG0wZkNmSkVTbjdDdnpzazVjMjhYYzloYnBETFRyZUpVa3c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "48e72a73bd37bd18",
+   "type": "news",
+   "player": null,
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State is losing a second-year cornerback to the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLV9CcnlTMEYzUzlpdnU4MWdZSmQxR0RFZXgwS3hLVTdrODJ4SFo4WkN0V0J6V3NNaEY3cGd6bXF1emhndDEwSVNxc2Rkd3EwQTdvaVMzMElYYTB2UDctaWJPeDRSVUl0WGVIRTJ4RXhTbDB1OEZwSzBRR2VhLVhDUGhQaVEzUVd6eWQ1eTVjSGowRW4zeGI3dTRLLVFMcUlmcENR?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T16:59:24.000Z",
+   "first_seen_at": "2026-12-10T03:44:30.109Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLV9CcnlTMEYzUzlpdnU4MWdZSmQxR0RFZXgwS3hLVTdrODJ4SFo4WkN0V0J6V3NNaEY3cGd6bXF1emhndDEwSVNxc2Rkd3EwQTdvaVMzMElYYTB2UDctaWJPeDRSVUl0WGVIRTJ4RXhTbDB1OEZwSzBRR2VhLVhDUGhQaVEzUVd6eWQ1eTVjSGowRW4zeGI3dTRLLVFMcUlmcENR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "9b5db921743ad31d",
+   "type": "news",
+   "player": "Quick Look",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Quick Look: UCLA Football's Commitments and Predicted Commitments for the 2028 Class",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUmhaRkVGQUZLc3RsbzVnRGRkbE02QW1lT3Ayd3MxeXg5VEc4Ykd6M29zNHdxMklycDltVUJpQ1ZfSlBjWGFzZWQzRVpxeG9XMHJKSTNxekVmY2Zaei1xRXVmaE52cVlMTXJ1bW1XazJMb2Zpd3F1SDNxQ05JMGdtX05MaVBZQVFjRHNkUTRnbUxpU2xCcFYtRFVsOElTNF9IQ0FWZW12LUhNd3V6NmljQjJKT254ako2T1RNM1ROMGpmcDdXSHpTaU9yX2duS0sx?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T13:32:42.000Z",
+   "first_seen_at": "2026-12-10T03:44:30.109Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUmhaRkVGQUZLc3RsbzVnRGRkbE02QW1lT3Ayd3MxeXg5VEc4Ykd6M29zNHdxMklycDltVUJpQ1ZfSlBjWGFzZWQzRVpxeG9XMHJKSTNxekVmY2Zaei1xRXVmaE52cVlMTXJ1bW1XazJMb2Zpd3F1SDNxQ05JMGdtX05MaVBZQVFjRHNkUTRnbUxpU2xCcFYtRFVsOElTNF9IQ0FWZW12LUhNd3V6NmljQjJKT254ako2T1RNM1ROMGpmcDdXSHpTaU9yX2duS0sx?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "e724db700f974b66",
    "type": "entered",
    "player": null,
@@ -7748,6 +7817,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeGN5dm8zX2NuZlNlcmY3cnpGNzlUcjdvN2FBTjN1eVFSX3VzVnN2UE1RZWtCNW1SNnFWRlZvNGZucGJCdnVDbFVodWJkNTMxczRWeEl4MjhrU3RfZzgyMnBhT19BNVVNMFdvREtpUFpGc0dqRnRSTWp6THRmMDV1a2FTbUNNZTZCQU1IQTdDYVF0SWFiT3dhUUpfQ2dER29senFhTjRCMFA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Stormin in Norman",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOW41N1Vva3BZaTRpSnR3OTlhajJWTWdmNXJFYng5M0xrUTRBLUIyZHhhcnhGVGFianMwN2NncnFrX3JGSmNMZUVCRnJtZC13M3FmSmNTZlBCc1I2aTJsUktuRFZtOG5PRmFFYlBtckFLbVk0TVNxSXRMdlhsVDcxdlI2eXNlMFBjbkZPY1pYcWtkSG1CUWdTbXA1TU5FNmpkcnBKR0gwT3k0RzYtTm52M3dmc1VwUQ?oc=5",
      "source": "Google News"
     }
    ],
@@ -18599,108 +18673,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5219291.png",
     "url": "https://www.espn.com/college-football/player/_/id/5219291/keke-adams"
    }
-  },
-  {
-   "key": "3084c3f2a75f787f",
-   "type": "entered",
-   "player": "Naquil Betrand",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse OT Naquil Betrand to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2dCdWVnME5kRzRWQTFJMWJLYmJQdmdtMXhqc1hwaXRTNVdaNjRjZkV4VWlieHZ4ak1FVTUwNzhiSGZkaEFIX3pHV1p1VWpVY2VjRWh6c3Z5aVlfZmViczlFelN6ZFRHcl9XaVdIRzZQMWFqSFlzclV5UWhLZXpTN3NnTmJjdVpf?oc=5",
-   "outlet": "The Daily Orange",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T18:43:18.000Z",
-   "first_seen_at": "2026-12-07T19:13:32.020Z",
-   "sources": [
-    {
-     "outlet": "The Daily Orange",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2dCdWVnME5kRzRWQTFJMWJLYmJQdmdtMXhqc1hwaXRTNVdaNjRjZkV4VWlieHZ4ak1FVTUwNzhiSGZkaEFIX3pHV1p1VWpVY2VjRWh6c3Z5aVlfZmViczlFelN6ZFRHcl9XaVdIRzZQMWFqSFlzclV5UWhLZXpTN3NnTmJjdVpf?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4999860",
-    "name": "Naquil Betrand",
-    "team": "Syracuse Orange",
-    "team_short": "Syracuse",
-    "abbr": "SYR",
-    "color": "#000e54",
-    "alt": "#ff431b",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
-    "pos": "OL",
-    "jersey": "60",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4999860.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4999860/naquil-betrand"
-   }
-  },
-  {
-   "key": "8ec461b4b6b79cb7",
-   "type": "news",
-   "player": "Deuce Bailey",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Coastal Carolina QB Deuce Bailey Makes Transfer Decision",
-   "url": "https://heavy.com/sports/college-football/coastal-carolina-qb-deuce-bailey-makes-transfer-decision/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T19:03:31.573Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/coastal-carolina-qb-deuce-bailey-makes-transfer-decision/",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5296439",
-    "name": "Deuce Bailey",
-    "team": "Coastal Carolina Chanticleers",
-    "team_short": "Coastal",
-    "abbr": "CCU",
-    "color": "#006f71",
-    "alt": "#a27752",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
-    "pos": "QB",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296439.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5296439/deuce-bailey"
-   }
-  },
-  {
-   "key": "f554b21cd8344d47",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Freshman of the Year College Football Quarterback Enters Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTXBtcE9pTFZoMVI0SHJ5SFRGV3BKMGJEWHppQW5mYi1FNlpXV1JMczlpNEVKYzBEQUh5dUF3RHIwS1daQjR3QlVsYkxibkdRVTF1WWduRkk0NWRVUWQ5NGdpVG45c2JiWHl1djJKQTI4UU1OWmhXc3FKekpKVmhqbnhOaVhmSE5TaHhnTU8xU3NsZVQ0MVFtOGxHMV9NMjBLRi1SeXBGMUZ6T1JVRVhfbHJTQTdhc3lYdldlM0llZ3dBdmF3QnZSSmx0cUN1dVlxSTZYdUVZbVdIODlVWlE?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T18:43:38.000Z",
-   "first_seen_at": "2026-12-07T18:53:31.877Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTXBtcE9pTFZoMVI0SHJ5SFRGV3BKMGJEWHppQW5mYi1FNlpXV1JMczlpNEVKYzBEQUh5dUF3RHIwS1daQjR3QlVsYkxibkdRVTF1WWduRkk0NWRVUWQ5NGdpVG45c2JiWHl1djJKQTI4UU1OWmhXc3FKekpKVmhqbnhOaVhmSE5TaHhnTU8xU3NsZVQ0MVFtOGxHMV9NMjBLRi1SeXBGMUZ6T1JVRVhfbHJTQTdhc3lYdldlM0llZ3dBdmF3QnZSSmx0cUN1dVlxSTZYdUVZbVdIODlVWlE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/fannation/college/cfb-hq/transfer-portal/freshman-of-the-year-college-football-quarterback-enters-transfer-portal-deuce-bailey",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
