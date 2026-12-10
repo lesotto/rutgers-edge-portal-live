@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "8cda86d28772ea02",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "2nd Ohio State QB Enters Transfer Portal in Same Day",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMW5HcGFnRlc0NUNUMHJpa3RGUFhEVW5oMGNzWXZocFd6T0JtOXhEdnh4anlobzlHOU04a3ExT0Y1WnpBc003VTdQblBXM3lLa0VlSW12amdqNVlzSGI2eDNNaGUwdllSVDFkSmtIWEk3UUhIUU5XR1JvZWVvWmhrUDV3Zk9Mc1ZfNUpmTGZvbmJHUzVac3V6elBiQldJZVQyZWh0SlNZWkUwTDhuaGU1RlFR?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-10T00:46:00.000Z",
+   "first_seen_at": "2026-12-10T01:04:29.989Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMW5HcGFnRlc0NUNUMHJpa3RGUFhEVW5oMGNzWXZocFd6T0JtOXhEdnh4anlobzlHOU04a3ExT0Y1WnpBc003VTdQblBXM3lLa0VlSW12amdqNVlzSGI2eDNNaGUwdllSVDFkSmtIWEk3UUhIUU5XR1JvZWVvWmhrUDV3Zk9Mc1ZfNUpmTGZvbmJHUzVac3V6elBiQldJZVQyZWh0SlNZWkUwTDhuaGU1RlFR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "3bad94c61042baca",
+   "type": "entered",
+   "player": "Previously Pursued",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Illinois Losing WR Previously Pursued by Michigan, Oregon, Tennessee",
+   "url": "https://heavy.com/sports/college-football/illinois-nas-rankin-transfer-portal-michigan-oregon/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-10T00:00:00.000Z",
+   "first_seen_at": "2026-12-10T01:04:29.989Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/illinois-nas-rankin-transfer-portal-michigan-oregon/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "353e51332e46f066",
+   "type": "news",
+   "player": "Midweek Musings",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Midweek Musings - Here We Come A-Portaling",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVXdZdWZpY2FEbnBLNWowSWFCOTRPdDFvYVd3SDJxWFpsRUhHc1d3aUFscmREdExpQ3NPRVJNRnFpNVNkYWRCcFc1RGdFNkZuZ1NxX0lPcEs2YnZYZHZYeHJXTFVnWjFYWHJnTk9XRnJBTlRLQVlYZnpYMXZOdG9wWVRhTEwzMV9Pc3AzRFVMc181ZzRPYnFRT1dfVHhLd1FyV2FXNUc4X1QyRlhCbVlCYzZhM185YzVXUDRpempoZTAtSGV6MjJ1eGVURnI3eFNKdkVj?oc=5",
+   "outlet": "Black Shoe Diaries",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T11:52:00.000Z",
+   "first_seen_at": "2026-12-10T01:04:29.989Z",
+   "sources": [
+    {
+     "outlet": "Black Shoe Diaries",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVXdZdWZpY2FEbnBLNWowSWFCOTRPdDFvYVd3SDJxWFpsRUhHc1d3aUFscmREdExpQ3NPRVJNRnFpNVNkYWRCcFc1RGdFNkZuZ1NxX0lPcEs2YnZYZHZYeHJXTFVnWjFYWHJnTk9XRnJBTlRLQVlYZnpYMXZOdG9wWVRhTEwzMV9Pc3AzRFVMc181ZzRPYnFRT1dfVHhLd1FyV2FXNUc4X1QyRlhCbVlCYzZhM185YzVXUDRpempoZTAtSGV6MjJ1eGVURnI3eFNKdkVj?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "3fde9ce10b87d2f4",
+   "type": "committed",
+   "player": "Stay Wolk",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Stay Wolk: What Kevin Hartsfield's commitment says about Georgia running back recruiting",
+   "url": "https://247sports.com/college/football/recruiting/article/kevin-hartsfield-commitment-georgia-running-back-recruiting-294160094/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-09T00:00:00.000Z",
+   "first_seen_at": "2026-12-10T01:04:29.989Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/football/recruiting/article/kevin-hartsfield-commitment-georgia-running-back-recruiting-294160094/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "0f08cbecae0392fe",
    "type": "entered",
    "player": "Justyn Martin",
@@ -18620,108 +18712,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5394596.png",
     "url": "https://www.espn.com/college-football/player/_/id/5394596/steven-robinson"
    }
-  },
-  {
-   "key": "7aecdb461723b2a3",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "West Virginia's Isaiah Patterson Eyes Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0pfRWRjRnd1NGc3ZThjZmlGZlN5Z2ZHN2pYZ29PZ04zMjVWUFFzQ3RrdnZQUk1yWEh0ak1jcGg1VkFZVFhFU2c0Ry1obWx3VmtLd2NnVGRYbE44QTJSb3JjTFNSd1lPU3BrR3dNYmhmYWx3bW4xeUg3WDBTZ3lqaW5nMHVaUV9Dc09oaklaUHBPS3BfRXBjeTEzc3Y2WmMxTW8xcQ?oc=5",
-   "outlet": "Wisevoter",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T17:01:00.000Z",
-   "first_seen_at": "2026-12-07T17:43:18.031Z",
-   "sources": [
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0pfRWRjRnd1NGc3ZThjZmlGZlN5Z2ZHN2pYZ29PZ04zMjVWUFFzQ3RrdnZQUk1yWEh0ak1jcGg1VkFZVFhFU2c0Ry1obWx3VmtLd2NnVGRYbE44QTJSb3JjTFNSd1lPU3BrR3dNYmhmYWx3bW4xeUg3WDBTZ3lqaW5nMHVaUV9Dc09oaklaUHBPS3BfRXBjeTEzc3Y2WmMxTW8xcQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ed71de022c576373",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Rutgers in the transfer portal: Assessing the quarterback position",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlR5VlNZT0NHZlJhMGRfeWw2NzhESlFqcTZKa0NReGVkRTZEMElKdVFaalROZFQ5LXhLbU1OUWZlMGFEVENmd2dkUTRTNkQ0XzhubldFQ3RCVlA1dGMtS2pGb2g3ZE1YdThqV0t3eGlKRV9qVG5WWl9ibFc1N0k0alZXZFRwSWVEVE9kQWk0ai1yZ2ZEamdZVE4wWDVZOWZuVnJtd29NSXkzNzhzOXRORHNXcGpURThldEt4d25Ccw?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T17:23:00.000Z",
-   "first_seen_at": "2026-12-07T17:33:17.679Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlR5VlNZT0NHZlJhMGRfeWw2NzhESlFqcTZKa0NReGVkRTZEMElKdVFaalROZFQ5LXhLbU1OUWZlMGFEVENmd2dkUTRTNkQ0XzhubldFQ3RCVlA1dGMtS2pGb2g3ZE1YdThqV0t3eGlKRV9qVG5WWl9ibFc1N0k0alZXZFRwSWVEVE9kQWk0ai1yZ2ZEamdZVE4wWDVZOWZuVnJtd29NSXkzNzhzOXRORHNXcGpURThldEt4d25Ccw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/rutgers/article/rutgers-in-the-transfer-portal-assessing-the-quarterback-position-294057956/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaW1VQldYLUttd0VFai1WQTJSd3czX2Q1RGZtWGZOcEg4aU5QSjU0eEhadHQyNXoxS2pxa0F0SGFmaUY1VC1GUjhBSXdtWXJFcjAtZGM3d0M4VmJ6YTE2My1QdFczeDA5czdSMzVCUEpOWFZBOXBHcXlLbHp6dnpsNkNZVGVGeFFRTEFfUWZkVGU2VG04QmJMMllSekV2NEJIUUowV2sxbmJPdw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8dacbb8f712688d8",
-   "type": "news",
-   "player": "Bowling Rolls",
-   "position": "CB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Bowling Rolls an Unofficial Club-Record 1,037 at the Big Ten Championships",
-   "url": "https://www.onthebanks.com/rutgers-scarlet-knights-sports/59220/bowling-rolls-an-unofficial-club-record-1037-at-the-big-ten-championships",
-   "outlet": "onthebanks.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T17:23:17.333Z",
-   "sources": [
-    {
-     "outlet": "onthebanks.com",
-     "url": "https://www.onthebanks.com/rutgers-scarlet-knights-sports/59220/bowling-rolls-an-unofficial-club-record-1037-at-the-big-ten-championships",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "77ec7cb007a682da",
-   "type": "entered",
-   "player": "All-America DB",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "All-America DB, Unanimous DPOY Leaving Yale for Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/all-america-unanimous-dpoy-leaving-yale-for-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-07T00:00:00.000Z",
-   "first_seen_at": "2026-12-07T17:23:17.333Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/all-america-unanimous-dpoy-leaving-yale-for-transfer-portal/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
