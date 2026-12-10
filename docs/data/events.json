@@ -597,7 +597,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Pair of UCLA Bruins Hit Transfer Portal Ahead Of Sun Bowl",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSzJNaHVQMks3M0c5MnptSllyTXJ2Z2tIUHk5RnJNbEIyb25KSDBra20xZm9QRU9NdXhSejQzWGxWMWh4NENoU25zWHZtbF9kWHJlbjN3aVNBcjN0TzVxNUw3S3dndVVZeGdTZXpxYU90dGN5dGlXSFBvaTlfcnN6N3FkSUpHbkU?oc=5",
    "outlet": "LA Sports Report",
@@ -610,6 +610,11 @@
     {
      "outlet": "LA Sports Report",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSzJNaHVQMks3M0c5MnptSllyTXJ2Z2tIUHk5RnJNbEIyb25KSDBra20xZm9QRU9NdXhSejQzWGxWMWh4NENoU25zWHZtbF9kWHJlbjN3aVNBcjN0TzVxNUw3S3dndVVZeGdTZXpxYU90dGN5dGlXSFBvaTlfcnN6N3FkSUpHbkU?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "SuperWest Sports",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRHFuUWNJLW9TamNqSlF0Y1FyMDNrRFV3SlBPd1dNQVJlekcyTkNtcjJRQWFmR2FKajIxRWZOSFM0WXlSdjltRkRkNlRDbkk4QUlRSkNmWE00aGJXSDdnMWN0UmlHbDIwbUp0UmNqQ051aXRjaEJ6Ql8yb29MUFdIY0wyQzRERXExM3lpZ1RkVQ?oc=5",
      "source": "Google News"
     }
    ]
@@ -12633,7 +12638,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "2026-27 NCAA Volleyball Transfer Portal Tracker: Entries, Commitments & Updates",
    "url": "https://sports.yahoo.com/college-sports/articles/2026-27-ncaa-volleyball-transfer-183818659.html",
    "outlet": "sports.yahoo.com",
@@ -12646,6 +12651,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-sports/articles/2026-27-ncaa-volleyball-transfer-183818659.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/onsi/volleyball/college/2026-27-ncaa-volleyball-transfer-portal-tracker-entries-commitments-updates",
      "source": "Perplexity Search"
     }
    ]
