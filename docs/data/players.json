@@ -8046,5 +8046,52 @@
  "lake-mills": null,
  "market-shrinks": null,
  "milivojevic-leads": null,
- "all-southern-conference": null
+ "all-southern-conference": null,
+ "wednesday-night": null,
+ "spring-schedule": null,
+ "wrestling-finishes-seventh": null,
+ "multiple-fsu": null,
+ "andrew-depaepe": {
+  "espn_id": "4870693",
+  "name": "Andrew DePaepe",
+  "team": "Massachusetts Minutemen",
+  "team_short": "UMass",
+  "abbr": "MASS",
+  "color": "#881c1c",
+  "alt": "#ffffff",
+  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png",
+  "pos": "DL",
+  "jersey": "42",
+  "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870693.png",
+  "url": "https://www.espn.com/college-football/player/_/id/4870693/andrew-depaepe"
+ },
+ "a-marion-peterson": {
+  "espn_id": "4918111",
+  "name": "A'Marion Peterson",
+  "team": "UTSA Roadrunners",
+  "team_short": "UTSA",
+  "abbr": "UTSA",
+  "color": "#0c2340",
+  "alt": "#f15a22",
+  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+  "pos": "RB",
+  "jersey": "28",
+  "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4918111.png",
+  "url": "https://www.espn.com/college-football/player/_/id/4918111/amarion-peterson"
+ },
+ "robert-mcdaniel": {
+  "espn_id": "5205684",
+  "name": "Robert McDaniel",
+  "team": "San José State Spartans",
+  "team_short": "San José St",
+  "abbr": "SJSU",
+  "color": "#0038a8",
+  "alt": "#ffb81a",
+  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png",
+  "pos": "QB",
+  "jersey": "8",
+  "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5205684.png",
+  "url": "https://www.espn.com/college-football/player/_/id/5205684/robert-mcdaniel"
+ },
+ "anthony-white": null
 }
