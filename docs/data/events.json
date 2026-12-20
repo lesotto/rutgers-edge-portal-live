@@ -1,6 +1,150 @@
 {
  "events": [
   {
+   "key": "c0838813bd5bbdbe",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "confirmed",
+   "title": "Rutgers loses former 4-star N.J. recruit to transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZVp4MEVRSjl1eTdqX3g0a2JjTF9IaU9Mb0pQNDBrazQ4MWJuV0xpdTdXVFpYQlpQUXVUaXFYeW9ydEZadGJ0LThoMXZJUElHZUE3NG41TnVzNldjOXVrV3VpdXJ6bnRXVE5iTkIxNmtpdlVqUnZoTE45NXBHc21wTlVFUmdWN092R04xaXlZMHE4T2lXblpVMjBiVmFqY20yZ1pua3hWWFg?oc=5",
+   "outlet": "NJ.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-20T20:39:00.000Z",
+   "first_seen_at": "2026-12-20T21:24:05.324Z",
+   "sources": [
+    {
+     "outlet": "NJ.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZVp4MEVRSjl1eTdqX3g0a2JjTF9IaU9Mb0pQNDBrazQ4MWJuV0xpdTdXVFpYQlpQUXVUaXFYeW9ydEZadGJ0LThoMXZJUElHZUE3NG41TnVzNldjOXVrV3VpdXJ6bnRXVE5iTkIxNmtpdlVqUnZoTE45NXBHc21wTlVFUmdWN092R04xaXlZMHE4T2lXblpVMjBiVmFqY20yZ1pua3hWWFg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "nj.com",
+     "url": "https://www.nj.com/rutgersfootball/2026/12/rutgers-loses-former-4-star-nj-recruit-to-transfer-portal.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "3c8e51be8709356e",
+   "type": "entered",
+   "player": "DJ McClary",
+   "position": "LB",
+   "osu": true,
+   "confidence": "confirmed",
+   "title": "Rutgers Football LB DJ McClary to enter Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU3E4cFo3aTRHR0VrdHZkQ3oweks2TmlfUWRoNk1IN3g5d0R1NURBZS1nVmNSYmlYbkZHeWpSQnIxZDc1eUx5M2hXLWctdGJNVzg2T1Z1YTVPV2dPcl9sUkdMcWVWRUpWTDZwRF9wblRobmxRNUZIemM4ODZ2aVNIZWpLbkROYld0R0c0ajU1ckpjNHlxSk5PcTNYdmNtUU5DcFhLQ0JrMkU?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-20T20:34:35.000Z",
+   "first_seen_at": "2026-12-20T21:24:05.324Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU3E4cFo3aTRHR0VrdHZkQ3oweks2TmlfUWRoNk1IN3g5d0R1NURBZS1nVmNSYmlYbkZHeWpSQnIxZDc1eUx5M2hXLWctdGJNVzg2T1Z1YTVPV2dPcl9sUkdMcWVWRUpWTDZwRF9wblRobmxRNUZIemM4ODZ2aVNIZWpLbkROYld0R0c0ajU1ckpjNHlxSk5PcTNYdmNtUU5DcFhLQ0JrMkU?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/sites/the-knight-report/news/rutgers-football-lb-dj-mcclary-to-enter-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141546",
+    "name": "DJ McClary",
+    "team": "Rutgers Scarlet Knights",
+    "team_short": "Rutgers",
+    "abbr": "RUTG",
+    "color": "#ce0e2d",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+    "pos": "LB",
+    "jersey": "13",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141546.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141546/dj-mcclary"
+   }
+  },
+  {
+   "key": "285051402b8b540b",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Former Michigan, Tennessee Target Makes Transfer Decision",
+   "url": "https://heavy.com/sports/college-football/tennessee-volunteers/carson-lawrence-michigan-tennessee-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-20T00:00:00.000Z",
+   "first_seen_at": "2026-12-20T21:24:05.324Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/tennessee-volunteers/carson-lawrence-michigan-tennessee-transfer-portal/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/michigan-wolverines/carson-lawrence-michigan-tennessee-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "417ab6518dc81cd9",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Pitt WR Who Starred at QB Makes Transfer Decision",
+   "url": "https://heavy.com/sports/college-football/pitt-bryce-yates-transfer-portal-former-quarterback/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-20T00:00:00.000Z",
+   "first_seen_at": "2026-12-20T21:24:05.324Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/pitt-bryce-yates-transfer-portal-former-quarterback/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "649f8c08c0612e9c",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "What the Protect College Sports Act means for Colorado football",
+   "url": "https://coloradobuffaloeswire.usatoday.com/story/sports/college/buffaloes/football/2026/12/20/protect-college-sports-act-colorado-football-deion-sanders-transfer-portal/93321219007/",
+   "outlet": "coloradobuffaloeswire.usatoday.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-20T00:00:00.000Z",
+   "first_seen_at": "2026-12-20T21:24:05.324Z",
+   "sources": [
+    {
+     "outlet": "coloradobuffaloeswire.usatoday.com",
+     "url": "https://coloradobuffaloeswire.usatoday.com/story/sports/college/buffaloes/football/2026/12/20/protect-college-sports-act-colorado-football-deion-sanders-transfer-portal/93321219007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "9811f5827c203533",
    "type": "news",
    "player": null,
@@ -997,6 +1141,11 @@
     {
      "outlet": "dailyinterlake.com",
      "url": "https://dailyinterlake.com/news/2026/dec/20/montana-qb-kealii-ah-yat-entering-transfer-portal",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "fidelity.com",
+     "url": "https://www.fidelity.com/news/article/default/202612192224RTRSNEWSCOMBINED_KBN3XP02I-OUSSP_1",
      "source": "Perplexity Search"
     }
    ],
@@ -18350,126 +18499,6 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFBjdkh3WTNlUGVULU1uSm5YMWdXSUJ6cGhrMW9hdmw0VTJWMUhGaENCSFJFUk9iVnJvWVJjZk91OHIwQ2EtLWRvT3E1M0NOeU51T2JUZnQ5VFh0MEtGQzJqWmNkXzFtaENMWmtLQldRQjZxQ1g4MmFTYnRKVmdmWkxxYmo4bW11TERGclhjLTJXUzRYcmpV?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "70ff7bdfeb0819cf",
-   "type": "committed",
-   "player": "Volleyball Picks Up",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Purdue Volleyball Picks Up Pair of All-Big Ten Middle Blockers From Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYkZYR3B1Nmh2dGQtM1ByWVVDMXdtdGpVVXctZkNVN2FGYm82MHJPV1pXWXllYVJWeXgycWNDVFZPUlVVcE9jaVpNWU5ETVVjRHEwSjFJRVIzUk5wMFpsbkFxRkxTZ3hPYzRxZmFCOHlpWk95YlpCdFkwYmxTVm81N2VqcDVFUWxuWTlxNDZWcXJLMm9Oamh3d0Y1SGtTR1FsN2Q2bUlBcVlvQmZtdVJHbVBmQ1ZpMFF4VjVzVFBfaEltWWpGM1M4SkVHNVh1Tk94a0J3Wm1Vdnladw?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-15T17:15:19.000Z",
-   "first_seen_at": "2026-12-16T22:42:04.924Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYkZYR3B1Nmh2dGQtM1ByWVVDMXdtdGpVVXctZkNVN2FGYm82MHJPV1pXWXllYVJWeXgycWNDVFZPUlVVcE9jaVpNWU5ETVVjRHEwSjFJRVIzUk5wMFpsbkFxRkxTZ3hPYzRxZmFCOHlpWk95YlpCdFkwYmxTVm81N2VqcDVFUWxuWTlxNDZWcXJLMm9Oamh3d0Y1SGtTR1FsN2Q2bUlBcVlvQmZtdVJHbVBmQ1ZpMFF4VjVzVFBfaEltWWpGM1M4SkVHNVh1Tk94a0J3Wm1Vdnladw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "fd8d14d8a811e132",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "A transfer portal wish list for Minnesota's defense and special teams",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3RncUZsTGJlSHZlMVJHSV8yMWdUYm5zWFBsN3JWUE5ER1kyclZRRnoxc0pob09XS29INXhGV3g3XzdOckFHaFpIeG53N2JOemd5bkNHU1cxZzliZzdQQ0tvR3BFRjFRMXFzYXBaNWZOOUVNNVl1WTJkcWowSnBSb21BSWhFYW12c1JwYS00c1ZsOVkyZUpXZ1FwVzQ1ejVhSjRLNEZGNUlyYVNLeHc?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-15T15:40:00.000Z",
-   "first_seen_at": "2026-12-16T22:42:04.924Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3RncUZsTGJlSHZlMVJHSV8yMWdUYm5zWFBsN3JWUE5ER1kyclZRRnoxc0pob09XS29INXhGV3g3XzdOckFHaFpIeG53N2JOemd5bkNHU1cxZzliZzdQQ0tvR3BFRjFRMXFzYXBaNWZOOUVNNVl1WTJkcWowSnBSb21BSWhFYW12c1JwYS00c1ZsOVkyZUpXZ1FwVzQ1ejVhSjRLNEZGNUlyYVNLeHc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzQyQ0EyRWlkZzBaamE2N1NlZVpOXzRiQV9Nb2xNQjBGQlg1NHhqZV94b0Jac2FjQXUzYUxKdnh5ZHN6aFZZSXV4Yk41bTF2bGFBLWxGMUlTSHh3T3VjRXpRaFdSWWJ5eTRxNm1yYVFPSkoyanJNY281Z290ZHQ5T3d6NVZmN25JbFFOcjc1T29KUTR2OGc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "2dc8fceb7e2bead7",
-   "type": "news",
-   "player": "Takes Another",
-   "position": "DL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Why USC Fans Shouldn't Panic After Defensive Line Takes Another Transfer Portal Hit",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYlNWbm1BbloxM3BRN0c2Y2VZRmNld0FfX0FiUXJvUC1xRWU3dzB6anV5S3U0ZkNpN01GTV9ZdlppU3hoMi12VjZSMG5vMk9EbDlyaVozUHZMcHpVXzdiNlphTngzR1JITzAtTnQyOWhPdWlpcHUzTndDb3JZSFpMRXFLWFdSZUFZSTluNUZudERod1JydVJiVA?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-15T13:41:09.000Z",
-   "first_seen_at": "2026-12-16T22:42:04.924Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYlNWbm1BbloxM3BRN0c2Y2VZRmNld0FfX0FiUXJvUC1xRWU3dzB6anV5S3U0ZkNpN01GTV9ZdlppU3hoMi12VjZSMG5vMk9EbDlyaVozUHZMcHpVXzdiNlphTngzR1JITzAtTnQyOWhPdWlpcHUzTndDb3JZSFpMRXFLWFdSZUFZSTluNUZudERod1JydVJiVA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "775fb58df6e346de",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Depth, dollars and finding Big Ten difference-makers; Penn State's portal approach is different this time around",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPT1d1OUZfTGNHSjVGcDJQSzNKaXdlZzZGTVRjREhRekEtU09oYTZUMTVWeTJyN1ZFcldBdHhPMTEtek1WT3c1ZHcxb0kwM000b3JxUjRNWV9LX3E3c1VCTkowWEN4OGZkcXJUaENhU29aWVpYVHhoNHNxLUNDaXV5Y3JFM1lIOTdMTlNHamdCeW1MSkpxRXlJcGFiVmtxS0NrdEhMcTVZQmtZSzZjV01pN3JpQk9zWlBEbFJmS3MwU183emgwTm91UktqVmxEdVJvMGFJT1dUeTlJZmY2OFplc0IzVkszNi14Z0pWU2s4U0hnZnlDTFpUd013?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-15T12:01:12.000Z",
-   "first_seen_at": "2026-12-16T22:42:04.924Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPT1d1OUZfTGNHSjVGcDJQSzNKaXdlZzZGTVRjREhRekEtU09oYTZUMTVWeTJyN1ZFcldBdHhPMTEtek1WT3c1ZHcxb0kwM000b3JxUjRNWV9LX3E3c1VCTkowWEN4OGZkcXJUaENhU29aWVpYVHhoNHNxLUNDaXV5Y3JFM1lIOTdMTlNHamdCeW1MSkpxRXlJcGFiVmtxS0NrdEhMcTVZQmtZSzZjV01pN3JpQk9zWlBEbFJmS3MwU183emgwTm91UktqVmxEdVJvMGFJT1dUeTlJZmY2OFplc0IzVkszNi14Z0pWU2s4U0hnZnlDTFpUd013?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "f3eace26fd27c2f9",
-   "type": "withdrew",
-   "player": "Introduces Payment Cards",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Trade, Withdraw, Spend: rewalt: Introduces Payment Cards for Traders",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0ZYUGstY1N6YVVELXhRTnY0LUliNUNkVGN2ZHh4LVVGWmM2dGNzSnk2X0hPc3BiSllJcFFSVFBvMnU5MHdLMEU2S3ctNWxLMlNDTzlha1RTUlpVbVU0Tk1LWmRtR1dDcjYwaTlkQk5tekpHUUhkMjFJdkFrVFhsUWZtVWQ3SXNwQVY1OW9jelNvVFhYR1lMNGlFWGhiMllTZFFxUg?oc=5",
-   "outlet": "Trade Brains",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-15T09:50:00.000Z",
-   "first_seen_at": "2026-12-16T22:42:04.924Z",
-   "sources": [
-    {
-     "outlet": "Trade Brains",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0ZYUGstY1N6YVVELXhRTnY0LUliNUNkVGN2ZHh4LVVGWmM2dGNzSnk2X0hPc3BiSllJcFFSVFBvMnU5MHdLMEU2S3ctNWxLMlNDTzlha1RTUlpVbVU0Tk1LWmRtR1dDcjYwaTlkQk5tekpHUUhkMjFJdkFrVFhsUWZtVWQ3SXNwQVY1OW9jelNvVFhYR1lMNGlFWGhiMllTZFFxUg?oc=5",
      "source": "Google News"
     }
    ]
