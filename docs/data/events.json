@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "786bec12e6c58002",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida State Recruiting Class 2028: Commits and Rankings",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTYVdnVVdoV01vdXhrMlNwb2dNRGVkNjlhTHhVcW96R19IcHk4d0N1VkNXLVdWRTh4WVp4cnUxYjhTSmFzbDNDcTJkbjlKcFB0eWcwNV8tMWxwZ1BzQVJCYnp6dUNnSS1IazllRVc5al84VkEzZEd4RmtTZkpsZw?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-20T07:31:53.000Z",
+   "first_seen_at": "2026-12-20T13:11:35.947Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTYVdnVVdoV01vdXhrMlNwb2dNRGVkNjlhTHhVcW96R19IcHk4d0N1VkNXLVdWRTh4WVp4cnUxYjhTSmFzbDNDcTJkbjlKcFB0eWcwNV8tMWxwZ1BzQVJCYnp6dUNnSS1IazllRVc5al84VkEzZEd4RmtTZkpsZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "8337a58098bdac95",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Georgia transfer looking for 4th team after all-conference season",
+   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETGA93314580007?channel=njd630",
+   "outlet": "rmb.reuters.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-20T00:00:00.000Z",
+   "first_seen_at": "2026-12-20T13:11:35.947Z",
+   "sources": [
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETGA93314580007?channel=njd630",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "cb22673f632ee0e2",
+   "type": "news",
+   "player": "As Jason Witten",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "As Jason Witten lays foundation for 2027, how different will Oklahoma's offense look in Citrus Bowl?",
+   "url": "https://247sports.com/college/oklahoma/article/bowl-prep-chance-for-jason-witten-to-lay-foundation-for-ou-offense-294593114/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-19T00:00:00.000Z",
+   "first_seen_at": "2026-12-20T13:11:35.947Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/oklahoma/article/bowl-prep-chance-for-jason-witten-to-lay-foundation-for-ou-offense-294593114/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "7388971ac6634606",
    "type": "news",
    "player": null,
@@ -98,7 +167,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Superstar quarterback with over 9,000 career passing yards enters transfer portal",
    "url": "https://sports.yahoo.com/college-football/articles/superstar-quarterback-over-9-000-024558770.html",
    "outlet": "sports.yahoo.com",
@@ -111,6 +180,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/superstar-quarterback-over-9-000-024558770.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "thecomeback.com",
+     "url": "https://thecomeback.com/college-football/superstar-quarterback-with-over-9000-career-passing-yards-enters-transfer-portal.html",
      "source": "Perplexity Search"
     }
    ]
@@ -695,6 +769,16 @@
     {
      "outlet": "fieldlevelmedia.com",
      "url": "https://fieldlevelmedia.com/ncaaf/montana-qb-kealii-ah-yat-plans-to-enter-transfer-portal/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "hagadonenewsnetwork.com",
+     "url": "https://hagadonenewsnetwork.com/news/2026/dec/19/montana-qb-kealii-ah-yat-entering-transfer-portal/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "myrtlebeachonline.com",
+     "url": "https://www.myrtlebeachonline.com/sports/college/article318645538.html",
      "source": "Perplexity Search"
     }
    ],
@@ -10028,6 +10112,11 @@
      "outlet": "A to Z Sports",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiQzdiT0pyLTFQYmJqOEhPaHN1ajJ4LXp2SWU4YzYyVHNwNXNfX2JrS0tjOFcwblJvLVhkZEl4SHhudnplNXJvNzNiVXhkaFRweEhBdXZVVFAtQkdDNFRDN093enVLOVB5QjlQQldFRWpfZw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QTmlyZHN5YWgwX2FoRHM2bUJaSFdsVktEQjg2MVJvQlF6d0gzdFd6dV91NkM3X3dqbnRrZ2xRUUVqLTZyRXd0cHNBWFRpQ3BQNU5BMGZxQnlhRlYtMDVJZ2tmQkktZG52MnRxclJFVkdOeTJvYzlrRy13?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18371,80 +18460,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVjdQbEpFbk50YlB4U0pPX2RiWU81UFZ1Y0NqQV9fM1ZDRHV5bUpmNVJpV3cyc21rbS1CVTNLX001Z1VONDJqZ0FRR0Nya1B1ejVGRDBSdEhRWVhKUjlZY3Z1SWdGTVpKanJGdWNiem5RVDRxOEdHdVVRbXdKemcwS0lFZ3Y3cmZpMHhlN1pDWDBXSU02ZG5Gbl9SRkpOaEFvSEdnX3pXZGZYLVc3MmNfZWNHNA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a02ea26934acc087",
-   "type": "entered",
-   "player": "Second Time",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former FSU Football QB Entering Transfer Portal For Second Time",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObUJVQ2dUT3MzeHlaNm11eVhPTVlDVjVaU2RkZ29sQVpCanNkcFFKbkpyY0dWUTI2U0l2aHMzUDgxSmZqd3I2ak5uaHFYS3k4eG83YkxBbFpZc3lTVEU3dlJ3ZHZUeUtQZVI1LThJRzhlUkxoSnhDalVheHpmN0JhZzNidXpkNXVVdlVHRmZnTUtHbnRlMjlBMktFTEtZWGNSVlVsTXZ4QzY0RlhFSzVlYVROeEM5SjZnSnk0MFdqLUpxUVk4ZE9PU0hWaUZfbUhB?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-16T13:00:02.000Z",
-   "first_seen_at": "2026-12-16T15:17:23.147Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObUJVQ2dUT3MzeHlaNm11eVhPTVlDVjVaU2RkZ29sQVpCanNkcFFKbkpyY0dWUTI2U0l2aHMzUDgxSmZqd3I2ak5uaHFYS3k4eG83YkxBbFpZc3lTVEU3dlJ3ZHZUeUtQZVI1LThJRzhlUkxoSnhDalVheHpmN0JhZzNidXpkNXVVdlVHRmZnTUtHbnRlMjlBMktFTEtZWGNSVlVsTXZ4QzY0RlhFSzVlYVROeEM5SjZnSnk0MFdqLUpxUVk4ZE9PU0hWaUZfbUhB?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaWtWb1hPbHZLQ2gyX2V6OW8wOG51akZTY0tJR0RjLXVuUjhxZDRzTXZMZ25ZWnMySzZvMm9KNWVCdzBlN25xeF93djUxNk5ubVNlQlZQUVRJdFJ0Z0ZTWGVYcENPendtQ0hnQlU0Z1VUa1dGaVl5NHZrVGN5dHREeGR4RzcyQ0VnSGV5MzZ5VUQ2ZlFuVWVyRUc4c2lhQQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a7916f30410a9011",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Wisconsin Badgers news: Football transfers, volleyball noise, quiet updates in hoops",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVJETTk4WHh4OXctbmFCSXMzTjNVQlZxeXRhUlpGRHFxR2JvUkVjUDNnb01jSEJSUE9Dc2VxS1BjdG90QkFLZHcxdXFyT3lveDV1RHpiS0FtTHVsYlhtMWE2ZEw4bWNfamMyR0VNZm5STmwyT3BTVC1KTGdxbFMyU09QeHFYWnNsa3h1b21DYy02VXh3SlEzc0d2RV9NaVVqeGNWZTh3b1FsVk0?oc=5",
-   "outlet": "Badger of Honor",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-16T13:00:02.000Z",
-   "first_seen_at": "2026-12-16T15:17:23.147Z",
-   "sources": [
-    {
-     "outlet": "Badger of Honor",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVJETTk4WHh4OXctbmFCSXMzTjNVQlZxeXRhUlpGRHFxR2JvUkVjUDNnb01jSEJSUE9Dc2VxS1BjdG90QkFLZHcxdXFyT3lveDV1RHpiS0FtTHVsYlhtMWE2ZEw4bWNfamMyR0VNZm5STmwyT3BTVC1KTGdxbFMyU09QeHFYWnNsa3h1b21DYy02VXh3SlEzc0d2RV9NaVVqeGNWZTh3b1FsVk0?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "89e657fd7ddd664c",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Ohio State loses 4-star 2028 commit, could Notre Dame swoop in?",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUEI3M2ZjZkx5TkhMVTF2SW9jNFVYZVhpd21FVEtadHpOcVFkdjhhV2szdXhmLVl1MzdXUG8tYXRJMjhKXzRoNkswR29KdmZ4aVZ5VVhncWNmVXU4RXZRb2dZN1VHbG9xYmdrOVBpTUdUZDd5Z1JaMHJvd043ck5meWsxdkdQVkprSkF5NTBfM1JjTG8?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-16T12:03:52.000Z",
-   "first_seen_at": "2026-12-16T15:17:23.147Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUEI3M2ZjZkx5TkhMVTF2SW9jNFVYZVhpd21FVEtadHpOcVFkdjhhV2szdXhmLVl1MzdXUG8tYXRJMjhKXzRoNkswR29KdmZ4aVZ5VVhncWNmVXU4RXZRb2dZN1VHbG9xYmdrOVBpTUdUZDd5Z1JaMHJvd043ck5meWsxdkdQVkprSkF5NTBfM1JjTG8?oc=5",
      "source": "Google News"
     }
    ]
