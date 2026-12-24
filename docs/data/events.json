@@ -1,6 +1,989 @@
 {
  "events": [
   {
+   "key": "55a50bc1bde04210",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Illinois football transfer portal tracker: Where things stand on Dec. 23",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQkR4dUxPU3N5ejNmenZYWXpRVFpLR202dUptS0wyVmFYYldZVExqbklXQmFaSXV0ZDZHRWtSVkV4THU1TjBLWlNOSU12ZDhoYlJCdy1zZmhxX2Vud3lkb2JDUHpDS0tCaXlPSl9QSzd2NHlmdENkVWVwWWNjQjRRLU9DVGJrWDUtT1REOUk1QVJldC1ud0I0VlQ3UlVBSHJLRDBIYVNXYnNBWUE?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-24T09:03:05.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQkR4dUxPU3N5ejNmenZYWXpRVFpLR202dUptS0wyVmFYYldZVExqbklXQmFaSXV0ZDZHRWtSVkV4THU1TjBLWlNOSU12ZDhoYlJCdy1zZmhxX2Vud3lkb2JDUHpDS0tCaXlPSl9QSzd2NHlmdENkVWVwWWNjQjRRLU9DVGJrWDUtT1REOUk1QVJldC1ud0I0VlQ3UlVBSHJLRDBIYVNXYnNBWUE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "pjstar.com",
+     "url": "https://www.pjstar.com/story/sports/college/football/2026/12/24/ncaa-transfer-portal-tracker-illinois-football-players-updates/93368866007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "a02a248069848c7e",
+   "type": "entered",
+   "player": "AD Keli Zinn",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "'Striking distance'? Rutgers AD Keli Zinn on the PCSA and what it means for Rutgers football in the portal",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeU9zVVoyeXJEeDBoUjVTRXI0SnVJb1NxX0JfM0JwbS11UUZKazUwME5UNC1kaVJEenNGWlFXRHlFR3c2UzExY2dZVExqck53ejI4Ym9wSnB0R1JGYl8tb2NJUzl3b0ljbng5Q0lmalRfWm1sOTRJUFU3djlIbVd4SnZpSkhNMnJtUUdGR2RIT29nRVJpRmhLOVBDdVhIVHc4Si1LRHJXOS04UW1NRGMySDQtUFlfd2hxczBJZDh6UU9LekxIclNlb1AwYTdlbGNkclBNVXVRZXBORDFNTWFzaDZXaVhEQ0JxVVZpRHFmZ2ZiUQ?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-24T06:48:45.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeU9zVVoyeXJEeDBoUjVTRXI0SnVJb1NxX0JfM0JwbS11UUZKazUwME5UNC1kaVJEenNGWlFXRHlFR3c2UzExY2dZVExqck53ejI4Ym9wSnB0R1JGYl8tb2NJUzl3b0ljbng5Q0lmalRfWm1sOTRJUFU3djlIbVd4SnZpSkhNMnJtUUdGR2RIT29nRVJpRmhLOVBDdVhIVHc4Si1LRHJXOS04UW1NRGMySDQtUFlfd2hxczBJZDh6UU9LekxIclNlb1AwYTdlbGNkclBNVXVRZXBORDFNTWFzaDZXaVhEQ0JxVVZpRHFmZ2ZiUQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "fde65f65c92003be",
+   "type": "committed",
+   "player": "Ex-Washington Blocker",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "How NDSU Could Land Ex-Washington Blocker in Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMWxnRTdFX0hqbjhkdVAzQ1V4dFFGek9wbEJmY0ZyLVJfdGtrNldqUGJjQjE4RGRxd0g2R2kwMFFFX0NpLXlHSUlEdUtCZ0VfQU1POHV0dUpmbVNKVDdKZUtWb0JwX1pCNFV5TmFLY01BcWJaRGdmX2Y3OFFqc3hfaUhiM1hwMEgxSVBqYUswYlRraHFNVnFfZzVFZw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-24T04:46:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMWxnRTdFX0hqbjhkdVAzQ1V4dFFGek9wbEJmY0ZyLVJfdGtrNldqUGJjQjE4RGRxd0g2R2kwMFFFX0NpLXlHSUlEdUtCZ0VfQU1POHV0dUpmbVNKVDdKZUtWb0JwX1pCNFV5TmFLY01BcWJaRGdmX2Y3OFFqc3hfaUhiM1hwMEgxSVBqYUswYlRraHFNVnFfZzVFZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c15d4f5989f9455e",
+   "type": "news",
+   "player": "Just Got Thrown",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Indiana Just Got Thrown Into a WILD Transfer Portal Scenario!",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaVhLWk16VHJoTV9mbHZrUV90UldRUjFRMU5ZRmZtSmVQVHRLcDdBby1xNmtiYzlMbUdXNVFnUkJsaHlrX2JhT2dXcjVvS1B0UGpIZ0VHd2d5TGZqY3RoSDdkMEdfbHVZSkFnMEtjbl85NlIxV0MxNnVjY282d3RqMmZlMlNha1pvN0l0UVNmdDhiWFh5Y1o1akRYNGtSZjBhRENYSkttbHUxU05sY28zUHVZdm1aMEFvVlkwYlRnck4yRzQ4TGYxTDI5RmpoYlJDOXI5WXBIOTByTHI3VWdBWXZWdlhKRTBCRDhTcThXMzB5Umd0Rjl4djFqRXpJUE5aNEtNSTRR?oc=5",
+   "outlet": "12newsnow.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-24T03:18:42.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "12newsnow.com",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaVhLWk16VHJoTV9mbHZrUV90UldRUjFRMU5ZRmZtSmVQVHRLcDdBby1xNmtiYzlMbUdXNVFnUkJsaHlrX2JhT2dXcjVvS1B0UGpIZ0VHd2d5TGZqY3RoSDdkMEdfbHVZSkFnMEtjbl85NlIxV0MxNnVjY282d3RqMmZlMlNha1pvN0l0UVNmdDhiWFh5Y1o1akRYNGtSZjBhRENYSkttbHUxU05sY28zUHVZdm1aMEFvVlkwYlRnck4yRzQ4TGYxTDI5RmpoYlJDOXI5WXBIOTByTHI3VWdBWXZWdlhKRTBCRDhTcThXMzB5Umd0Rjl4djFqRXpJUE5aNEtNSTRR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "ccd370b087059052",
+   "type": "news",
+   "player": "Reinforcements Await Washington",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Abundance of RB Reinforcements Await Washington in Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPaF9nZjI0OUVmV2VhQzJPZ2ZWSHEzSHlhQ3JDUDF2bkRDRThBNHZvTS10dkdmbURUMlJqaFZvVldPdWtEcDNCZTR5TkNSZE1pMDhZNFludTFsd3ZQR1YweUJaUklXOXZnU3VtQzFvYlBlWUYzbWRYckJFdHhBN01yWXdpaXVlaXp1RkVXejZUdnh6V2p1TVpzTnhKYmYwbWFHekFYZGVDb3Ezd0RVdi1TRlhjb2R3WG1zTEZFSld5cTZYWU5NcTlsMkxINUUwMkpmUGlOUHAzVmRlZm5wR0RVb0hDVjhYSDltSWxJSGY2QXgzMEdnWjNJMHBWTHVnSEVlSE9xYS14MU90QWVq?oc=5",
+   "outlet": "Huskies Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-24T03:00:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Huskies Wire",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPaF9nZjI0OUVmV2VhQzJPZ2ZWSHEzSHlhQ3JDUDF2bkRDRThBNHZvTS10dkdmbURUMlJqaFZvVldPdWtEcDNCZTR5TkNSZE1pMDhZNFludTFsd3ZQR1YweUJaUklXOXZnU3VtQzFvYlBlWUYzbWRYckJFdHhBN01yWXdpaXVlaXp1RkVXejZUdnh6V2p1TVpzTnhKYmYwbWFHekFYZGVDb3Ezd0RVdi1TRlhjb2R3WG1zTEZFSld5cTZYWU5NcTlsMkxINUUwMkpmUGlOUHAzVmRlZm5wR0RVb0hDVjhYSDltSWxJSGY2QXgzMEdnWjNJMHBWTHVnSEVlSE9xYS14MU90QWVq?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c47497aae93c2b4e",
+   "type": "news",
+   "player": "Transferring Amid",
+   "position": "WR",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ex-Rutgers, Cal WR Transferring Amid ‘Robust’ Power 4 Interest",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODdSdGU4TFZ2bnZNSWZXMFh3LXZkd0tiMGd2TV9tNjlIYy1kVVUtU1duTFBDeURkUDdvR3QtWF9wTHBJY3FSZ1hoU1lNd3VDNmExdzZGOGpoTk1NWHFhT2Z0M3RiN2JfOFJuOGZWZUFFQkU4OXMzOWpLZm5rcWhVekdDMW9GTVh6aTI4UjB4QmNSV3U4dkRTVkhKS00?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-24T02:31:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODdSdGU4TFZ2bnZNSWZXMFh3LXZkd0tiMGd2TV9tNjlIYy1kVVUtU1duTFBDeURkUDdvR3QtWF9wTHBJY3FSZ1hoU1lNd3VDNmExdzZGOGpoTk1NWHFhT2Z0M3RiN2JfOFJuOGZWZUFFQkU4OXMzOWpLZm5rcWhVekdDMW9GTVh6aTI4UjB4QmNSV3U4dkRTVkhKS00?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c4b8b1bb025ee385",
+   "type": "entered",
+   "player": "Emmanuel Olagbaju",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Iowa Defensive Tackle Emmanuel Olagbaju Plans to Enter Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa2dJMGRXa3pwOHJNbU1FWVllY0ZhclRGWjd5SFZsQkdaUXRraTVMemhucHZVemsyUTl3eTJocEVJeWx0N2dneFVfamROSjBIY1RzNHItS0w3a21xVUt0R1BSZG5CRDgyd28wYklGcnJxQXZMNkNUNmJZcHBtZkEzZFIyY1A4YnNOUGVWT0RrRnlvbEVWNVY0X3FDZDNKcE53bWwzNU40YkNvaEktYTA2dHRvczgtMHNMMElsZEZLbmJrZw?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-24T01:13:28.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa2dJMGRXa3pwOHJNbU1FWVllY0ZhclRGWjd5SFZsQkdaUXRraTVMemhucHZVemsyUTl3eTJocEVJeWx0N2dneFVfamROSjBIY1RzNHItS0w3a21xVUt0R1BSZG5CRDgyd28wYklGcnJxQXZMNkNUNmJZcHBtZkEzZFIyY1A4YnNOUGVWT0RrRnlvbEVWNVY0X3FDZDNKcE53bWwzNU40YkNvaEktYTA2dHRvczgtMHNMMElsZEZLbmJrZw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5155306",
+    "name": "Emmanuel Olagbaju",
+    "team": "Iowa Hawkeyes",
+    "team_short": "Iowa",
+    "abbr": "IOWA",
+    "color": "#231f20",
+    "alt": "#fcd116",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+    "pos": "DL",
+    "jersey": "88",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5155306.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5155306/emmanuel-olagbaju"
+   }
+  },
+  {
+   "key": "e67d1c62e7c7c0a5",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida Linked to Top-10 Overall Transfer Portal Prospect",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWl8wdVEyZldNV3ZiMkJzZFlWQXMweXM3bUE2YUp4SGFCdS1zM2JQV24yazIzMzRVYjZqUTl2OWdwRFF3c2ZDdkxKTFUzTDBBVU9JMVdoQ1hKWFZBalFwWEFrX0h5U2wza3VIanVqbGdtWkExTTc0NHU1VWsxS05rbl9nNVd5dVpSdDdpWjRTT3FQVnIzdU0yN3o0cw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-24T00:24:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWl8wdVEyZldNV3ZiMkJzZFlWQXMweXM3bUE2YUp4SGFCdS1zM2JQV24yazIzMzRVYjZqUTl2OWdwRFF3c2ZDdkxKTFUzTDBBVU9JMVdoQ1hKWFZBalFwWEFrX0h5U2wza3VIanVqbGdtWkExTTc0NHU1VWsxS05rbl9nNVd5dVpSdDdpWjRTT3FQVnIzdU0yN3o0cw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "321baed488500e75",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Three Reasons Why Jaron-Keawe Sagapolutele's Transfer Impacts Oregon",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSURnb2tSeUZHVFAtbjI3SnlFWGhOQXNmRFZjRmRvbTlyYVNuOFZtVmFWSjJtVlhMUENPVEZaZlhDM1c2VzRfSG4zanA2cFZyMm45RVVQOEFHcEtvTERxU0xaMTFEellxTkR4ZVNxTGNDRXdmNld6TFdqYVZaUFUxemU2UVEwSzFfLXJXemY0M0MyWFVNYmlyakdWemVia095WE84UHp2SDRlWV9GM0tLSA?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-24T00:01:41.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSURnb2tSeUZHVFAtbjI3SnlFWGhOQXNmRFZjRmRvbTlyYVNuOFZtVmFWSjJtVlhMUENPVEZaZlhDM1c2VzRfSG4zanA2cFZyMm45RVVQOEFHcEtvTERxU0xaMTFEellxTkR4ZVNxTGNDRXdmNld6TFdqYVZaUFUxemU2UVEwSzFfLXJXemY0M0MyWFVNYmlyakdWemVia095WE84UHp2SDRlWV9GM0tLSA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "0b849d1c4d0e04ce",
+   "type": "news",
+   "player": null,
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ohio State Among Top Contenders for 5-Star Transfer Portal Edge Rusher",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV1N3dGpxbnNnbGppb3hTZHhnUHVQR0VUc21mOEZRT3JBUWFQZGdPVVlqclIxQmVMeVprOVB4TDFVRkc2blBGWVRGeUNseTF2WVhSbHM2UmdoaC1jV1RPbzdCWnBpUGhOZFlORkxrRmhFOUdYOGdNckkxdUdqelNHcnd0Sk84ZjhhNnFnTnpPYnNtS1BkR2hZZUNULTVLUQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T23:09:34.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV1N3dGpxbnNnbGppb3hTZHhnUHVQR0VUc21mOEZRT3JBUWFQZGdPVVlqclIxQmVMeVprOVB4TDFVRkc2blBGWVRGeUNseTF2WVhSbHM2UmdoaC1jV1RPbzdCWnBpUGhOZFlORkxrRmhFOUdYOGdNckkxdUdqelNHcnd0Sk84ZjhhNnFnTnpPYnNtS1BkR2hZZUNULTVLUQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "2e4554ff7417f8a3",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Indiana news roundup: Basketball going strong, football transfers, and more",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU1Y0ZnlDTGQxX0xzQkl4UGxzN1hiMllzWHFDcFZQbzVkUm5aWWlYWHA4TjRRLVZzU1VTelpVZWpRN2lsTVJJQ3IzbWR0UzVSMnV5X0ZTa1M0WFRPeTVPZThBZ0xIR0I4dUFvNWFWX05pWnFyWXcyV056YzFLMXdYOXpLallNYkpuM0c4SXRkbUtsVEdxVW9fdUw5TVM4TjltbkZ3UkZxaURlZV9UV2stVlE3ZjNDWkk?oc=5",
+   "outlet": "Hoosier State of Mind",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T22:30:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Hoosier State of Mind",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU1Y0ZnlDTGQxX0xzQkl4UGxzN1hiMllzWHFDcFZQbzVkUm5aWWlYWHA4TjRRLVZzU1VTelpVZWpRN2lsTVJJQ3IzbWR0UzVSMnV5X0ZTa1M0WFRPeTVPZThBZ0xIR0I4dUFvNWFWX05pWnFyWXcyV056YzFLMXdYOXpLallNYkpuM0c4SXRkbUtsVEdxVW9fdUw5TVM4TjltbkZ3UkZxaURlZV9UV2stVlE3ZjNDWkk?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "7ccfd2e56e3d1b4e",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Louisville Football Transfer Portal Tracker: Every entrant and commitment for the Cardinals in the 2027 window",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTmRrTXo5RUtPUmhlTmNTUW5SMjN3TFlzbjVpVWNlOFAwYmozQVNDaFU2Y29icXo2Qml6cTZLNWtya1B5cXMxRGxsaG1MTzZYcmNtUWxaTXB6ajFuaXdMR2xMWk84MU9sUWJkUFhsU0F0NE4yQmFVbGRsSUZtTldxcUdBbjc4YjVNNW9CTkJMejdoY2Z6dEVrNllhWkFCOWpjZFNKS0VJTUZSWDl6My1Ham1ZT3JtLVZIbUlwTlFSRFlqV0Z3NTk2MjA1T3VQWWZGSVVCT0FJa0dhcW9rNDNuR1NSZV8?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T22:10:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTmRrTXo5RUtPUmhlTmNTUW5SMjN3TFlzbjVpVWNlOFAwYmozQVNDaFU2Y29icXo2Qml6cTZLNWtya1B5cXMxRGxsaG1MTzZYcmNtUWxaTXB6ajFuaXdMR2xMWk84MU9sUWJkUFhsU0F0NE4yQmFVbGRsSUZtTldxcUdBbjc4YjVNNW9CTkJMejdoY2Z6dEVrNllhWkFCOWpjZFNKS0VJTUZSWDl6My1Ham1ZT3JtLVZIbUlwTlFSRFlqV0Z3NTk2MjA1T3VQWWZGSVVCT0FJa0dhcW9rNDNuR1NSZV8?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a18eacc77bba1921",
+   "type": "news",
+   "player": "Three Bold",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Three Bold Transfer Portal Predictions for USC Trojans",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDlxMkdKZ2tkbFI0UEoxYnZVM3pRN3Job1dWdDBzSEl3M1hTTzU5QzlpUFB1dDFTMnpqZjJtTVYtLW9aQVJ2UTIzUlRMZk5PNGFUTXJoMS1hWjhydmFoUXU5WGFVSG1STVdxN0pvOUFzVTVyek81S254R21LZzJEZldaVmVmWm44WnJZVlRnLWUyaFBE?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T22:00:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDlxMkdKZ2tkbFI0UEoxYnZVM3pRN3Job1dWdDBzSEl3M1hTTzU5QzlpUFB1dDFTMnpqZjJtTVYtLW9aQVJ2UTIzUlRMZk5PNGFUTXJoMS1hWjhydmFoUXU5WGFVSG1STVdxN0pvOUFzVTVyek81S254R21LZzJEZldaVmVmWm44WnJZVlRnLWUyaFBE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "426c9d9e33f15282",
+   "type": "news",
+   "player": "Exodus Strikes Ryan",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Exodus Strikes Ryan Day's Ohio State as Another RB Announces Transfer Portal Exit",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdy1ySEZ5YUhFNS1YYzJPejU2NmpDOFVMbFl0YXVic1MxWDdMNW5SX3hDNmdpLUpZZ1l5THg5dk9HRzNXa3RPNWtVaUxzSWhFdmVxS2RsYm5JdjV6a2Etb21waE5vZmhIQ3RmOWVTb1MzZ1hwanRPaW5xWEJrS1htRE9wSUNpRFNRcDU1WkM2elVuYTRSanJLME5IVQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T21:37:50.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdy1ySEZ5YUhFNS1YYzJPejU2NmpDOFVMbFl0YXVic1MxWDdMNW5SX3hDNmdpLUpZZ1l5THg5dk9HRzNXa3RPNWtVaUxzSWhFdmVxS2RsYm5JdjV6a2Etb21waE5vZmhIQ3RmOWVTb1MzZ1hwanRPaW5xWEJrS1htRE9wSUNpRFNRcDU1WkM2elVuYTRSanJLME5IVQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d103a8083dbac2c5",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "PODCAST: Penn State transfer portal surprise | Who are top targets for next recruiting class?",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxON3p0R1FMOHNKS2VCN3hIUEhPTEp5MDc5ZnFSdFk3RkU1a2hNaTQ2cjBtZmh5dWJyNkNkYWlVMURraEw2ZzdISlh2WjFWQWxIZjVDd3ltTTUxZnpnWUF5Z0JqLTB1YTYzT2xRYndiSlM0YW0xTWhET244ZExKZXNuYjVWTy1WODA5cW9iTmFDX3k3OVJPRzZwdnRWbXBsX1NKSUl6SndZR202VGM3UnFxVHRYdmlXdTdQeEdKVmN4V0lkWlZ1ODNOWmEtRVByd1h6bFNNSWotdW9yLV92NDBVU3g2eXdGaFB2N1RzeDREOXNrd2M?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T20:50:34.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxON3p0R1FMOHNKS2VCN3hIUEhPTEp5MDc5ZnFSdFk3RkU1a2hNaTQ2cjBtZmh5dWJyNkNkYWlVMURraEw2ZzdISlh2WjFWQWxIZjVDd3ltTTUxZnpnWUF5Z0JqLTB1YTYzT2xRYndiSlM0YW0xTWhET244ZExKZXNuYjVWTy1WODA5cW9iTmFDX3k3OVJPRzZwdnRWbXBsX1NKSUl6SndZR202VGM3UnFxVHRYdmlXdTdQeEdKVmN4V0lkWlZ1ODNOWmEtRVByd1h6bFNNSWotdW9yLV92NDBVU3g2eXdGaFB2N1RzeDREOXNrd2M?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "e97825994f7d0bac",
+   "type": "news",
+   "player": "Brutal Blow",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Oregon Ducks Lose Dillon Gresham to the Transfer Portal in Brutal Blow to WR Room",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnBydjJXWVhTZFY1eV9NOFk5NXBpaTdMNDR6ZVhEYUtRN3pObnhjQXZTekRoYkZxQWlhbDE1cGVMUXpsZkNRUFh0bHhmRDVPYUNxQi1MUVN1OWJIbXRwSF9Xc01OUk1TVTBzdXhDQ0cyNU1ocjBaZk9vX2JVTXRZLW1TS3FyMENDWlMxMkxBMnJqU2tJQUU4?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T20:11:16.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnBydjJXWVhTZFY1eV9NOFk5NXBpaTdMNDR6ZVhEYUtRN3pObnhjQXZTekRoYkZxQWlhbDE1cGVMUXpsZkNRUFh0bHhmRDVPYUNxQi1MUVN1OWJIbXRwSF9Xc01OUk1TVTBzdXhDQ0cyNU1ocjBaZk9vX2JVTXRZLW1TS3FyMENDWlMxMkxBMnJqU2tJQUU4?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "e2bbc81c0e8fb568",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Penn State loses top offensive player to transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IN1h3R0NRME9ZUUZIcDJCYUQ0Zk4yT3dTUjVTWHl4YzhabTJGV1dCMnBOU1NGbkJ4R0JHMWpGVVpyMUVJQUo4SlRGa2tQczF4dnM3SzN1OXRZYXFNZWF6YTBhRmNsZDg0SlhUTXZjaWtKTWJZekt3SFNSS2x0Z0k?oc=5",
+   "outlet": "AOL.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T20:00:54.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IN1h3R0NRME9ZUUZIcDJCYUQ0Zk4yT3dTUjVTWHl4YzhabTJGV1dCMnBOU1NGbkJ4R0JHMWpGVVpyMUVJQUo4SlRGa2tQczF4dnM3SzN1OXRZYXFNZWF6YTBhRmNsZDg0SlhUTXZjaWtKTWJZekt3SFNSS2x0Z0k?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "6e938bfe6f19aefd",
+   "type": "news",
+   "player": "Cooper Cousins",
+   "position": "OL",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Penn State football lineman Cooper Cousins set to transfer, via reports",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdGFrMUJvYnpDaEJPS25vWUgtbG4xUGJKbnNzSGl6MVRUR3pOODItYXhXOFFXZkpZZ0VjMVB6NldpLW80MzVvbG9tTUkwU0xkcGxCVUpxMDFJUWRKVUtGdHFJTXFnZTBqV0NfQU00WjI2NlBaa0FBdUZ6OHJKYXFQN1ZmTW9RUkxoMzI3QjF4cjJMa05zdUtRMHU5Qm4tNlBuazNlRGNjS290T1I5RmI4UnNWNmFGaXAwZ3p4RmlJcElGdmVJNTZmdGJ4UjZSMHpERGNMY0pkeGdQc2p0T0VNQjJ5ZzFDSVU1RV80?oc=5",
+   "outlet": "York Daily Record",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T19:58:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "York Daily Record",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdGFrMUJvYnpDaEJPS25vWUgtbG4xUGJKbnNzSGl6MVRUR3pOODItYXhXOFFXZkpZZ0VjMVB6NldpLW80MzVvbG9tTUkwU0xkcGxCVUpxMDFJUWRKVUtGdHFJTXFnZTBqV0NfQU00WjI2NlBaa0FBdUZ6OHJKYXFQN1ZmTW9RUkxoMzI3QjF4cjJMa05zdUtRMHU5Qm4tNlBuazNlRGNjS290T1I5RmI4UnNWNmFGaXAwZ3p4RmlJcElGdmVJNTZmdGJ4UjZSMHpERGNMY0pkeGdQc2p0T0VNQjJ5ZzFDSVU1RV80?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Victory Bell Rings",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUk84cnN0WkVzWFotN1FxdV9xakxBT3Qydk5MWk1DTjR2ekxNVXQ5VnpoOEhmZmgtUURkazlWLVo2aDBTV3cxbUV6VUZUbDBybGlMcXRtVWxiV1hsUi01MmlPU3hVVVpaYnlUSVdHME1xUGp2eldvTXNZR18yM2FTaTVOVE9BU1BYc2ZZQzUzUllYb0lReVRmME1feV9mb3NrUW5nN3ZmOXV1c0VmXzBrZ3h6UjJQRTJVb3NXZEY1VWNKMXJKazZuQVB3RQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMHh3UENpVFJrTnpuX0VkR0JnMjFiTFFkOEhyUXdJamM4WkJGN0JYeHNOeWN5ZHNqbElCMkJ3UWJ4aHR0QUdZdUU3Yk1qZ1lxZU41UHFUeFR5SjBET3pLX3U5NkltMS1GcE56NF9RRzBoNUMzdnE0dFdOaUJ1bFU5MjRXMnhWTW80eWlDck9RXy1OYjdVcTdXSUZndzYybk5ZOUh0akNjMFFJWm43cE9EWk05bzljWkpMM3Qw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5079388",
+    "name": "Cooper Cousins",
+    "team": "Penn State Nittany Lions",
+    "team_short": "Penn State",
+    "abbr": "PSU",
+    "color": "#061440",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+    "pos": "OL",
+    "jersey": "50",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079388.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5079388/cooper-cousins"
+   }
+  },
+  {
+   "key": "1b34ace98a64fa4f",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Penn State starter, Pa. prep star, to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTBnOVZVYTFMYVg2OGxlMHduVGlUWmE4ZFZ3QU9jNWlZZWxOQmhKY0phOHZUMWRscVUxYzNWVGJmeWF5eFlQWWxEcWJNN1JZQUNtdnYwYVRtQU9wUjhkYktPSHVRWHU2aEVHeFlZcWxSeWFmSFlZa05GeDNIU2I2aElibDN5U1hIalZZNkZaN3p5ejJfbFBN?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T19:30:12.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTBnOVZVYTFMYVg2OGxlMHduVGlUWmE4ZFZ3QU9jNWlZZWxOQmhKY0phOHZUMWRscVUxYzNWVGJmeWF5eFlQWWxEcWJNN1JZQUNtdnYwYVRtQU9wUjhkYktPSHVRWHU2aEVHeFlZcWxSeWFmSFlZa05GeDNIU2I2aElibDN5U1hIalZZNkZaN3p5ejJfbFBN?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "12f38279315c53eb",
+   "type": "news",
+   "player": "Key Penn",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Key Penn State football offensive lineman to hit transfer portal, source says",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3lRWnBLRk5TRTZmc05jLTZ4dXhBTVlXdThuZWVJS3hYSUJZOGV1Wk1OeTNRVzFqY3FuY3k4NVA0SldxaGhpc25jcWREeXJwT0NxQjI5Zy04b1dJVUpEbUhnQ1o5WGVuNUtZeUY1Z3J2dlh0eG5jb0tBQzN3NEFpRDU5Vk05NVlKX3hJRmdKQllDdjNjbzdtZ2RCeU1FdUJw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T19:06:03.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3lRWnBLRk5TRTZmc05jLTZ4dXhBTVlXdThuZWVJS3hYSUJZOGV1Wk1OeTNRVzFqY3FuY3k4NVA0SldxaGhpc25jcWREeXJwT0NxQjI5Zy04b1dJVUpEbUhnQ1o5WGVuNUtZeUY1Z3J2dlh0eG5jb0tBQzN3NEFpRDU5Vk05NVlKX3hJRmdKQllDdjNjbzdtZ2RCeU1FdUJw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "e81cff0ba275cff4",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Cal football rumors: Star QB is transferring, and ESPN names 3 Big Ten schools plus Miami, Georgia as fits",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOVlMdzAweTdEWUctcHNTRGRQdDN1ZzNQcFBTX2pfOTRWblJCV282dXdaMUlpcUEwMXI5dFFqdDg3ZU9GMFJYdWszc3pNcTR6SzZseVBZTFBJVXVXN0RERzhFaE5vV0VfQUJ4N2JKUU9zZ1p6SS1vbUZDT1dKM0ZmbURfT2pKWmhVYnMzSFF0Vnk1VFEzQUVENQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T18:50:53.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOVlMdzAweTdEWUctcHNTRGRQdDN1ZzNQcFBTX2pfOTRWblJCV282dXdaMUlpcUEwMXI5dFFqdDg3ZU9GMFJYdWszc3pNcTR6SzZseVBZTFBJVXVXN0RERzhFaE5vV0VfQUJ4N2JKUU9zZ1p6SS1vbUZDT1dKM0ZmbURfT2pKWmhVYnMzSFF0Vnk1VFEzQUVENQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "8abef107078efd1d",
+   "type": "news",
+   "player": "Dylan Raiola Predicted",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Ex-Nebraska QB Dylan Raiola Predicted to Transfer Within Big Ten",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVllpVTE4UEFpWHhKQjRucFA2X3VxQ19xdi1LUG8zVzUyT0t2UGlBQlgtQ2lnZzc5M1B5R0w1Z3JlSDU3aWx4VjNId0NWR2hXT1RLXzF4THpuVXlScU5VOVhWMm9lTnhfREpfdEcwbjB2Q0VlTVRTZ0xacW9IMWpJR2dLdzdNcU4tUGIwaEpSaDYydUtyS3FCNQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T18:38:03.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVllpVTE4UEFpWHhKQjRucFA2X3VxQ19xdi1LUG8zVzUyT0t2UGlBQlgtQ2lnZzc5M1B5R0w1Z3JlSDU3aWx4VjNId0NWR2hXT1RLXzF4THpuVXlScU5VOVhWMm9lTnhfREpfdEcwbjB2Q0VlTVRTZ0xacW9IMWpJR2dLdzdNcU4tUGIwaEpSaDYydUtyS3FCNQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVXRIdWR1OWRfRjZVVUx3WmRrenNBM2t2QXRYV1RvNXZZYmpCczBTQTQzQ3J6NmFnQVlLWXFUdkZaQ2QtUGxEVTI4eEwtc2dMeE9PazhpNWhVUnpQWEJQWGc1MW8wbUVoNTZCMGkwUjJjUzVhZEdJSnpCcnhHU1V4SVd2c1ZCSHQ5aUhVWGtzODBGU2dlVVZyVVAzYVB3VkVhNndCMkw5LVZBWkZXaTRMeEdudUJWSGZ3eHc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "852d2636d3f10b46",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Which positions will be most plentiful (or most barren) in this year's transfer portal?",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ0lMaldzeDc1WHhoX05BdE1vXzZiWHVkVld0blRhMTRfSkZvVm5rcWFHTnFGcmc0b3p3dzkta1pBd0tFZlRuUUdjN1N1bXl6Y2hYNUxMX2tPclZOMGt3T3BYOFNQVEU1cHZ2ZTFWZVFrU2tYTlJzZ1NoZFJyUTdLeEtzbERWYTQ?oc=5",
+   "outlet": "AOL.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T17:26:03.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ0lMaldzeDc1WHhoX05BdE1vXzZiWHVkVld0blRhMTRfSkZvVm5rcWFHTnFGcmc0b3p3dzkta1pBd0tFZlRuUUdjN1N1bXl6Y2hYNUxMX2tPclZOMGt3T3BYOFNQVEU1cHZ2ZTFWZVFrU2tYTlJzZ1NoZFJyUTdLeEtzbERWYTQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "AOL.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNTBSZThyeEJtMUlpSmZmSTJwdnpBWW1qZ1dZNlBPMFJ3Wng0eVZ4VXdPamZJQnczREtEdjR6WmFIbTBnT3F4RGxkNHdXUXAydGhtbk1mZnhBTlF6RXFWN3lyb1RsM3JjVGRqUzk4VlE5Q296alJpUEdXaGJYTEVUcmlmM3phXzNJOFE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "70b7e69db82c9420",
+   "type": "news",
+   "player": "Sports Show",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "The Ultimate Big Ten Sports Show | Washington's Independence Bowl victory, transfer portal moves",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPaVZDV3ZqWDcwR1ZDc3NseDBRUHlVcFhYdmxsa25DWF9IMDBKdVUySU15VGo5Z1RCZTBTN2RPcUZ3S3ZhV1FvM0F2V2VEeDdYOHdtRVl6ekJ3eTJTb0RheFpyR2tMbE8tMTRPc0hfZzdIZFFHN1g5SHhtdmlwb0F5VGtRdHFvNWl0bU8zZ1I2eTA0MkNUTS05SVZMc0cxTnZVa0pSY1lDWGlsX2VfTF90aWRJaldoWUktNzYwQjZlTEtFQzhWTnpxanZnb3hnOEhITzQ5dTR1b3hYeDIxTUYtTmNrRGNCT2RySHptSENWb2kxYTVMMGYtMlNyTHh0WHRoeUhjQmFUSUxERjIwcVZ0UWRqdVpybnFvcGtCQ2VtWm9wZ2t3Ymo5YnBHcVM?oc=5",
+   "outlet": "10tv.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T17:12:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "10tv.com",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPaVZDV3ZqWDcwR1ZDc3NseDBRUHlVcFhYdmxsa25DWF9IMDBKdVUySU15VGo5Z1RCZTBTN2RPcUZ3S3ZhV1FvM0F2V2VEeDdYOHdtRVl6ekJ3eTJTb0RheFpyR2tMbE8tMTRPc0hfZzdIZFFHN1g5SHhtdmlwb0F5VGtRdHFvNWl0bU8zZ1I2eTA0MkNUTS05SVZMc0cxTnZVa0pSY1lDWGlsX2VfTF90aWRJaldoWUktNzYwQjZlTEtFQzhWTnpxanZnb3hnOEhITzQ5dTR1b3hYeDIxTUYtTmNrRGNCT2RySHptSENWb2kxYTVMMGYtMlNyTHh0WHRoeUhjQmFUSUxERjIwcVZ0UWRqdVpybnFvcGtCQ2VtWm9wZ2t3Ymo5YnBHcVM?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "dc450523f5211d1d",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nebraska transfer portal radar: RB1 re-signs",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVm1RV0d0TmFDM0gxSWw4cmV3OGdzUjlZTkZfdzYyZUFlN19ucWhVZTRHckpxdGw0akhTeVVxc2xZQ3BDcHd6SDNOcjJ5OVYwTmZNcHVKU2pUek42M2ZYbmhPYzVGR1BYWXlSdFRFVXFBV0hDRTVyMHloT05ZMy1McllMMHUwNnpEMUk5Yk9oTk5NaVdUVHgxdUdzUEQ2SUcweDZzV0ZvaElrQjluLTVCTUpxX2d4Y3B0VE10VW1VZWZyMDFCRTZldHVvMA?oc=5",
+   "outlet": "The Daily Nebraskan",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T16:52:26.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "The Daily Nebraskan",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVm1RV0d0TmFDM0gxSWw4cmV3OGdzUjlZTkZfdzYyZUFlN19ucWhVZTRHckpxdGw0akhTeVVxc2xZQ3BDcHd6SDNOcjJ5OVYwTmZNcHVKU2pUek42M2ZYbmhPYzVGR1BYWXlSdFRFVXFBV0hDRTVyMHloT05ZMy1McllMMHUwNnpEMUk5Yk9oTk5NaVdUVHgxdUdzUEQ2SUcweDZzV0ZvaElrQjluLTVCTUpxX2d4Y3B0VE10VW1VZWZyMDFCRTZldHVvMA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "0eedc6c772fcfc22",
+   "type": "news",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State Loses Former Four-Star Offensive Lineman to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNnVvM1B4cGxjQzBnWXg2RVpnSl9oeTZXR3BacUVscG9jTEdJQUVuQ3BKUGkydExwRkE2cjRqWWQ3bkg4bXB0eDU1ekFMZkFBc0NVdVhvTXVrOWNxQ0w4emV2WlhVQVdqM24tNTZGTk95VFhaazA5aGJYNG9qS0RfVExhZzJkbURBaWNvM1A4UWJxVXFnUm10SVBJY1QwUkU?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T16:35:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNnVvM1B4cGxjQzBnWXg2RVpnSl9oeTZXR3BacUVscG9jTEdJQUVuQ3BKUGkydExwRkE2cjRqWWQ3bkg4bXB0eDU1ekFMZkFBc0NVdVhvTXVrOWNxQ0w4emV2WlhVQVdqM24tNTZGTk95VFhaazA5aGJYNG9qS0RfVExhZzJkbURBaWNvM1A4UWJxVXFnUm10SVBJY1QwUkU?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "02859d9d664fa341",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Penn State Nittany Lions news: Transfer Portal departures, All-American nods, and more",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNblpmVklsTmRUSU5vbTVTVkNUMnFkalhzem9VOXVvaTBKajlJQzhmY2Q1WG9KZzExTEFETUxNZEp2Uno0MHZNMzFKTzNITFNPeWhrUkZST1FsWlVWNlZzZTZTMjdwdnBzVVpGU0kxeHhtZi01MVFNQTJGNXo4cWxMREhEdjhDMHpyQlZuMFhxdG05Q2JMWkFtNVpYNUdjNHdWOXROSWxpS3pYWEVhbFdvNVNR?oc=5",
+   "outlet": "Victory Bell Rings",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T16:13:36.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Victory Bell Rings",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNblpmVklsTmRUSU5vbTVTVkNUMnFkalhzem9VOXVvaTBKajlJQzhmY2Q1WG9KZzExTEFETUxNZEp2Uno0MHZNMzFKTzNITFNPeWhrUkZST1FsWlVWNlZzZTZTMjdwdnBzVVpGU0kxeHhtZi01MVFNQTJGNXo4cWxMREhEdjhDMHpyQlZuMFhxdG05Q2JMWkFtNVpYNUdjNHdWOXROSWxpS3pYWEVhbFdvNVNR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b6c2a2e4a3de952e",
+   "type": "committed",
+   "player": "Asa Burch",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Notre Dame four-star edge commit Asa Burch picks up FSU offer, plans spring visit",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOck5kX0NzWFlIMVpma1N3dnUxaHFDSko0d2VlMm9BT3dzZ1o4R3AyQjJtMXpLVkJBZkNqOC1Pb3kwQzFuMkJvVG1mNjZ3dmFoVS0tM0dFaHhYZThJSFJMR1NNLTVQNGp5RWVZcVlGQ0o4UEhIaEJYMDYwbnM5XzZVLUhYVkNYNDBkZ1RBc2FvajlwSEtkczdhSjRkOGxRWUFqMzY4c25rUTY?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T15:21:01.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOck5kX0NzWFlIMVpma1N3dnUxaHFDSko0d2VlMm9BT3dzZ1o4R3AyQjJtMXpLVkJBZkNqOC1Pb3kwQzFuMkJvVG1mNjZ3dmFoVS0tM0dFaHhYZThJSFJMR1NNLTVQNGp5RWVZcVlGQ0o4UEhIaEJYMDYwbnM5XzZVLUhYVkNYNDBkZ1RBc2FvajlwSEtkczdhSjRkOGxRWUFqMzY4c25rUTY?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "71199301de470786",
+   "type": "entered",
+   "player": "Bryce Underwood Performance",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ex-Michigan Coach Reveals Donor's Wife Pressured Staff Over Bryce Underwood's Performance After QB Enters Transfer Portal: \"A Whole Different Stress\"",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNVnYyZzk1RWFtbkIza2tjVzNZZ1BwWUtOcDRIQTNodTFXZ19oSXluR2c5T2VIS3Z6Uk5tRmpMZUQ3NmRkQ0l0c3NDRnlaTG9KVklYVl9obHpITnIwYkE5VDRGQ2hIenlYSTExaDdZSDBqVjJpRTYtQlNac2lVOWV0aFVSQWlmdUFJRjR4RlZLSllWa0liLVJMbmhkcGQxd082V0ZKX2piNWdyMFlNSEFKcDdkQ1FFX3l5anpjNmNtdkpPSEpnLTBERldqaFpQQTRZS0xzeUE5Nm5Nam0xR0gwYjlEUUJXWFJxVFotZ05YODFacDBGSGdueWpPdFRMd3dNVnZ2V2F6aGF4UVNfdWdaTmtmekF5RE1SY2NadmYwNG85OHJaT3M2WVFHM3VfTDQ?oc=5",
+   "outlet": "EssentiallySports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T14:51:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "EssentiallySports",
+     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNVnYyZzk1RWFtbkIza2tjVzNZZ1BwWUtOcDRIQTNodTFXZ19oSXluR2c5T2VIS3Z6Uk5tRmpMZUQ3NmRkQ0l0c3NDRnlaTG9KVklYVl9obHpITnIwYkE5VDRGQ2hIenlYSTExaDdZSDBqVjJpRTYtQlNac2lVOWV0aFVSQWlmdUFJRjR4RlZLSllWa0liLVJMbmhkcGQxd082V0ZKX2piNWdyMFlNSEFKcDdkQ1FFX3l5anpjNmNtdkpPSEpnLTBERldqaFpQQTRZS0xzeUE5Nm5Nam0xR0gwYjlEUUJXWFJxVFotZ05YODFacDBGSGdueWpPdFRMd3dNVnZ2V2F6aGF4UVNfdWdaTmtmekF5RE1SY2NadmYwNG85OHJaT3M2WVFHM3VfTDQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "1238a82be0c849c0",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Wisconsin volleyball hitter staying in Big Ten after entering transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT0RRTDZXS0hUS1BBQlh0M1RLSVNCeG50OEtDRWxGd0JsejlDMngzSnl6MUoxanJpT0RiR2NVbTgxTC04UnVZUENoY2FxSmN0d2h3Z1hOYTd1NVEtNnpjTS1MWHltc0Jua2pvbjNDTnlCaWN6QWxaWjRNdEhOa0FMQjA0SEkxNmtxUnhyLXpNUkg3Ui1IMXNFLWE5WQ?oc=5",
+   "outlet": "Wisconsin State Journal",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T14:37:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Wisconsin State Journal",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT0RRTDZXS0hUS1BBQlh0M1RLSVNCeG50OEtDRWxGd0JsejlDMngzSnl6MUoxanJpT0RiR2NVbTgxTC04UnVZUENoY2FxSmN0d2h3Z1hOYTd1NVEtNnpjTS1MWHltc0Jua2pvbjNDTnlCaWN6QWxaWjRNdEhOa0FMQjA0SEkxNmtxUnhyLXpNUkg3Ui1IMXNFLWE5WQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "70a1726e187877c1",
+   "type": "rumor",
+   "player": "Possible Oregon",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Big Ten Edge Rusher Emerges as Possible Oregon Transfer Target",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQkZRQkpZMFdZcXZfeG9JUC1Zakd6TzBiM0szc3lmRVktQWlEUC1Gc0ZQUTBqOVZRV0RTWXJnVnIxRGE2UjVNdWJwN1duYVlKYWRtRW1QVzNyald2RGFCd0JjY2RTMlF1ZnBRQnRTMnhKbnY5MzlBSGVjOUFkekQzRG9OSXdJU3dUREpXSHJlTEhsU2d0cmxhRUNMbS1jc3Z6dHE5RUxWeGdBZTV4UGNHQ2tSMVlNOFZfa0E?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T14:00:17.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQkZRQkpZMFdZcXZfeG9JUC1Zakd6TzBiM0szc3lmRVktQWlEUC1Gc0ZQUTBqOVZRV0RTWXJnVnIxRGE2UjVNdWJwN1duYVlKYWRtRW1QVzNyald2RGFCd0JjY2RTMlF1ZnBRQnRTMnhKbnY5MzlBSGVjOUFkekQzRG9OSXdJU3dUREpXSHJlTEhsU2d0cmxhRUNMbS1jc3Z6dHE5RUxWeGdBZTV4UGNHQ2tSMVlNOFZfa0E?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "8ce41af38bc59a43",
+   "type": "news",
+   "player": "FSU Twins",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Transfer Portal: Big Ten QB, Ohio State RB, Star SEC WR, FSU Twins & More Ready to Leave; Nico Iamaleava Returns",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaVlmUHMxUmR6ZEt2OGJEYkQxQjhEalVraEZkZUYyeG4wT2pPZm1rejZjZ0NrT1pfWXFtVWdJNEFXa056ZTgxRXF4OVAxS0N4RzhwYllTVTdaelV5bW4zWlpURXBmTzRHZi1yS244b0VQLXhqcmpkdTEteXhtSFNSQ0EyeGRMWmU0SGFDdllrMFNYSjROOXJ5d2NMYUNGZzVaaUNjWTA2ek5URzV6UmZzZWlLc3hWQ1VwT3pnWnFHcW1GOFRIMDJxbTNOdFI1M3duTV94NHpTUy16OFM3VTZFa0M3VkE5aVZETFZTY01rSDl1OXRKZWlPRUstSQ?oc=5",
+   "outlet": "EssentiallySports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T10:45:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "EssentiallySports",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaVlmUHMxUmR6ZEt2OGJEYkQxQjhEalVraEZkZUYyeG4wT2pPZm1rejZjZ0NrT1pfWXFtVWdJNEFXa056ZTgxRXF4OVAxS0N4RzhwYllTVTdaelV5bW4zWlpURXBmTzRHZi1yS244b0VQLXhqcmpkdTEteXhtSFNSQ0EyeGRMWmU0SGFDdllrMFNYSjROOXJ5d2NMYUNGZzVaaUNjWTA2ek5URzV6UmZzZWlLc3hWQ1VwT3pnWnFHcW1GOFRIMDJxbTNOdFI1M3duTV94NHpTUy16OFM3VTZFa0M3VkE5aVZETFZTY01rSDl1OXRKZWlPRUstSQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGMnotMi10X1pMcTJSVlE2bTFOZm0yVlFaZ1gxUEVzaC0tY29VUXJyeXRCMHEzSzAtN0hJMEM4MkNtNWpKS0hPRE93MHh0WXNKTHZoeGF4SnNzM2V1ZHg3bWJrSXJ5SVg4TVVBV3Q0YVpPd1oxSHFyYnBn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "444cb5ed06cb334c",
+   "type": "news",
+   "player": "Fame Ijeboi",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "5 Landing Spots to Watch for Transfer RB Fame Ijeboi",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYUZfX2dKZmFXZjNQbjJxODhNbW4tLWhGcWIwQkVOYUs3SUplV18wbm1sZ2lqVXA4ZjdxbU5QUy16NmtDSndNY0g4QWVhaFNLRC1JSy0tNkR1WGVDUEFyek9SSkU1ZHJuWmh6S3ByMlZQNk5Cdmh2WDk4clVUSnB2VFdhSlNRV1daVjE1RXJHeTFYV3NCb0E?oc=5",
+   "outlet": "Mike Farrell Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T09:28:48.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Mike Farrell Sports",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYUZfX2dKZmFXZjNQbjJxODhNbW4tLWhGcWIwQkVOYUs3SUplV18wbm1sZ2lqVXA4ZjdxbU5QUy16NmtDSndNY0g4QWVhaFNLRC1JSy0tNkR1WGVDUEFyek9SSkU1ZHJuWmh6S3ByMlZQNk5Cdmh2WDk4clVUSnB2VFdhSlNRV1daVjE1RXJHeTFYV3NCb0E?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5218961",
+    "name": "Fame Ijeboi",
+    "team": "Purdue Boilermakers",
+    "team_short": "Purdue",
+    "abbr": "PUR",
+    "color": "#ceb888",
+    "alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
+    "pos": "RB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5218961.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5218961/fame-ijeboi"
+   }
+  },
+  {
+   "key": "14938a0c90ec1ddc",
+   "type": "committed",
+   "player": "TJ LATEEF",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "REACTING TO JACORY BARNEY & TJ LATEEF ENTERING THE TRANSFER PORTAL + BOWL GAME PICKS",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMTJLVHpQVU03aUNWSEwxVEFjdTRwOGpkV3hWQ1NRUl90YVRNX0ktRjk2dUk1alJONjBPbjZnaW5jVl9fRVdoeXoxUnRLc3UzZU84TElPem5BbFNlaWRmQUhKQndISEtqRzZCQWlNTlE4RS1jNnJxZGQyNTMyRU9MRks5TER0NXliQ1Jta3FFVmJZcmNIazZfOVdEUU5haTFkUE9HVmJ6UjdseXhuZExsYjU5czBHS0plVnVVZ0xzVXEtdXVFZGltT0REYXVhQXc?oc=5",
+   "outlet": "Carriker Chronicles",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T01:12:35.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Carriker Chronicles",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMTJLVHpQVU03aUNWSEwxVEFjdTRwOGpkV3hWQ1NRUl90YVRNX0ktRjk2dUk1alJONjBPbjZnaW5jVl9fRVdoeXoxUnRLc3UzZU84TElPem5BbFNlaWRmQUhKQndISEtqRzZCQWlNTlE4RS1jNnJxZGQyNTMyRU9MRks5TER0NXliQ1Jta3FFVmJZcmNIazZfOVdEUU5haTFkUE9HVmJ6UjdseXhuZExsYjU5czBHS0plVnVVZ0xzVXEtdXVFZGltT0REYXVhQXc?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141556",
+    "name": "TJ Lateef",
+    "team": "Nebraska Cornhuskers",
+    "team_short": "Nebraska",
+    "abbr": "NEB",
+    "color": "#e31937",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+    "pos": "QB",
+    "jersey": "14",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141556.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141556/tj-lateef"
+   }
+  },
+  {
+   "key": "691ec1e9a48dae27",
+   "type": "committed",
+   "player": "AD Keli Zinn",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers AD Keli Zinn says key football portal recruiting problem has been fixed",
+   "url": "https://www.app.com/story/sports/college/rutgers/2026/12/23/rutgers-football-transfer-portal-issue-has-been-fixed/93358979007/",
+   "outlet": "app.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T00:00:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "app.com",
+     "url": "https://www.app.com/story/sports/college/rutgers/2026/12/23/rutgers-football-transfer-portal-issue-has-been-fixed/93358979007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "2966d7f30f9b4b36",
+   "type": "entered",
+   "player": null,
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Saban Recruit Makes Alabama Transfer Move",
+   "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/alabama-cayden-jones-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T00:00:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/alabama-cayden-jones-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "16a0bdf394e02b94",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Tennessee player entering the transfer portal has a strong message for Vol fans",
+   "url": "https://sports.yahoo.com/college-football/articles/tennessee-player-entering-transfer-portal-175514163.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-23T00:00:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/tennessee-player-entering-transfer-portal-175514163.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "7ca76ae1142d95c8",
+   "type": "news",
+   "player": "Five Bold",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Five Bold Transfer Portal Predictions for the Oregon Ducks",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmZXYXBZbnZyOEE2ZW9vblBUU1E5bXZlR1lTMkhvOW1CY3NiNGRFVlpZbUluaW9hc3JKampGdzFIM1B2bnhwRGwxaXQ5Q2dCSFJaOTMxMGZpcnJyVDdMU1dRajhvOHlNc3pjU2NCV1FwWERKWEtEb1FfVEtxLTVaNUk3UnBRVHJzYkQxQjF3Nk5wY0JZQkNWak44aUN1MW5sWk1vYURzWmRIdw?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-22T22:00:00.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmZXYXBZbnZyOEE2ZW9vblBUU1E5bXZlR1lTMkhvOW1CY3NiNGRFVlpZbUluaW9hc3JKampGdzFIM1B2bnhwRGwxaXQ5Q2dCSFJaOTMxMGZpcnJyVDdMU1dRajhvOHlNc3pjU2NCV1FwWERKWEtEb1FfVEtxLTVaNUk3UnBRVHJzYkQxQjF3Nk5wY0JZQkNWak44aUN1MW5sWk1vYURzWmRIdw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "7f2acd2a225013aa",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Who's leaving and who's joining: Alabama football's 2027 Transfer Portal tracker",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbVVxRExaNGF3T3IyZG93MFZiQUZuUmh4LVNBVG5JVDBqM1l4andHd2VXa3oyQ1ktLWpTOVg1bTZBOWdFYXV6RFRBY3k2bVhDcllvMnd1R0tIQjJyVEl5Q3BabXEyb1dMWHBxT1lvay1RRUdPbFRZY20zZWpXajNyNVd6X2UxTkhwYnpLMFk2QUxWNU5tOENKQ2p3RVoydUlxd0Rzbw?oc=5",
+   "outlet": "Bama Hammer",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-22T15:13:01.000Z",
+   "first_seen_at": "2026-12-24T09:32:21.818Z",
+   "sources": [
+    {
+     "outlet": "Bama Hammer",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbVVxRExaNGF3T3IyZG93MFZiQUZuUmh4LVNBVG5JVDBqM1l4andHd2VXa3oyQ1ktLWpTOVg1bTZBOWdFYXV6RFRBY3k2bVhDcllvMnd1R0tIQjJyVEl5Q3BabXEyb1dMWHBxT1lvay1RRUdPbFRZY20zZWpXajNyNVd6X2UxTkhwYnpLMFk2QUxWNU5tOENKQ2p3RVoydUlxd0Rzbw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "811f14e863fc3e04",
    "type": "entered",
    "player": "Six Tennessee",
@@ -238,6 +1221,11 @@
      "outlet": "@ryantsylvia.bsky.social",
      "url": "https://bsky.app/profile/ryantsylvia.bsky.social/post/3n5em3uaxzs27",
      "source": "Bluesky"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOclVEUERTSVJOU2dQS2loTGIzdWNqNUJRbnAxc3htWHRlZWRURV9DQW5hM2Flak96MkpSZ3MxMldzWFdXaG0wMFVfZm5HM1IzODRVTTQxSmt4RXdnNEpuaVdSRlcyTTlhMkhMSF9qZWVzSElKYXJkcnRQSFZlRS1YUU5xSDZxMlZXQTBuM1IxTlR0QUhHM0UzSnBBeDEyZ0FL?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -376,7 +1364,7 @@
    "player": "Cayden Jones",
    "position": "LB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Alabama Linebacker Cayden Jones Enters Transfer Portal",
    "url": "https://tuscaloosathread.com/ixp/531/p/cayden-jones-enters-transfer-portal-2027/",
    "outlet": "tuscaloosathread.com",
@@ -390,6 +1378,11 @@
      "outlet": "tuscaloosathread.com",
      "url": "https://tuscaloosathread.com/ixp/531/p/cayden-jones-enters-transfer-portal-2027/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Touchdown Alabama",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQamU2RU9sczdPT1N0bVowVXotb3hVZ0VtZ2xiTkphVUczblZIc1RmS3ZYX1JwMXkybHZXbEJBdTUzTk0yUTlPQVhGU2dMSElETDFDaFZtd2xfVDhBanNYMWkzLVN2UU0xREtyT2VqcUN6RzRuV2xwREhOZEMzRGZCQmtDQnhaMkpQTi0xTmp3?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -690,7 +1683,7 @@
    "player": null,
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Tennessee Football Sophomore Cornerback to Enter Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVk5DQmgtSFBZbjVzZDEtUXJkUUtkZVc2RlNjVUllTV9TcU1WRXNjY2tFUTQySkRDd1J2clFjUlA1b0lwcF85cC1XMHl5aWhtd2h1Wmh3Z0lOclFVZS1uSE9XOGpicmU2T3dHeEVuSUlpRlNhLTJUZ1QyRWVCMi05UGxDbG11dFEyYmxpaU5hamFqNktCUXVYcXJzN3B4SnFVQXBTa3ZhbmVWUURlV2hIR0RwV0ZNOGFrUnNuYQ?oc=5",
    "outlet": "Rocky Top Insider",
@@ -704,6 +1697,11 @@
      "outlet": "Rocky Top Insider",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVk5DQmgtSFBZbjVzZDEtUXJkUUtkZVc2RlNjVUllTV9TcU1WRXNjY2tFUTQySkRDd1J2clFjUlA1b0lwcF85cC1XMHl5aWhtd2h1Wmh3Z0lOclFVZS1uSE9XOGpicmU2T3dHeEVuSUlpRlNhLTJUZ1QyRWVCMi05UGxDbG11dFEyYmxpaU5hamFqNktCUXVYcXJzN3B4SnFVQXBTa3ZhbmVWUURlV2hIR0RwV0ZNOGFrUnNuYQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "@tennesseefandom.bsky.social",
+     "url": "https://bsky.app/profile/tennesseefandom.bsky.social/post/3n5fixl6shl2v",
+     "source": "Bluesky"
     }
    ]
   },
@@ -1098,6 +2096,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/georgia-bulldogs/former-georgia-chace-calicut-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnpqcXE1bHJXZ0M3aklta3Bfek9zdy10X08wLTFDRFJQakh2bmg4U3c3ZVpoRmx0NDhobmREck9PRzludHhENXQ4RzF5cUVDNXFZM0ROamdvODJHQmVmZzdoY0s5Q3o2djFSLUMzdVpraFdRWHRPRGhHY2JmcXk5VnhQbWQzMlN6SkE3V1dkQjR0MmdIM3JtaFVGMGltTFYwWUE?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -1210,6 +2213,11 @@
     {
      "outlet": "sportfusion.com",
      "url": "https://www.sportfusion.com/news/86491953/keli-zinn-says-key-transfer-portal-issue-for-rutgers-football-has-been-fixed",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "newsfusion.com",
+     "url": "https://www.newsfusion.com/news/86491953/keli-zinn-says-key-transfer-portal-issue-for-rutgers-football-has-been-fixed",
      "source": "Perplexity Search"
     }
    ]
@@ -1715,7 +2723,7 @@
    "player": "Turbo Rogers",
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State RB Anthony 'Turbo' Rogers plans to enter NCAA transfer portal",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ05JeGRHT0t3SlpXcFgyd2dJcVlYUWtjdUlkNHVUWU54aTBTbnJ5aXBwQVVjYmN1ZldWbUtKNGViTmZNSE9FTEluY2l6U0F2MjJ4bkRxMmt0dmRDUHM4Snh1aGxraTNFTC02bmJqSURRdW81VkQyb2F4dGVwMEtoYUJSVFNTTFg0TVppNlFJbXA4SFF1cDM3VUtENkc?oc=5",
    "outlet": "On3",
@@ -1728,6 +2736,16 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ05JeGRHT0t3SlpXcFgyd2dJcVlYUWtjdUlkNHVUWU54aTBTbnJ5aXBwQVVjYmN1ZldWbUtKNGViTmZNSE9FTEluY2l6U0F2MjJ4bkRxMmt0dmRDUHM4Snh1aGxraTNFTC02bmJqSURRdW81VkQyb2F4dGVwMEtoYUJSVFNTTFg0TVppNlFJbXA4SFF1cDM3VUtENkc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUVIbEh4a0dQbnAwaWc4T1N6QnFHNzlxWFVuWGZCTTVpMTFVZG9EV2RGZ1ZlSWxRWjFva3U4ZVhtZ2htTjlPamRjU3RGY2dIeG1tcnRma2NzMUJvTFhvWEh3ODExSUNSYXZDZVU4Q0F5NGlhSVNtOTM2eTl1ZGtSWm5ueHBDdUhtTy1kcGxycC1hcjFhSndMOQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWm9tWTEwQjB6eXpTTTJ6ZG9FemFVZXlLN0NKWFVoY0F2R2d3VDRRS21melVyLXB6bXR1c1VJSTI0cEdOS1E0QzROQ1dyU0JYd0d3cVZubHNVbkdlbmFhNUh6VmtGb1BYMldhbmN3TnRoQjJTZnktT29pV0dhNFlabnJ2MnpMWEFGVzJtVVBaS2tsVmJzTDlBY3NYUzRfOXVuOGNSUmJNbTdkOXJuNmVDMVQ2VkhRQ250OGI2c3dmb0M0clkteTVVVw?oc=5",
      "source": "Google News"
     }
    ]
@@ -1861,6 +2879,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWVCaGNHZU9oM1JBaDZ0X3RVY0ZNLXNXNG03V3VQS1kxOWdqVHltRXBHbGMzMVk2WXN1UkxpVXhKUXFNVWQzbVBIX1M1ckpoRW1KN2NFNTF3QWhoX1hpZ3BPUkZPV2lfZjV4eXE5alJ2LXJ5ajZwNlBFbU91MlZfTzNPY0J6T0NCNG5PSVZVMVV1TU9aTjJmT3FVOEVsTzRHX2cwSW13RzJjUjVuamdpYUVVbDROT0k1MXVz?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "The Morning Call",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXAyWnd3eFZtSHdYNnBIUkwyeHFKZENxcFNJNy1DLTJRM2Raa0EwdEtSdGJZdUpocUpCTlY5SWhGOUhwRFdya3FhUm5qcy1yRWNyQlJ1dTFNN1BTOWNpUFlsZVB5c2RXLUd1T0ZwM1RBYTU4RnRScklfZzg5YlN6d0RqaXQ3U0txLXh2NEhhcVlyaW9mcUNkM1pEdUJ2SVBBNm90T1BkNzg?oc=5",
      "source": "Google News"
     }
    ],
@@ -2194,7 +3217,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Texas A&M Football Transfer Portal Tracker: Every entrant and commitment for the Aggies in the 2027 window",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYm5OU1Z2V3k0MlMyTmNwaHpNX1ZxXzB4eTJJbTFiR2pZS3hKWmk3SV8teENrYzI4UzVWN3dmRjNVa2pGd3M4QzNhRVhZbEpBOFdGODV4T0xNc2g1VjlaMFNpS09qd1VoeGF1bnFVS1JVcWI3a2dQVWZSTEFmVWxoQ1NaWk9EM1VXZFBhVDN6ck9zaVFUUnFUUS1YZ0FqRjg?oc=5",
    "outlet": "Yahoo Sports",
@@ -2208,6 +3231,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYm5OU1Z2V3k0MlMyTmNwaHpNX1ZxXzB4eTJJbTFiR2pZS3hKWmk3SV8teENrYzI4UzVWN3dmRjNVa2pGd3M4QzNhRVhZbEpBOFdGODV4T0xNc2g1VjlaMFNpS09qd1VoeGF1bnFVS1JVcWI3a2dQVWZSTEFmVWxoQ1NaWk9EM1VXZFBhVDN6ck9zaVFUUnFUUS1YZ0FqRjg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "atozsports.com",
+     "url": "https://atozsports.com/college-football/texas-am-aggies-news/texas-am-football-transfer-portal-tracker-2027-mike-elko/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -2217,7 +3245,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Penn State Football Transfer Portal Tracker: Every entrant and commitment for the Nittany Lions in the 2027 window",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVFV5Q01Rd1Etb29RYjNIMk5nckhtNG9tMWtOa3RBWG8zZ3pPNHlFTGtha1I4alNIQ1VET3BwbUJnVWt1V3hBRm9ibzQ4U2o0aURtdDlfekJqdzdfVDktbVJyMUNwc1BnU2ozNUNXbEpLSzJEYU9JdmVDRmZHY3pSWVJWOU5DYjZDNTZWc1VSNWRKYWNKazhSMHFvS3NlZTdDSTRj?oc=5",
    "outlet": "Yahoo Sports",
@@ -2230,6 +3258,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVFV5Q01Rd1Etb29RYjNIMk5nckhtNG9tMWtOa3RBWG8zZ3pPNHlFTGtha1I4alNIQ1VET3BwbUJnVWt1V3hBRm9ibzQ4U2o0aURtdDlfekJqdzdfVDktbVJyMUNwc1BnU2ozNUNXbEpLSzJEYU9JdmVDRmZHY3pSWVJWOU5DYjZDNTZWc1VSNWRKYWNKazhSMHFvS3NlZTdDSTRj?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDA4SHhCa040S3JGUWtLX0FjRDBPb3hhTGJZY0RHVXJRQzdnRHlvenZRelRFZzdsd21CMGg0NVhqbUlzUl9nZzVSZF9GTUcwTEpRb01KaFlzdTNwZlZBUTZ3OVFHZjlmdlllX004UlA1MlVjeTZRS3YwSkM0elNrc0tzRzlOSnE1Vm1VcTltU0k0TXl1cmlhaDhoWEFMOFpQRE85UmctXzRIc0F4TWJyWTUtSmFUeGwzWmhpMkJKT0l6akpmNGRDZnRTSmN0RGJ3eWNCSFBZR0hzYTFveFdhUXJHd1ozeFpBY1RKMFlwbHRRV0xPOUV5N1FlVTd2T2Rzc0NHSU5lOWQzOVY3c0hmeVpB?oc=5",
      "source": "Google News"
     }
    ]
@@ -2259,6 +3292,11 @@
      "outlet": "Asbury Park Press",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUlZYNUdWNzRha3JrX0x3aVFXYnlSS292MzlWQzhsQlRSMnFrcEUtX3RQbTlkTV9SbmNnTDJOUU1jRmEzS05DZ3FhMDQxM3IwZzM4SDRHb0FKRnBBYVNCbjQ1UUU1RlpTMWxQYTJEem15ekJHSFJlTjV6eVd0X0ZmM2JHYjR3bzExMTBQS1ZWLWhfOXIySHgzel9wSVk0YXUtZjdhQzJVNWg0bWJBc3ZEb3Byc2p3YzFaTWZsRzNRS3U5QnhB?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "northjersey.com",
+     "url": "https://www.northjersey.com/story/sports/college/rutgers/2026/12/23/rutgers-football-transfer-portal-issue-has-been-fixed/93358979007/?taid=6b2c24c1058468000133d8f2",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -2328,7 +3366,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "South Carolina Football Transfer Portal Tracker: Every entrant and commitment for the Gamecocks in the 2027 window",
    "url": "https://atozsports.com/college-football/south-carolina-football-transfer-portal-tracker-every-entrant-and-commitment-for-the-gamecocks-in-the-2027-window/",
    "outlet": "atozsports.com",
@@ -2342,6 +3380,11 @@
      "outlet": "atozsports.com",
      "url": "https://atozsports.com/college-football/south-carolina-football-transfer-portal-tracker-every-entrant-and-commitment-for-the-gamecocks-in-the-2027-window/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeFNFYkFfY0lkUTRhUjloMjZWMWJVWEdsekQ0UFlXak1uOVVleHBsTG1LVmVYR1pZS0tLaEFja0VwVVdscjJQWGNzTmxWN1FLM3drU3FFSHJ1cFFNSy1hZnlvSUdzR0JFRld0eE80R3liMFV1Nmx0TVhUZjU3bDN2UE9qTUNwUVN1YnJnYVd1UFF1OVF0b3I0SHQ3TkhBTVZBSzNqY1pMdjk?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -2388,7 +3431,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Big Ten football transfer portal expected exits, team-by-team departures",
    "url": "https://www.usatoday.com/story/sports/ncaaf/bigten/2026/12/23/big-ten-football-transfer-portal-tracker-2027-whos-leaving-big-10/93361742007/",
    "outlet": "usatoday.com",
@@ -2402,6 +3445,11 @@
      "outlet": "usatoday.com",
      "url": "https://www.usatoday.com/story/sports/ncaaf/bigten/2026/12/23/big-ten-football-transfer-portal-tracker-2027-whos-leaving-big-10/93361742007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Central Oregon Daily",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZWRIU0t3dkVibG9DeFZCNGZnSUJrWVBoakVqM0REdlFrQzJHd0J0SkZSTVVHcjkxRmNrWEJwNVVmYVMxMWpYNkYyRXNvR1FLZ3I3bmhRR0EtVURfQnhmOUU0M045dnByTHEtZWdRUGtoOEdLX1BvYVNLcUZYMW5ZQmN5eG4ta1hvX3duNWVKcWwwNmVON2VQcEZ6a1RyOHk0dUY1R3pncGhJa2dPMU9IeDZhNzZFdy1MM1VHbUNzcnVYQ1dQVk1xRy1ndVZ1clVacktIOWUxNllGVGF6Mjkyc1pHb1NiS0ttZTdlMElvaTBRaHE0SlE?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -2430,6 +3478,11 @@
      "outlet": "on3.com",
      "url": "https://www.on3.com/sites/the-knight-report/news/rutgers-keli-zinn-talks-greg-schiano-nil-transfer-portal-more/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ0hGOFRlcVlFdXNnTzdoa0dheDJjUV95anpsYTJIaVpLTmRXeF9DeEZTRWtPeUFFSld0QWNlN00tczZScnNuRXV0LU82WEV0LWVWaWR1aUpqVjYtNEtwZmV2S3Y0UGdWRnJ3UWJNTVdNZl9BZ2ZtX0Y1LS1FV18tal95X2JCblVnWWxzNnl0cGt3ZDdfRUhfYzY0ZlRSYlVTQ2ZNa25RLTJma0FmS1dmd3hfbllpYUNQWWhQZEI5UTd5UUk0UllHRWc2eF8wbFE?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -2462,7 +3515,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "USC Football Transfer Portal Tracker: Every entrant and commitment for the Trojans in the 2027 window",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWW1SbmRrTkJfMFl3UW1nT0FEOG11TWpiSnQ5Ymt2YjJWbDlYR1M2RmJFcUJaRllxcW9MSllvZTFEVE1pNkpTWEVTNE16OUNNR2Z2d1BnYlhDbnlGazZNY2hMeHg1V0NleDk1OTFFdG1TNkpxRGppeDNJa3d1S0c5SWgzQTF6UUN2T3k5QUJDcnJmeDVMVlpz?oc=5",
    "outlet": "A to Z Sports",
@@ -2475,6 +3528,11 @@
     {
      "outlet": "A to Z Sports",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWW1SbmRrTkJfMFl3UW1nT0FEOG11TWpiSnQ5Ymt2YjJWbDlYR1M2RmJFcUJaRllxcW9MSllvZTFEVE1pNkpTWEVTNE16OUNNR2Z2d1BnYlhDbnlGazZNY2hMeHg1V0NleDk1OTFFdG1TNkpxRGppeDNJa3d1S0c5SWgzQTF6UUN2T3k5QUJDcnJmeDVMVlpz?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUEVpUkpLS0hCYnJxMVc2dkJlU2t3UzBPTW9DR3NoZ2JhRVhPelFxbDQ4N0p2RmRaM3ZRcnFEN3dZZ21TanQ1NHItNWFOZ01tTEhnMldZempWczNyODJfbng5elhiRUh2LXhZSDdaaGxiX1hLaTI4Z3ZRWVh4cmplUnZWeTI2cy1uWExVZ3J5UTEzRUZabDJNc0x4eW9LNU9VX0F6cQ?oc=5",
      "source": "Google News"
     }
    ]
@@ -2645,6 +3703,16 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQjdCeE1ldjVEUEMycHpGakNJeFJ4alhFMkxhMHNxR0NoUVgzU3FaaTllb0RGNlM3ZG9Rekp0ZUdPMWItVzktcXoxTGV0UE5SOXZfeVZDazM4QWhQZHBnZWxwWWhOMVJUczVSOHdsTy1UOHNWZFJuRURNekU4VGlnTjRWaTNXSXNvOExTemQ2bHlHWnYwdDI5OXpfSGFLcWRfRF9CZUNQVXdhVHZfQWt6eUVabjBldGRYQVVMSg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamhvYUJVTTJZV201Y1NfTFRPelRkRHY4NXRrMzlNajRWVGdPeE4zQVczN3dKRmt0VFRVWk8wNjJNSnR0MnJRM3EwaHFsXzlPOFhYakFaSDUyZkJQTXp6RWpDcnhlV1FJRlBGTUVVWEwydjBKQlg0d01NcHcxOHFEUngxM29MUmJrNzJKNjJTR1NuVk9LM2VxMk93SW84N3p4d2JhaTFBbjlGN00?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "AOL.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLVBLRkRMMElma3Zlb2lVZWprek5iSzA3RW41ZnA0dTd2WExEZkg1bEk5YWRmS3VaSUJXUjc1ZmhWcUx5eWxDeVNDaHhwZzh3dkNibVBVVVN0TVNPa0M2elEzem10T3JrSUd4cmxJaG5kZDZ6LWFUZWdfQlNOMHBlT0t3TGU3dWY2c2k0dUJaQ2k?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -2714,6 +3782,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY1VOLWpnX2Jza3BvMzVBUV80N0ZVcmc5ZHAxRXNhZVZaMElaMXlyYXBfWERoNENlRmQ1SW1CY0cySGhWNkVQckxJdS12b25BcjhsNE1hT2ZwUXNGeGI0eHBzZnN6cWpQMGpxX3RWcVRWV2d0cW9URUJJY21fd1RNakRBa29NLUJHbURUYmtWNXEzdllZd0I3VGNyRzFCYVEzamc2ci1SbFRteGV2STlNSWFwQy1aSFY3R3pNVjhWUkU?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1dDdFo1WHIybTBCbzctN0VrNm1zMmhyWE9qaGQxcFRNdEpiSlhpT0s3VzktVm0yZFJ2ZmlCd2hmU250X2ptZkNMWWQzZ19RbmRkeTY2OXRVeTJ3ZzFyWUltdFpscDM5c3ZZOHNsWUFaMFpYcHBncEltV2FnTVd3TEpxbmZFNmp3cnQwOUZLZ04xVThtMzg2YkFPbl9RaUsyeF9TUnVPQlJJS1NpN1Z4Q1VQV19nU2dPLXc?oc=5",
      "source": "Google News"
     }
    ],
@@ -2828,6 +3901,21 @@
      "outlet": "sportingnews.com",
      "url": "https://www.sportingnews.com/us/ncaa-football/news/transfer-portal-qb-tracker-2027-news/d7e8c2a463b356e2f01e49ad",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "USA Today",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObWxLMzBOdEMyeDAyYUU2ZzRXc1JvMHhSaC1WZzhUZ2l3b1JIbS1tS0FmNG12Y201V1oxVERvNkFxSnpYeWZjblVjMHljLV8yMXB1RFQ5QWxXdUV4cWpSSXRyQnJmUGhHcFp6QWs3LWY3X2JmVUpVOEF2NS1tYnVkeEZ5STBnWVNrMUJKRERjR2owN1B6UDA3UEtDcGtBTWRldDJETmVhTGt6Q3BnM3drQXhsTUd1b28wQklFMXdubnMzT2E3U1RBaHF5aXFmcVQwTVE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOXzdMZWdtY3lVQ3dVMHVVUDJpZGxSYUhvWGxHQ255TkxPbGpXbWtXb3JkTjVQaFZnWnEwanNSbzgxUWFjQTY1LXBqS1QwRVc1VUpWYWpoVkVjOWZLS19ab3Zjb2p0UkxQLWVYQklNanlURjM1M0xJTDh0ZW1xZ0pfdHJtdVc1SnN3LU5WaTdsdnluZDZrT013VQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "The Daily Hoosier",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPekJQUTdLeXNEa0ZhbHhOZGFPMzlnOFJwdTZmM0dKQ2dJNV81cEx5Snp3ZTFIWUNBemE0MEJic2dIYmhkZjBBM29GdWlzeFFabktxQXFOajJCSF83X0VMaUtyeFhtbmlzdlg3S2dwZUd5SlkzSVFXZThUT3hWbW1wdE1jQmNJQTQxQ012SGh6b1NwU1JkXzlYZ1VxVlAwc0R2bGJrSEx4THpVUQ?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -3446,7 +4534,7 @@
    "player": "Van Poppel",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Barney, Van Poppel, Lateef enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQVZ2cmpZU3lTT0tscG5vZldNT2g0TWQ1d0RjMmIzVHlHNmppSkJZXzBxdWQ0ZzVTdVZtVEZVOHg0UmpybTRHMmpCVHBvVFpvYThhelFtWE1NODZBNjRlbHU5V1BGTTh1UnEzd3VDTnRIa1JvMzEtNVk2a3gwOWpRallVSzdfNVMzak5QQzN1RXF3cVBWS0pWVFhQSQ?oc=5",
    "outlet": "Central Nebraska Today",
@@ -3459,6 +4547,11 @@
     {
      "outlet": "Central Nebraska Today",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQVZ2cmpZU3lTT0tscG5vZldNT2g0TWQ1d0RjMmIzVHlHNmppSkJZXzBxdWQ0ZzVTdVZtVEZVOHg0UmpybTRHMmpCVHBvVFpvYThhelFtWE1NODZBNjRlbHU5V1BGTTh1UnEzd3VDTnRIa1JvMzEtNVk2a3gwOWpRallVSzdfNVMzak5QQzN1RXF3cVBWS0pWVFhQSQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "KLIN",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXJBQV9hQjBvTXhzeXFHdDZRVWR2aEdvQm9EYUx2cUhyUGZ1SDM4NjhNLTIxOVNYTDh2TFdRZVJmaTAyZ2VmWUt2dkFTV3kwRWRzbDBjVC16SXJTb3BDZEphdHJhSldjdW9jZnV6MV90d05XbjlNREhnSUxwZDU1Yw?oc=5",
      "source": "Google News"
     }
    ]
@@ -3686,7 +4779,7 @@
    "player": null,
    "position": "OL",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Texas A&M should be in the running for Rutgers transfer OL",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSGhrUzhhMmkxNUxrY1g3d0haUUJIRThuemlZaWRXRWdFOUxNUU9XTllPeDV0bzRlNkZTa2hUZnRKb3FOUWRZOVVhQzdDUkx4NVdTNGY0dGpScmFRSWowV24xWS11emdWY0pUSUR6UzJxbkxnTEJ4bkdXN2Nvc2ZqNnF5WkxEM3k3XzVGdC1JYTlSOV9LQjZVVk5TNFV2SEU?oc=5",
    "outlet": "Yahoo Sports",
@@ -3700,6 +4793,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSGhrUzhhMmkxNUxrY1g3d0haUUJIRThuemlZaWRXRWdFOUxNUU9XTllPeDV0bzRlNkZTa2hUZnRKb3FOUWRZOVVhQzdDUkx4NVdTNGY0dGpScmFRSWowV24xWS11emdWY0pUSUR6UzJxbkxnTEJ4bkdXN2Nvc2ZqNnF5WkxEM3k3XzVGdC1JYTlSOV9LQjZVVk5TNFV2SEU?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/texas-m-running-rutgers-transfer-110618142.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -5886,6 +6984,16 @@
      "outlet": "capitalgazette.com",
      "url": "https://www.capitalgazette.com/2026/12/22/maryland-football-zion-elee-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "The Olympian",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1R0UyeTNxdUVfN1FtNkxJOWlFMU5tYUJDYzhTY1RLLWh0SHdOSkVJVWhpV2xiVHlJb1gzYXdRM0s4aTVCX0puTzIxT2tJZlZNYlpXM3pBdV85RG54aGNRYUpZY0NxYzg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Tacoma News Tribune",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WTmkwVUVBN1hqVmk3YWpDWjVmZzZzWnh0MUdzMDh4MlRSNTRXMXYzSzF0Y0NyS1NxeE9YOTFJTjJnV0F1YnhJR1VoeG9fejFvd0h1YkRaRTRuSlBCaHBDOTR2QmFuRzN6Tmxj?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -8082,6 +9190,11 @@
      "outlet": "Milwaukee Journal Sentinel",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNHNyamw2alkwU0VzTVZQMXdTT0FlOEhhN2lzbG5LdUtyNU5YTUMyRlFHajg2MFM2c3Z1SzQwWlFGMEExSXNkbDRFR3VWb2llN0VJdkExS1JYemV5Y096dU8tLUp0djJrWXJrWlBLZVNUYldOSXl5YkRwRGp2dWR3ckdTdUNOMkpCTWFZYmI3Y2s1ZVpoUy1ERGp0NjVIOWM4Rnpqbjh1RXFCMDVEX01rS2t6MUZfd3ZLdlp6eGpZdVJTZGF0d2Y5ZDNfbVotS1RYSG9R?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnpQbW9fMDJzNUo1ZmpHS2lDWnEwSTRwbzlGeXpwemRTUXE5OU43MjBoeWdYbWVHcDhuUFVjTmJ3M3FPdDdEMmM3Qndob0Q0MHZraDJ4dUxMbFZqUGNZNGZrSUZHcXBvZHNkRHlLVzRlWmxmSkhsQ2RseU1hNUh6VTQxZWI5X2g3MlJQbUFyYk1NUmZpTXpadW1GZ0JuT0ZGLUYxM2R6eXhmT2Nr?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -8142,6 +9255,16 @@
     {
      "outlet": "Bradenton Herald",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iM2NmUVFxb0Q5SDhNdE9pNVJWeHdjMVBXTFp1dVlPa3RrYlZjRjZORDljQ21YcWVUbVlVNm1UZ001NlNGdmJldmpkemFPNDg2UDJVNnZJMEpxbFJOYlFGOWtqZzU?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Hilton Head Island Packet",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UTDktNmc0cVcxc0hES3ZiX3B1ZDgtajI0ck5kR1haV2FnQnlCM3FIN3VqVEZQV1ZKSVY0a0VyMkVnZmNLc3pEYjNxN0JZdmU4MWUtY2NQQVdOVjdRSWN1Z3JjaVVpaGVS?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Idaho Statesman",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DMWRRX3d1MzdmUVBZeDlDVVRnbFRCWEVBSmc0M0FhbUFMcHRPeUVhNlZMckxPOFVjbTg3UjhLZ3RER2dSNEhHOFU4em9JOVFQQ2JxNDNXalR5RlVEaC1lTF9rcmY5ek0tVUdj?oc=5",
      "source": "Google News"
     }
    ]
@@ -9133,6 +10256,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcko3SVo4THJhZ2Q0TVNSX3JqNk1mbW9vLXdGOWt1X2RKSnFsQm9qR0JBX3R6Uzd3cGYxWkxGbWJhUk5GOHZFaDVwZHFseHBiQ3BMSEZFWjl2YlpwWGdxZHNEaVJuZVlmSXBfQmVIOXQ1Qk1fTWF6c3ZuZXp2eF85VER4SmdwZlJMSV9CM2RvZzZDTmt2QTQ5VHBYbnhiVEtxdTRCcmV2aDNKT1E?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMVZ2VC1jNzRJYm93eE83SG5pTXplbmpheDVDUjNMTUNDRDdBUHYxVzhfcS12Yi1aejRUOVZoYUNXUUFXajlvZ0M5REtUTVI2ZWdZZDBRSGxDQUU0THpmS3R2Z2Q1RTgwODMyV2cwVVp5a2ZlR0E2V1NzZVFibmowVmVjNjg2ZVlVWEdMcndKN1dCaUd6MzhfdllCVERZa3gwRnRLOVRIci1IQTZ0ZkdidXU4LXRFbWs0WEJXWVdoeHRJVG5xY2pXVmtxWEowMVdOMkVDdmtodDFvOEtPUGxiLXI0TjFNNVNxd1dPWlBUNjl0VnBuQ25lc0U0UElQN0pxdHA5Yw?oc=5",
      "source": "Google News"
     }
    ]
@@ -11932,7 +13060,7 @@
    "player": "Bryce Underwood",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan QB Bryce Underwood Enters Transfer Portal! What Went Wrong and Where He Lands",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOUNtTG9FbEpWa0NoOW13WFVCMEhpYU5DbXBzTFhTZjFkcmJneTZpMmx1eDJxNUhSa3E3eDJwa2c5MDh4cFFwV3c1Sk5vNkZZUUE4UGZiWU5ncDRUQXBxYWtJQVdNVGt3aGlza2FxaG5iMXZrM3d0dVpGOWx4czVvQWJKb05URzh3VVI0YXFOVUFYbmRvd0E3STBMenZTU0xfZnFvZDdWdTNSbHpBbnZ0RmdlNDVRZktPWkFvRVVKSkMxMGJqR0s2d1QyZFNCb1BWMWM0LVNOTW85TGVaWTBfRXhyeHRSWXdzVTNmT0ktM3J3elVoTUE?oc=5",
    "outlet": "NewsBreak: Local News & Alerts",
@@ -11945,6 +13073,11 @@
     {
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOUNtTG9FbEpWa0NoOW13WFVCMEhpYU5DbXBzTFhTZjFkcmJneTZpMmx1eDJxNUhSa3E3eDJwa2c5MDh4cFFwV3c1Sk5vNkZZUUE4UGZiWU5ncDRUQXBxYWtJQVdNVGt3aGlza2FxaG5iMXZrM3d0dVpGOWx4czVvQWJKb05URzh3VVI0YXFOVUFYbmRvd0E3STBMenZTU0xfZnFvZDdWdTNSbHpBbnZ0RmdlNDVRZktPWkFvRVVKSkMxMGJqR0s2d1QyZFNCb1BWMWM0LVNOTW85TGVaWTBfRXhyeHRSWXdzVTNmT0ktM3J3elVoTUE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "USA Today",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlU5LVV4RnVqSERNUTJHV2xEUnF1UHQ1THFfVTdDOHNRcllPc3RnSTlWMHVsdkdPam44T3ctSEV0OVI4Ylk3VjVDanM0V1hpeTdEc09QSGpnbEgtdGxreFczVWZLQWJDQmlsdGpHOWZ5TXFicFk4QmVzUmRZdDIyWkVQaGk2aVN0THVNYnpaakx0MWxGM3hfb3BPRUxzeEdmZVp5MHBJa0J4ZDhFOFhVQkJUTktLSGJmZ2NBZDh3?oc=5",
      "source": "Google News"
     }
    ],
@@ -15765,6 +16898,16 @@
      "outlet": "EssentiallySports",
      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOQjYtclM5T3VyUTRhbnUyWlJsdm5TS1liOUNoSy1vNkUweG5TN2J0eUtOWmV0QzR3NVdKTFQxOUhwVGVCeTJBbnB2RVRURXVRYWg4WUxRVnl1WUtOdjZYR3hTaTktbFIzV3VCQ1pmMUg0VHBFUjlHbnNncFFuelI2TzlRN2stRmE5VUpyR1F1SVdWN19mR1Q1YVhYblVuWXcwd0Z5azFqbFl1eHZMdmFQVm5TdmdBWXBDVGNGeWtTckFmNW1Ic1dRRlZ6YnlxMmhPbXF2UUI0bVl6aWNkWnVmV1BmTjRwSGh0dG1sOEhjRGluTXM4MVMzMThxUFczdERHVnVqQVJXNGlReGJCd0VWd25IMzYwRmhUOERTU0JFZS1oMzdVbGVjR3dMRzZUQQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "EssentiallySports",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTkoxTXFjYWpyUmI1Y084RHNzUVVXOU90M3BsZGtFdnB0Qlh1ZHdEZEIxN3hFY2k0akdoVVJwNUZrYVAyQ1ZSS3B2VG1HZVhib0NSNGVXQ2otd3k5VG02NkMyR3ItV3JpQXpyMXRtQzJpYlR6dmctZFAzOXpZSGZfb3Exa0lteHp1SC1BUTdBRWNvdzdxck9WSTV2LWo5QzZDZG5ILVhxWlRRZTFkSHFES3F4WHpCVHBvT1lQelNjZFZXdW5KLWNNZ3k4Snd1UDVHY2I5SFdUUi1hak00V2xuUFZYc1k1M0txTUZlM2dPaXhPeFRQWUxsUUJEaVZob1lHMFE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "essentiallysports.com",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-transfer-portal-four-tennessee-players-miami-rb-alabama-lb-big-ten-wr-and-others-preparing-for-exit-in-january/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -17124,1177 +18267,6 @@
     {
      "outlet": "Longhorns Wire",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaWtuNXJiME04RVZfYXhMZWJOMFZTM29nN2p0cVQ5NVBXdGFNem1Eb3JzTWp4QV9vQUdXSHRzREhZSjVnS0RYT0JnUmhPYkVOQnMyZ0I0MUk5MGM1WXR0aGJOUnBsRGFaTW00TFZaYkVoUDFaMER6ZFZGY3p6c2g0VTl4Sy1JSGE2bERBV0dtdGR0RFJxNzh6a29vUXFIRDlSZTlxRHowZGZIU3VfRTVSTThLXzZBUFNqbnNKNWUteXE3UlhFc3VxbzlfM1dhSk8tRHN2UDkyMm04MUVBQW1xMVRR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "3398b63dff2fb630",
-   "type": "entered",
-   "player": null,
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Texas Longhorns EDGE Entering Transfer Portal After CFP Win",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHdmZzFWaUN5OU9vZ2JnYmxkU0QxdDlCbEtnb1lpU2U5R2NCS0RPOHBfMS1FNVpVYWtRZW52c3V5b0llczhJZU9LQ3NIalhzWEpjdEowZTFfYXNuNEhMV2lCYndpMlBOLTk0QmluOTF3WVpwTTczSzhqZHVWRzVuYi1XNnRsSTJOcWNKV3NJZGNlblJIek5NbHdKeTNVeFhSVmRR?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T03:10:56.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHdmZzFWaUN5OU9vZ2JnYmxkU0QxdDlCbEtnb1lpU2U5R2NCS0RPOHBfMS1FNVpVYWtRZW52c3V5b0llczhJZU9LQ3NIalhzWEpjdEowZTFfYXNuNEhMV2lCYndpMlBOLTk0QmluOTF3WVpwTTczSzhqZHVWRzVuYi1XNnRsSTJOcWNKV3NJZGNlblJIek5NbHdKeTNVeFhSVmRR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "1b4b73ac4d4188e6",
-   "type": "entered",
-   "player": "Quinten Joyner",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Texas Tech running back Quinten Joyner plans to enter the NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmxpWU10Y0Vzc1pvWEpqbmVHU0JrM2tiSzZzZU4yQWlVTlR4RmtaWi1sYko5NzlTdU5ibEllN0Vvc0ZRTWJPRGt6NkZlZU01ZjNxOWcxcjE1OEpjN0R0MVhIQjVLOTR5M0JfYmFINGNadTBXY2J6aEFGNDVMUnJpWGJUMkJaYnVhOHFMZHRfUTYzVEVBU0c0aUpxVHl0QnMzeGc?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T02:57:32.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmxpWU10Y0Vzc1pvWEpqbmVHU0JrM2tiSzZzZU4yQWlVTlR4RmtaWi1sYko5NzlTdU5ibEllN0Vvc0ZRTWJPRGt6NkZlZU01ZjNxOWcxcjE1OEpjN0R0MVhIQjVLOTR5M0JfYmFINGNadTBXY2J6aEFGNDVMUnJpWGJUMkJaYnVhOHFMZHRfUTYzVEVBU0c0aUpxVHl0QnMzeGc?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4917949",
-    "name": "Quinten Joyner",
-    "team": "Texas Tech Red Raiders",
-    "team_short": "Texas Tech",
-    "abbr": "TTU",
-    "color": "#da291c",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-    "pos": "RB",
-    "jersey": "0",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4917949.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4917949/quinten-joyner"
-   }
-  },
-  {
-   "key": "e0e5f9643ab07ab1",
-   "type": "entered",
-   "player": "Smith Orogbo",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Texas EDGE Smith Orogbo plans to enter the NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVmVTTVFzRXhiYzdhdHdLVEI0M08tNENnWHo1M2RhelUxSWJBUmktQUlKSFgwd3lWMkpneEE0UnlFZ0ZBR01Ld1ZqclE0TXBMdmdGWXFRa2hITUlVM3JMem5MZmc4M21adUNPdERxLWJSTmhvc1NjU21nZGRzcEJXVGdIY2IyRWdUdHVUd2VB?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T02:43:28.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVmVTTVFzRXhiYzdhdHdLVEI0M08tNENnWHo1M2RhelUxSWJBUmktQUlKSFgwd3lWMkpneEE0UnlFZ0ZBR01Ld1ZqclE0TXBMdmdGWXFRa2hITUlVM3JMem5MZmc4M21adUNPdERxLWJSTmhvc1NjU21nZGRzcEJXVGdIY2IyRWdUdHVUd2VB?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Burnt Orange Nation",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcG5kT3h0VmctZ0RyckQzX1N6Um1SQzZ5dW5taFdia1J0dVBMdlF3TldHZUdKcExXWDdPeE5PUXJUZE9PZHZURW16bGF2OXNKcGRiUHltOVFVLWtFM1lpVjVRUE1aajJvSFJreGlYLTQ0Z056NGZFR0FMZ1N1eUhiQ3hfZ1FNdU9kR2ZXTHN2RnhUQkprOWZtV05mX0h3MWpuNUlyVV9EVVk0bElfVUltejVIRXVLUQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTElPNGs0S0R2b0I3SldsSUc5VUV0R3BObE1IYnpXdHNkWGMxd0RCMEVyMzBGRU43NXpaRTNWYVNRcmx0REdkOFNsVUJUZFlqT1oxMHVKdFdnc3ZxSjF5Q1hLSHp6Y3dndWFyZ1psMVBvY3A4MFdENm1SLXdOb1VCeXdMMkc5bS12cUkzQWFhVDRCRklfQmVMT1RveDJrTWxQRkhN?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "burntorangenation.com",
-     "url": "https://www.burntorangenation.com/texas-longhorns-football/109330/smith-orogbo-ncaa-transfer-portal-texas-longhorns",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5201880",
-    "name": "Smith Orogbo",
-    "team": "Texas Longhorns",
-    "team_short": "Texas",
-    "abbr": "TEX",
-    "color": "#af5c37",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-    "pos": "EDGE",
-    "jersey": "46",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5201880.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5201880/smith-orogbo"
-   }
-  },
-  {
-   "key": "b5b72d87b4356932",
-   "type": "entered",
-   "player": "Mason Lewis",
-   "position": "S",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Vanderbilt football safety Mason Lewis entering transfer portal, per report",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVm1ua1VybTlGU0NUZ0I0NDVoVGdWR29uZ2xNdHFQbk5pT1Bkb2NvNGthYUZMZ21ua0tYeTh5ZEdjUUhvWjhEZnFrOHQ3ZTBoeDU2c1dYTVVnNkdvQjAxZUlaZGhYZWRHSHJtRUI0LXFEcTF3YllMQnpfS19sYzVZY2lGb0hHRTZNSTNfTUVhSkczdHRsZVprUGx2R1VDVU1PUDIxc095VQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T02:30:00.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVm1ua1VybTlGU0NUZ0I0NDVoVGdWR29uZ2xNdHFQbk5pT1Bkb2NvNGthYUZMZ21ua0tYeTh5ZEdjUUhvWjhEZnFrOHQ3ZTBoeDU2c1dYTVVnNkdvQjAxZUlaZGhYZWRHSHJtRUI0LXFEcTF3YllMQnpfS19sYzVZY2lGb0hHRTZNSTNfTUVhSkczdHRsZVprUGx2R1VDVU1PUDIxc095VQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Columbia Daily Herald",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSnRPZDk4Q0lLSUtzZUphMFY3SzlBR3B5LWpiYTB5dklYbG9udTJmdVBzMGZMUDNkMXVycEZVa2RUNld3UlpkR1JLVHNpQkFiemtmeXduWGtBZ1I2MlhRMGtlYWdGQ1BqNHBaLUVEVmYxWVNISGdWVEY5cjkwTGJWN3BWNGxxeFVueFlmN3cyanZwaVRZQnVaSWdHZER3OENVVkR0eVRWZ0Vva2MtQk9ZcE9ZWnoxQVdRLXozRHU4NTVCRTNjUlZDcVotazh4eGU0cTRHSUJEQjR4SnNUTFdSTTZ3?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "dnj.com",
-     "url": "https://www.dnj.com/story/sports/college/vanderbilt/football/2026/12/20/mason-lewis-transfer-portal-vanderbilt-football/93327009007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "The Vanderbilt Hustler",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYUQwV0JiSVpTYkRrbUVSM0JDM2JEUzd6YzZIdE1FOUVCQ002dENYcEk1N1RDTVdqblJWSUVURHJGOGZ2UjhOc0ZTeEZ2aUdlYS1XcWN0LVBEdzctUHZNNHhUcUlQMFJ0N0t6bEFkRXBzMkdvVDJtRTUxZHVoNXVVVGNPNm1yOTlUM2pORWk5ZF9pY1BpaUxHYU1RZjk0dXB2ampIRW9tc284SzQ?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5281576",
-    "name": "Mason Lewis",
-    "team": "Vanderbilt Commodores",
-    "team_short": "Vanderbilt",
-    "abbr": "VAN",
-    "color": "#000000",
-    "alt": "#cfae70",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-    "pos": "S",
-    "jersey": "25",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5281576.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5281576/mason-lewis"
-   }
-  },
-  {
-   "key": "cfdceb3e0d8f567a",
-   "type": "entered",
-   "player": "Famah Toure",
-   "position": "WR",
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Rutgers Football WR Famah Toure to Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWU9pWWtLclQ4bXVBOWN3UThwWGpVb2YweVdnSE5fZGJ1MlZBVkNZeFhVdFludHJVU2ttdkszdWpISVJ5ZnNERURVcjEwU1hBaHB1VEZIYkZsVkM1amtoQ3haelJBZV8zenhRb2s2SDJ5bUJ5X2VLTlltWExjVDRlaVpPc1lOVHQtS2JtNWljX1RrdXZoV1BMM3EzM2VZUi02c0M4akpHSFFLQQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T01:42:54.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWU9pWWtLclQ4bXVBOWN3UThwWGpVb2YweVdnSE5fZGJ1MlZBVkNZeFhVdFludHJVU2ttdkszdWpISVJ5ZnNERURVcjEwU1hBaHB1VEZIYkZsVkM1amtoQ3haelJBZV8zenhRb2s2SDJ5bUJ5X2VLTlltWExjVDRlaVpPc1lOVHQtS2JtNWljX1RrdXZoV1BMM3EzM2VZUi02c0M4akpHSFFLQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/sites/the-knight-report/news/rutgers-football-wr-famah-toure-to-enter-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "ballexclusives.com",
-     "url": "https://ballexclusives.com/rutgers-famah-toure-plans-to-transfer-after-four-seasons/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRndzNmhDN3hlTGFCbDlmMlh4dmVnOUg2SmhVQldLNDBCSlQtSEtfT1hkODg0ejJYeHBmZXBwSHZYR2RqQmlEMTByblR3TGc4bjJHNVg1NGlWVFhiXzZ0VHhVemRVN0E3eGNPSm9UNlcxd0pITnhSSndveDVzRWlTOE9JTmYwU2lzc211ejI0aG16UXBhaDd2ZFZ1bmhvZHh4UWtHeEpQdThZRC1fR3pRZjgyWTFpazMzdUVua1lCUQ?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4921518",
-    "name": "Famah Toure",
-    "team": "Rutgers Scarlet Knights",
-    "team_short": "Rutgers",
-    "abbr": "RUTG",
-    "color": "#ce0e2d",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
-    "pos": "WR",
-    "jersey": "1",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4921518.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4921518/famah-toure"
-   }
-  },
-  {
-   "key": "56a925e86a873e5e",
-   "type": "entered",
-   "player": "Cocoa High School",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Cocoa High School Football Star Jayvan Boggs Enters Transfer Portal After Two Seasons With Florida State",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd1QyUGx1c3p6S2NMc1VRNFMyeVlFcHNERV9RN2xjTzZhMTlwMFExZ25vMEw1UnBGcEo2UjdWeGhnQmtucGFTUTBtSGNLcGxNUGtrUzRsdVo4VXp1UzlpNndZaHg0N3dZT3NrREF0akpRUldtSFNKWVgxVm01ZTA3cVo2TGF1WDlYcHR4TG5BWWtKejJWYjJyamQ0ZWlzTzRYZkZfSkxRRTZiUXJGYUlyNDhHM04ycmlaSW1IMkFKR2ptdW1nT1RCQUNpM2xuU01uVTM5LVlCVm5zQkJIZm9ncmR3?oc=5",
-   "outlet": "Space Coast Daily",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T01:35:03.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "Space Coast Daily",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd1QyUGx1c3p6S2NMc1VRNFMyeVlFcHNERV9RN2xjTzZhMTlwMFExZ25vMEw1UnBGcEo2UjdWeGhnQmtucGFTUTBtSGNLcGxNUGtrUzRsdVo4VXp1UzlpNndZaHg0N3dZT3NrREF0akpRUldtSFNKWVgxVm01ZTA3cVo2TGF1WDlYcHR4TG5BWWtKejJWYjJyamQ0ZWlzTzRYZkZfSkxRRTZiUXJGYUlyNDhHM04ycmlaSW1IMkFKR2ptdW1nT1RCQUNpM2xuU01uVTM5LVlCVm5zQkJIZm9ncmR3?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c516b2ef45bfac47",
-   "type": "entered",
-   "player": "Joe Jackson",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Kansas State RB Joe Jackson to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcVgyYUFuLTZwUHc3Yks1Z214X1FTaGJ4WDZqeHJfQVJsaEY0YUtaY3hDb3JtaThmRDlXWW9lYlB3STJGRV9xR0JnT3lDMTFlOGpPSU5RZkJ4V21jRVh2bXN4RjlFS2xLcWdJM3JwMHlMZUVIY1ZSSVNUX1ZXbXdxcHJfWTFDLUJGVjNSNi1RdHFTR2ROMVJTTmJqVUtyUWR3dXBGdXBXRFYzbEZGaEkyLU51MjI4bC0zWEtldHdpNTY1UQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T01:02:52.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcVgyYUFuLTZwUHc3Yks1Z214X1FTaGJ4WDZqeHJfQVJsaEY0YUtaY3hDb3JtaThmRDlXWW9lYlB3STJGRV9xR0JnT3lDMTFlOGpPSU5RZkJ4V21jRVh2bXN4RjlFS2xLcWdJM3JwMHlMZUVIY1ZSSVNUX1ZXbXdxcHJfWTFDLUJGVjNSNi1RdHFTR2ROMVJTTmJqVUtyUWR3dXBGdXBXRFYzbEZGaEkyLU51MjI4bC0zWEtldHdpNTY1UQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLVgxUWpaVUk5bm1DcjR0Y1llM0dHeFJGOWludGh3YjJ5WlVMNjQ4NWFqZk4zNE9zc0Q1TF9qcmlkdGJiSTk0aWs0Qk5jSnByU0h4SEFNa2o2VFhFWG9pUjJYdHZ1TUdOQXFNTFBsZjhvc0psVG1Mdmw4Y3FzbTRBZXJuV0twSVp0MXV0U0YyVlhvSHk2aG85aWcwd0llVFZS?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "themercury.com",
-     "url": "https://themercury.com/k_state_sports/k-state-rb-joe-jackson-to-enter-transfer-portal/article_b1cf28be-ecc6-4be1-a47d-4d46741ed269.html",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5078916",
-    "name": "Joe Jackson",
-    "team": "Kansas State Wildcats",
-    "team_short": "Kansas St",
-    "abbr": "KSU",
-    "color": "#330a57",
-    "alt": "#e2e3e4",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
-    "pos": "RB",
-    "jersey": "4",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5078916.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5078916/joe-jackson"
-   }
-  },
-  {
-   "key": "cedde5fb4bd1c411",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "SMU WR entering transfer portal after strong 2026 season",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ05nMFoySnc2cS01Z0RzQmNpZmNsWGtRcmltV1JtWWRXTE81dGo0d1huUFdpS29XcGd2NlJDZFhVcWhSR1V5R3RHV0lPUzdWSkdRUFBlVUpocV9kZGhGZjBwVGRYZTFJeFJGSjFmUHVnQVg0TXVseUZzSFctaFhFbQ?oc=5",
-   "outlet": "AOL.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T00:55:00.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ05nMFoySnc2cS01Z0RzQmNpZmNsWGtRcmltV1JtWWRXTE81dGo0d1huUFdpS29XcGd2NlJDZFhVcWhSR1V5R3RHV0lPUzdWSkdRUFBlVUpocV9kZGhGZjBwVGRYZTFJeFJGSjFmUHVnQVg0TXVseUZzSFctaFhFbQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "newsweek.com",
-     "url": "https://www.newsweek.com/sports/ncaa/smu-wr-entering-transfer-portal-after-strong-2026-season-12844680",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "857ffa73ae88bf9b",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "SMU Mustangs wide receiver intends to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMVNWZGpsNTNZS05KWVl2aTZxSEhBa1d6X0JMNC1haTltY0d3SU9fTEg5ZDR5NzJ1T0kxVnFzNGs5Q2xDRHk3aTVIdXo3NkQ2dEtkeDdoQ2lvSlRtcVdCVzY3cVVoZHNYSGZqczd0Y1poWnpCOV85cDlPaFZWVlhBVld5TTNDM3JfcDBXblU2Q2RFMHZzY3c?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T00:43:00.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMVNWZGpsNTNZS05KWVl2aTZxSEhBa1d6X0JMNC1haTltY0d3SU9fTEg5ZDR5NzJ1T0kxVnFzNGs5Q2xDRHk3aTVIdXo3NkQ2dEtkeDdoQ2lvSlRtcVdCVzY3cVVoZHNYSGZqczd0Y1poWnpCOV85cDlPaFZWVlhBVld5TTNDM3JfcDBXblU2Q2RFMHZzY3c?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "collegesportswire.usatoday.com",
-     "url": "https://collegesportswire.usatoday.com/story/sports/college/college-football/2026/12/20/smu-wide-receiver-intends-enter-transfer-portal/93325414007/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "1c93e9343acade1a",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "WSU Portal Tracker for 2027: Thorpe, Brown latest to announce",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEdGVlRCT2lFcDlnNVI3M3RzMmg0YWtmalJUczliQXZ1VngwRHNPd3RLOGZ3Vno3VmdycU1namFDWjMySVNQTnY3ZVJTNzFQS195aFE5MDJxNHpDU3dNeHVIbEs2M3BMbzAxVnlidmc0WGZiYzdHRGIyZ1Bsa09neFZZclhfTkF2M0daQnY5RURQQVVTODBTWUhTUVU2SXZOTVhLak8xbHBOSUsyTFI0bU5JWGNMbFJXM1dTRTl6V2JsWHN5TGxqSVYwSTZsVDJ6Rm9B?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T00:12:29.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEdGVlRCT2lFcDlnNVI3M3RzMmg0YWtmalJUczliQXZ1VngwRHNPd3RLOGZ3Vno3VmdycU1namFDWjMySVNQTnY3ZVJTNzFQS195aFE5MDJxNHpDU3dNeHVIbEs2M3BMbzAxVnlidmc0WGZiYzdHRGIyZ1Bsa09neFZZclhfTkF2M0daQnY5RURQQVVTODBTWUhTUVU2SXZOTVhLak8xbHBOSUsyTFI0bU5JWGNMbFJXM1dTRTl6V2JsWHN5TGxqSVYwSTZsVDJ6Rm9B?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "44a20762bc6f83fe",
-   "type": "entered",
-   "player": "Edd Guerrier",
-   "position": "RB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "RB Edd Guerrier Set to Enter the Transfer Portal",
-   "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/rb-edd-guerrier-set-to-enter-the-transfer-portal-18689460",
-   "outlet": "chatsports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "chatsports.com",
-     "url": "https://www.chatsports.com/rutgers-scarlet-knights/a/source/rb-edd-guerrier-set-to-enter-the-transfer-portal-18689460",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5157055",
-    "name": "Edd Guerrier",
-    "team": "Rutgers Scarlet Knights",
-    "team_short": "Rutgers",
-    "abbr": "RUTG",
-    "color": "#ce0e2d",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
-    "pos": "RB",
-    "jersey": "23",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5157055.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5157055/edd-guerrier"
-   }
-  },
-  {
-   "key": "42c96a625d2523a1",
-   "type": "news",
-   "player": "Freshman All-American",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Vanderbilt Hit With Major Portal Blow as Freshman All-American Plans to Leave - Newsweek",
-   "url": "https://www.newsweek.com/sports/ncaa/vanderbilt-hit-with-major-portal-blow-as-freshman-all-american-plans-to-leave-12844745",
-   "outlet": "newsweek.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "newsweek.com",
-     "url": "https://www.newsweek.com/sports/ncaa/vanderbilt-hit-with-major-portal-blow-as-freshman-all-american-plans-to-leave-12844745",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "c492b3d4143a8593",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "As the Utes prepare for the Fiesta Bowl, they have to keep one eye on building their 2027 roster",
-   "url": "https://www.deseret.com/sports/2026/12/20/utah-utes-transfer-portal-protect-college-sports-act/",
-   "outlet": "deseret.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "deseret.com",
-     "url": "https://www.deseret.com/sports/2026/12/20/utah-utes-transfer-portal-protect-college-sports-act/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "3ac4f0b728abf7c0",
-   "type": "entered",
-   "player": "Young Core",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Vanderbilt Football Takes Big Transfer Portal Loss and Loses Piece of Young Core",
-   "url": "https://sports.yahoo.com/college-football/articles/vanderbilt-football-takes-big-transfer-003902258.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/vanderbilt-football-takes-big-transfer-003902258.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/vanderbilt/football/vanderbilt-football-takes-big-transfer-portal-loss-and-loses-piece-of-young-core",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "89b89f9d3e044aa8",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Join The Knight Report TODAY and get your subscription for 60% off!",
-   "url": "https://www.on3.com/sites/the-knight-report/news/join-the-knight-report-today-get-60-percent-off-deal/",
-   "outlet": "on3.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/sites/the-knight-report/news/join-the-knight-report-today-get-60-percent-off-deal/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "0466044ab4a5b7e7",
-   "type": "news",
-   "player": "Nate Sheppard",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida Nate Sheppard Transfer Update Arrives",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnFyeWFEdVBIRl9HMEsxZHAwMnA0TG1wNC03UE5MMFFKZUNSSm5XTFJNSzJXcnc2OUU4RElLYzBCVEhWd2lZZGtxV0NwN2x4NURUR0dVQml0VklNbmszOUhrejY1TUVjZUd2RUxLVHpaWWVxMEtRN0l5WUkyUGllTUo5ZGh3R3FrRnpIdk90V0tVcVU4YjJHdEp0V3M1NTJVdzlqdmhTSQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T16:19:25.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnFyeWFEdVBIRl9HMEsxZHAwMnA0TG1wNC03UE5MMFFKZUNSSm5XTFJNSzJXcnc2OUU4RElLYzBCVEhWd2lZZGtxV0NwN2x4NURUR0dVQml0VklNbmszOUhrejY1TUVjZUd2RUxLVHpaWWVxMEtRN0l5WUkyUGllTUo5ZGh3R3FrRnpIdk90V0tVcVU4YjJHdEp0V3M1NTJVdzlqdmhTSQ?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5164332",
-    "name": "Nate Sheppard",
-    "team": "Duke Blue Devils",
-    "team_short": "Duke",
-    "abbr": "DUKE",
-    "color": "#00539b",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-    "pos": "RB",
-    "jersey": "20",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5164332.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5164332/nate-sheppard"
-   }
-  },
-  {
-   "key": "58bbb39ab18e16fa",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "8 ways the PCSA will change college sports, NIL and the transfer portal",
-   "url": "https://sports.yahoo.com/college-sports/articles/8-ways-pcsa-change-college-164004827.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T00:00:00.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-sports/articles/8-ways-pcsa-change-college-164004827.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "8efe4d359aa20afd",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "ASU football 2026-27 transfer portal tracker",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVU5oMWMxdmlIM3NOYmZEMW00eEs1NWdPOWNVSUVCVkRGYVNOSnJPREMwdllROHpnX0o5R3U1SzdqNy1PaXhzRFBLY1ZqS2p4Rmx2ZlY4TDdoWlI0c1BMSVoyUVFvT3RWWVVweWZaNUJUZTZndU1CN0JObzRIckg1R0xmaEhQalI4RlpRUFRBOVJBTHlwOGVObGRSVUgwaWRuVDlsMFVYRE96bUVyQzVZOHdmUk50Q25DMUZZcVg2TE9uZ09oSGFqV2VGN0ozZUNmRkVlQWlPSVZGR3pidmVsV0k2NEx2T1N0SklrYnNHaHdJQQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-19T15:34:00.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVU5oMWMxdmlIM3NOYmZEMW00eEs1NWdPOWNVSUVCVkRGYVNOSnJPREMwdllROHpnX0o5R3U1SzdqNy1PaXhzRFBLY1ZqS2p4Rmx2ZlY4TDdoWlI0c1BMSVoyUVFvT3RWWVVweWZaNUJUZTZndU1CN0JObzRIckg1R0xmaEhQalI4RlpRUFRBOVJBTHlwOGVObGRSVUgwaWRuVDlsMFVYRE96bUVyQzVZOHdmUk50Q25DMUZZcVg2TE9uZ09oSGFqV2VGN0ozZUNmRkVlQWlPSVZGR3pidmVsV0k2NEx2T1N0SklrYnNHaHdJQQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "2dc90dea4eac20e1",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Arizona football 2026-27 transfer portal tracker (Updated 12/19)",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc1BfQnhoRHhYa19YZzlFOGdCZjhhbzVMUWtFYi1jNkg3OEJxbmpuMEdxV0hyZ1kxb0tGbGRoUkZDMTZlNXU0UFRxczZ3TDVoWUE5S3ExeEZ0bWZnSUVLa0ZQWlNSNlN2VG4taTNiY2FFaldMXzNreW5jd3V5WHVTZjI4Y21Ga1VLWUlnd05UT2ZvN3g0S1ZSR3BUTFVtdw?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-19T08:00:00.000Z",
-   "first_seen_at": "2026-12-21T06:24:27.413Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc1BfQnhoRHhYa19YZzlFOGdCZjhhbzVMUWtFYi1jNkg3OEJxbmpuMEdxV0hyZ1kxb0tGbGRoUkZDMTZlNXU0UFRxczZ3TDVoWUE5S3ExeEZ0bWZnSUVLa0ZQWlNSNlN2VG4taTNiY2FFaldMXzNreW5jd3V5WHVTZjI4Y21Ga1VLWUlnd05UT2ZvN3g0S1ZSR3BUTFVtdw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "0dd94b30ee1c1f70",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "SMU WR Entering Transfer Portal After Strong 2026 Season - Newsweek",
-   "url": "https://www.newsweek.com/sports/ncaa/smu-wr-entering-transfer-portal-after-strong-2026-season-12844680",
-   "outlet": "newsweek.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "newsweek.com",
-     "url": "https://www.newsweek.com/sports/ncaa/smu-wr-entering-transfer-portal-after-strong-2026-season-12844680",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "fc3089816c790d66",
-   "type": "entered",
-   "player": "Two Indiana",
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Two Indiana defensive backs are planning to enter the NCAA transfer portal following the Hoosiers' College Football Playoff exit.",
-   "url": "https://bsky.app/profile/athlonsports.bsky.social/post/3n55a54fkra2r",
-   "outlet": "@athlonsports.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T23:58:56Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "@athlonsports.bsky.social",
-     "url": "https://bsky.app/profile/athlonsports.bsky.social/post/3n55a54fkra2r",
-     "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "379159915d270ee9",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Garfield standout to transfer from UW football after 3 seasons",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX0dDYUNoNkt6cFVRSXdkd2Q4SFRfdjE1MzBhcnQ3NTllajdsaEJtSkg1RzdHSlVZTWZxdkh6amNhZDgwVjBialZiMnVXUW9qSDhtM3VtX2xTQUtqSTZqWnZuWXFHUmhWQTEtVGxTZGJqekFMVWMyaE5uTVVzQ05kckpJUjkxa0wza2tULTd2YmhDazJLS0I2eDQzQktub195TlA3STRXcDgyLXQ1UVRXOG5SUW4wQmR5VmhDVDNoY1VFQXpuVUgxNmtMVnBzczA?oc=5",
-   "outlet": "The Seattle Times",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T23:37:13.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "The Seattle Times",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX0dDYUNoNkt6cFVRSXdkd2Q4SFRfdjE1MzBhcnQ3NTllajdsaEJtSkg1RzdHSlVZTWZxdkh6amNhZDgwVjBialZiMnVXUW9qSDhtM3VtX2xTQUtqSTZqWnZuWXFHUmhWQTEtVGxTZGJqekFMVWMyaE5uTVVzQ05kckpJUjkxa0wza2tULTd2YmhDazJLS0I2eDQzQktub195TlA3STRXcDgyLXQ1UVRXOG5SUW4wQmR5VmhDVDNoY1VFQXpuVUgxNmtMVnBzczA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "06d42160a18c00c4",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "IU football transfer portal tracker: Who’s coming and going after 2026 season",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdldjWHRWcUMtaUNUQVd3YjRjcmw1Q2VqeHVVd3ZLaEduaUkxWHNwZHk3ZlA4OE96TXpXVXBOdW9fWHRheDZzRWd6RG1iNzFKeGFnZVZNajB0OWdNR0Fad3hOOGM5b1FXMUVKaXRJZmtESHlKUVlzaUxIckZ6OFl3cExkSDZKQUN4MVk2Sy1xeEZZZ0t0TG5Xblg5bWNtN3hDMVdfd1gzS0VwMUkt?oc=5",
-   "outlet": "The Daily Hoosier",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T23:34:28.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "The Daily Hoosier",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdldjWHRWcUMtaUNUQVd3YjRjcmw1Q2VqeHVVd3ZLaEduaUkxWHNwZHk3ZlA4OE96TXpXVXBOdW9fWHRheDZzRWd6RG1iNzFKeGFnZVZNajB0OWdNR0Fad3hOOGM5b1FXMUVKaXRJZmtESHlKUVlzaUxIckZ6OFl3cExkSDZKQUN4MVk2Sy1xeEZZZ0t0TG5Xblg5bWNtN3hDMVdfd1gzS0VwMUkt?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "5113e632c23a1624",
-   "type": "entered",
-   "player": "Yannick Smith",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "SMU receiver Yannick Smith plans to enter the NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQTBEUFBKQTZkRU9BV1EzZHV0SEJod1Azb3NCSmJGU1hVcWRub0VILTRLd1lTWkl1cS1PU09GR2JNOTM1cE5TTkhwVy1ncFF3UEVWOFpZUUV4RnNsaE5Nd2I5QnRZaE1fb0EzdjJiUEVtT25sYmR1Q1JDelVNM3FBdEtFVUJ0X2QwWjFTcTZjam50MzZOMk9hb3Y4ajJrZzQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T23:04:28.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQTBEUFBKQTZkRU9BV1EzZHV0SEJod1Azb3NCSmJGU1hVcWRub0VILTRLd1lTWkl1cS1PU09GR2JNOTM1cE5TTkhwVy1ncFF3UEVWOFpZUUV4RnNsaE5Nd2I5QnRZaE1fb0EzdjJiUEVtT25sYmR1Q1JDelVNM3FBdEtFVUJ0X2QwWjFTcTZjam50MzZOMk9hb3Y4ajJrZzQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcldCdENFRFJzNGJCUUxqNzU4aFRXV1VUdU9fZ0hpWXdmWjNVWU85V2ZNQnNpQzg1bTBBZGRqYjhvYTFqZUJQaDhQSGFMYUxTVFBHUkJEaDhZTTZHS18yY3Y2V3MzbUc5c2s5X0t6NUhXZEVaaXZGZVVqRF85N3lkSlVVZkZzOFJmZTV2YlJRYmlwdw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYlZVcnFFV2ZIY0xQb1NSdHN5VVRsa3B1Wm1WRlJyWm1XRGZxdGprNDd3WnlLLTdvRE5BaDA1R3ZwQlJ1V3NuZFZ0NUxOMHppZFhFWjNqeXduVmFuVHJ4djhlU2hyTGJZRjd0YXVzclNvbjdDNHdCRU9oZ1Z2TnlpLXEtaUlMdnVqbkFfWDJMeWhDSlc1b3V3TnhMSQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/smu-receiver-yannick-smith-plans-225914182.html",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5155519",
-    "name": "Yannick Smith",
-    "team": "SMU Mustangs",
-    "team_short": "SMU",
-    "abbr": "SMU",
-    "color": "#a80000",
-    "alt": "#0033a1",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
-    "pos": "WR",
-    "jersey": "3",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5155519.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5155519/yannick-smith"
-   }
-  },
-  {
-   "key": "03006360f28a99ba",
-   "type": "entered",
-   "player": "Harlem Berry",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former 5-star RB Harlem Berry leads four LSU players who plan to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN3p1RUJHYzZsRzNxbTNDY0YzUEFiSHdaXzJSUzVWbmlDX19BYVIyNUlqVHlfNWRpQzU1M0F5WGhOUlZVNDMwaEZZMUhtN1ppV252NkVNbERpZ0J2WXN3eFJqaFFoMTktSmRNNXotMjJnZ3RFSjRhQXNGeW9MSlB0MmZYVjhYWGhpY1JmeS1ITGxObG5pMkZscl9wajNVOS0tZ29YLU9zYk9QZkJ1eWlZanpOQk43T3I1dEg0eWpRS0xqS2VtYU15TW5uTTVjendsTktYS0lUU1VZZVp5UWFB?oc=5",
-   "outlet": "LSU Wire",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T22:45:00.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "LSU Wire",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN3p1RUJHYzZsRzNxbTNDY0YzUEFiSHdaXzJSUzVWbmlDX19BYVIyNUlqVHlfNWRpQzU1M0F5WGhOUlZVNDMwaEZZMUhtN1ppV252NkVNbERpZ0J2WXN3eFJqaFFoMTktSmRNNXotMjJnZ3RFSjRhQXNGeW9MSlB0MmZYVjhYWGhpY1JmeS1ITGxObG5pMkZscl9wajNVOS0tZ29YLU9zYk9QZkJ1eWlZanpOQk43T3I1dEg0eWpRS0xqS2VtYU15TW5uTTVjendsTktYS0lUU1VZZVp5UWFB?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5122231",
-    "name": "Harlem Berry",
-    "team": "LSU Tigers",
-    "team_short": "LSU",
-    "abbr": "LSU",
-    "color": "#461d76",
-    "alt": "#fdd023",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
-    "pos": "RB",
-    "jersey": "22",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5122231.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5122231/harlem-berry"
-   }
-  },
-  {
-   "key": "683fbc6ad4ae540c",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "2027 Indiana Football Portal Kombat Tracker",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZjkxRVBzZm8wRE5HdlRkS2xWZmRBNlRhRThoV3V5VTVwTmVuTVUwZEZrd2tOOUU2LTNMcjFKOWd4VnhYdlRuYl8wYVpNb29pSnlvLU54WU9NYWpLemJNVG1PNkhMZUdDX193cTdtbzdja0ZKUjV5dU50c216X0FkUFgzQjB5TkNw?oc=5",
-   "outlet": "Hoosier Huddle",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T22:42:40.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "Hoosier Huddle",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZjkxRVBzZm8wRE5HdlRkS2xWZmRBNlRhRThoV3V5VTVwTmVuTVUwZEZrd2tOOUU2LTNMcjFKOWd4VnhYdlRuYl8wYVpNb29pSnlvLU54WU9NYWpLemJNVG1PNkhMZUdDX193cTdtbzdja0ZKUjV5dU50c216X0FkUFgzQjB5TkNw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "2a0eb1cb1348325c",
-   "type": "entered",
-   "player": "Rahshawn Clark",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Washington sees starting DB Rahshawn Clark enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQUR4cEd1MDBvUWhXUlQtZXJveE1IRWdaV1Y0b1NFWXBsNWJHeHhzNVAwejYzTUZySkotZFNSc3IwTzIwSUxaTzdNVFdEU1NmOWc0ZG03NEkzSGFieFZjQVFwMng5bGtLbDBIMmk1Unp4ek1HZ3V5c3ZzR01PbjlwcW41azNOTm93a0VCQVFmZENkNGd3czFxNnJPRnNyTVZaZHZmX0dpNGZLanl6NTd1SGJ3RDdBMms2eWxndDJKbWwtM2diQkhUM28xeVdhcHpIdW56N3dETkFpWjR2UGFZWWFUUi00b0FYa3ZEOV9BdERudzUyTG9tc3dCWktKcldsaXlJQ0hMNU9wSGVXUFE?oc=5",
-   "outlet": "Huskies Wire",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T22:10:00.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "Huskies Wire",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQUR4cEd1MDBvUWhXUlQtZXJveE1IRWdaV1Y0b1NFWXBsNWJHeHhzNVAwejYzTUZySkotZFNSc3IwTzIwSUxaTzdNVFdEU1NmOWc0ZG03NEkzSGFieFZjQVFwMng5bGtLbDBIMmk1Unp4ek1HZ3V5c3ZzR01PbjlwcW41azNOTm93a0VCQVFmZENkNGd3czFxNnJPRnNyTVZaZHZmX0dpNGZLanl6NTd1SGJ3RDdBMms2eWxndDJKbWwtM2diQkhUM28xeVdhcHpIdW56N3dETkFpWjR2UGFZWWFUUi00b0FYa3ZEOV9BdERudzUyTG9tc3dCWktKcldsaXlJQ0hMNU9wSGVXUFE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "uwhuskieswire.usatoday.com",
-     "url": "https://uwhuskieswire.usatoday.com/story/sports/college/huskies/football/2026/12/20/rahshawn-clark-transfer-portal-uw-football-jedd-fisch-jeron-jones-washington-huskies/93323563007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnBSbUFPNXZnMnlKZ0VJRWs5WmE4YUZDd1BJaVhTWm81R0tqeEdNdkNlR2I5bElIb0lJcU1WR3ZfXzhSczJqRm9DV0xqdWZhZzBUTXM2TkdfVGRIUTF3THgtbkhfNG1kV3VkZUhkVGUxTHhlRDR3UHQ0b1dnSjZiQzZwcjFqcHU0RVNyOVVreGV5OTBuQU1NLXh3N29INEVURnRXNA?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5079343",
-    "name": "Rahshawn Clark",
-    "team": "Washington Huskies",
-    "team_short": "Washington",
-    "abbr": "WASH",
-    "color": "#33006f",
-    "alt": "#e8d3a2",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
-    "pos": "CB",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079343.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5079343/rahshawn-clark"
-   }
-  },
-  {
-   "key": "296d4d5e45115189",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Vanderbilt DB, 4-star recruit in 2025, will reportedly enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNEFmZEFzUm9vVnpjRWotdDhnOUxHMmFvOHRTSjJGZHZ4NGhrbHE2dzgyUGMwRVBQTTJLVlNFTkRKTk5RNFhlekxkNGJBa0l1b0NHU0xNaFA1S0xpNVVmYlQxMHdaZF9vWUhWQmU3THlhUjVWVm1paGZWd0U0ZGZERWJhRFg4RXJ2UDNLU2J3V0tvRHFiRUgzb0ZRalJyUDFBRHNKekFwMG5nelNOV0drcTlfcmlZWWJyYThjcmgzamRfUndvSnpNaWdvWQ?oc=5",
-   "outlet": "Saturday Down South",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T22:02:00.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "Saturday Down South",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNEFmZEFzUm9vVnpjRWotdDhnOUxHMmFvOHRTSjJGZHZ4NGhrbHE2dzgyUGMwRVBQTTJLVlNFTkRKTk5RNFhlekxkNGJBa0l1b0NHU0xNaFA1S0xpNVVmYlQxMHdaZF9vWUhWQmU3THlhUjVWVm1paGZWd0U0ZGZERWJhRFg4RXJ2UDNLU2J3V0tvRHFiRUgzb0ZRalJyUDFBRHNKekFwMG5nelNOV0drcTlfcmlZWWJyYThjcmgzamRfUndvSnpNaWdvWQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "be92f14f1f7a5825",
-   "type": "news",
-   "player": "DJ McClary",
-   "position": "LB",
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Rutgers Linebacker DJ McClary to Transfer",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWJRTlJLMHJrTUVnQzhaSzlPWU5zQzJJZ0Z4b0phME9mZGNwU1dNa1huclk1d3J5SF9id2dpYlM3TEpMOFhxRWJlS0RPdUtONldzTWJpTEhNTno0OHZkM1dhSEpNZVhtMHZ0bGJfWk9lWlJJRU9BN2RWWVV0blE4bWpXTGlmRHVzYkNNUEtoanhFNGhkdnVwM1pXTE5SR1A1c1JPR3VwMA?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T21:42:22.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWJRTlJLMHJrTUVnQzhaSzlPWU5zQzJJZ0Z4b0phME9mZGNwU1dNa1huclk1d3J5SF9id2dpYlM3TEpMOFhxRWJlS0RPdUtONldzTWJpTEhNTno0OHZkM1dhSEpNZVhtMHZ0bGJfWk9lWlJJRU9BN2RWWVV0blE4bWpXTGlmRHVzYkNNUEtoanhFNGhkdnVwM1pXTE5SR1A1c1JPR3VwMA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On the Banks",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUVd4SXRGT3JpMDRJRTRPSloyaEJrQm8wXzRfWFJ3YUU4enF0TUw5ZUFwQ3djMkNKMml0RFBQSTA4aWZGS1JtRXNEb3dENVlHNUdoSGQyb2J3M3BZRzI1TnBlam9IWV9WaTNOcDhCTWJqTHJ3REVOTDVhNU9kYTZZTl92VUtXbnVMc1lXeVBzT2dMX0R5UkE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/rutgers-linebacker-dj-mcclary-transfer-214222397.html",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141546",
-    "name": "DJ McClary",
-    "team": "Rutgers Scarlet Knights",
-    "team_short": "Rutgers",
-    "abbr": "RUTG",
-    "color": "#ce0e2d",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
-    "pos": "LB",
-    "jersey": "13",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141546.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141546/dj-mcclary"
-   }
-  },
-  {
-   "key": "63966f0af55a9425",
-   "type": "entered",
-   "player": "Another TCU",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Another TCU football reserve lineman intends to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFBFLUpNQ2p5ZVlTVDIyN3MxTVd0bWlHRm9VeEk1NExZc1FkSTZWa1E4SjZDQlg1MVBSZzVzVjlSME93QjE2c1pYT3RfN29sQ2l0ZUUxTWxMNnJvX0V0bkhsQ3c4c3NLNk43YUhBQW45SDl1SEs0QjFoR3VSQnZrYXlDX3JZNkdramVQY21aME11dnFMSXlfR3JpamFkME01cnfSAaIBQVVfeXFMT0ZLMmdHNjVvbWRUYlJyT2x6VENxRV9VMFlabWY2SXlONXNpek5sME5NV2xHcGlKTlExVmRYRXVxRFY3eFVpNXFkS0F1QzVvNldUUkc4cDQ4cHRzMDYzNlg5cHlEbjVxamR6aG9NZFB2RkVGR001czI1VWFzU2dncmYtT3dYM2ZzWGJJeldOYWtaTHhKNWZYMmFTdVFBMG9NRE93?oc=5",
-   "outlet": "Fort Worth Star-Telegram",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T21:42:19.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "Fort Worth Star-Telegram",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFBFLUpNQ2p5ZVlTVDIyN3MxTVd0bWlHRm9VeEk1NExZc1FkSTZWa1E4SjZDQlg1MVBSZzVzVjlSME93QjE2c1pYT3RfN29sQ2l0ZUUxTWxMNnJvX0V0bkhsQ3c4c3NLNk43YUhBQW45SDl1SEs0QjFoR3VSQnZrYXlDX3JZNkdramVQY21aME11dnFMSXlfR3JpamFkME01cnfSAaIBQVVfeXFMT0ZLMmdHNjVvbWRUYlJyT2x6VENxRV9VMFlabWY2SXlONXNpek5sME5NV2xHcGlKTlExVmRYRXVxRFY3eFVpNXFkS0F1QzVvNldUUkc4cDQ4cHRzMDYzNlg5cHlEbjVxamR6aG9NZFB2RkVGR001czI1VWFzU2dncmYtT3dYM2ZzWGJJeldOYWtaTHhKNWZYMmFTdVFBMG9NRE93?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "star-telegram.com",
-     "url": "https://www.star-telegram.com/sports/college/big-12/texas-christian-university/article318653104.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZHQ1VmhGbFdTbzFuVi1IYlhPZ2dfOGJlWHBpRF9EaUhWSmZHZC0xYTFKdUZ1MFMxbkNldDJIYlQ5enNtc1pVRktzMVk4MEhfR29ENDZBajBNeElNYzRJdFVqLTJFanJhLTBLUi1GQjhWQkZjalpmRVFWeklsR3lIT0tCVkxWNWg4QjZWR0YzSW5kcnBIRmFYMno3VU1UREZhT1JNcmgtS0xLb3BFSlZGVG9nMW9WaHZoUmxuNXhFRmRfZkYwWjNqSXBzSnlTcno4MFlBSXo1U3Y?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "star-telegram.com",
-     "url": "https://www.star-telegram.com/sports/college/big-12/texas-christian-university/article318653104.html?taid=6b284ebc2716c600013c3701",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "50a3410c7f6dd216",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Two first-year IU football defenders entering transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXNhQWJkbjRpeFRyZ1VLMHphOC1oQk5rNUJleERUVE4xSE1nMjM2VmdfeE5ibV9lWE9JRnkwb3YyRldNdFNzYm9GenNqNlk2TGhzTjJMWXBCLU5SMUdCdkRiUi1CNHFUWU4tZ1JkakxaT1VsaGswN3ZLajVhWlh1TFJkRktrTHV0YW1KcFdlemxhM2FjT3pKeDFn?oc=5",
-   "outlet": "The Daily Hoosier",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T21:30:11.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "The Daily Hoosier",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXNhQWJkbjRpeFRyZ1VLMHphOC1oQk5rNUJleERUVE4xSE1nMjM2VmdfeE5ibV9lWE9JRnkwb3YyRldNdFNzYm9GenNqNlk2TGhzTjJMWXBCLU5SMUdCdkRiUi1CNHFUWU4tZ1JkakxaT1VsaGswN3ZLajVhWlh1TFJkRktrTHV0YW1KcFdlemxhM2FjT3pKeDFn?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "5fe711cf247c6460",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan football Transfer Portal tracker: Who's leaving the Wolverines after the 2026 season",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb2lrYVJfV3JFc09XdnFVTkY3VWswVWVXOUhqcEFId19uZG1CRnk4V2JGelk5V2VwQTIxTWpmbXltMTZleGJDYUVNUFBKbHhodTlhSzY1MGxERENvRVBYQVZEUTNJb016SXEzU3VOZl9NajVjOHoybjhjZkhqaEdBOTd0amtaM3dRUjNEM3ZCZE9vV1d0M25naXBQSjVJeG1CTFhLRko5UGVXVTQ0R210OXo0NkpSNE9kcDZSLUotZnJfUURLWDN2alJZcFdQRDU5T0xHMktQUmp6MmNEQS1pLXhhQ3NUNjBWZEhuUnlR?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T21:03:54.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb2lrYVJfV3JFc09XdnFVTkY3VWswVWVXOUhqcEFId19uZG1CRnk4V2JGelk5V2VwQTIxTWpmbXltMTZleGJDYUVNUFBKbHhodTlhSzY1MGxERENvRVBYQVZEUTNJb016SXEzU3VOZl9NajVjOHoybjhjZkhqaEdBOTd0amtaM3dRUjNEM3ZCZE9vV1d0M25naXBQSjVJeG1CTFhLRko5UGVXVTQ0R210OXo0NkpSNE9kcDZSLUotZnJfUURLWDN2alJZcFdQRDU5T0xHMktQUmp6MmNEQS1pLXhhQ3NUNjBWZEhuUnlR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "3975dc7f5e299b02",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Oklahoma football 2027 transfer portal, roster tracker: Live updates, latest news and more",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUmNQV08wRWNXYWRYUTBvaEtoVGptMEc4WU1GX01US2hCQ2FNc3JtUzJoOG1hYlh6RjVZdWVIRmREeEp3aU5lbHA1el9CZXNOV1NoZlVTZ3M3eW1JWFlEd0d5aldfa1hCMHpXS3ZaQUFXR3dFdDUzT2NTRjlSbFpnT2dTVThhY0pHRUxQOTVKa08yMW8zWmpXZFppQnVvZXVsTFFRTmVYZzF1cGFPTkphZ1pHTXJSNzlBcVVDbG9zS1FTVmFqNHdKNmpn?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T19:57:31.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUmNQV08wRWNXYWRYUTBvaEtoVGptMEc4WU1GX01US2hCQ2FNc3JtUzJoOG1hYlh6RjVZdWVIRmREeEp3aU5lbHA1el9CZXNOV1NoZlVTZ3M3eW1JWFlEd0d5aldfa1hCMHpXS3ZaQUFXR3dFdDUzT2NTRjlSbFpnT2dTVThhY0pHRUxQOTVKa08yMW8zWmpXZFppQnVvZXVsTFFRTmVYZzF1cGFPTkphZ1pHTXJSNzlBcVVDbG9zS1FTVmFqNHdKNmpn?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a4bddb8ee01ed2ab",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida Gators Football Transfer Portal Tracker",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdEdHMG1yMVdER0l6cHhDX3puOFhON2hhSUxrVnhTTWhHdlpwZEdqdDNCOERFaE9CVjNzejZBZmN3S0MxTzFFdGhNZ2ZNX25NMWZTOFllbi1KNnBzcE1DWk1PcUxVUDl5eVlvdkZ6MWtMV3VWeVZUc0FHczF6TGdOalc5VE9YY0JMQTdaeUlxeWJvOGt2eG11cnh1MA?oc=5",
-   "outlet": "WRUF 98.1 FM",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T19:54:40.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "WRUF 98.1 FM",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdEdHMG1yMVdER0l6cHhDX3puOFhON2hhSUxrVnhTTWhHdlpwZEdqdDNCOERFaE9CVjNzejZBZmN3S0MxTzFFdGhNZ2ZNX25NMWZTOFllbi1KNnBzcE1DWk1PcUxVUDl5eVlvdkZ6MWtMV3VWeVZUc0FHczF6TGdOalc5VE9YY0JMQTdaeUlxeWJvOGt2eG11cnh1MA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "11a939d86dac1b32",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Vanderbilt Football Defensive Back Plans to Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZnJRYUdHTmkxXzVQdUdXSW1KS2JuN1llc3Z3dzVCNFJZLUZTZGNtcVlFMzlTdHkyb2FFc2xteVJTY0s5UC11MzdYQTZZTFZNaV9Oa3pzZkpmMlVpX2cyY29WMDE3S0YwMHpieGwzdXFKRk1zT3BhWWZ6UGRaZjZaeVFrWTU5dm1pdmJBQnpXZ1JDTE5sVGswaDhheUh5US1YUENFNmJ3?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T19:46:12.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZnJRYUdHTmkxXzVQdUdXSW1KS2JuN1llc3Z3dzVCNFJZLUZTZGNtcVlFMzlTdHkyb2FFc2xteVJTY0s5UC11MzdYQTZZTFZNaV9Oa3pzZkpmMlVpX2cyY29WMDE3S0YwMHpieGwzdXFKRk1zT3BhWWZ6UGRaZjZaeVFrWTU5dm1pdmJBQnpXZ1JDTE5sVGswaDhheUh5US1YUENFNmJ3?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "f59cca6d3db75756",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Two more Falcons enter the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbG4wNDl3LTdKQVZHVzAwUzZLakZIcnVtd0gtazFGWGZHOE44WENJTlRldU5SMndFMVhNZ1hOSkpzVTcxdHM3RDVZTDlsQ2xLYWtXWWtJVy1GZUJCNm05VXJuWlMwTVE0bEQwTHRRNG5YWkVRWWhVNnBZLW9HVkdyM2pFVjFTdlY0ZmpLMHFRclhISXI3aE8w?oc=5",
-   "outlet": "BG Falcon Media",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T18:59:27.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "BG Falcon Media",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbG4wNDl3LTdKQVZHVzAwUzZLakZIcnVtd0gtazFGWGZHOE44WENJTlRldU5SMndFMVhNZ1hOSkpzVTcxdHM3RDVZTDlsQ2xLYWtXWWtJVy1GZUJCNm05VXJuWlMwTVE0bEQwTHRRNG5YWkVRWWhVNnBZLW9HVkdyM2pFVjFTdlY0ZmpLMHFRclhISXI3aE8w?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "edc299b528a00b95",
-   "type": "entered",
-   "player": "More Cowboys",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "More Cowboys announce intent to enter NCAA Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaHYyOERYbm9UejFuM0k5WDBrdURwUXVoV1h2dERHc3pJQmtQM1NHQ0JNdUFEa042MGlYWGpYcnFGSmtnNm9kVktIQXFFN1BnOHY0MU40NEc2aDVPWloxMGRQVnpLZWtBSGJjRGhvckpGd3hnOVhkejMydk4zSC1DNGtlWEtMcjRqQlRxNjhiaWt1RUxMeUdZX3BBRThSY1FfVDljMWlIY19xSEF1eFhv?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T18:46:03.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaHYyOERYbm9UejFuM0k5WDBrdURwUXVoV1h2dERHc3pJQmtQM1NHQ0JNdUFEa042MGlYWGpYcnFGSmtnNm9kVktIQXFFN1BnOHY0MU40NEc2aDVPWloxMGRQVnpLZWtBSGJjRGhvckpGd3hnOVhkejMydk4zSC1DNGtlWEtMcjRqQlRxNjhiaWt1RUxMeUdZX3BBRThSY1FfVDljMWlIY19xSEF1eFhv?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "319ff65e566587af",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "2027 TCU Football Transfer Portal News",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODZmaTBSaWNxZVFUV1g4YVZhTFREU1R3elhJZVRfSjAzUzhIRm9VQ0N3Smx1YndHYzdfOTBkZ0pIYTJ1MTF2RlRoTGVlVDhKS0VobWtldGNnbzNlbWVPdzFJemMwbmpzVGxtbDVyUWJsYkFQZ2lmQUx0czk5dW1HVlVYalhEb0VyMGszTnRR?oc=5",
-   "outlet": "Frogs O' War",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T18:15:17.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "Frogs O' War",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODZmaTBSaWNxZVFUV1g4YVZhTFREU1R3elhJZVRfSjAzUzhIRm9VQ0N3Smx1YndHYzdfOTBkZ0pIYTJ1MTF2RlRoTGVlVDhKS0VobWtldGNnbzNlbWVPdzFJemMwbmpzVGxtbDVyUWJsYkFQZ2lmQUx0czk5dW1HVlVYalhEb0VyMGszTnRR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "4a8dfe8cec50fcf4",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida Gators 2027 outgoing transfer tracker",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-20T16:22:15.000Z",
-   "first_seen_at": "2026-12-21T00:39:15.750Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
      "source": "Google News"
     }
    ]
