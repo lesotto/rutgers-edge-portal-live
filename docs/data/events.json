@@ -1,6 +1,196 @@
 {
  "events": [
   {
+   "key": "2bdbb4802344955a",
+   "type": "entered",
+   "player": "Jax Leatherwood",
+   "position": "QB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Tech QB Jax Leatherwood plans to enter the transfer portal. Full story at herald-citizen.com ",
+   "url": "https://bsky.app/profile/cookevillesports.bsky.social/post/3n5uti2vakj2u",
+   "outlet": "@cookevillesports.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-30T09:16:18.459870768Z",
+   "first_seen_at": "2026-12-30T11:10:27.227Z",
+   "sources": [
+    {
+     "outlet": "@cookevillesports.bsky.social",
+     "url": "https://bsky.app/profile/cookevillesports.bsky.social/post/3n5uti2vakj2u",
+     "source": "Bluesky"
+    },
+    {
+     "outlet": "@vagabondvisions.bsky.social",
+     "url": "https://bsky.app/profile/vagabondvisions.bsky.social/post/3n5uthv5iim2s",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5027925",
+    "name": "Jax Leatherwood",
+    "team": "Tennessee Tech Golden Eagles",
+    "team_short": "Tennessee Tech",
+    "abbr": "TNTC",
+    "color": "#5A4099",
+    "alt": "#ffde00",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
+    "pos": "QB",
+    "jersey": "12",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5027925.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5027925/jax-leatherwood"
+   }
+  },
+  {
+   "key": "2bf20d498985b4f0",
+   "type": "withdrew",
+   "player": "Luke Wafle",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "DE Luke Wafle, days after announcing transfer plans, will return to USC",
+   "url": "https://www.espn.com/college-football/story/_/id/50917490/luke-wafle-returning-usc-trojans-2027-season",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-30T06:37:40.000Z",
+   "first_seen_at": "2026-12-30T11:10:27.227Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50917490/luke-wafle-returning-usc-trojans-2027-season",
+     "source": "ESPN News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5159091",
+    "name": "Luke Wafle",
+    "team": "USC Trojans",
+    "team_short": "USC",
+    "abbr": "USC",
+    "color": "#9d2235",
+    "alt": "#ffc72c",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+    "pos": "DE",
+    "jersey": "94",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5159091.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5159091/luke-wafle"
+   }
+  },
+  {
+   "key": "163a75a6c634e1eb",
+   "type": "entered",
+   "player": "Power Rankings",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "📉 Syracuse drops 7 spots in 24 hours to No. 100 in our College Football Power Rankings.",
+   "url": "https://bsky.app/profile/livepowerrankings.com/post/3n5uf76c3ht2e",
+   "outlet": "@livepowerrankings.com",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-30T05:00:47.954Z",
+   "first_seen_at": "2026-12-30T11:10:27.227Z",
+   "sources": [
+    {
+     "outlet": "@livepowerrankings.com",
+     "url": "https://bsky.app/profile/livepowerrankings.com/post/3n5uf76c3ht2e",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "3d76e615e33b05ce",
+   "type": "news",
+   "player": "Logan Blake",
+   "position": "TE",
+   "osu": true,
+   "confidence": "confirmed",
+   "title": "Rutgers Football Retains TE Logan Blake, Loses Brady Owens to the Portal",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTS1TLVZMRzl6dkxqNzhudUFWRzRLOFhyRHlQMjRFc3N1R1M2WkFsMG5EN1FTakRiNHlQWGRPSGFqVUNJNzdoNHBRX2hMZlphdWdXdlptWkN3RjdWZzZfemNlVm5qV1dfcWxraGtaazRxX2Z3bUNfT3p1Smhoc0FtM0JVTnBqV2pfZlMya0RsakpGUHBPUE9mcEVyZWNKMDRm?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-30T04:24:00.000Z",
+   "first_seen_at": "2026-12-30T11:10:27.227Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTS1TLVZMRzl6dkxqNzhudUFWRzRLOFhyRHlQMjRFc3N1R1M2WkFsMG5EN1FTakRiNHlQWGRPSGFqVUNJNzdoNHBRX2hMZlphdWdXdlptWkN3RjdWZzZfemNlVm5qV1dfcWxraGtaazRxX2Z3bUNfT3p1Smhoc0FtM0JVTnBqV2pfZlMya0RsakpGUHBPUE9mcEVyZWNKMDRm?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On the Banks",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdHV4LUx1OHQwV3VJNjFEc0lhSUhyaVIyWXN1bkJ6b0NPZkE4MTVDLWJzbFhUMTYxUm54N0lpTzhHRjhVRkFMNm84aUhiX1B6YkE2aURodU9ibThoTzRMSUIyeDlRSEFYcmpmN2hmWmNLbXNlcndhVHE1ZnBTeUU0ZXRtMDhyZGx3SVNzbDFNU1l2UXR3dm1RTTNvelplSXBSY0JWd0hERVZzTVByNUdRMExzVEpzU2pQdzFJLVZ3?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5074243",
+    "name": "Logan Blake",
+    "team": "Rutgers Scarlet Knights",
+    "team_short": "Rutgers",
+    "abbr": "RUTG",
+    "color": "#ce0e2d",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+    "pos": "TE",
+    "jersey": "11",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5074243.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5074243/logan-blake"
+   }
+  },
+  {
+   "key": "c69f943e842a905a",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Rutgers Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTU1TRDdzdFFfWld2QkNsVWo2aHhLZW9YeGM0WnR0aTFVMmtmX252UlVrdUhsc1k4YkFIcDVOWlpmdmQwZzV0dmEzelFBdnZ1SHFycjFpQy1wLUhGcDhuUzZPWGNtS3V5UEVRbXlMT0FSV3VEbmFXMDRmY3o?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-30T02:00:51.000Z",
+   "first_seen_at": "2026-12-30T11:10:27.227Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTU1TRDdzdFFfWld2QkNsVWo2aHhLZW9YeGM0WnR0aTFVMmtmX252UlVrdUhsc1k4YkFIcDVOWlpmdmQwZzV0dmEzelFBdnZ1SHFycjFpQy1wLUhGcDhuUzZPWGNtS3V5UEVRbXlMT0FSV3VEbmFXMDRmY3o?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "5800897a8e2fefd5",
+   "type": "committed",
+   "player": "Hawai'i Recruiting Class",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Hawai'i Recruiting Class 2027: Commits and Rankings",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LRUdxUzRZdy1XS2ExQ1I2SHJKWFJPSnhkRWZVWm50TVV6c0FJSDB4d3NUUkdQV1VWbU00SGZnNDhlUDNZQUk4UW5IWmNRWUQ5dmJWam9YZmJzUnFybEJid1huZDBXTXpaYmlRWEtIVHg5WGU1?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-30T01:43:10.000Z",
+   "first_seen_at": "2026-12-30T11:10:27.227Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LRUdxUzRZdy1XS2ExQ1I2SHJKWFJPSnhkRWZVWm50TVV6c0FJSDB4d3NUUkdQV1VWbU00SGZnNDhlUDNZQUk4UW5IWmNRWUQ5dmJWam9YZmJzUnFybEJid1huZDBXTXpaYmlRWEtIVHg5WGU1?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "09da6844811b64d4",
    "type": "entered",
    "player": "Waden Charles",
@@ -18200,191 +18390,6 @@
     "jersey": "22",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5081081.png",
     "url": "https://www.espn.com/college-football/player/_/id/5081081/kobi-albert"
-   }
-  },
-  {
-   "key": "16f4cdaf62d85820",
-   "type": "news",
-   "player": "Marcus Stokes",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida State named top fit for transfer QB Marcus Stokes",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbFhzTjlIbWZ0Q1ZfaW0yS0JZN0pfRVFjOFlkSU55SUxVa3ItVE1qeEROdGtEVGFuRjNHM3NSNVhvMjlPT19CV3d5UUh5Uzc0VmczUl9BbmVoQ2JxYW1mT0pyRWxHWTE1djh0d01QdlRJdHpTSEQtbVBPMlpZbk5IRVI3YjBndUV1R3pLUHRwMndic09RYmRLeA?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-26T18:15:34.000Z",
-   "first_seen_at": "2026-12-26T22:59:35.053Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbFhzTjlIbWZ0Q1ZfaW0yS0JZN0pfRVFjOFlkSU55SUxVa3ItVE1qeEROdGtEVGFuRjNHM3NSNVhvMjlPT19CV3d5UUh5Uzc0VmczUl9BbmVoQ2JxYW1mT0pyRWxHWTE1djh0d01QdlRJdHpTSEQtbVBPMlpZbk5IRVI3YjBndUV1R3pLUHRwMndic09RYmRLeA?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5165807",
-    "name": "Marcus Stokes",
-    "team": "Memphis Tigers",
-    "team_short": "Memphis",
-    "abbr": "MEM",
-    "color": "#004991",
-    "alt": "#8e908f",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-    "pos": "QB",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
-   }
-  },
-  {
-   "key": "690985303d7af751",
-   "type": "news",
-   "player": "Colton Joseph",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Wisconsin QB Colton Joseph makes 2027 decision amid transfer portal frenzy",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlhjR25DaENzOUlLMDdOMlYyRTRtTXRuQlJDWEh2M1J1dWYzTnB0TUNBVk1YU2c2VzhFRUR1MWxYR1BHMU9yejRaeTNERDdPMmRQMFgxR0dmOHpiOV83S0xTRGpZOEY1cUZ2U1BiNEQ0a1Z4dVY1NE1CaXFNYWRUV1VHcmk?oc=5",
-   "outlet": "AOL.co.uk",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-26T18:06:57.000Z",
-   "first_seen_at": "2026-12-26T22:59:35.053Z",
-   "sources": [
-    {
-     "outlet": "AOL.co.uk",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlhjR25DaENzOUlLMDdOMlYyRTRtTXRuQlJDWEh2M1J1dWYzTnB0TUNBVk1YU2c2VzhFRUR1MWxYR1BHMU9yejRaeTNERDdPMmRQMFgxR0dmOHpiOV83S0xTRGpZOEY1cUZ2U1BiNEQ0a1Z4dVY1NE1CaXFNYWRUV1VHcmk?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNnEzVXF2NnRvWlloc3Z4MVhHUlFNa2p3MVVXRTdqaF9LZzc5UXU2WTA3YmcwcjVVWnRqRFl6blJoYkpoYjBkR2NGSjJwVDh6a1FSdG54andvTk1ROW5qRXcwWWtMRnctbDB6R21WWVJUM1E1OWNZOVJYcTE2TEFyc2l3?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5125715",
-    "name": "Colton Joseph",
-    "team": "Wisconsin Badgers",
-    "team_short": "Wisconsin",
-    "abbr": "WIS",
-    "color": "#a00000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
-    "pos": "QB",
-    "jersey": "1",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5125715.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5125715/colton-joseph"
-   }
-  },
-  {
-   "key": "dca15467f018af67",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Pitt Losing Freshman Quarterback to Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMUZrX1locE1vMmo0aXZSYkhmM0hQUVYwcVJiN0VnTF8tUm9rUG5qNUdPejVaWjN1MEduY2U5Rk90aFJudmlfZ1Q0aHBwbUxVVnQwYmNDTFRKNDVkYnRoZlBFd0JONm9KYy1naUpDdV9LSnBwMUNWc0FQMjk2SnFPaExNRDR6YldTY3R1bi1VdG0wS2JXaEMzY2lBdTkxeEx1WnRBcVVqZnpJVDA?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-26T18:00:33.000Z",
-   "first_seen_at": "2026-12-26T22:59:35.053Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMUZrX1locE1vMmo0aXZSYkhmM0hQUVYwcVJiN0VnTF8tUm9rUG5qNUdPejVaWjN1MEduY2U5Rk90aFJudmlfZ1Q0aHBwbUxVVnQwYmNDTFRKNDVkYnRoZlBFd0JONm9KYy1naUpDdV9LSnBwMUNWc0FQMjk2SnFPaExNRDR6YldTY3R1bi1VdG0wS2JXaEMzY2lBdTkxeEx1WnRBcVVqZnpJVDA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "6e02063f35406d7a",
-   "type": "news",
-   "player": "Red Raiders",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "2027 Texas Tech Transfer Portal Tracker 2.0: Dingle the latest of 15 Red Raiders set to depart",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHRKZmdneEpNTkZ0Zm5zcHh1T0t1ejZHbEtSUlBmLUxpSURoT3dYeWZYbXE1amhKQWxFb09vVzRuaEJtVDBzQ0NoTndqTkc0U1pISWxvRmI1RDB3aU1WVjdKbEgyY25SZWdtcUVGd21KdGxaM0NWRElJT0NZcUZlZm5pdE5kRjdRbDFVZWY1LW81UHhRbFc2Zw?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-26T16:38:55.000Z",
-   "first_seen_at": "2026-12-26T22:59:35.053Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHRKZmdneEpNTkZ0Zm5zcHh1T0t1ejZHbEtSUlBmLUxpSURoT3dYeWZYbXE1amhKQWxFb09vVzRuaEJtVDBzQ0NoTndqTkc0U1pISWxvRmI1RDB3aU1WVjdKbEgyY25SZWdtcUVGd21KdGxaM0NWRElJT0NZcUZlZm5pdE5kRjdRbDFVZWY1LW81UHhRbFc2Zw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "e08389857ee980e1",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "College Football Transfer Portal, Bowl Opt-Outs Tracker: Wisconsin QB Stays",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmNfSWowYjRkRjRuQzFiRExwVDhYQVNXalBDOXdReWk5aGw0c1FaZVlaajBHcW5uSUt6SkNfQ3BMa1cyX3lRWERweGdOc3pCUTN4d1E3R093bzBQa2hMVjg1TEM2dGFwXzV0RmlHZExCSU1Nd0xETjFMSERYaFppd0Zka2Y2dVZQNzh5Q0FEdGZ4TWZLbmQ1R3EtVUsxcEVWR3pYc0JvblRVd9IBqgFBVV95cUxNY0RkNU84ZC1rNjdPYnNYenUwZUlyaXhad1B2VFVOMFh6ZDdseHBBUEw5R1dJTGxudVNkaUctb0R6ZG1PMjN4bW51R3h3NjVuaVVjRHBiZFE2bnRWbzBWOGwxVy12VUZQX05PbHhrU1EtNmNFNDZIV2JQWVN1UDdQRC1sdzRtWGlZSVl5MXdSeVZmU3I1QlhaT0ZUUXF1V1RWQzhtUnlaMG1jZw?oc=5",
-   "outlet": "FOX Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-26T15:24:00.000Z",
-   "first_seen_at": "2026-12-26T22:59:35.053Z",
-   "sources": [
-    {
-     "outlet": "FOX Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmNfSWowYjRkRjRuQzFiRExwVDhYQVNXalBDOXdReWk5aGw0c1FaZVlaajBHcW5uSUt6SkNfQ3BMa1cyX3lRWERweGdOc3pCUTN4d1E3R093bzBQa2hMVjg1TEM2dGFwXzV0RmlHZExCSU1Nd0xETjFMSERYaFppd0Zka2Y2dVZQNzh5Q0FEdGZ4TWZLbmQ1R3EtVUsxcEVWR3pYc0JvblRVd9IBqgFBVV95cUxNY0RkNU84ZC1rNjdPYnNYenUwZUlyaXhad1B2VFVOMFh6ZDdseHBBUEw5R1dJTGxudVNkaUctb0R6ZG1PMjN4bW51R3h3NjVuaVVjRHBiZFE2bnRWbzBWOGwxVy12VUZQX05PbHhrU1EtNmNFNDZIV2JQWVN1UDdQRC1sdzRtWGlZSVl5MXdSeVZmU3I1QlhaT0ZUUXF1V1RWQzhtUnlaMG1jZw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "4cab83b1cf2ea896",
-   "type": "rumor",
-   "player": "Deondre Johnson",
-   "position": "WR",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "WVU Should Have Its Eyes on 6'8\" WR Transfer Deondre Johnson",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNjlpMUxwZ1JTMlVhcUpCU2NsUHdjRjl3MmN1XzZHcW1sakFKWU81SVdJMFpic09wc3pQS1I0ZDk0UkxVYXRrRFQ4WThHaHdWbUloa29DV0NEalhMdmZJMFd2RlRNNC1POW1zOEU2d20tbE1Dbkd3R2FoNWlzNWp0R0xCMnc2cDFMLUxwNF9WYWxLeGU4VzNGOGtpOURsaE1YZ2Q5T2ZGR0F6Z1c0?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-26T13:47:32.000Z",
-   "first_seen_at": "2026-12-26T22:59:35.053Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNjlpMUxwZ1JTMlVhcUpCU2NsUHdjRjl3MmN1XzZHcW1sakFKWU81SVdJMFpic09wc3pQS1I0ZDk0UkxVYXRrRFQ4WThHaHdWbUloa29DV0NEalhMdmZJMFd2RlRNNC1POW1zOEU2d20tbE1Dbkd3R2FoNWlzNWp0R0xCMnc2cDFMLUxwNF9WYWxLeGU4VzNGOGtpOURsaE1YZ2Q5T2ZGR0F6Z1c0?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5069231",
-    "name": "Deondre Johnson",
-    "team": "Jacksonville State Gamecocks",
-    "team_short": "Jax State",
-    "abbr": "JXST",
-    "color": "#cc0000",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
-    "pos": "WR",
-    "jersey": "11",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5069231.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5069231/deondre-johnson"
    }
   }
  ]
